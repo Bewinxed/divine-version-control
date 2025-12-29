@@ -1,0 +1,476 @@
+{
+  "last_updated": "2024-01-15T00:00:00Z",
+  
+  "pending": [
+    {
+      "id": "branch_001",
+      "type": "map_branch",
+      "priority": "high",
+      "description": "Map the main branch structure",
+      "details": {
+        "branch_id": "main",
+        "output_path": "branches/main.json",
+        "notes": "This is the trunk - all prophetic branches merge here. Protected after Muhammad ﷺ."
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "branch_002",
+      "type": "map_branch",
+      "priority": "high",
+      "description": "Map the ibrahimic-law branch",
+      "details": {
+        "branch_id": "ibrahimic-law",
+        "output_path": "branches/ibrahimic-law.json",
+        "prophet": "Ibrahim",
+        "notes": "First major prophetic branch with detailed legislation. Forks from main, merges at Musa."
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "branch_003",
+      "type": "map_branch",
+      "priority": "high",
+      "description": "Map the mosaic-law branch",
+      "details": {
+        "branch_id": "mosaic-law",
+        "output_path": "branches/mosaic-law.json",
+        "prophet": "Musa",
+        "notes": "Major legislation branch. Torah era. Forks from main after Ibrahim merge, merges at Isa."
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "branch_004",
+      "type": "map_branch",
+      "priority": "high",
+      "description": "Map the injeel-law branch",
+      "details": {
+        "branch_id": "injeel-law",
+        "output_path": "branches/injeel-law.json",
+        "prophet": "Isa",
+        "notes": "Isa's teachings. Forks after Musa merge, merges at Muhammad ﷺ."
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "branch_005",
+      "type": "map_branch",
+      "priority": "high",
+      "description": "Map the judaism-tahreef branch",
+      "details": {
+        "branch_id": "judaism-tahreef",
+        "output_path": "branches/judaism-tahreef.json",
+        "notes": "UNAUTHORIZED fork from mosaic-law. Corruption after Musa's era. Never merges."
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "branch_006",
+      "type": "map_branch",
+      "priority": "high",
+      "description": "Map the christianity-tahreef branch",
+      "details": {
+        "branch_id": "christianity-tahreef",
+        "output_path": "branches/christianity-tahreef.json",
+        "notes": "UNAUTHORIZED fork from injeel-law. Corruption after Isa's ascension. Never merges."
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    
+    {
+      "id": "commit_001",
+      "type": "research_commit",
+      "priority": "high",
+      "description": "Research: Initial Tawheed (first commit on main)",
+      "details": {
+        "commit_id": "initial-tawheed",
+        "branch": "main",
+        "authorized": true,
+        "change_type": "initial",
+        "output_path": "commits/authorized/initial-tawheed.json",
+        "notes": "The foundational truth - pure monotheism. Parent of all other commits."
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "commit_002",
+      "type": "research_commit",
+      "priority": "high",
+      "description": "Research: Circumcision instituted (Ibrahim)",
+      "details": {
+        "commit_id": "circumcision",
+        "branch": "ibrahimic-law",
+        "authorized": true,
+        "change_type": "addition",
+        "output_path": "commits/authorized/circumcision.json"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "commit_003",
+      "type": "research_commit",
+      "priority": "high",
+      "description": "Research: Hajj origins (Ibrahim)",
+      "details": {
+        "commit_id": "hajj-origins",
+        "branch": "ibrahimic-law",
+        "authorized": true,
+        "change_type": "addition",
+        "output_path": "commits/authorized/hajj-origins.json"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "commit_004",
+      "type": "research_commit",
+      "priority": "high",
+      "description": "Research: Ten Commandments (Musa)",
+      "details": {
+        "commit_id": "ten-commandments",
+        "branch": "mosaic-law",
+        "authorized": true,
+        "change_type": "addition",
+        "output_path": "commits/authorized/ten-commandments.json"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "commit_005",
+      "type": "research_commit",
+      "priority": "high",
+      "description": "Research: Sabbath instituted (Musa)",
+      "details": {
+        "commit_id": "sabbath",
+        "branch": "mosaic-law",
+        "authorized": true,
+        "change_type": "addition",
+        "output_path": "commits/authorized/sabbath.json"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "commit_006",
+      "type": "research_commit",
+      "priority": "high",
+      "description": "Research: Kosher dietary laws (Musa)",
+      "details": {
+        "commit_id": "kosher-laws",
+        "branch": "mosaic-law",
+        "authorized": true,
+        "change_type": "addition",
+        "output_path": "commits/authorized/kosher-laws.json"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "commit_007",
+      "type": "research_commit",
+      "priority": "high",
+      "description": "Research: Isa confirms Tawheed",
+      "details": {
+        "commit_id": "isa-confirms-tawheed",
+        "branch": "injeel-law",
+        "authorized": true,
+        "change_type": "confirmation",
+        "output_path": "commits/authorized/isa-confirms-tawheed.json"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "commit_008",
+      "type": "research_commit",
+      "priority": "high",
+      "description": "Research: Some dietary relaxation (Isa)",
+      "details": {
+        "commit_id": "dietary-relaxation-isa",
+        "branch": "injeel-law",
+        "authorized": true,
+        "change_type": "amendment",
+        "output_path": "commits/authorized/dietary-relaxation-isa.json",
+        "notes": "Quran 3:50 - Isa made lawful some of what was forbidden"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "commit_009",
+      "type": "research_commit",
+      "priority": "high",
+      "description": "Research: Qibla change to Makkah (Muhammad ﷺ)",
+      "details": {
+        "commit_id": "qibla-to-makkah",
+        "branch": "main",
+        "authorized": true,
+        "change_type": "abrogation",
+        "output_path": "commits/authorized/qibla-to-makkah.json",
+        "notes": "Abrogates previous qibla (Jerusalem). Key example of legitimate naskh."
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "commit_010",
+      "type": "research_commit",
+      "priority": "high",
+      "description": "Research: Final dietary laws (Muhammad ﷺ)",
+      "details": {
+        "commit_id": "final-dietary-laws",
+        "branch": "main",
+        "authorized": true,
+        "change_type": "addition",
+        "output_path": "commits/authorized/final-dietary-laws.json",
+        "notes": "Halal/haram finalized - pork, blood, carrion, etc."
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "commit_011",
+      "type": "research_commit",
+      "priority": "high",
+      "description": "Research: Friday as day of congregation (Muhammad ﷺ)",
+      "details": {
+        "commit_id": "jumuah-instituted",
+        "branch": "main",
+        "authorized": true,
+        "change_type": "amendment",
+        "output_path": "commits/authorized/jumuah-instituted.json",
+        "notes": "Friday replaces Saturday as the congregational day"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "commit_012",
+      "type": "research_commit",
+      "priority": "high",
+      "description": "Research: Seal of Prophethood (Muhammad ﷺ)",
+      "details": {
+        "commit_id": "seal-of-prophethood",
+        "branch": "main",
+        "authorized": true,
+        "change_type": "addition",
+        "output_path": "commits/authorized/seal-of-prophethood.json",
+        "notes": "Final commit that protects the main branch. No more prophets."
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "commit_013",
+      "type": "research_commit",
+      "priority": "high",
+      "description": "Research: Quran corrects crucifixion narrative",
+      "details": {
+        "commit_id": "isa-not-crucified",
+        "branch": "main",
+        "authorized": true,
+        "change_type": "correction",
+        "output_path": "commits/authorized/isa-not-crucified.json",
+        "notes": "Quran 4:157 - Corrects the tahreef about Isa's death"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "commit_014",
+      "type": "research_commit",
+      "priority": "high",
+      "description": "Research: Quran corrects Trinity",
+      "details": {
+        "commit_id": "trinity-refuted",
+        "branch": "main",
+        "authorized": true,
+        "change_type": "correction",
+        "output_path": "commits/authorized/trinity-refuted.json",
+        "notes": "Multiple ayat correcting trinity tahreef"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    
+    {
+      "id": "commit_t001",
+      "type": "research_commit",
+      "priority": "high",
+      "description": "Research TAHREEF: Pauline law abrogation",
+      "details": {
+        "commit_id": "pauline-law-abrogation",
+        "branch": "christianity-tahreef",
+        "authorized": false,
+        "change_type": "tahreef",
+        "tahreef_type": "addition",
+        "output_path": "commits/unauthorized/pauline-law-abrogation.json",
+        "notes": "Paul claiming Mosaic law no longer applies"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "commit_t002",
+      "type": "research_commit",
+      "priority": "high",
+      "description": "Research TAHREEF: Trinity doctrine",
+      "details": {
+        "commit_id": "trinity-doctrine",
+        "branch": "christianity-tahreef",
+        "authorized": false,
+        "change_type": "tahreef",
+        "tahreef_type": "addition",
+        "output_path": "commits/unauthorized/trinity-doctrine.json"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "commit_t003",
+      "type": "research_commit",
+      "priority": "high",
+      "description": "Research TAHREEF: Original sin doctrine",
+      "details": {
+        "commit_id": "original-sin-doctrine",
+        "branch": "christianity-tahreef",
+        "authorized": false,
+        "change_type": "tahreef",
+        "tahreef_type": "addition",
+        "output_path": "commits/unauthorized/original-sin-doctrine.json"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "commit_t004",
+      "type": "research_commit",
+      "priority": "high",
+      "description": "Research TAHREEF: Crucifixion narrative",
+      "details": {
+        "commit_id": "crucifixion-narrative",
+        "branch": "christianity-tahreef",
+        "authorized": false,
+        "change_type": "tahreef",
+        "tahreef_type": "tahreef_lafzi",
+        "output_path": "commits/unauthorized/crucifixion-narrative.json"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "commit_t005",
+      "type": "research_commit",
+      "priority": "medium",
+      "description": "Research TAHREEF: Talmudic additions",
+      "details": {
+        "commit_id": "talmudic-additions",
+        "branch": "judaism-tahreef",
+        "authorized": false,
+        "change_type": "tahreef",
+        "tahreef_type": "addition",
+        "output_path": "commits/unauthorized/talmudic-additions.json"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "commit_t006",
+      "type": "research_commit",
+      "priority": "medium",
+      "description": "Research TAHREEF: Prophet slander (attributing sins)",
+      "details": {
+        "commit_id": "prophet-slander",
+        "branch": "judaism-tahreef",
+        "authorized": false,
+        "change_type": "tahreef",
+        "tahreef_type": "addition",
+        "output_path": "commits/unauthorized/prophet-slander.json",
+        "notes": "Attributing major sins to Dawud, Sulayman, Lut, etc."
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "commit_t007",
+      "type": "research_commit",
+      "priority": "medium",
+      "description": "Research TAHREEF: Concealment of Muhammad ﷺ prophecies",
+      "details": {
+        "commit_id": "prophecy-concealment",
+        "branch": "judaism-tahreef",
+        "authorized": false,
+        "change_type": "tahreef",
+        "tahreef_type": "concealment",
+        "output_path": "commits/unauthorized/prophecy-concealment.json"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    
+    {
+      "id": "source_001",
+      "type": "fetch_source",
+      "priority": "high",
+      "description": "Fetch Quran 2:79 - Tahreef accusation",
+      "details": {
+        "source_id": "quran:2:79",
+        "output_path": "sources/quran/2_79.json"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "source_002",
+      "type": "fetch_source",
+      "priority": "high",
+      "description": "Fetch Quran 4:157 - Crucifixion denial",
+      "details": {
+        "source_id": "quran:4:157",
+        "output_path": "sources/quran/4_157.json"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "source_003",
+      "type": "fetch_source",
+      "priority": "high",
+      "description": "Fetch Quran 5:73 - Trinity rejection",
+      "details": {
+        "source_id": "quran:5:73",
+        "output_path": "sources/quran/5_73.json"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "source_004",
+      "type": "fetch_source",
+      "priority": "high",
+      "description": "Fetch Quran 112:1-4 - Surah Ikhlas (pure tawheed)",
+      "details": {
+        "source_id": "quran:112:1-4",
+        "output_path": "sources/quran/112_1-4.json"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "source_005",
+      "type": "fetch_source",
+      "priority": "high",
+      "description": "Fetch Quran 3:50 - Isa making lawful what was forbidden",
+      "details": {
+        "source_id": "quran:3:50",
+        "output_path": "sources/quran/3_50.json"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "source_006",
+      "type": "fetch_source",
+      "priority": "high",
+      "description": "Fetch Quran 2:143-144 - Qibla change",
+      "details": {
+        "source_id": "quran:2:143-144",
+        "output_path": "sources/quran/2_143-144.json"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "source_007",
+      "type": "fetch_source",
+      "priority": "high",
+      "description": "Fetch Quran 33:40 - Seal of Prophets",
+      "details": {
+        "source_id": "quran:33:40",
+        "output_path": "sources/quran/33_40.json"
+      },
+      "created_at": "2024-01-15T00:00:00Z"
+    }
+  ],
+  
+  "in_progress": [],
+  "completed": [],
+  "failed": []
+}
