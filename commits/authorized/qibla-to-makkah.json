@@ -1,0 +1,36 @@
+{
+  "id": "qibla-to-makkah",
+  "parent_ids": ["muhammad-v1-merge"],
+  "branch_id": "main",
+
+  "title": "Qibla Changed to Makkah",
+  "description": "Allah commanded the change of prayer direction (qibla) from Jerusalem (Bayt al-Maqdis) to the Ka'bah in Makkah. This is a key example of legitimate abrogation (naskh) - Allah changing one ruling for another by His wisdom. The Prophet ﷺ had been praying toward Jerusalem, but longed for the qibla to be the Ka'bah. Allah fulfilled this, and it became a test to distinguish true believers from hypocrites and those whose hearts contained doubt.",
+
+  "authorized": true,
+  "change_type": "abrogation",
+  "category": "worship",
+
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+
+  "abrogates": {
+    "commit_id": "qibla-to-jerusalem",
+    "reason": "Test of true faith - who follows the Messenger vs who turns back. Also restoration of Ibrahimic qibla."
+  },
+
+  "affects": {
+    "topic": "prayer_direction",
+    "previous_state": "Face Jerusalem (Bayt al-Maqdis) in prayer",
+    "new_state": "Face Makkah (Ka'bah) in prayer"
+  },
+
+  "source_ids": [
+    "quran:2:142-145",
+    "quran:2:149-150"
+  ],
+
+  "created_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2024-01-15T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:143 - 'We did not make the qibla which you used to face except that We might make evident who would follow the Messenger from who would turn back on his heels.' This change happened around 16-17 months after Hijra."
+}

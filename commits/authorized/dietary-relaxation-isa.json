@@ -1,0 +1,30 @@
+{
+  "id": "dietary-relaxation-isa",
+  "parent_ids": ["isa-confirms-tawheed"],
+  "branch_id": "injeel-law",
+
+  "title": "Dietary Relaxation by Isa",
+  "description": "Isa came making lawful some things that had been forbidden to Bani Israel. This was an authorized divine amendment - not the wholesale abolition of law that Paul later innovated, but specific relaxations of certain Mosaic restrictions that had been punitive or temporary in nature.",
+
+  "authorized": true,
+  "change_type": "amendment",
+  "category": "fiqh",
+
+  "prophet": "Isa",
+  "revelation_source": "injeel_original",
+
+  "affects": {
+    "topic": "dietary_law",
+    "previous_state": "Full kosher restrictions from Mosaic law",
+    "new_state": "Some restrictions relaxed by divine authority"
+  },
+
+  "source_ids": [
+    "quran:3:50"
+  ],
+
+  "created_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2024-01-15T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 3:50 - '[Isa said] And I have come confirming what was before me of the Torah, and to make lawful for you some of what was forbidden to you.' This is authorized amendment (naskh), not the unauthorized wholesale abolition Paul later claimed."
+}

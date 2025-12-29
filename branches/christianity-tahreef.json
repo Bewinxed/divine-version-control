@@ -1,0 +1,36 @@
+{
+  "id": "christianity-tahreef",
+  "name": "Christianity (Diverged)",
+  "name_arabic": "النصرانية المحرفة",
+
+  "authorized": false,
+  "branch_type": "tahreef",
+
+  "forked_from": "injeel-law",
+  "fork_point_commit": "isa-ascension",
+  "merged_to": null,
+  "merge_commit": null,
+
+  "fork_reason": "After Isa's ascension to heaven (not crucifixion - Quran 4:157-158), his followers gradually introduced foreign concepts. Paul of Tarsus was instrumental in departing from Isa's actual teachings, claiming the Mosaic law was abrogated and introducing proto-trinitarian ideas. The Gospel accounts were written decades after Isa by authors who never met him. Church councils (Nicaea 325 CE, Constantinople 381 CE) formalized doctrines like the Trinity and selected which books would be canonical, excluding others.",
+  "fork_date": "~50-381 CE (gradual, formalized at Nicaea and Constantinople)",
+
+  "still_active": true,
+
+  "protected": false,
+  "stale": true,
+
+  "commit_ids": [
+    "pauline-law-abrogation",
+    "deification-of-isa",
+    "original-sin-doctrine",
+    "trinity-doctrine",
+    "crucifixion-narrative",
+    "biblical-canon-selection"
+  ],
+
+  "description": "The unauthorized fork that diverged from Isa's actual teachings. This branch contains major human innovations that contradict what Isa taught: the Trinity (Quran 4:171, 5:73 explicitly refute this), original sin (no prophet taught inherited guilt), vicarious atonement through crucifixion (Isa was not killed - Quran 4:157), and the elevation of Isa from prophet to deity (Isa denied this in Quran 5:116-117). Islam explicitly corrects all these corruptions, restoring the original message of pure tawheed that Isa himself preached. This branch never merges - it remains a stale, unauthorized fork.",
+
+  "created_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2024-01-15T10:00:00Z",
+  "status": "complete"
+}

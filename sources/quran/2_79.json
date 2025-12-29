@@ -1,0 +1,20 @@
+{
+  "id": "quran:2:79",
+  "type": "quran",
+
+  "arabic_text": "فَوَيْلٌ لِّلَّذِينَ يَكْتُبُونَ الْكِتَابَ بِأَيْدِيهِمْ ثُمَّ يَقُولُونَ هَٰذَا مِنْ عِندِ اللَّهِ لِيَشْتَرُوا بِهِ ثَمَنًا قَلِيلًا ۖ فَوَيْلٌ لَّهُم مِّمَّا كَتَبَتْ أَيْدِيهِمْ وَوَيْلٌ لَّهُم مِّمَّا يَكْسِبُونَ",
+  "english_text": "So woe to those who write the 'scripture' with their own hands, then say, 'This is from Allah,' in order to exchange it for a small price. Woe to them for what their hands have written and woe to them for what they earn.",
+  "transliteration": "Fa waylun lilladhina yaktubunal kitaba bi aydihim thumma yaquluna hadha min 'indi Allahi liyashtaru bihi thamanan qalilan fa waylun lahum mimma katabat aydihim wa waylun lahum mimma yaksibun.",
+
+  "urls": {
+    "primary": "https://quran.com/2/79",
+    "alternative": "https://quranx.com/2.79"
+  },
+
+  "attribution": "Surah Al-Baqarah (The Cow), Quran 2:79",
+  "reference_number": "2:79",
+
+  "retrieved_at": "2024-01-15T10:00:00Z",
+  "verified": true,
+  "notes": "Key verse on tahreef. Those who write scripture with their own hands then attribute it to Allah are condemned twice with 'woe' (wayl). This describes the mechanism of textual corruption - human writings claimed as divine."
+}

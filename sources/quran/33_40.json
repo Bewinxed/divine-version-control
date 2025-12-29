@@ -1,0 +1,20 @@
+{
+  "id": "quran:33:40",
+  "type": "quran",
+
+  "arabic_text": "مَّا كَانَ مُحَمَّدٌ أَبَا أَحَدٍ مِّن رِّجَالِكُمْ وَلَٰكِن رَّسُولَ اللَّهِ وَخَاتَمَ النَّبِيِّينَ ۗ وَكَانَ اللَّهُ بِكُلِّ شَيْءٍ عَلِيمًا",
+  "english_text": "Muhammad is not the father of any of your men, but he is the Messenger of Allah and the Seal of the Prophets (Khatam an-Nabiyyin). And ever is Allah, of all things, Knowing.",
+  "transliteration": "Ma kana Muhammadun aba ahadin min rijalikum wa lakin rasula Allahi wa khataman nabiyyina wa kana Allahu bi kulli shay'in 'alima.",
+
+  "urls": {
+    "primary": "https://quran.com/33/40",
+    "alternative": "https://quranx.com/33.40"
+  },
+
+  "attribution": "Surah Al-Ahzab (The Combined Forces), Quran 33:40",
+  "reference_number": "33:40",
+
+  "retrieved_at": "2024-01-15T10:00:00Z",
+  "verified": true,
+  "notes": "The definitive verse on the finality of prophethood. 'Khatam an-Nabiyyin' means Seal of the Prophets - no prophet after Muhammad ﷺ. This 'protects' the main branch - no more divine commits possible."
+}

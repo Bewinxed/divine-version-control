@@ -1,0 +1,35 @@
+{
+  "id": "original-sin-doctrine",
+  "parent_ids": ["trinity-doctrine"],
+  "branch_id": "christianity-tahreef",
+
+  "title": "TAHREEF: Original Sin Doctrine",
+  "description": "The doctrine that Adam's sin is inherited by all humanity, making everyone born guilty and deserving of damnation, was developed primarily through Augustine (4th-5th century CE). This contradicts the Quranic principle that no soul bears the burden of another (6:164, 17:15, 35:18). In Islam, Adam repented and was forgiven (2:37). Humans are born in a state of fitra (natural purity), not original sin. This doctrine was invented to necessitate the 'redemption' through crucifixion.",
+
+  "authorized": false,
+  "change_type": "tahreef",
+  "category": "aqeedah",
+
+  "tahreef_type": "addition",
+  "human_source": "Augustine of Hippo, Church tradition",
+  "approximate_date": "~400 CE (Augustinian formalization)",
+
+  "affects": {
+    "topic": "human_nature",
+    "previous_state": "(Prophetic teaching) Humans born pure, responsible only for own sins",
+    "new_state": "(Tahreef) All humans born with Adam's inherited sin and guilt"
+  },
+
+  "source_ids": [
+    "quran:2:37",
+    "quran:6:164",
+    "quran:17:15",
+    "quran:35:18",
+    "hadith:bukhari:1358"
+  ],
+
+  "created_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2024-01-15T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:37 - 'Then Adam received from his Lord words, and He accepted his repentance.' Adam was forgiven - no inherited guilt. Hadith: every child is born on fitra. Original sin was invented to justify atonement theology."
+}

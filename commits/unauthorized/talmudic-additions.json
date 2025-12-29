@@ -1,0 +1,32 @@
+{
+  "id": "talmudic-additions",
+  "parent_ids": ["musa-v1-merge"],
+  "branch_id": "judaism-tahreef",
+
+  "title": "TAHREEF: Talmudic Additions",
+  "description": "After the era of Mosaic revelation, rabbinical interpretations and rulings were gradually codified and given authority equal to or exceeding the Torah itself. The Oral Torah (later written as Talmud) contains human additions presented as divine tradition. This mirrors the Quranic accusation: 'Woe to those who write the scripture with their own hands, then say: This is from Allah' (2:79). While scholarly tradition has value, elevating human opinions to divine status is tahreef.",
+
+  "authorized": false,
+  "change_type": "tahreef",
+  "category": "fiqh",
+
+  "tahreef_type": "addition",
+  "human_source": "Rabbinical tradition",
+  "approximate_date": "~200 BCE - 500 CE (gradual development)",
+
+  "affects": {
+    "topic": "religious_authority",
+    "previous_state": "(Original) Torah is divine revelation, scholars interpret",
+    "new_state": "(Tahreef) Oral tradition/Talmud has divine authority alongside/above Torah"
+  },
+
+  "source_ids": [
+    "quran:2:79",
+    "quran:9:31"
+  ],
+
+  "created_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2024-01-15T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 9:31 - 'They have taken their scholars and monks as lords besides Allah.' This applies when human rulings are given divine authority. The principle is relevant to any tradition that elevates human opinion to revelation status."
+}

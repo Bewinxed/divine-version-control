@@ -1,0 +1,34 @@
+{
+  "id": "prophet-slander",
+  "parent_ids": ["talmudic-additions"],
+  "branch_id": "judaism-tahreef",
+
+  "title": "TAHREEF: Prophet Slander",
+  "description": "The Hebrew Bible contains narratives attributing major sins to prophets: Dawud committing adultery and murder, Sulayman falling into idolatry, Lut committing incest, Harun making the golden calf. Islam rejects all such slanders. Prophets are protected from major sins (ismah). These false narratives were inserted to justify the sins of later rulers or to undermine prophetic authority. The Quran defends the honor of prophets and corrects these lies.",
+
+  "authorized": false,
+  "change_type": "tahreef",
+  "category": "narrative",
+
+  "tahreef_type": "addition",
+  "human_source": "Later scribes, political/religious agendas",
+  "approximate_date": "Various periods during biblical composition",
+
+  "affects": {
+    "topic": "prophetic_narratives",
+    "previous_state": "(Original) Prophets are exemplary, protected from major sins",
+    "new_state": "(Tahreef) Prophets committed adultery, idolatry, incest, etc."
+  },
+
+  "source_ids": [
+    "quran:38:17-26",
+    "quran:21:78-79",
+    "quran:27:15-44",
+    "quran:38:30-40"
+  ],
+
+  "created_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2024-01-15T10:00:00Z",
+  "status": "complete",
+  "research_notes": "The Quran praises Dawud, Sulayman, Lut, and all prophets without the slanderous narratives. Quran 38:17 calls Dawud 'awwab' (one who frequently turns to Allah). Sulayman never disbelieved (2:102). These defamations serve to normalize sin."
+}

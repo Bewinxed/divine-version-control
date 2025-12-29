@@ -1,0 +1,32 @@
+{
+  "id": "hajj-origins",
+  "parent_ids": ["circumcision"],
+  "branch_id": "ibrahimic-law",
+
+  "title": "Origins of Hajj Pilgrimage",
+  "description": "Allah commanded Ibrahim to proclaim the pilgrimage (Hajj) to mankind after he and Ismail raised the foundations of the Ka'bah. The rituals of Hajj - tawaf, sa'i between Safa and Marwa, the standing at Arafat - all trace back to Ibrahim and his family. Hajar's running between the hills, Ibrahim's sacrifice of the ram in place of Ismail - these became eternal rituals.",
+
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+
+  "prophet": "Ibrahim",
+  "revelation_source": "ibrahimic_revelation",
+
+  "affects": {
+    "topic": "pilgrimage",
+    "previous_state": "No established pilgrimage rite",
+    "new_state": "Hajj to Makkah established with its core rituals"
+  },
+
+  "source_ids": [
+    "quran:22:26-27",
+    "quran:2:125-127",
+    "quran:3:96-97"
+  ],
+
+  "created_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2024-01-15T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 22:27 - 'And proclaim to the people the Hajj; they will come to you on foot and on every lean camel.' Quran 3:96 - 'Indeed, the first House established for mankind was that at Bakkah (Makkah).'"
+}

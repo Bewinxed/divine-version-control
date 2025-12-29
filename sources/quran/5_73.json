@@ -1,0 +1,20 @@
+{
+  "id": "quran:5:73",
+  "type": "quran",
+
+  "arabic_text": "لَّقَدْ كَفَرَ الَّذِينَ قَالُوا إِنَّ اللَّهَ ثَالِثُ ثَلَاثَةٍ ۘ وَمَا مِنْ إِلَٰهٍ إِلَّا إِلَٰهٌ وَاحِدٌ ۚ وَإِن لَّمْ يَنتَهُوا عَمَّا يَقُولُونَ لَيَمَسَّنَّ الَّذِينَ كَفَرُوا مِنْهُمْ عَذَابٌ أَلِيمٌ",
+  "english_text": "They have certainly disbelieved who say, 'Allah is the third of three.' And there is no god except one God. And if they do not desist from what they are saying, there will surely afflict the disbelievers among them a painful punishment.",
+  "transliteration": "Laqad kafara alladhina qalu inna Allaha thalithu thalathatin wa ma min ilahin illa ilahun wahidun wa in lam yantahu 'amma yaquluna layamassanna alladhina kafaru minhum 'adhabun alim.",
+
+  "urls": {
+    "primary": "https://quran.com/5/73",
+    "alternative": "https://quranx.com/5.73"
+  },
+
+  "attribution": "Surah Al-Ma'idah (The Table Spread), Quran 5:73",
+  "reference_number": "5:73",
+
+  "retrieved_at": "2024-01-15T10:00:00Z",
+  "verified": true,
+  "notes": "Explicit declaration that those who say 'Allah is the third of three' (Trinity) have committed kufr (disbelief). The ayah calls them to desist and affirms there is only ONE God (ilah wahid)."
+}

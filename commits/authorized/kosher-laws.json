@@ -1,0 +1,33 @@
+{
+  "id": "kosher-laws",
+  "parent_ids": ["sabbath"],
+  "branch_id": "mosaic-law",
+
+  "title": "Kosher Dietary Laws",
+  "description": "Allah revealed detailed dietary restrictions to Bani Israel through Musa. These included prohibition of pork, certain animals, mixing meat and dairy, and specific slaughter requirements. The Quran mentions that some foods were made forbidden to Bani Israel as a punishment for their wrongdoing (Quran 6:146). These laws were specific to them and were later partially relaxed by Isa and further clarified by Muhammad ﷺ.",
+
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+
+  "prophet": "Musa",
+  "revelation_source": "torah_original",
+
+  "affects": {
+    "topic": "dietary_law",
+    "previous_state": "General dietary principles",
+    "new_state": "Detailed kosher restrictions for Bani Israel"
+  },
+
+  "source_ids": [
+    "quran:6:146",
+    "quran:3:93",
+    "quran:4:160",
+    "quran:16:118"
+  ],
+
+  "created_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2024-01-15T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 6:146 - 'To those who are Jews We prohibited every animal of uncloven hoof; and of cattle and sheep We prohibited their fat, except what adheres to their backs or entrails...' Some restrictions were punitive, others practical for their time."
+}

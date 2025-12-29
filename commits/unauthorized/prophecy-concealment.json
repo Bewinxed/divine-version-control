@@ -1,0 +1,35 @@
+{
+  "id": "prophecy-concealment",
+  "parent_ids": ["prophet-slander"],
+  "branch_id": "judaism-tahreef",
+
+  "title": "TAHREEF: Concealment of Muhammad's ﷺ Prophecies",
+  "description": "The Quran states that the People of the Book recognize Muhammad ﷺ as they recognize their own sons (2:146), yet some conceal this truth. The Torah and Injeel contained prophecies about the coming of Ahmad/Muhammad, but these were obscured, reinterpreted, or removed. The Quran accuses some of concealing what Allah revealed: 'Those who conceal what We sent down of clear proofs and guidance... upon them is the curse of Allah' (2:159).",
+
+  "authorized": false,
+  "change_type": "tahreef",
+  "category": "narrative",
+
+  "tahreef_type": "concealment",
+  "human_source": "Religious scholars who knew but concealed",
+  "approximate_date": "Ongoing from 7th century CE",
+
+  "affects": {
+    "topic": "prophetic_prophecies",
+    "previous_state": "(Original) Torah and Injeel contained clear prophecies of Muhammad ﷺ",
+    "new_state": "(Tahreef) Prophecies concealed, reinterpreted, or removed"
+  },
+
+  "source_ids": [
+    "quran:2:146",
+    "quran:2:159",
+    "quran:2:174",
+    "quran:7:157",
+    "quran:61:6"
+  ],
+
+  "created_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2024-01-15T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 7:157 - 'Those who follow the Messenger, the unlettered prophet, whom they find written in what they have of the Torah and the Gospel.' Quran 61:6 - Isa explicitly foretold 'a messenger to come after me whose name is Ahmad.'"
+}

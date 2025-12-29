@@ -1,0 +1,33 @@
+{
+  "id": "seal-of-prophethood",
+  "parent_ids": ["jumuah-instituted"],
+  "branch_id": "main",
+
+  "title": "Seal of Prophethood - Branch Protected",
+  "description": "Allah declared Muhammad ﷺ to be the Seal of the Prophets (Khatam an-Nabiyyin). No prophet will come after him. The main branch is now PROTECTED - no further divine commits are possible or needed. The Quran is complete, preserved, and will remain unchanged until the Day of Judgment. Any claimed prophet after Muhammad ﷺ is false. Any claimed revelation after the Quran is rejected. The religion is complete.",
+
+  "authorized": true,
+  "change_type": "addition",
+  "category": "aqeedah",
+
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+
+  "affects": {
+    "topic": "prophethood",
+    "previous_state": "New prophets possible, revelation ongoing",
+    "new_state": "Prophethood sealed. No new prophets. Main branch protected."
+  },
+
+  "source_ids": [
+    "quran:33:40",
+    "quran:5:3",
+    "hadith:bukhari:3535",
+    "hadith:muslim:2286"
+  ],
+
+  "created_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2024-01-15T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 33:40 - 'Muhammad is not the father of any of your men, but he is the Messenger of Allah and the Seal of the Prophets.' Quran 5:3 - 'This day I have perfected for you your religion and completed My favor upon you and have approved for you Islam as religion.'"
+}

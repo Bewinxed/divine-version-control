@@ -1,17 +1,63 @@
 {
   "version": "1.0.0",
-  "last_updated": "2024-01-15T00:00:00Z",
-  
+  "last_updated": "2024-12-29T10:00:00Z",
+
   "stats": {
-    "total_commits": 0,
-    "authorized_commits": 0,
-    "tahreef_commits": 0,
-    "total_branches": 0,
-    "total_sources": 0
+    "total_commits": 18,
+    "authorized_commits": 11,
+    "tahreef_commits": 7,
+    "total_branches": 6,
+    "total_sources": 7
   },
-  
-  "commits": {},
-  "branches": {},
-  "tags": {},
-  "sources": {}
+
+  "commits": {
+    "initial-tawheed": "commits/authorized/initial-tawheed.json",
+    "circumcision": "commits/authorized/circumcision.json",
+    "hajj-origins": "commits/authorized/hajj-origins.json",
+    "ten-commandments": "commits/authorized/ten-commandments.json",
+    "sabbath": "commits/authorized/sabbath.json",
+    "kosher-laws": "commits/authorized/kosher-laws.json",
+    "isa-confirms-tawheed": "commits/authorized/isa-confirms-tawheed.json",
+    "dietary-relaxation-isa": "commits/authorized/dietary-relaxation-isa.json",
+    "qibla-to-makkah": "commits/authorized/qibla-to-makkah.json",
+    "final-dietary-laws": "commits/authorized/final-dietary-laws.json",
+    "jumuah-instituted": "commits/authorized/jumuah-instituted.json",
+    "seal-of-prophethood": "commits/authorized/seal-of-prophethood.json",
+    "isa-not-crucified": "commits/authorized/isa-not-crucified.json",
+    "trinity-refuted": "commits/authorized/trinity-refuted.json",
+    "pauline-law-abrogation": "commits/unauthorized/pauline-law-abrogation.json",
+    "trinity-doctrine": "commits/unauthorized/trinity-doctrine.json",
+    "original-sin-doctrine": "commits/unauthorized/original-sin-doctrine.json",
+    "crucifixion-narrative": "commits/unauthorized/crucifixion-narrative.json",
+    "talmudic-additions": "commits/unauthorized/talmudic-additions.json",
+    "prophet-slander": "commits/unauthorized/prophet-slander.json",
+    "prophecy-concealment": "commits/unauthorized/prophecy-concealment.json"
+  },
+
+  "branches": {
+    "main": "branches/main.json",
+    "ibrahimic-law": "branches/ibrahimic-law.json",
+    "mosaic-law": "branches/mosaic-law.json",
+    "injeel-law": "branches/injeel-law.json",
+    "judaism-tahreef": "branches/judaism-tahreef.json",
+    "christianity-tahreef": "branches/christianity-tahreef.json"
+  },
+
+  "tags": {
+    "adam-v1": "Initial tawheed",
+    "ibrahim-v1": "Ibrahimic covenant",
+    "musa-v1": "Mosaic revelation",
+    "isa-v1": "Injeel revelation",
+    "muhammad-v1": "Final revelation - Quran"
+  },
+
+  "sources": {
+    "quran:112:1-4": "sources/quran/112_1-4.json",
+    "quran:4:157-158": "sources/quran/4_157-158.json",
+    "quran:5:73": "sources/quran/5_73.json",
+    "quran:2:79": "sources/quran/2_79.json",
+    "quran:33:40": "sources/quran/33_40.json",
+    "quran:2:143-144": "sources/quran/2_143-144.json",
+    "quran:3:50": "sources/quran/3_50.json"
+  }
 }

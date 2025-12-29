@@ -1,0 +1,35 @@
+{
+  "id": "judaism-tahreef",
+  "name": "Judaism (Diverged)",
+  "name_arabic": "اليهودية المحرفة",
+
+  "authorized": false,
+  "branch_type": "tahreef",
+
+  "forked_from": "mosaic-law",
+  "fork_point_commit": "musa-v1-merge",
+  "merged_to": null,
+  "merge_commit": null,
+
+  "fork_reason": "After Musa's era and the completion of Torah revelation, gradual human alterations began. The Quran accuses some among Bani Israel of writing scripture with their own hands then claiming it was from Allah (Quran 2:79), concealing parts of the Book (Quran 2:42, 2:159), and distorting words from their proper places (Quran 4:46, 5:13). Rabbinical traditions (later codified as Talmud) were elevated to authoritative status. Prophets were slandered with false narratives attributing sins to them.",
+  "fork_date": "Gradual, ~500 BCE - 500 CE",
+
+  "still_active": true,
+
+  "protected": false,
+  "stale": true,
+
+  "commit_ids": [
+    "talmudic-additions",
+    "prophet-slander",
+    "ethnic-exclusivity",
+    "prophecy-concealment",
+    "textual-alterations"
+  ],
+
+  "description": "The unauthorized fork that diverged from the original Mosaic teachings. This branch represents the corruptions (tahreef) that occurred after the prophetic era of Bani Israel. Key corruptions include: elevation of rabbinical tradition (Talmud) to scriptural status, slandering prophets like Dawud, Sulayman, and Lut with false sins, developing ethnic exclusivity contrary to prophetic universalism, and concealing/altering prophecies about the coming of Muhammad ﷺ. The Quran explicitly addresses these corruptions and restores the original truths. This branch never merges back to main - it continues as a stale, unauthorized fork.",
+
+  "created_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2024-01-15T10:00:00Z",
+  "status": "complete"
+}

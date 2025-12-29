@@ -1,0 +1,32 @@
+{
+  "id": "crucifixion-narrative",
+  "parent_ids": ["original-sin-doctrine"],
+  "branch_id": "christianity-tahreef",
+
+  "title": "TAHREEF: Crucifixion and Atonement Narrative",
+  "description": "The narrative that Isa was crucified, died as a sacrifice for humanity's sins, and was resurrected on the third day became the central doctrine of Christianity. The Quran definitively denies this: 'They did not kill him, nor did they crucify him, but it was made to appear so to them' (4:157). Isa was raised alive by Allah. The entire edifice of vicarious atonement - that God requires blood sacrifice to forgive sins - contradicts prophetic teaching that Allah forgives whom He wills through sincere repentance.",
+
+  "authorized": false,
+  "change_type": "tahreef",
+  "category": "narrative",
+
+  "tahreef_type": "tahreef_lafzi",
+  "human_source": "Gospel authors, Church tradition",
+  "approximate_date": "~30-100 CE (Gospel composition)",
+
+  "affects": {
+    "topic": "isa_narrative",
+    "previous_state": "(Truth) Isa was raised alive by Allah, not killed",
+    "new_state": "(Tahreef) Isa crucified, died, resurrected, ascended"
+  },
+
+  "source_ids": [
+    "quran:4:157-158",
+    "quran:3:55"
+  ],
+
+  "created_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2024-01-15T10:00:00Z",
+  "status": "complete",
+  "research_notes": "This is the central tahreef of Christianity. Quran 4:157-158 is definitive. The crucifixion narrative enabled the entire atonement theology. Corrected by isa-not-crucified commit on main."
+}

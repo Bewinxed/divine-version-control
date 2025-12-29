@@ -1,0 +1,40 @@
+{
+  "id": "main",
+  "name": "Divine Truth (Main)",
+  "name_arabic": "الحق الإلهي",
+
+  "authorized": true,
+  "branch_type": "main",
+
+  "forked_from": null,
+  "fork_point_commit": null,
+  "merged_to": null,
+  "merge_commit": null,
+
+  "protected": true,
+  "stale": false,
+  "still_active": true,
+
+  "commit_ids": [
+    "initial-tawheed",
+    "ibrahim-v1-merge",
+    "musa-v1-merge",
+    "isa-v1-merge",
+    "muhammad-v1-merge",
+    "quran-revealed",
+    "confirms-preserved-truths",
+    "corrects-corruptions",
+    "isa-not-crucified",
+    "trinity-refuted",
+    "qibla-to-makkah",
+    "final-dietary-laws",
+    "jumuah-instituted",
+    "seal-of-prophethood"
+  ],
+
+  "description": "The main branch representing divine truth throughout history. This is the trunk from which all prophetic branches fork and to which they merge. After each prophet, their legislation merges here, updating the current state of divine law. After Prophet Muhammad ﷺ, this branch is PROTECTED - no further commits are permitted. The Quran is the final, perfectly preserved divine revelation, guaranteed by Allah (Quran 15:9).",
+
+  "created_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2024-01-15T10:00:00Z",
+  "status": "complete"
+}

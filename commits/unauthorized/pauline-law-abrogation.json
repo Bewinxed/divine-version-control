@@ -1,0 +1,32 @@
+{
+  "id": "pauline-law-abrogation",
+  "parent_ids": ["isa-ascension"],
+  "branch_id": "christianity-tahreef",
+
+  "title": "TAHREEF: Pauline Abolition of Divine Law",
+  "description": "Paul of Tarsus, who never met Isa and initially persecuted his followers, claimed that faith in Christ abolished the Mosaic Law. This directly contradicts Isa's own teaching that he came not to abolish the Law but to fulfill it (Matthew 5:17-19 in their own texts). Paul's letters introduced concepts foreign to Isa's message: justification by faith alone, the Law as a 'curse', and freedom from divine commandments. This unauthorized human abrogation laid the groundwork for Christianity's departure from prophetic teaching.",
+
+  "authorized": false,
+  "change_type": "tahreef",
+  "category": "fiqh",
+
+  "tahreef_type": "addition",
+  "human_source": "Paul of Tarsus",
+  "approximate_date": "~50-60 CE",
+
+  "affects": {
+    "topic": "divine_law",
+    "previous_state": "(Isa's actual teaching) Law continues with authorized amendments",
+    "new_state": "(Tahreef) Law abolished, faith alone saves, commandments optional"
+  },
+
+  "source_ids": [
+    "quran:3:50",
+    "scholarly:pauline_theology"
+  ],
+
+  "created_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2024-01-15T10:00:00Z",
+  "status": "complete",
+  "research_notes": "This is UNAUTHORIZED. Contrast with Quran 3:50 where Isa says he confirms the Torah and only makes lawful SOME of what was forbidden - not wholesale abolition. Paul contradicts both Isa and the prophets."
+}

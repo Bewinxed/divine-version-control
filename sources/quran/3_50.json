@@ -1,0 +1,20 @@
+{
+  "id": "quran:3:50",
+  "type": "quran",
+
+  "arabic_text": "وَمُصَدِّقًا لِّمَا بَيْنَ يَدَيَّ مِنَ التَّوْرَاةِ وَلِأُحِلَّ لَكُم بَعْضَ الَّذِي حُرِّمَ عَلَيْكُمْ ۚ وَجِئْتُكُم بِآيَةٍ مِّن رَّبِّكُمْ فَاتَّقُوا اللَّهَ وَأَطِيعُونِ",
+  "english_text": "[Isa said:] And [I have come] confirming what was before me of the Torah and to make lawful for you some of what was forbidden to you. And I have come to you with a sign from your Lord, so fear Allah and obey me.",
+  "transliteration": "Wa musaddiqan lima bayna yadayya minat-Tawrati wa li-uhilla lakum ba'dal-ladhi hurrima 'alaykum wa ji'tukum bi-ayatin min rabbikum fattaqu Allaha wa ati'un.",
+
+  "urls": {
+    "primary": "https://quran.com/3/50",
+    "alternative": "https://quranx.com/3.50"
+  },
+
+  "attribution": "Surah Aal-E-Imran (Family of Imran), Quran 3:50",
+  "reference_number": "3:50",
+
+  "retrieved_at": "2024-01-15T10:00:00Z",
+  "verified": true,
+  "notes": "Isa confirms the Torah and makes SOME things lawful - authorized amendment, not wholesale abolition. This refutes Paul's claim that the entire law was abrogated. Isa maintained the law with specific relaxations."
+}

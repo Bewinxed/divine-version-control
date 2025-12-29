@@ -1,0 +1,20 @@
+{
+  "id": "quran:112:1-4",
+  "type": "quran",
+
+  "arabic_text": "قُلْ هُوَ اللَّهُ أَحَدٌ ﴿١﴾ اللَّهُ الصَّمَدُ ﴿٢﴾ لَمْ يَلِدْ وَلَمْ يُولَدْ ﴿٣﴾ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ ﴿٤﴾",
+  "english_text": "Say: He is Allah, the One. Allah, the Eternal Refuge. He neither begets nor is born. Nor is there to Him any equivalent.",
+  "transliteration": "Qul huwa Allahu ahad. Allahu as-samad. Lam yalid wa lam yulad. Wa lam yakun lahu kufuwan ahad.",
+
+  "urls": {
+    "primary": "https://quran.com/112",
+    "alternative": "https://sunnah.com/search?q=surah+ikhlas"
+  },
+
+  "attribution": "Surah Al-Ikhlas (The Sincerity), Quran 112:1-4",
+  "reference_number": "112:1-4",
+
+  "retrieved_at": "2024-01-15T10:00:00Z",
+  "verified": true,
+  "notes": "Called one-third of the Quran for its pure encapsulation of tawheed. This surah directly refutes Trinity and any partners with Allah. The word 'ahad' (One, absolutely unique) is used only for Allah."
+}
