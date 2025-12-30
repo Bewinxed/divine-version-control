@@ -1,0 +1,55 @@
+{
+  "id": "congregational-prayer",
+  "parent_ids": [
+    "salah-pillars"
+  ],
+  "branch_id": "main",
+  "title": "Congregational Prayer (Salat al-Jama'ah) Legislation",
+  "description": "Allah legislated congregational prayer (salat al-jama'ah) with tremendous virtue and reward. The Prophet ﷺ taught that prayer in congregation is twenty-seven times superior to prayer performed alone (some narrations say twenty-five). The Quran references congregational prayer in the context of salat al-khawf (prayer in fear during battle), where even in danger Muslims maintain congregation with the imam leading. Jumu'ah (Friday prayer) is explicitly commanded as a congregational obligation. The legislation includes: the imam leads while others follow; straightening the rows is essential ('Straighten your rows, for straightening rows is part of perfecting prayer'); filling gaps in rows to prevent shaytan from entering; men standing in front rows and women in back rows; following the imam's movements without preceding him; the tremendous virtue especially in Masjid, particularly for Fajr and Isha prayers. While congregation is strongly emphasized (wajib according to some, sunnah mu'akkadah according to others), there are valid excuses for praying alone (illness, fear, rain, caring for sick). The Prophet considered leading prayer the greatest honor and teaching people to pray in unity behind one imam a fundamental of Islamic worship.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "congregational_prayer_jama'ah",
+    "previous_state": "Prayer was individual practice; congregation existed in previous nations but specific Islamic jama'ah rulings were not detailed",
+    "new_state": "Congregational prayer legislated with 27x reward over individual prayer, specific rulings for imam and followers, row arrangement, Friday congregation obligatory, congregation highly emphasized for five daily prayers especially for men in mosque"
+  },
+  "congregation_rulings": {
+    "virtue": "Prayer in congregation is 27 times (or 25 times) more rewarding than prayer alone (hadith mutawatir)",
+    "imam_follower": "Imam leads, followers (ma'mum) must follow without preceding imam in movements (takbir, ruku, sujud, rising)",
+    "rows": "Straighten rows, stand shoulder to shoulder, fill gaps from front, men in front rows best, women in back rows best, children behind men",
+    "friday_obligation": "Jumu'ah prayer in congregation obligatory for free adult Muslim men who are residents (not travelers), replaces Dhuhr on Friday",
+    "prayer_in_fear": "Even during battle, maintain congregation with imam leading groups in rotation (Quran 4:102)",
+    "latecomer": "One who joins late completes what he missed after imam gives salam",
+    "excuses": "Valid excuses to miss congregation: illness, severe rain/cold, fear, caring for very sick person, extreme hunger",
+    "women": "Congregation recommended but not obligatory for women; their prayer at home is also virtuous; back rows are best for women"
+  },
+  "ayat_ids": [
+    "4:102",
+    "62:9",
+    "62:10",
+    "62:11"
+  ],
+  "source_ids": [
+    "quran:4:102",
+    "quran:62:9-11",
+    "hadith:bukhari:645",
+    "hadith:bukhari:646",
+    "hadith:bukhari:648",
+    "hadith:bukhari:653",
+    "hadith:bukhari:690",
+    "hadith:bukhari:717",
+    "hadith:muslim:649",
+    "hadith:muslim:650",
+    "hadith:muslim:432",
+    "hadith:muslim:440",
+    "hadith:abu_dawud:554",
+    "hadith:ibn_majah:789"
+  ],
+  "created_at": "2025-12-30T00:05:00Z",
+  "updated_at": "2025-12-30T00:05:00Z",
+  "status": "complete",
+  "research_notes": "Quran 4:102: 'And when you are among them and lead them in prayer, let a group of them stand [in prayer] with you and let them carry their arms. And when they have prostrated, let them be [in position] behind you and have the other group come forward which has not [yet] prayed and let them pray with you, taking precaution and carrying their arms.' This verse about salat al-khawf (prayer during battle/fear) shows that even in extreme danger, congregation is maintained. Quran 62:9: 'O you who have believed, when [the adhan] is called for the prayer on the day of Jumu'ah [Friday], then proceed to the remembrance of Allah and leave trade. That is better for you, if you only knew.' This makes Jumu'ah congregation obligatory, overriding business. Bukhari 645 & Muslim 650: 'Prayer in congregation is twenty-seven degrees more excellent than prayer offered by a person alone.' (Some narrations say 25). Bukhari 648: 'If people knew what was in the Adhan and the first row, they would draw lots for it.' Showing virtue of first row in congregation. Bukhari 690, Muslim 432: 'Straighten your rows, for straightening the rows is part of perfecting the prayer.' The Prophet would straighten rows before starting prayer. Muslim 440: 'Stand close together in your rows, bring them near to one another, and stand neck to neck, for by the One in Whose Hand is my soul, I can see the shaytan entering through the gaps in the row just like a small sheep.' Abu Dawud 682: 'The best rows for men are the front rows and the worst are the last, and the best rows for women are the back rows and the worst for them are the front rows.' This is because of modesty and separation. Bukhari 653: The blind companion Abdullah bin Umm Maktum asked to be excused from congregation due to his blindness and lack of a guide, but the Prophet ﷺ initially said: 'Do you hear the call to prayer?' He said: 'Yes.' He said: 'Then respond to it.' This shows the emphasis on congregation. However, there are authentic excuses: severe rain, illness, fear. Bukhari 666: A man who prays at home then comes to the mosque and finds people praying should pray with them, and it will be voluntary (nafl) for him. The imam should not precede the congregation excessively; he should consider the weak, elderly, and those with needs among them (Bukhari 702-703). Women may attend congregation but their prayer at home is also excellent (some scholars say better)."
+}

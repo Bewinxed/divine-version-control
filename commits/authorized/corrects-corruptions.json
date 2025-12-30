@@ -1,0 +1,57 @@
+{
+  "id": "corrects-corruptions",
+  "parent_ids": [
+    "confirms-preserved-truths"
+  ],
+  "branch_id": "main",
+  "title": "Correction of Scriptural Corruptions",
+  "description": "The Quran actively corrects the tahreef (corruptions) that entered previous scriptures. This is a restoration commit - returning to the original divine teachings that were altered by human hands. Major corrections include: (1) Restoring pure Tawheed - rejecting Trinity, Uzayr as son of God, etc. (2) Correcting narratives about prophets - Quran absolves them of sins falsely attributed (Dawud committing adultery and murder, Sulayman worshipping idols, Lut committing incest, etc.). (3) Correcting the crucifixion narrative - Isa was not killed nor crucified but raised to Allah. (4) Correcting the concept of chosen people - prophethood is not ethnic inheritance but divine selection based on righteousness. (5) Exposing concealed prophecies - the Quran reveals that previous scriptures contained descriptions of Muhammad ﷺ that were hidden. The Quran explicitly uses words like 'yuharrifuna' (they distort), 'yaktumuna' (they conceal), and 'yaktubu' (they write with their own hands) to describe these corruptions. This commit is both a correction AND a mercy - restoring the truth that was lost or obscured.",
+  "authorized": true,
+  "change_type": "correction",
+  "category": "aqeedah",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "scriptural_integrity",
+    "previous_state": "Corrupted narratives and doctrines in existing Jewish and Christian scriptures",
+    "new_state": "Original truths restored, corruptions exposed and corrected by the Quran"
+  },
+  "corrects": {
+    "tahreef_commit_id": "trinity-doctrine",
+    "restoration": "The Quran corrects numerous tahreef commits including trinity-doctrine, deification-of-isa, prophet-slander, textual-alterations-torah, gospel-corruption, crucifixion-narrative, chosen-people-corruption, uzayr-son-claim, and others. It restores the original pure monotheism and accurate prophetic narratives."
+  },
+  "source_ids": [
+    "quran:2:75",
+    "quran:2:79",
+    "quran:2:159",
+    "quran:3:71",
+    "quran:3:78",
+    "quran:4:46",
+    "quran:4:157",
+    "quran:5:13",
+    "quran:5:15",
+    "quran:5:41",
+    "quran:5:73",
+    "quran:9:30",
+    "quran:61:6"
+  ],
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:75 - 'Do you covet that they would believe for you while a party of them used to hear the words of Allah and then distort it after they understood it?' Quran 2:79 - 'Woe to those who write the scripture with their own hands, then say: This is from Allah, in order to exchange it for a small price.' This explicitly describes tahreef lafzi (textual corruption). Quran 2:159 - 'Those who conceal what We sent down of clear proofs and guidance.' Quran 3:71 - 'O People of the Scripture, why do you mix truth with falsehood and conceal the truth while you know?' Quran 3:78 - 'Among them is a party who alter the Scripture with their tongues.' Quran 4:46 - 'Among the Jews are those who distort words from their proper places.' Quran 4:157 - Corrects crucifixion: 'They did not kill him, nor did they crucify him; but it was made to appear so to them.' Quran 5:13 - 'They distort words from their proper places and have forgotten a portion of that of which they were reminded.' Lists both tahreef lafzi and abandonment. Quran 5:15 - 'There has come to you from Allah a light and a clear Book. By which Allah guides those who pursue His pleasure. He brings them out of darknesses into the light by His permission.' The Quran illuminates what was hidden. Quran 5:41 - 'They distort words beyond their proper places.' Quran 5:73 - Corrects Trinity: 'They have certainly disbelieved who say Allah is the third of three.' Quran 9:30 - Corrects Uzayr claim: 'The Jews say Uzayr is the son of Allah.' Quran 61:6 - Isa's prophecy of Ahmad was concealed. The Quran's approach is surgical - it doesn't reject previous scriptures wholesale, but identifies specific corruptions while affirming original truths.",
+  "ayat_ids": [
+    "2:75",
+    "2:79",
+    "2:159",
+    "3:71",
+    "3:78",
+    "4:46",
+    "4:157",
+    "5:13",
+    "5:15",
+    "5:41",
+    "5:73",
+    "9:30",
+    "61:6"
+  ]
+}

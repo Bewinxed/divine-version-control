@@ -1,0 +1,70 @@
+{
+  "id": "harun-prophethood",
+  "parent_ids": [
+    "ten-commandments"
+  ],
+  "branch_id": "mosaic-law",
+  "title": "Prophet Harun (Aaron) - Assistant in Prophethood and Spokesman",
+  "description": "Allah granted prophethood to Harun ibn Imran (Aaron, son of Amran), the older brother of Musa. When Musa was commissioned to confront Pharaoh, he made du'a to Allah asking for his brother Harun to be appointed as his helper, saying 'Appoint for me a minister from my family, Harun my brother. Increase through him my strength and let him share my task' (Quran 20:29-32). Allah answered this supplication and made Harun a prophet and messenger alongside Musa. Harun was eloquent in speech, helping articulate the message to Pharaoh and Bani Israel. Both brothers were sent together to warn Pharaoh. During the golden calf incident, when Musa was on Mount Sinai receiving the tablets, a wicked man named Samiri led the people to worship a golden calf. Harun vehemently opposed this idolatry and tried to stop them, saying 'O my people, you are only being tested by it. Indeed, your Lord is the Most Merciful, so follow me and obey my order!' (20:90). However, the people refused to listen until Musa returned. When Musa returned and saw the worship of the calf, he grabbed Harun by the beard in anger, but Harun explained his innocence and his failed attempts to prevent the idolatry. Musa understood and both prayed for Allah's forgiveness. Harun was completely innocent of the golden calf incident and remained steadfast in monotheism.",
+  "authorized": true,
+  "change_type": "confirmation",
+  "category": "narrative",
+  "prophet": "Harun",
+  "revelation_source": "torah_original",
+  "affects": {
+    "topic": "prophetic_assistance_and_opposition_to_idolatry",
+    "previous_state": "Musa alone as primary messenger to Pharaoh and Bani Israel",
+    "new_state": "Harun appointed as co-prophet and spokesman, strengthening Musa's mission and opposing the golden calf idolatry"
+  },
+  "confirms": {
+    "commit_id": "initial-tawheed",
+    "notes": "Harun actively opposed the golden calf worship and called people back to monotheism during Musa's absence"
+  },
+  "source_ids": [
+    "quran:20:29-36",
+    "quran:20:90-94",
+    "quran:7:142-150",
+    "quran:25:35-36",
+    "quran:19:53",
+    "quran:21:48-49",
+    "quran:37:114-120",
+    "quran:6:84"
+  ],
+  "ayat_ids": [
+    "20:29",
+    "20:30",
+    "20:31",
+    "20:32",
+    "20:33",
+    "20:34",
+    "20:35",
+    "20:36",
+    "20:90",
+    "20:91",
+    "20:92",
+    "20:93",
+    "20:94",
+    "7:142",
+    "7:148",
+    "7:150",
+    "7:151",
+    "7:152",
+    "25:35",
+    "25:36",
+    "19:53",
+    "21:48",
+    "21:49",
+    "37:114",
+    "37:115",
+    "37:116",
+    "37:117",
+    "37:118",
+    "37:119",
+    "37:120",
+    "6:84"
+  ],
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 20:29-36: Musa's du'a for Harun to be his assistant was answered by Allah who said 'We will strengthen your arm through your brother and grant you both authority.' Quran 25:35-36: 'And We had certainly given Musa the Scripture and appointed with him his brother Harun as an assistant. And We said, \"Go, both of you, to the people who have denied Our signs.\"' Quran 19:53: 'And We gave to him [Musa] out of Our mercy his brother Harun as a prophet.' Harun is mentioned over 20 times in the Quran with respect. Regarding the golden calf (Quran 7:148-152 and 20:90-97): The Quran makes clear that Harun opposed the calf worship. When Samiri created the golden calf, Harun said to the people (20:90): 'O my people, you are only being tested by it, and indeed, your Lord is the Most Merciful, so follow me and obey my order.' But they refused. When Musa returned, he grabbed Harun's beard in anger (7:150). Harun pleaded (7:150): 'O son of my mother, indeed the people oppressed me and were about to kill me, so let not the enemies rejoice over me and do not place me among the wrongdoing people.' Both then prayed (7:151): 'O our Lord, forgive us and have mercy upon us, and You are the best of the merciful.' Al-Qurtubi's commentary clarifies Harun's complete innocence. Quran 37:114-120 praises both Musa and Harun for believing servants. Listed among righteous in 6:84. During Mi'raj, Prophet Muhammad encountered Harun in the fifth heaven. The tomb is traditionally located on Jabal Harun near Petra, Jordan."
+}

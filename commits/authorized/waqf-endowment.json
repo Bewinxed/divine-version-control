@@ -1,26 +1,26 @@
 {
   "id": "waqf-endowment",
-  "parent_ids": [],
+  "parent_ids": [
+    "zakat-obligatory"
+  ],
   "branch_id": "main",
-
   "title": "Institution of Waqf (Endowment) System",
   "description": "The Prophet ﷺ established the waqf (charitable endowment) system - dedicating property permanently for charitable purposes while preventing its sale, gift, or inheritance. The foundational hadith states: 'When a person dies, their deeds end except for three: ongoing charity (sadaqah jariyah), knowledge that benefits others, and a righteous child who supplicates for them.' Umar ibn al-Khattab established the first formal waqf by dedicating his land in Khaybar, asking the Prophet ﷺ for guidance. The Prophet instructed: 'If you wish, make the land itself inalienable (habis al-asl) and give its produce in charity (tasaddaq bi-thamariha).' This established the core principle: the property (asl) becomes permanently frozen - it cannot be sold, gifted, or inherited - while its benefits/income (manfa'ah/thamarah) are continuously distributed to charitable purposes. Waqf can benefit: the poor, mosques, schools, hospitals, family members (waqf ahli/dhurri), public utilities, and other good causes. The property must be perpetual, productive, and clearly designated. Management (nazir) ensures proper administration. Ottoman waqf law later systematized these principles. Waqf became the primary mechanism for Islamic philanthropy, funding mosques, schools, hospitals, orphanages, and infrastructure across Islamic civilization.",
-
   "authorized": true,
   "change_type": "addition",
   "category": "fiqh",
-
   "prophet": "Muhammad",
   "revelation_source": "sunnah",
-
   "affects": {
     "topic": "charitable_endowment",
     "previous_state": "General charity (sadaqah) existed but no permanent endowment structure; charitable acts ended with the donor or could be revoked",
     "new_state": "Waqf system established: property permanently dedicated to charitable purposes with corpus frozen (inalienable, unsellable, non-inheritable) while benefits distributed in perpetuity; creates ongoing reward (sadaqah jariyah); enables institutional charity beyond individual lifetime"
   },
-
-  "ayat_ids": ["3:92", "2:261", "22:77"],
-
+  "ayat_ids": [
+    "3:92",
+    "2:261",
+    "22:77"
+  ],
   "source_ids": [
     "quran:3:92",
     "quran:2:261",
@@ -31,10 +31,8 @@
     "hadith:abu_dawud:2878",
     "hadith:tirmidhi:1376"
   ],
-
   "created_at": "2025-12-29T14:00:00Z",
   "updated_at": "2025-12-29T14:00:00Z",
   "status": "complete",
-
   "research_notes": "FOUNDATIONAL HADITH: Muslim 1631 - 'When a person dies, their deeds end except for three: sadaqah jariyah (ongoing charity), beneficial knowledge, or righteous child who supplicates for them.' Sadaqah jariyah IS waqf. UMAR'S WAQF (first formal endowment): Sahih Muslim 1632, Bukhari 2737 - Umar acquired valuable land in Khaybar and asked the Prophet how to use it charitably. Prophet said: 'If you wish, make the land itself inalienable (habis al-asl) and give its produce in charity (tasaddaq bi-thamariha).' Umar donated it with conditions: land cannot be sold, gifted, or inherited; produce goes to the poor, relatives, freeing slaves, in the way of Allah, travelers, and guests. This established the legal framework. QURANIC BASIS: 3:92 'You will never attain righteousness until you spend from that which you love' - encourages endowing valuable property. 2:261 describes multiplied reward for ongoing charity. CORE PRINCIPLES: (1) CORPUS FROZEN: The property (asl/raqaba) is permanently dedicated - cannot be sold, given away, or inherited (except some Maliki flexibility in extreme cases). (2) PERPETUAL BENEFITS: Income/usufruct (manfa'ah/thamara) distributed continuously. (3) CHARITABLE PURPOSE: Must benefit a recognized charitable category. (4) IRREVOCABLE: Once established, donor cannot take back. TYPES: (1) Waqf Khayri (public) - for general charitable purposes. (2) Waqf Ahli/Dhurri (family) - benefits family members then reverts to charity. (3) Waqf Mushtarak (mixed) - combination. MANAGEMENT: Nazir (administrator) manages property according to founder's conditions (shurut al-waqif). LEGAL STATUS: All four madhhabs recognize waqf, with differences on details. Hanafi and Shafi'i require judicial declaration or public announcement; Maliki and Hanbali accept intention alone in some cases. IMPACT: Waqf financed Islamic civilization's infrastructure - mosques (Al-Azhar), universities (madrasas), hospitals (bimaristans), public fountains, caravanserais, bridges, libraries. Ottoman waqf managed 3/4 of agricultural land at peak. Declined under colonialism when waqf lands were confiscated or secularized. Modern revival in many Muslim countries."
 }

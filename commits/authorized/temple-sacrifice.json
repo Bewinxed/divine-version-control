@@ -1,0 +1,42 @@
+{
+  "id": "temple-sacrifice",
+  "parent_ids": [
+    "kosher-laws"
+  ],
+  "branch_id": "mosaic-law",
+  "title": "Temple Sacrifice System",
+  "description": "Allah instituted a comprehensive sacrificial system for Bani Israel centered on the Tabernacle (and later the Temple in Jerusalem). This included daily offerings, sin offerings (hattat), guilt offerings (asham), peace offerings (shelamim), and the annual Day of Atonement (Yom Kippur) ritual. The system served multiple purposes: atonement for sins, thanksgiving to Allah, maintaining ritual purity, and establishing a structured worship system. Sacrifices were to be performed only by the Levitical priesthood descended from Harun, at the designated sanctuary. The Quran references this system and confirms Bani Israel were commanded to make sacrifices: 'And recall when Musa said to his people: Indeed, Allah commands you to slaughter a cow' (2:67-71 - the story of the yellow cow). The sacrifice of animals was a means of drawing near to Allah and seeking His forgiveness. This law was specific to Bani Israel and their covenant. Later, Isa would come, and eventually Muhammad ﷺ would establish the Islamic sacrifice (udhiyah) on Eid al-Adha, connecting back to Ibrahim's sacrifice. The Mosaic sacrifice system was abrogated for Muslims but remained binding on Bani Israel during its era.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Musa",
+  "revelation_source": "torah_original",
+  "affects": {
+    "topic": "sacrifice_worship",
+    "previous_state": "Sacrifice practiced since Ibrahim (sacrifice of the ram) but without detailed legislation",
+    "new_state": "Comprehensive temple-based sacrificial system with priests, specific offerings, and atonement rituals"
+  },
+  "source_ids": [
+    "quran:2:67-71",
+    "quran:5:27",
+    "quran:22:34",
+    "quran:22:36-37",
+    "quran:37:107"
+  ],
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:67-71 - The story of the cow sacrifice demonstrates the detailed sacrificial requirements given to Bani Israel. Quran 5:27 - References the sons of Adam offering sacrifice: 'Recite to them the story of Adam's two sons, in truth, when they both offered a sacrifice, and it was accepted from one but not from the other.' This shows sacrifice has been part of divine law since early humanity. Quran 22:34 - 'For every nation We have appointed a rite of sacrifice so that they may mention the name of Allah over what He has provided for them of grazing livestock.' This affirms sacrifice is a divinely legislated act of worship across different eras. Quran 22:36-37 - Describes the purpose: 'Their meat will not reach Allah, nor will their blood, but what reaches Him is piety from you.' The inner spiritual state matters more than the ritual itself. Quran 37:107 - Ibrahim's sacrifice: 'And We ransomed him with a great sacrifice.' This established the model that Mosaic law would systematize. The Temple sacrifice system was elaborate with specific animals, times, and procedures. It was exclusively performed at the Tabernacle/Temple (not anywhere else), creating a centralized worship system. This was binding on Bani Israel until the coming of Isa and later Muhammad ﷺ. For Muslims, the sacrifice on Eid al-Adha commemorates Ibrahim's willingness to sacrifice his son, but is performed differently - decentralized, without priesthood, and with simplified requirements.",
+  "ayat_ids": [
+    "2:67",
+    "2:68",
+    "2:69",
+    "2:70",
+    "2:71",
+    "5:27",
+    "22:34",
+    "22:36",
+    "22:37",
+    "37:107"
+  ]
+}

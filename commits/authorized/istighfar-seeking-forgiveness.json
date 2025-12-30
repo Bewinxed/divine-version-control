@@ -1,0 +1,71 @@
+{
+  "id": "istighfar-seeking-forgiveness",
+  "parent_ids": [
+    "tawbah-repentance"
+  ],
+  "branch_id": "main",
+  "title": "Istighfar - Seeking Allah's Forgiveness Constantly",
+  "description": "Istighfar is the act of seeking Allah's forgiveness (استغفار), a fundamental worship closely related to tawbah. While tawbah is comprehensive repentance with conditions, istighfar is the verbal and heartfelt seeking of Allah's pardon through specific supplications, most commonly 'Astaghfirullah' (I seek Allah's forgiveness). The Quran repeatedly commands believers to seek forgiveness, promises great rewards for those who do so, and relates how all the prophets engaged in istighfar. Allah commanded Prophet Muhammad ﷺ himself to seek forgiveness, and he would seek forgiveness 70-100 times daily. Istighfar brings multiple blessings: forgiveness of sins, relief from distress, provision from unexpected sources, strength and blessings, rain and abundance, children and wealth, entry to Paradise. The most comprehensive form is Sayyid al-Istighfar (the Master of Seeking Forgiveness), taught by the Prophet. Istighfar should be done constantly - in morning and evening, after prayers, before sleep, in times of ease and hardship. It is both cure and prevention - curing sins already committed and protecting from future sins. The believer recognizes his constant need for Allah's forgiveness and never considers himself free from fault.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "istighfar_seeking_forgiveness_duas",
+    "previous_state": "Seeking forgiveness existed in previous prophets' teachings (Nuh called people to seek forgiveness), but specific Islamic istighfar legislation, phrases, and promises not detailed",
+    "new_state": "Complete Islamic legislation on istighfar established: specific phrases taught, commanded to seek forgiveness constantly, multiple benefits promised (provision, relief, rain, blessings), Sayyid al-Istighfar taught, istighfar prescribed morning/evening and after every prayer"
+  },
+  "istighfar_rulings": {
+    "basic_form": "Astaghfirullah (I seek Allah's forgiveness) - simplest and most common form, can be said anywhere anytime",
+    "sayyid_al_istighfar": "The Master of Seeking Forgiveness: 'O Allah, You are my Lord, none has the right to be worshipped except You. You created me and I am Your servant, and I am faithful to my covenant as much as I can. I seek refuge with You from the evil I have done. I acknowledge Your favor upon me and I acknowledge my sin, so forgive me, for verily none can forgive sins except You.' Whoever says this with firm conviction in the evening and dies that night enters Paradise; same for morning (Bukhari 6306)",
+    "benefits": "Forgiveness of sins, relief from distress and anxiety, provision from unexpected sources (Quran 71:10-12), rain and abundance, children and wealth, strength in worship, protection from punishment",
+    "frequency": "Constantly - the Prophet sought forgiveness 70-100 times daily despite being sinless. Recommended especially: after each prayer (3x), morning/evening adhkar (100x or more), before sleep, in sujud, last third of night",
+    "prophetic_example": "Allah commanded the Prophet himself: 'So know that there is no deity except Allah and ask forgiveness for your sin' (Quran 47:19). He said: 'O people, repent to Allah, for I seek His forgiveness 100 times a day.'",
+    "nuh_example": "Prophet Nuh called his people: 'Seek forgiveness of your Lord. Indeed, He is ever a Perpetual Forgiver. He will send [rain from] the sky upon you in [continuing] showers and give you increase in wealth and children and provide for you gardens and provide for you rivers' (Quran 71:10-12)",
+    "after_good_deeds": "Even after good deeds, istighfar is prescribed - Allah commands after Hajj: 'Then depart from the place and seek forgiveness from Allah' (Quran 2:199). After Arafat, after any worship, seek forgiveness for shortcomings"
+  },
+  "istighfar_formulas": [
+    "Astaghfirullah (I seek Allah's forgiveness)",
+    "Astaghfirullah al-Adhim (I seek forgiveness from Allah, the Magnificent)",
+    "Astaghfirullah wa atubu ilayh (I seek Allah's forgiveness and I repent to Him)",
+    "Rabbi ighfir li (My Lord, forgive me)",
+    "Allahumma anta Rabbi, la ilaha illa anta, khalaqtani wa ana abduka... (Sayyid al-Istighfar - full version in hadith)",
+    "Subhanaka Allahumma wa bihamdika, ashhadu an la ilaha illa anta, astaghfiruka wa atubu ilayk (after gathering/prayer)"
+  ],
+  "ayat_ids": [
+    "3:135",
+    "3:147",
+    "11:3",
+    "11:52",
+    "47:19",
+    "71:10",
+    "71:11",
+    "71:12",
+    "2:199",
+    "4:106",
+    "110:3"
+  ],
+  "source_ids": [
+    "quran:3:135",
+    "quran:3:147",
+    "quran:11:3",
+    "quran:11:52",
+    "quran:47:19",
+    "quran:71:10-12",
+    "quran:2:199",
+    "quran:4:106",
+    "quran:110:3",
+    "hadith:bukhari:6306",
+    "hadith:bukhari:6307",
+    "hadith:muslim:2702",
+    "hadith:muslim:2075",
+    "hadith:abu_dawud:1517",
+    "hadith:ibn_majah:3815",
+    "hadith:tirmidhi:3434"
+  ],
+  "created_at": "2025-12-30T00:20:00Z",
+  "updated_at": "2025-12-30T00:20:00Z",
+  "status": "complete",
+  "research_notes": "Quran 3:135: 'And those who, when they commit an immorality or wrong themselves [by transgression], remember Allah and seek forgiveness for their sins - and who can forgive sins except Allah? - and [who] do not persist in what they have done while they know.' This describes the believers who immediately turn to istighfar after sinning. Quran 71:10-12: Prophet Nuh's call to his people: 'Seek forgiveness of your Lord. Indeed, He is ever a Perpetual Forgiver. He will send [rain from] the sky upon you in [continuing] showers and give you increase in wealth and children and provide for you gardens and provide for you rivers.' This shows istighfar brings worldly provisions and blessings, not just spiritual forgiveness. Quran 11:3 & 11:52: Similar message from Hud to his people - seek forgiveness and turn to Allah, He will provide rain and strength. Quran 47:19: 'So know that there is no deity except Allah and ask forgiveness for your sin and for the believing men and believing women.' Allah commands the Prophet himself to seek forgiveness. Quran 4:106: 'And seek forgiveness of Allah. Indeed, Allah is ever Forgiving and Merciful.' General command. Quran 2:199 in Hajj context: 'Then depart from the place from where [all] the people depart and ask forgiveness of Allah.' After the great worship of Arafat, still commanded to seek forgiveness. Quran 110:3: 'Then exalt [Him] with praise of your Lord and ask forgiveness of Him. Indeed, He is ever Accepting of repentance.' This was revealed near the end of the Prophet's life, showing istighfar remains important always. Bukhari 6306 - Sayyid al-Istighfar: Shaddad ibn Aws reported the Prophet said: 'The master of supplications for forgiveness is for a person to say: \"O Allah, You are my Lord, none has the right to be worshipped except You. You created me and I am Your servant and I abide by Your covenant and promise as much as I can. I seek refuge in You from the evil of what I have done. I acknowledge Your blessings upon me and I acknowledge my sins, so forgive me, for verily none can forgive sins except You.\" (اللَّهُمَّ أَنْتَ رَبِّي لاَ إِلَهَ إِلاَّ أَنْتَ خَلَقْتَنِي وَأَنَا عَبْدُكَ وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ). Whoever says this during the day with firm conviction in it and dies that day before evening comes will be among the people of Paradise, and whoever says it at night with firm conviction and dies before morning comes will be among the people of Paradise.' Muslim 2702 & Bukhari 6307: The Prophet said: 'O people, repent to Allah. I seek His forgiveness 100 times a day.' Some narrations say 70 times. Abu Dawud 1517: After finishing prayer, one should say: 'Astaghfirullah, astaghfirullah, astaghfirullah' (three times). Ibn Majah 3815: 'Whoever persists in seeking forgiveness, Allah will make for him a way out from every difficulty and relief from every anxiety, and will provide for him from where he does not expect.' Muslim 2075: When the Prophet finished a gathering he would say: 'Subhanaka Allahumma wa bihamdika, ashhadu an la ilaha illa anta, astaghfiruka wa atubu ilayk (Glory be to You O Allah, and praise. I bear witness that there is no god but You. I seek Your forgiveness and repent to You).' This is called the 'expiation of the gathering' (kafarat al-majlis). The Prophet's constant istighfar despite being sinless shows: (1) It's worship in itself, not only for sinners (2) Humility before Allah (3) Example for the ummah (4) Recognition that only Allah is perfect. Istighfar differs from tawbah: Istighfar can be done constantly and generally, tawbah is specific repentance from specific sins with conditions. But they overlap and support each other."
+}

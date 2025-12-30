@@ -2,35 +2,35 @@
   "id": "mosaic-law",
   "name": "Mosaic Law",
   "name_arabic": "شريعة موسى",
-
   "authorized": true,
   "branch_type": "prophetic",
-
   "forked_from": "main",
   "fork_point_commit": "ibrahim-v1-merge",
   "merged_to": "main",
   "merge_commit": "musa-v1-merge",
-
   "prophet": "Musa",
   "era_start": "~1400 BCE (Exodus, approximate)",
   "era_end": "~1 CE (Isa's mission begins)",
-
   "protected": false,
   "stale": true,
   "still_active": false,
-
   "commit_ids": [
+    "dawud-kingdom",
     "ten-commandments",
-    "sabbath",
-    "kosher-laws",
-    "temple-sacrifice",
+    "harun-prophethood",
     "mosaic-civil-law",
     "mosaic-criminal-law",
-    "purity-laws"
+    "passover-institution",
+    "sabbath",
+    "kosher-laws",
+    "purity-laws",
+    "temple-sacrifice",
+    "temple-sacrifice-system",
+    "sulayman-kingdom",
+    "ilyas-warning",
+    "alyasa-succession"
   ],
-
   "description": "The comprehensive divine law revealed to Musa (عليه السلام) through the Torah for Bani Israel. This was the most detailed legislation before the Quran, covering theology (tawheed), worship (Sabbath, sacrifices), dietary restrictions (kosher), civil matters, and criminal justice. Musa received the tablets containing the Ten Commandments on Mount Sinai. This law was binding on Bani Israel until Isa came with authorized amendments. The original Torah confirmed tawheed, but was later subject to tahreef (judaism-tahreef branch).",
-
   "created_at": "2024-01-15T10:00:00Z",
   "updated_at": "2024-01-15T10:00:00Z",
   "status": "complete"

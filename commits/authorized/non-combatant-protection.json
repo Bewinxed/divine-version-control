@@ -1,0 +1,35 @@
+{
+  "id": "non-combatant-protection",
+  "parent_ids": ["fighting-rules"],
+  "branch_id": "main",
+
+  "title": "Protection of Non-Combatants and Civilian Immunity in Warfare",
+  "description": "Allah legislated comprehensive protection for non-combatants in warfare, establishing civilian immunity centuries before modern international humanitarian law. Key rulings: (1) FIGHT ONLY COMBATANTS: 'Fight in the cause of Allah those who fight you, but do not transgress. Indeed, Allah does not like transgressors' (2:190) - the command 'those who fight you' restricts warfare to combatants only. (2) NO TRANSGRESSION: Classical scholars (Ibn Abbas, al-Hasan al-Basri) defined 'transgression' as killing women, children, elderly, priests/monks, the blind, disabled, those who do not participate in warfare; mutilating the dead; burning trees; destroying crops; killing livestock unnecessarily; and pillaging residential areas. (3) PROPHETIC IMPLEMENTATION: The Prophet ﷺ repeatedly commanded: 'Do not kill any old person, any child or any woman' (Abu Dawud); 'Do not kill the monks in monasteries or people sitting in places of worship' (Musnad Ahmad). (4) ABU BAKR'S TEN RULES: The first Caliph codified these principles when sending Usama's army to Syria (634 CE): Do not kill women, children, or the elderly; do not cut down fruit trees; do not destroy inhabited areas; do not slaughter livestock except for food; do not burn date palms; do not flood them; leave monks alone who devote themselves to worship; do not mutilate bodies; do not commit treachery. (5) PROTECTION OF PROPERTY: Destruction of crops, trees, and civilian infrastructure is forbidden unless absolutely necessary for military objectives. (6) CIVILIAN FACILITIES: Pillaging residential areas, using local facilities without consent, and looting travelers are all prohibited. These rules established jus in bello (laws of war) that predate the 1949 Geneva Conventions by 1,300+ years.",
+
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+
+  "affects": {
+    "topic": "non_combatant_protection_civilian_immunity",
+    "previous_state": "Rules of engagement established with prohibition against transgression (2:190)",
+    "new_state": "Detailed legislative framework for civilian immunity: (1) Fight only those who fight - targeting combatants exclusively (2) Prohibited targets: women, children, elderly, disabled, monks/priests, farmers not fighting (3) Prohibited actions: mutilation of dead, destruction of crops/trees, killing livestock unnecessarily, destroying homes, pillaging civilians (4) Codified in Abu Bakr's Ten Rules to armies (5) Protection of civilian property and religious sites"
+  },
+
+  "source_ids": [
+    "quran:2:190",
+    "hadith:abu-dawud-no-kill-women-children-elderly",
+    "hadith:ahmad-no-kill-monks",
+    "historical:abu-bakr-ten-rules-usama-army",
+    "tafsir:ibn-abbas-definition-transgression",
+    "tafsir:hasan-basri-definition-transgression"
+  ],
+
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "This commit documents the Islamic legislation (fiqh) establishing comprehensive protection for non-combatants and civilian immunity in warfare - principles that predate modern international humanitarian law (Geneva Conventions) by over 1,300 years. QURANIC FOUNDATION: Quran 2:190 contains three critical elements: (1) Permission to fight (2) Restriction to 'those who fight you' - i.e., combatants only (3) Prohibition of transgression - 'wa la ta'tadu' (do not transgress). DEFINITION OF TRANSGRESSION: Classical scholars provided detailed definitions. Al-Hasan al-Basri stated transgression 'includes mutilating the dead, theft from captured goods, killing women, children and old people who do not participate in warfare, killing priests and residents of houses of worship, burning down trees and killing animals without real benefit.' Ibn Abbas, Umar ibn Abdul-Aziz, and Muqatil ibn Hayyan agreed. The phrase indicates that material interests should not motivate fighting, that arms should not be taken against those not in opposition to the faith, and that unscrupulous methods or indiscriminate killing and pillage are forbidden. PROPHETIC HADITH: The Prophet ﷺ gave explicit commands implementing this principle: 'Do not kill any old person, any child or any woman' (Abu Dawud - sahih). 'Do not kill the monks in monasteries' or 'Do not kill the people who are sitting in places of worship' (Musnad Ibn Hanbal). During battles, when the Prophet saw a slain woman, he forbade killing women and children. ABU BAKR'S TEN RULES (634 CE): When Caliph Abu Bakr sent Usama ibn Zayd's army to conquer Syria, he gave ten rules that summarized Quranic and Prophetic principles: (1) Do not commit treachery or deviate from the right path (2) Do not mutilate dead bodies (3) Do not kill a woman, a child, or an aged man (4) Do not cut down fruitful trees (5) Do not destroy inhabited areas (6) Do not slaughter sheep, cow or camel except for food (7) Do not burn date palms nor inundate them (8) Do not embezzle nor be guilty of cowardliness (9) You will pass by people devoted to monastic services; leave them alone. These rules have been described by modern scholars as summarizing International Humanitarian Law (IHL) principles and even inspiring provisions in Geneva Conventions. PROTECTED CLASSES: Muslim jurists derived comprehensive categories of protected non-combatants: women, children, elderly, blind, disabled, insane, priests, monks, hermits, farmers/laborers not fighting, and anyone not directly engaged in combat. PROTECTED PROPERTY: Harming civilian areas, pillaging residential zones, destroying trees/crops, killing livestock (except for food), and looting travelers are all forbidden. Muslim forces have no right to use local facilities without consent. SIGNIFICANCE: This legislation established the principle of distinction (combatants vs. non-combatants) and proportionality in warfare centuries before modern IHL. The categorical protection of monks and religious figures is particularly remarkable for 7th century Arabia. IMPLEMENTATION: Abu al-'Aliyah (Tabi'i scholar) stated: 'This was the first Ayah about fighting revealed in Al-Madinah. Ever since it was revealed, Allah's Messenger used to fight only those who fought him and avoid non-combatants.' This indicates immediate implementation from the first revelation of fighting verses. PERMANENT RULING: While some scholars debated whether 2:190's restriction to 'those who fight you' was abrogated by later unrestricted commands in Surah At-Tawbah, the stronger majority opinion (Ibn Kathir and others) is that the ethical command 'do not transgress' remains unchangeable and permanent. The prohibition against targeting non-combatants and committing atrocities is a foundational, non-abrogated principle of Islamic law."
+}

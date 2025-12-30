@@ -1,0 +1,55 @@
+{
+  "id": "confirms-preserved-truths",
+  "parent_ids": [
+    "quran-revealed"
+  ],
+  "branch_id": "main",
+  "title": "Confirmation of Preserved Truths (Tasdeeq)",
+  "description": "The Quran confirms and validates the true teachings that remain in previous scriptures - particularly the core message of Tawheed (pure monotheism), the prophethood of previous messengers, the obligation of worship, moral principles, and the reality of the Day of Judgment. The Quran describes itself as 'Musaddiq' (confirming what came before) in multiple verses. This confirmation serves multiple purposes: (1) validates that previous prophets brought the same essential message, (2) identifies which parts of existing scriptures are authentic, (3) establishes continuity of divine guidance, (4) shows that Islam is not a new religion but the original, pure message. The Quran confirms stories of Adam, Nuh, Ibrahim, Musa, Isa and other prophets. It confirms the Torah and Injeel were originally divine revelations. It confirms core moral teachings like honoring parents, prohibition of murder, theft, adultery. The confirmations distinguish Islam's approach - not rejecting previous scriptures entirely, but affirming their divine origin while correcting their corruption.",
+  "authorized": true,
+  "change_type": "confirmation",
+  "category": "aqeedah",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "scriptural_continuity",
+    "previous_state": "Truths from previous revelations mixed with corruptions",
+    "new_state": "Quran confirms and validates the authentic preserved truths, separating them from tahreef"
+  },
+  "confirms": {
+    "commit_id": "initial-tawheed",
+    "notes": "The Quran confirms the fundamental message of tawheed that every prophet brought, and validates true teachings preserved in Torah and Injeel"
+  },
+  "source_ids": [
+    "quran:2:41",
+    "quran:2:89",
+    "quran:2:97",
+    "quran:3:3",
+    "quran:3:81",
+    "quran:4:47",
+    "quran:5:46",
+    "quran:5:48",
+    "quran:6:92",
+    "quran:35:31",
+    "quran:46:12",
+    "quran:46:30"
+  ],
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:41 - 'Believe in what I have sent down confirming that which is with you.' Quran 2:89 - 'A Book came to them from Allah confirming that which was with them.' Quran 2:97 - 'It is a confirmation of what was before it.' Quran 3:3 - 'He has sent down upon you the Book in truth, confirming what was before it. And He revealed the Torah and the Injeel.' Quran 3:81 - All prophets took a covenant to believe in and support each other - showing continuity. Quran 4:47 - 'Believe in what We have sent down confirming that which is with you.' Quran 5:46 - Isa came 'confirming that which preceded him of the Torah.' Quran 5:48 - 'We have revealed to you the Book in truth, confirming that which preceded it of the Scripture.' Quran 6:92 - 'This is a Book which We have sent down, blessed and confirming what was before it.' Quran 35:31 - 'That which We have revealed to you of the Book is the truth, confirming what was before it.' Quran 46:12 - 'Before it was the scripture of Musa to lead and as mercy. And this is a confirming Book.' The word 'Musaddiq' appears repeatedly, emphasizing the Quran's role in validating preserved truths. This is NOT blind acceptance - the Quran is the criterion (Furqan) that distinguishes truth from falsehood in previous scriptures.",
+  "ayat_ids": [
+    "2:41",
+    "2:89",
+    "2:97",
+    "3:3",
+    "3:81",
+    "4:47",
+    "5:46",
+    "5:48",
+    "6:92",
+    "35:31",
+    "46:12",
+    "46:30"
+  ]
+}

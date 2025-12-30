@@ -1,0 +1,92 @@
+{
+  "id": "zakat-recipients",
+  "parent_ids": [
+    "zakat-obligatory"
+  ],
+  "branch_id": "main",
+  "title": "Eight Categories of Zakat Recipients (Masarif al-Zakat)",
+  "description": "Allah specified in Surah At-Tawbah (9:60) the eight exclusive categories entitled to receive Zakat funds, establishing clear divine parameters for distribution. This verse is definitive (qaṭʿī) in Islamic law - Zakat cannot be distributed to anyone outside these eight categories. The categories are: (1) Al-Fuqarāʾ - the poor who have insufficient means to meet basic needs, (2) Al-Masākīn - the needy who are in hardship though not as severe as fuqara, (3) Al-ʿĀmilīna ʿalayhā - those employed to collect and administer Zakat, (4) Al-Muʾallafatu qulūbuhum - those whose hearts are to be reconciled, including new Muslims and those being drawn to Islam, (5) Fī r-Riqāb - for freeing slaves and captives, (6) Al-Ghārimīn - those burdened with debt for lawful purposes, (7) Fī sabīlillāh - in the path of Allah, including those fighting/working for Allah's cause, (8) Ibn as-Sabīl - stranded travelers in need. The verse concludes 'farīḍatan min Allāh' (an obligation from Allah) - emphasizing this is divine ordinance, not human discretion. Scholars debate some category details (e.g., whether 'fi sabilillah' is exclusively military jihad or includes all righteous causes), but the eight categories themselves are established by ijmāʿ (consensus).",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "zakat_distribution",
+    "previous_state": "General charity distribution was at discretion of giver; previous scriptures mentioned care for poor, widows, orphans, strangers without specific categorization",
+    "new_state": "Eight divinely-specified categories for Zakat distribution established. Distribution outside these categories renders Zakat invalid. Each category has specific fiqh criteria for eligibility."
+  },
+  "eight_categories_detail": {
+    "1_fuqara": {
+      "definition": "The poor - those whose wealth/income does not meet basic needs",
+      "fiqh_criteria": "Possesses less than nisab amount, or possesses nisab but it does not cover basic needs for one year",
+      "scholar_notes": "Hanafis: one who owns less than nisab. Shafi'is/Hanbalis: one whose wealth does not suffice for half the year's needs."
+    },
+    "2_masakin": {
+      "definition": "The needy - those in hardship and difficulty",
+      "fiqh_criteria": "Classical view: worse off than fuqara (own nothing). Majority modern view: similar to fuqara but less severe hardship",
+      "scholar_notes": "Quranic usage shows overlap. Imam Malik: 'Both terms mean those in need, the difference is one of degree.'"
+    },
+    "3_amilin": {
+      "definition": "Zakat administrators and collectors",
+      "fiqh_criteria": "Those appointed by Islamic authority to collect, guard, record, and distribute Zakat. Can receive payment even if wealthy.",
+      "scholar_notes": "This is their wage for public service. Amount should be reasonable compensation, not from their own Zakat obligation."
+    },
+    "4_muallafat_qulub": {
+      "definition": "Those whose hearts are to be reconciled",
+      "fiqh_criteria": "New Muslims needing support, influential figures whose Islam benefits the community, potential converts, neutralizing enemies. Disputed whether this category remains after the Prophet's era.",
+      "scholar_notes": "Abu Bakr and Umar stopped payments to this category seeing Islam as strong. Others maintain it remains valid for strengthening Muslims and attracting others."
+    },
+    "5_riqab": {
+      "definition": "Freeing slaves and captives",
+      "fiqh_criteria": "Slaves seeking to purchase their freedom (mukātab), ransoming Muslim captives. Today applied to freeing those in human trafficking, unjust imprisonment.",
+      "scholar_notes": "With formal slavery abolished, contemporary scholars apply this to human trafficking victims, unjust detainees, ransom situations."
+    },
+    "6_gharimin": {
+      "definition": "Those burdened with debt",
+      "fiqh_criteria": "Debt must be for permissible purpose, debtor must be unable to repay. Two types: (a) debt for personal necessity, (b) debt incurred for reconciling between people.",
+      "scholar_notes": "Does not include debt from sinful activity (gambling, riba). Debtor's assets considered - if he can repay, not eligible."
+    },
+    "7_fi_sabilillah": {
+      "definition": "In the path of Allah",
+      "fiqh_criteria": "DISPUTED - Majority classical: exclusively military jihad fighters. Modern scholars: includes all striving for Allah's cause - education, dawah, Islamic institutions, scholars, healthcare for Muslims.",
+      "scholar_notes": "Ibn Taymiyyah: broader interpretation beyond military. Contemporary: 'sabilillah' in Quran often includes knowledge, dawah. Restrictive view: must be explicitly military to prevent abuse."
+    },
+    "8_ibn_sabil": {
+      "definition": "The stranded traveler",
+      "fiqh_criteria": "Traveler cut off from resources even if wealthy in home country. Must be traveling for permissible purpose. Given enough to reach destination or return home.",
+      "scholar_notes": "Some extend to refugees, displaced persons. Must be legitimately stranded, not traveler who foolishly spent all funds."
+    }
+  },
+  "distribution_rulings": {
+    "must_all_categories_receive": "DISPUTED - Shafi'i madhab: must distribute to all eight categories if possible. Hanafi/Maliki/Hanbali: permissible to give to fewer categories based on need.",
+    "can_give_all_to_one": "DISPUTED - Majority: permissible to give all to one category or even one person in that category if need is great. Shafi'i: must distribute among categories.",
+    "proportions": "No specific proportions mandated in Quran/Sunnah - left to discretion based on community need."
+  },
+  "who_cannot_receive": [
+    "The wealthy (those possessing nisab)",
+    "Those able to earn sufficient livelihood",
+    "Prophet's family (Ahl al-Bayt) - harām for them",
+    "Non-Muslims (except under 'muallafat qulub' for reconciliation)",
+    "Parents, grandparents - zakāt giver must support them directly",
+    "Children, grandchildren - zakāt giver must support them directly",
+    "Husband and wife to each other - mutual support obligation"
+  ],
+  "ayat_ids": [
+    "9:60"
+  ],
+  "source_ids": [
+    "quran:9:60",
+    "hadith:muslim:1072",
+    "hadith:bukhari:1468",
+    "hadith:muslim:1069",
+    "hadith:abu_dawud:1630",
+    "tafsir:ibn_kathir:9:60",
+    "tafsir:qurtubi:9:60",
+    "tafsir:tabari:9:60"
+  ],
+  "created_at": "2025-12-30T10:00:00Z",
+  "updated_at": "2025-12-30T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Surah At-Tawbah 9:60 is explicit and comprehensive: 'إِنَّمَا ٱلصَّدَقَـٰتُ لِلْفُقَرَآءِ وَٱلْمَسَـٰكِينِ وَٱلْعَـٰمِلِينَ عَلَيْهَا وَٱلْمُؤَلَّفَةِ قُلُوبُهُمْ وَفِى ٱلرِّقَابِ وَٱلْغَـٰرِمِينَ وَفِى سَبِيلِ ٱللَّهِ وَٱبْنِ ٱلسَّبِيلِ ۖ فَرِيضَةًۭ مِّنَ ٱللَّهِ ۗ وَٱللَّهُ عَلِيمٌ حَكِيمٌۭ' - 'Zakah expenditures are only for the poor and for the needy and for those employed to collect [zakah] and for bringing hearts together [for Islam] and for freeing captives [or slaves] and for those in debt and for the cause of Allah and for the [stranded] traveler - an obligation [imposed] by Allah. And Allah is Knowing and Wise.' \n\nThe word 'innamā' (إِنَّمَا) at the beginning signifies exclusivity - ONLY these categories. Ibn Kathir: 'Allah specifies where Zakāt should be spent, limiting it to eight categories.' The verse concludes with 'farīḍatan min Allāh' - emphasizing divine obligation not subject to human alteration.\n\nThe categories address comprehensive social welfare: categories 1-2 address poverty, category 3 ensures administrative efficiency, category 4 addresses dawah and social cohesion, category 5 addresses freedom from bondage, category 6 addresses debt relief, category 7 addresses public good/defense, category 8 addresses travelers' welfare.\n\nSCHOLARLY DEBATES: The main area of dispute is 'fī sabīlillāh' - Ibn Taymiyyah and contemporary scholars argue for broader interpretation including all religious work, while classical madhabs generally restricted it to military jihad. The argument for broad interpretation: 'sabīlillāh' elsewhere in Quran includes seeking knowledge, building mosques, dawah. Argument for restriction: prevents abuse and dilution of funds.\n\nThe muallafat qulub category was controversial - Abu Bakr and Umar ceased payments after Islam became strong, but the verse remains, so the category exists. Modern application: supporting new Muslims, influential figures whose Islam benefits community.\n\nHadith establishes who cannot receive: Prophet ﷺ said to Muawiyah and Ibn al-Latbiya (Zakat collectors): 'These sadaqat (Zakat) are the filth of people (i.e., purification of their wealth), and they are not permissible for Muhammad or the family of Muhammad' (Muslim 1072). This establishes Ahl al-Bayt cannot receive Zakat.\n\nProphet ﷺ told two strong men asking for Zakat: 'If you wish, I shall give it to you, but there is no share in it for the wealthy or for one who is strong and able to earn' (Abu Dawud 1633, Nasa'i 2598 - sahih). This establishes wealth and ability to earn disqualify from receiving.\n\nThe fiqh is detailed for each category with conditions, amounts, and contemporary applications. This verse represents complete divine social safety net through institutionalized wealth redistribution."
+}

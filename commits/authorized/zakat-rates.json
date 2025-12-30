@@ -1,0 +1,121 @@
+{
+  "id": "zakat-rates",
+  "parent_ids": [
+    "zakat-recipients"
+  ],
+  "branch_id": "main",
+  "title": "Zakat Nisab Thresholds and Rate Schedules",
+  "description": "The Prophet ﷺ established detailed nisab (minimum threshold) amounts and Zakat rates for different categories of wealth through his teachings and practice. While the Quran mandates Zakat without specifying exact amounts, the Sunnah provides comprehensive details that became part of Islamic law. The fundamental principle: Zakat is 2.5% (rubuʿ al-ʿushr - one-fortieth) on monetary wealth and trade goods that reach nisab and are held for one lunar year. The nisab is set at 85 grams of gold or 595 grams of silver (classical: 20 dinars gold / 200 dirhams silver). Livestock has graduated scales starting at 5 camels, 30 cattle, or 40 sheep/goats. Agricultural produce is 5% (ushr/2) if irrigated and 10% (ushr) if rain-fed, due immediately at harvest with minimum 653kg (5 wasqs). Extracted wealth (minerals, treasure) is 20% (khums). The system balances social welfare with economic vitality - rates are calibrated to purify wealth without causing hardship or discouraging productivity.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "zakat_calculation",
+    "previous_state": "Quran commanded Zakat without specifying exact nisab amounts or rates for different wealth types",
+    "new_state": "Detailed nisab thresholds and rates established through Prophetic practice: 2.5% on cash/trade goods at gold/silver nisab, graduated scales for livestock, 5-10% on crops, 20% on extracted wealth. Scholars extracted principles for calculating Zakat on modern assets."
+  },
+  "monetary_wealth": {
+    "gold_nisab": "85 grams (classical: 20 dinars/mithqals)",
+    "silver_nisab": "595 grams (classical: 200 dirhams)",
+    "rate": "2.5% (rubuʿ al-ʿushr - one-fortieth)",
+    "hawl": "One complete lunar year (354 days) ownership",
+    "applies_to": "Gold, silver, cash, trade goods, business assets, stocks, bonds, pension funds",
+    "ruling": "Wealth must reach nisab at beginning and end of year. If it falls below during year, year restarts when it reaches nisab again.",
+    "modern_application": "Use silver nisab (more beneficial to poor as it's lower threshold). Current nisab calculated daily based on silver price."
+  },
+  "livestock": {
+    "camels": {
+      "1-4": "No Zakat",
+      "5-9": "1 sheep/goat",
+      "10-14": "2 sheep/goats",
+      "15-19": "3 sheep/goats",
+      "20-24": "4 sheep/goats",
+      "25-35": "1 bint makhad (1-year-old female camel) or ibn labun (2-year-old male)",
+      "36-45": "1 bint labun (2-year-old female)",
+      "46-60": "1 hiqqa (3-year-old female)",
+      "61-75": "1 jadha'a (4-year-old female)",
+      "76-90": "2 bint labun",
+      "91-120": "2 hiqqa",
+      "121+": "For every 40 camels, 1 bint labun; for every 50, 1 hiqqa"
+    },
+    "cattle": {
+      "1-29": "No Zakat",
+      "30-39": "1 tabi'/tabi'a (1-year-old calf)",
+      "40-59": "1 musinna (2-year-old cow)",
+      "60-69": "2 tabi'/tabi'a",
+      "70-79": "1 musinna + 1 tabi'",
+      "80-89": "2 musinna",
+      "90-99": "3 tabi'",
+      "100-109": "1 musinna + 2 tabi'",
+      "110-119": "2 musinna + 1 tabi'",
+      "120+": "For every 30, 1 tabi'; for every 40, 1 musinna"
+    },
+    "sheep_goats": {
+      "1-39": "No Zakat",
+      "40-120": "1 sheep/goat",
+      "121-200": "2 sheep/goats",
+      "201-399": "3 sheep/goats",
+      "400-499": "4 sheep/goats",
+      "500-599": "5 sheep/goats",
+      "600+": "For every 100, 1 sheep/goat"
+    },
+    "conditions": "Must be grazing (sa'ima) for most of year. If fodder-fed, no Zakat in most madhabs. Must not be working animals (used for plowing, carrying loads, etc.).",
+    "hadith_source": "Detailed in the letter of Abu Bakr: 'This is the Book of obligatory charity which the Messenger of Allah ﷺ had prescribed...' (Bukhari 1454)"
+  },
+  "agriculture": {
+    "nisab": "5 wasqs = 653 kg = 1,480 lbs (approximately)",
+    "rain_fed_rate": "10% (al-ʿushr) - crops watered naturally by rain, rivers, springs",
+    "irrigated_rate": "5% (niṣf al-ʿushr - half of ushr) - crops requiring manual irrigation, machines, purchased water",
+    "mixed_irrigation": "If predominantly rain: 10%. If predominantly irrigated: 5%. If equal: 7.5%",
+    "applies_to": "Grains (wheat, barley, rice), dates, raisins, and according to some scholars all crops and fruits intended for sale",
+    "timing": "Due immediately at harvest - no hawl (year) required",
+    "hadith": "'For that which is watered by rain and springs or is naturally irrigated, one-tenth is due. For that which is irrigated by draught animals, one-twentieth is due' (Bukhari 1483, Muslim 981)"
+  },
+  "extracted_wealth": {
+    "rate": "20% (al-khums - one-fifth)",
+    "applies_to": "Minerals (gold, silver, iron, copper, petroleum, etc.), buried treasure (rikaz), marine resources (pearls, coral, etc.)",
+    "nisab": "DISPUTED - Majority: same as gold/silver nisab. Malikis and some others: no nisab for rikaz, any amount.",
+    "hawl": "Not required - due immediately upon extraction/discovery",
+    "hadith": "'In rikaz (buried treasure), one-fifth is due' (Bukhari 1499, Muslim 1710)",
+    "modern_application": "Petroleum, natural gas, mining operations all subject to this category per contemporary scholars"
+  },
+  "modern_wealth_types": {
+    "business_inventory": "2.5% on value at year-end (includes stock, work-in-progress, finished goods)",
+    "stocks_shares": "2.5% on market value if held for investment. If for trade: include in trade goods.",
+    "retirement_funds": "DISPUTED - if accessible: 2.5% annually. If inaccessible until retirement: wait until access then pay all back years OR only pay going forward.",
+    "real_estate": "Personal residence: no Zakat. Rental property: Zakat on income if it reaches nisab after expenses. Property held for sale: Zakat on market value.",
+    "cryptocurrency": "Treated as currency/digital gold - 2.5% if reaches nisab and held for year",
+    "gold_jewelry": "DISPUTED - Majority: women's personal jewelry no Zakat. Hanafis: Zakat due if exceeds nisab.",
+    "debts_owed_to_you": "DISPUTED - Hanafi: no Zakat until received. Shafi'i/Hanbali: Zakat due each year. Maliki: Zakat on strong debts, not weak debts."
+  },
+  "deductions_allowed": {
+    "basic_needs": "Shelter, food, clothing, tools of trade, personal vehicle - not counted toward nisab",
+    "debts": "DISPUTED - Hanafi/Hanbali: subtract debts from assets before calculating Zakat. Shafi'i/Maliki: debts do not affect Zakat calculation.",
+    "business_expenses": "Subtract from business assets before calculating Zakat"
+  },
+  "ayat_ids": [
+    "2:267",
+    "6:141",
+    "9:103"
+  ],
+  "source_ids": [
+    "quran:2:267",
+    "quran:6:141",
+    "quran:9:103",
+    "hadith:bukhari:1454",
+    "hadith:bukhari:1483",
+    "hadith:bukhari:1499",
+    "hadith:muslim:981",
+    "hadith:muslim:1710",
+    "hadith:abu_dawud:1558",
+    "hadith:abu_dawud:1572",
+    "hadith:tirmidhi:620",
+    "hadith:tirmidhi:640"
+  ],
+  "created_at": "2025-12-30T10:15:00Z",
+  "updated_at": "2025-12-30T10:15:00Z",
+  "status": "complete",
+  "research_notes": "The Zakat rates system represents meticulous prophetic legislation balancing social welfare with economic sustainability. The 2.5% rate on monetary wealth is derived from 'rubuʿ al-ʿushr' (quarter of a tenth) mentioned in hadith. This rate is annually recurring, allowing wealth to grow while ensuring continuous welfare support.\n\nThe GOLD/SILVER NISAB comes from hadith: Ali reported that the Prophet ﷺ said: 'No Zakat on wealth until a year passes over it' and specified 'If you have 200 dirhams and a year passes on them, then five dirhams are due on them. Nothing is obligatory upon you, that is, on gold, until it reaches 20 dinars. When you have 20 dinars and a year passes on them, then half a dinar is due on them' (Abu Dawud 1573). The 20 dinars = 85g gold, 200 dirhams = 595g silver based on classical weights.\n\nThe SILVER vs GOLD debate: Using silver nisab (lower threshold) means more wealthy people pay Zakat = more benefit to poor. Using gold nisab (higher threshold) means fewer pay = less burden on middle class. Majority contemporary scholars favor silver nisab for its social benefit, though historically gold was often used.\n\nLIVESTOCK ZAKAT is detailed in the famous letter Abu Bakr sent with Anas to collect Zakat (Bukhari 1454). The graduated scale shows sophistication - smaller herds pay in sheep (easier), larger herds pay from their own type. The scale increases slowly to avoid burdening small farmers. The requirement that livestock be 'sa'ima' (grazing freely most of year) exempts working animals and those requiring purchased fodder - recognizing these have associated costs.\n\nAGRICULTURAL ZAKAT at 10% (rain-fed) vs 5% (irrigated) reflects cost differential. Rain-fed crops have lower input costs, hence higher Zakat. The Prophet ﷺ said: 'For that which is watered by the sky and springs, or draws water from deep roots, one-tenth. For that which is watered by irrigation, one-twentieth' (Bukhari 1483). The 653kg nisab is significant enough to exempt subsistence farmers while including commercial agriculture. The immediate payment (no hawl) reflects that crops are immediate wealth, unlike money saved over time.\n\nEXTRACTED WEALTH at 20% (khums) is the highest rate, reflecting that this is windfall wealth requiring minimal effort (buried treasure) or wealth from earth's resources (minerals). The Prophet ﷺ said about rikaz: 'One-fifth is due' (Bukhari 1499). Contemporary scholars extend this to petroleum, natural gas, mining - major fiqh development for modern economies. This effectively makes natural resources a public right with 20% going to social welfare.\n\nMODERN APPLICATIONS require ijtihad: Cryptocurrency is analogous to currency/gold - Zakat applies. Stocks can be trade goods (short-term) or investment (long-term) - affects calculation. Retirement funds locked until 65 create hardship if Zakat is due annually - scholars allow delayed payment or payment only after access. Business inventory follows 'trade goods' category. Real estate for personal use (shelter) is exempt as it's a basic need; rental/investment property follows different rules.\n\nDEBT DEDUCTION is disputed: Hanafis and Hanbalis allow subtracting debts from wealth before calculating Zakat (someone with $10,000 assets and $8,000 debt has $2,000 net - below nisab, no Zakat). Shafi'is and Malikis say Zakat is due on absolute wealth regardless of debts (same person pays Zakat on $10,000). The Hanafi view is more lenient and widely followed.\n\nThe system's genius: graduated scales avoid cliff effects (having 40 sheep is same Zakat as 120 sheep - no incentive to limit herd at 39). Different rates for different wealth types recognize varying productivity. No Zakat on personal-use items (home, car, tools) protects livelihood. The hawl (year) requirement prevents Zakat on revolving wealth. The nisab threshold protects small wealth holders.\n\nScholar consensus (ijmaʿ) exists on core rates. Disputes exist on edges (jewelry, debts, locked funds) where madhabs differ. Contemporary scholars continue developing applications for modern wealth forms, following established qiyas (analogical reasoning) principles."
+}

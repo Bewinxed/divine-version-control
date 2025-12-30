@@ -1,0 +1,68 @@
+{
+  "id": "belief-in-last-day",
+  "parent_ids": [
+    "initial-tawheed"
+  ],
+  "branch_id": "main",
+  "title": "Belief in the Last Day - Yawm al-Qiyamah",
+  "description": "Belief in the Last Day (Yawm al-Qiyamah, Day of Resurrection and Judgment) is a central pillar of Islamic faith. Every prophet warned their people of this inevitable day when Allah will resurrect all of humanity, judge them for their deeds, and assign them to their eternal abode - Paradise or Hellfire. The Day of Judgment is described extensively in the Quran with vivid imagery: the sky will split, the mountains will crumble, the earth will be leveled, the sun will be darkened, and all will stand naked before their Lord. The belief in accountability motivates righteousness and prevents transgression. Denial of the Last Day is a hallmark of disbelief. The Quran repeatedly pairs belief in Allah with belief in the Last Day, showing they are inseparable. Major signs preceding the Day include the appearance of Dajjal, the descent of Isa, the emergence of Ya'juj and Ma'juj (Gog and Magog), and the rising of the sun from the west.",
+  "authorized": true,
+  "change_type": "confirmation",
+  "category": "aqeedah",
+  "prophet": "Adam",
+  "revelation_source": "divine_origin",
+  "affects": {
+    "topic": "eschatology",
+    "previous_state": "Foundational tawheed established",
+    "new_state": "Belief in the Day of Resurrection and Judgment established as article of faith and motivation for righteous action"
+  },
+  "confirms": {
+    "commit_id": "initial-tawheed",
+    "notes": "The Last Day demonstrates Allah's absolute sovereignty, justice, and wisdom. Only He knows when it will occur, and only He has the power to resurrect all creation."
+  },
+  "source_ids": [
+    "quran:2:285",
+    "quran:75:1-15",
+    "quran:99:1-8",
+    "quran:82:1-5",
+    "quran:23:115-116",
+    "hadith:bukhari:50"
+  ],
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:285 lists belief in the Last Day as part of core iman. Quran 75:1-15 (Surah al-Qiyamah) describes the Day of Resurrection in detail. Quran 99:1-8 (Surah al-Zalzalah) describes the earthquake of the Hour and humanity being judged for their deeds. Quran 82:1-5 describes cosmic upheaval on that Day. Quran 23:115-116 refutes those who think life is purposeless: 'Did you think We created you in vain and that to Us you would not be returned?' Bukhari 50 records Jibril's teaching about the pillars of iman including belief in the Last Day.",
+  "ayat_ids": [
+    "2:285",
+    "75:1",
+    "75:2",
+    "75:3",
+    "75:4",
+    "75:5",
+    "75:6",
+    "75:7",
+    "75:8",
+    "75:9",
+    "75:10",
+    "75:11",
+    "75:12",
+    "75:13",
+    "75:14",
+    "75:15",
+    "99:1",
+    "99:2",
+    "99:3",
+    "99:4",
+    "99:5",
+    "99:6",
+    "99:7",
+    "99:8",
+    "82:1",
+    "82:2",
+    "82:3",
+    "82:4",
+    "82:5",
+    "23:115",
+    "23:116"
+  ]
+}

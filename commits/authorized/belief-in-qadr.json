@@ -1,0 +1,44 @@
+{
+  "id": "belief-in-qadr",
+  "parent_ids": [
+    "initial-tawheed"
+  ],
+  "branch_id": "main",
+  "title": "Belief in Divine Decree - al-Qada' wal-Qadr",
+  "description": "Belief in Divine Decree (al-Qada' wal-Qadr) is the sixth pillar of Islamic faith. Qadr means that Allah has complete knowledge of all things past, present, and future; He has written all that will occur in al-Lawh al-Mahfuz (the Preserved Tablet); His will encompasses everything; and He is the Creator of all actions, both good and evil. This does not negate human free will - rather, humans have a limited will that operates within Allah's overarching divine will. People are accountable for their choices even though Allah knows and has decreed what they will choose. The belief in qadr brings contentment with Allah's decree, patience in hardship, and gratitude in ease. It prevents arrogance in success and despair in failure. Everything happens by Allah's permission - not a leaf falls except by His knowledge. Both good and evil, benefit and harm, are from Allah's decree, though evil stems from His perfect wisdom, not from any deficiency in His nature. This belief is essential for tawheed ar-rububiyyah (Lordship) - affirming that Allah alone is the Creator, Controller, and Sustainer of all that exists.",
+  "authorized": true,
+  "change_type": "confirmation",
+  "category": "aqeedah",
+  "prophet": "Adam",
+  "revelation_source": "divine_origin",
+  "affects": {
+    "topic": "divine_decree",
+    "previous_state": "Foundational tawheed established",
+    "new_state": "Belief in Allah's complete knowledge, writing, will, and creation of all things established as article of faith"
+  },
+  "confirms": {
+    "commit_id": "initial-tawheed",
+    "notes": "Qadr affirms Allah's absolute sovereignty, omniscience, and omnipotence. It is part of perfecting tawheed - recognizing that nothing occurs except by His will and decree."
+  },
+  "source_ids": [
+    "quran:54:49",
+    "quran:57:22-23",
+    "quran:9:51",
+    "quran:6:59",
+    "quran:87:2-3",
+    "hadith:muslim:2653"
+  ],
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 54:49 - 'Indeed, all things We created with predestination (qadr).' Quran 57:22-23 - 'No disaster strikes upon the earth or among yourselves except that it is in a register before We bring it into being... In order that you not despair over what has eluded you and not exult [in pride] over what He has given you.' This teaches the practical wisdom of believing in qadr. Quran 9:51 - 'Say, \"Never will we be struck except by what Allah has decreed for us.\"' Quran 6:59 - Allah has knowledge of all things, even a leaf that falls. Quran 87:2-3 describes Allah's creation and divine decree together. Muslim 2653 is the famous Hadith of Jibril where he asks about iman, and the Prophet includes belief in qadr (the good and bad of it).",
+  "ayat_ids": [
+    "54:49",
+    "57:22",
+    "57:23",
+    "9:51",
+    "6:59",
+    "87:2",
+    "87:3"
+  ]
+}

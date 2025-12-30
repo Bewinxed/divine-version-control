@@ -1,11 +1,11 @@
 {
   "id": "kaffarah-fasting",
-  "parent_ids": ["fasting-prescribed"],
-  "type": "addition",
+  "parent_ids": [
+    "fasting-prescribed"
+  ],
   "category": "worship",
   "subcategory": "fasting",
-  "prophet": "muhammad",
-  "branch": "main",
+  "prophet": "Muhammad",
   "chronology": {
     "phase": "medinan",
     "year_ah": 4,
@@ -261,5 +261,24 @@
     "confidence": "high",
     "sources_count": 9,
     "scholarly_consensus": "strong"
-  }
+  },
+  "branch_id": "main",
+  "change_type": "addition",
+  "authorized": true,
+  "affects": {
+    "topic": "kaffarah_fasting",
+    "previous_state": "No specific legislation on this matter before this revelation",
+    "new_state": "Legislation on obligatory expiatory fasting for specific violations: 60 consecutive days for intentionally breaking Ramadan fast with sexual intercourse, for zihar (forbidden comparison of wife to mother), and for accidental killing of a believer."
+  },
+  "source_ids": [
+    "quran:58:3",
+    "quran:58:4",
+    "quran:4:92",
+    "quran:5:89",
+    "hadith:bukhari:1936",
+    "hadith:bukhari:1937",
+    "hadith:abudawud:2393",
+    "hadith:daraqutni:2254",
+    "hadith:ibnmajah:2043"
+  ]
 }

@@ -1,0 +1,126 @@
+{
+  "id": "khula-legislation",
+  "parent_ids": [
+    "divorce-legislation"
+  ],
+  "branch_id": "main",
+  "title": "Khulʿ - Wife-Initiated Divorce by Returning Mahr",
+  "description": "Allah established khulʿ (خلع - literally 'removal') as the mechanism by which a wife can obtain divorce even if the husband refuses, by returning the mahr or other agreed compensation. Quran 2:229 states: 'It is not lawful for you (husbands) to take anything of what you have given them (wives) unless both fear that they cannot keep within the limits of Allah. If you fear that they cannot keep within the limits of Allah, then there is no blame upon either of them for what she gives to free herself.' This empowers women with divorce rights independent of the husband's will, preventing women from being trapped in unwanted marriages. The famous case establishing khulʿ practice was Thabit ibn Qays's wife who came to the Prophet ﷺ saying: 'I do not criticize his religion or character, but I hate disbelief after Islam (meaning: I fear I won't fulfill his rights due to my feelings).' The Prophet ﷺ asked: 'Will you return his garden (her mahr)?' She said yes. The Prophet ﷺ told Thabit: 'Accept the garden and divorce her' (Bukhari 5273). This established that when a wife intensely dislikes the marriage (even without husband's fault), she can obtain release by returning the mahr. Khulʿ is irrevocable - the husband cannot take her back during ʿiddah without her consent and a new contract.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "wife_initiated_divorce",
+    "previous_state": "Pre-Islamic Arabia: only men could initiate divorce. Women had no mechanism to exit unwanted marriages except through male relatives' intervention or extreme circumstances.",
+    "new_state": "Khulʿ established as woman's right to obtain divorce by returning mahr or agreed compensation, even if husband refuses. This empowers women to exit marriages when relationship has broken down irretrievably, preventing entrapment in unwanted unions."
+  },
+  "quranic_basis": {
+    "primary_verse": "2:229 - 'Divorce is twice. Then [after that], either keep [her] in an acceptable manner or release [her] with good treatment. And it is not lawful for you to take anything of what you have given them unless both fear that they cannot keep [within] the limits of Allah. But if you fear that they will not keep [within] the limits of Allah, then there is no blame upon either of them concerning that by which she ransoms herself. These are the limits of Allah, so do not transgress them.'",
+    "key_phrase": "fīmā iftadat bihi - 'concerning that by which she ransoms herself' - establishes the compensation mechanism",
+    "mutual_fear": "'both fear that they cannot keep within the limits of Allah' - when relationship deteriorates to point where fulfilling marital rights becomes impossible",
+    "no_blame": "'there is no blame upon either of them' - neither is sinful for proceeding with khulʿ in such circumstances",
+    "limits_of_allah": "Refers to fulfilling marital rights and obligations. When these cannot be maintained, khulʿ becomes permissible."
+  },
+  "hadith_basis": {
+    "thabit_case": "The wife of Thabit ibn Qays came to the Prophet ﷺ and said: 'O Messenger of Allah, I do not criticize Thabit in religion or character, but I hate disbelief in Islam (i.e., I fear I will not fulfill his rights). The Prophet ﷺ said: 'Will you return his garden?' She said: 'Yes.' The Prophet ﷺ said: 'Accept the garden and divorce her once.' (Bukhari 5273, also in Abu Dawud, Nasa'i, Tirmidhi - sahih)",
+    "key_lessons": "1) Woman can seek khulʿ without husband's fault, 2) Reason can be simply that she can't fulfill his rights due to her feelings, 3) Compensation (mahr return) is required, 4) Divorce is immediate and irrevocable",
+    "garden_mahr": "Her mahr had been a garden. She returned it to obtain divorce. This established the principle: return what he gave you.",
+    "one_talaq": "The Prophet ﷺ said 'divorce her once' - scholars debate whether this means khulʿ counts as one talaq (minority view) or is separate from talaq (majority view)."
+  },
+  "conditions_for_khul": {
+    "wife_desire": "Wife must genuinely want divorce. Cannot be coerced by husband or family into khulʿ.",
+    "valid_marriage": "Must be valid existing marriage. Cannot do khulʿ on invalid nikah.",
+    "usually_no_fault_needed": "Wife can seek khulʿ even without husband's fault, if she genuinely cannot continue marriage. However, seeking khulʿ without valid reason is discouraged.",
+    "compensation_required": "Generally requires returning mahr or agreed compensation. This distinguishes khulʿ from regular talaq.",
+    "husband_consent_disputed": "DISPUTED - Majority: husband's agreement preferred but not absolutely required (judge can impose khulʿ if wife has valid reason). Hanafi: husband's agreement required. Maliki/Hanbali/Shafi'i: judge can grant khulʿ without husband's consent if wife has legitimate grounds.",
+    "valid_reason_for_judicial_khul": "If husband refuses and wife seeks judicial khulʿ, she typically needs grounds: abuse, neglect, inability to fulfill rights, incompatibility, harm."
+  },
+  "compensation_fidyah": {
+    "usual_amount": "Typically the mahr she received. As in Thabit's case, she returns what he gave her.",
+    "can_be_more": "DISPUTED - Maliki/Hanbali: can be more than mahr if freely agreed. Hanafi/Shafi'i: should not exceed mahr (makruh to demand more).",
+    "can_be_less": "Yes, if husband agrees to less or nothing. The amount is negotiated.",
+    "non_monetary": "Can be property, rights, or other valuable consideration if agreed upon.",
+    "if_husband_at_fault": "If husband is abusive or neglectful (at fault), scholars say he should not demand compensation, or judge may grant khulʿ without compensation. Khulʿ with compensation is for when wife wants out without husband's fault.",
+    "who_gets_compensation": "Husband receives the compensation as exchange for releasing her from marriage."
+  },
+  "procedures": {
+    "mutual_agreement": "Ideal: Wife proposes khulʿ, offers compensation (usually return of mahr), husband agrees, divorce executed. Can be done privately with witnesses or officially documented.",
+    "husband_refuses": "If husband refuses: Wife can appeal to Islamic judge (qadi). Judge evaluates case. If valid grounds exist, judge can impose khulʿ (fasakh - judicial dissolution) even without husband's consent (per majority madhabs).",
+    "judicial_khul": "Judge investigates: Is marriage salvageable? Is wife's complaint legitimate? Are there grounds (abuse, harm, incompatibility)? If yes, judge grants khulʿ. Compensation determined by judge.",
+    "arbitration": "Quran 4:35 - 'If you fear a breach between them, appoint an arbiter from his people and an arbiter from her people.' Arbitration can result in khulʿ recommendation.",
+    "witnesses": "Should have witnesses for khulʿ agreement to prevent future disputes. Documentation important.",
+    "irrevocability": "Once khulʿ is executed, divorce is irrevocable (bayinūnah kubrā per some scholars, ṣughrā per others). Husband cannot take her back during ʿiddah without her consent and new contract."
+  },
+  "khul_vs_talaq": {
+    "initiator": "Khulʿ: wife initiates. Talaq: husband initiates.",
+    "compensation": "Khulʿ: wife pays compensation (usually returns mahr). Talaq: wife keeps mahr.",
+    "revocability": "Khulʿ: irrevocable, no rujūʿ during ʿiddah. Talaq (1st/2nd): revocable, husband can take wife back during ʿiddah.",
+    "count_toward_three": "DISPUTED - Majority: khulʿ does NOT count as one of three talaqs (it's separate mechanism). Minority: counts as one talaq. Practical consequence: if doesn't count, they can remarry easily; if counts, contributes to three-talaq limit.",
+    "grounds": "Khulʿ: can be sought even without husband's fault if wife cannot continue. Talaq: husband can divorce without stating reason.",
+    "judge_role": "Khulʿ: judge can impose if husband refuses and wife has grounds. Talaq: judge cannot prevent husband's talaq (though can impose conditions)."
+  },
+  "iddah_after_khul": {
+    "period": "DISPUTED - Majority: same as talaq (three menstrual cycles or three months). Ibn Abbas: one menstrual cycle sufficient since khulʿ is irrevocable.",
+    "modern_practice": "Most madhabs apply standard ʿiddah (three cycles/months). Some follow Ibn Abbas opinion (one cycle).",
+    "maintenance_during": "DISPUTED - If pregnant: entitled to maintenance. If not pregnant: most scholars say no maintenance (irrevocable divorce). Some say basic housing.",
+    "residence": "DISPUTED - Should stay in home per 65:1 per majority. Some say since irrevocable, can leave.",
+    "reconciliation": "Cannot reconcile during ʿiddah without her consent and new contract with new mahr. No rujūʿ right for husband."
+  },
+  "valid_reasons_for_khul": {
+    "no_chemistry": "Wife simply cannot develop feelings for husband despite his good character (like Thabit's case). Fears she won't fulfill his rights.",
+    "abuse": "Physical, emotional, verbal abuse. In such cases, compensation may be waived.",
+    "neglect": "Husband not fulfilling marital obligations (maintenance, intimacy, kindness).",
+    "incompatibility": "Fundamental incompatibility in personality, lifestyle, values making harmonious life impossible.",
+    "religious_differences": "Husband abandons prayer, engages in major sins, prevents her from religious practice.",
+    "financial_irresponsibility": "Chronic failure to provide, gambling away money, reckless spending.",
+    "sexual_dysfunction": "Impotence, sexual issues preventing marital intimacy (scholars detail specific scenarios).",
+    "imprisoned": "Long-term imprisonment making marriage unworkable.",
+    "missing": "Husband missing for extended period with no word.",
+    "polygamy_harm": "Second wife situation causing unbearable harm (though polygamy itself is not grounds)."
+  },
+  "impermissible_khul": {
+    "trivial_reasons": "Prophet ﷺ warned: 'Any woman who asks her husband for divorce without strong reason, the fragrance of Paradise is forbidden to her' (Abu Dawud 2226, Tirmidhi 1187 - sahih). Seeking khulʿ for trivial matters is major sin.",
+    "testing_husband": "Asking for khulʿ as manipulation or test of husband's love.",
+    "family_pressure": "If wife is coerced by her family to seek khulʿ against her will.",
+    "husband_forcing_her": "If husband makes life miserable to force her to seek khulʿ so he gets mahr back - this is forbidden. Prophet ﷺ forbade 'ḍirār' (causing harm to wife to make her seek khulʿ).",
+    "gold_digger_scenario": "Marrying with intention to take mahr then immediately seek khulʿ - this is fraud."
+  },
+  "modern_applications": {
+    "secular_courts": "In Muslim-minority contexts, khulʿ may need to be processed through Islamic courts/arbitration, then registered with civil courts.",
+    "mutual_consent_divorce": "In some jurisdictions, khulʿ framework can be used for 'mutual consent divorce' with agreed terms.",
+    "domestic_violence": "In abuse cases, Islamic judges should grant khulʿ without requiring compensation from victim.",
+    "online_islamic_tribunals": "Some Muslim communities in West have online Islamic arbitration services for khulʿ cases.",
+    "prenuptial_agreements": "Some couples include khulʿ procedure/compensation in prenup to streamline process if needed.",
+    "judge_training": "Need for knowledgeable Islamic judges who understand khulʿ law and won't trap women in abusive marriages.",
+    "cultural_resistance": "In some Muslim cultures, khulʿ carries stigma or is made difficult by community pressure. Islamic law gives women this right regardless of culture."
+  },
+  "wisdoms_and_purposes": {
+    "women_agency": "Empowers women with divorce mechanism independent of husband's will. Prevents entrapment.",
+    "balance": "Balances husband's talaq right with wife's khulʿ right. Neither party can be forced to stay married.",
+    "compensation_fairness": "When wife wants out without husband's fault, returning mahr compensates him for losing marriage he wanted to maintain.",
+    "discourages_frivolity": "The compensation requirement discourages casual divorce-seeking. Makes both parties consider carefully.",
+    "protects_against_abuse": "Husband cannot hold wife hostage by refusing divorce while mistreating her. Judge can grant khulʿ.",
+    "preserves_dignity": "Both parties exit with dignity - she's not 'trapped', he's compensated if she leaves without cause.",
+    "prevents_sin": "If wife stays in marriage she hates, she may not fulfill rights, commit nushūz (disobedience), or worse. Khulʿ prevents this."
+  },
+  "ayat_ids": [
+    "2:229"
+  ],
+  "source_ids": [
+    "quran:2:229",
+    "hadith:bukhari:5273",
+    "hadith:abu_dawud:2226",
+    "hadith:abu_dawud:2229",
+    "hadith:tirmidhi:1187",
+    "hadith:nasa'i:3497",
+    "tafsir:ibn_kathir:2:229",
+    "tafsir:qurtubi:2:229",
+    "tafsir:tabari:2:229"
+  ],
+  "created_at": "2025-12-30T11:30:00Z",
+  "updated_at": "2025-12-30T11:30:00Z",
+  "status": "complete",
+  "research_notes": "Khulʿ represents remarkable women's empowerment in 7th century context and remains highly relevant today. The legislation addresses the fundamental question: What if a woman wants out of marriage but husband refuses?\n\nQURAN 2:229 - The verse structure is brilliant: First establishes talaq rules (husband's right), then immediately establishes khulʿ (wife's right), ensuring balance. The phrase 'both fear that they cannot keep within the limits of Allah' (khāfā allā yuqīmā ḥudūd Allāh) describes relationship breakdown where spouses fear they cannot fulfill each other's rights. In such cases, 'there is no blame upon either of them concerning that by which she ransoms herself (iftadat)' - the word 'iftadat' comes from 'fidyah' (ransom), showing she's purchasing her freedom.\n\nThe THABIT CASE (Bukhari 5273) is foundational. The wife's statement is illuminating: 'I do not criticize him in religion or character' - meaning the husband is righteous and treats her well. 'But I hate disbelief in Islam' - classical scholars explain this means 'I fear I will fail in my duties as wife and commit sin (like disbelief-level sin of not fulfilling marital rights).' She's being honest: despite his goodness, she cannot continue. The Prophet ﷺ didn't lecture her, didn't demand she explain herself further, didn't try marital counseling. He simply asked: 'Will you return his garden?' She agreed. He told Thabit: 'Accept the garden and divorce her.' Done.\n\nThis case establishes SEVERAL PRINCIPLES: (1) Woman can seek divorce even when husband is faultless, (2) Her reason can be simply that she cannot fulfill his rights due to her feelings, (3) The compensation (returning mahr) is required in such cases, (4) The divorce is immediate upon agreement, (5) The Prophet ﷺ respected her autonomy - didn't question her decision, didn't try to talk her out of it, (6) Thabit was commanded to accept - he couldn't refuse.\n\nThe COMPENSATION ISSUE: Why must she pay? Because she's ending a marriage he wants to maintain, without fault on his part. The mahr was his initial sacrifice for the marriage; returning it is her sacrifice to exit. This creates fairness: if HE ends it (talaq), HE loses the mahr. If SHE ends it (khulʿ), SHE returns the mahr. If he's abusive/neglectful (his fault), scholars say no compensation required - the judge can grant khulʿ without her paying. The compensation is specifically for when she wants out despite him fulfilling his duties.\n\nThe JUDICIAL KHUL' is crucial: What if husband refuses to accept khulʿ and won't grant talaq? Majority madhabs (Maliki, Shafi'i, Hanbali): Judge can impose khulʿ (or fasakh - judicial dissolution) if wife has valid grounds, even without husband's consent. Hanafi: husband's agreement required for khulʿ itself, but judge can grant fasakh (dissolution) for specific causes (abuse, impotence, etc.). Practical outcome: woman cannot be trapped. If relationship is broken, judge can end it.\n\nThe VALID GROUNDS debate: Is 'I just don't love him' sufficient? The Thabit case suggests yes if she fears she cannot fulfill rights. But the hadith warning against seeking divorce 'without strong reason' (Abu Dawud 2226) creates counterpressure. The balance: she has the right, but should exercise it seriously, not frivolously. If she's seeking khulʿ for trivial reasons (he doesn't buy her enough jewelry, she saw a better prospect, etc.), she's sinful - though the khulʿ itself would be valid.\n\nThe HUSBAND FORCING KHUL' issue: If husband mistreats wife to force her to seek khulʿ (so he gets mahr back rather than granting talaq and losing it), this is forbidden - called 'ḍirār' (causing harm). Quran 2:231 forbids retaining wives 'in order to harm them.' A husband who abuses wife to make her buy her freedom is sinful and gets no reward for the returned mahr. Judges should see through this and grant divorce without compensation.\n\nThe COUNTS AS TALAQ question: Does khulʿ count as one of the three talaqs? Majority: No, it's separate mechanism. This means couple can remarry without needing her to marry someone else first (muḥallil). Minority: Yes, counts as one talaq. This affects whether they've 'used up' one of three permissible talaqs. Most contemporary scholars follow majority view (doesn't count).\n\nThe IDDAH debate: Ibn Abbas said one menstrual cycle sufficient for khulʿ since it's irrevocable and the main purposes are pregnancy detection and reconciliation opportunity. Since no reconciliation is possible in khulʿ (it's irrevocable), three cycles seem excessive. But majority apply standard three cycles/months for consistency and certainty. Modern practice varies by madhab.\n\nThe WARNING hadith (Abu Dawud 2226, Tirmidhi 1187 - sahih): 'Any woman who asks her husband for divorce without strong reason, the fragrance of Paradise is forbidden to her' - this is severe warning against frivolous divorce-seeking. Shows that while right exists, it should be used only when genuinely needed. Contrast with Thabit case where Prophet ﷺ granted it immediately - scholars conclude: valid psychological/emotional incompatibility (as in Thabit case) IS a strong reason. Trivial materialism is not.\n\nMODERN RELEVANCE: In Muslim-minority contexts, secular courts may not understand khulʿ, requiring Islamic arbitration councils. In Muslim-majority contexts, khulʿ laws are codified but implementation varies. Some countries make it too difficult (requiring excessive proof, long delays). Islamic law's intent is clear: woman who genuinely cannot continue should be able to obtain divorce through khulʿ mechanism. Cultural barriers that prevent this contradict Islamic law.\n\nThe DOMESTIC VIOLENCE scenario: If wife is abused, she should not have to pay compensation. The abuse itself is grounds for judicial dissolution without compensation. Some judges wrongly require abused women to return mahr for freedom - this violates the law's spirit. When HUSBAND is at fault (abuse, neglect, abandonment), she should get divorce without losing her mahr.\n\nThe EMPOWERMENT dimension: In pre-Islamic Arabia, women had no divorce rights. They could be divorced BY men, but couldn't initiate divorce. Khulʿ legislation gave women autonomy over their marital status. A woman isn't trapped by an unwilling husband. This was revolutionary for 7th century and remains vital today. The right exists, the mechanism exists, the legal framework exists. Implementation requires knowledgeable judges and communities that respect women's God-given rights."
+}

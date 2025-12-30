@@ -1,0 +1,357 @@
+{
+  "id": "gender-interaction",
+  "parent_ids": [
+    "hijab-modesty-legislation"
+  ],
+  "branch_id": "main",
+  "title": "Gender Interaction Ethics and Regulations",
+  "description": "Allah legislated comprehensive ethics for interactions between non-mahram men and women in Surah An-Nur 24:30-31 and related verses, establishing both spiritual and behavioral guidelines. The legislation begins with lowering the gaze (ghadd al-basar) - commanded first to men (24:30), then to women (24:31) - as the foundation of guarding chastity. The Prophet ﷺ called the eyes 'the zina of the eyes' and warned against khalwa (seclusion with non-mahram), stating 'No man is alone with a woman except that Satan is the third.' The prohibition of khalwa is established through multiple sahih hadiths and is a protective measure against fitnah (temptation). However, Islamic law recognizes legitimate needs for interaction: business, education, medical care, dawah, and emergency situations. Such interactions are permissible when conducted with proper guidelines: no seclusion, purposeful communication, professional boundaries, and modesty. The Quran itself records interactions between the Prophet ﷺ and women companions (business with Khadijah before marriage, education sessions with female companions, etc.). This legislation creates a framework that protects honor and purity while allowing necessary social and economic participation, balancing between extremes of complete segregation and unrestricted free-mixing.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "ethics",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "gender_interaction_ethics_boundaries",
+    "previous_state": "General modesty teachings and hijab legislation established (prior commit), but detailed regulations for interpersonal interaction between non-mahram men and women not fully codified",
+    "new_state": "Comprehensive framework: lowering gaze commanded for both genders; khalwa (seclusion) prohibited; professional/necessary interactions permitted with guidelines; framework balances protection from fitnah with practical life needs"
+  },
+  "ayat_ids": [
+    "24:30",
+    "24:31",
+    "33:53",
+    "33:32"
+  ],
+  "source_ids": [
+    "quran:24:30",
+    "quran:24:31",
+    "quran:33:53",
+    "quran:33:32",
+    "hadith:bukhari:5232",
+    "hadith:muslim:2172",
+    "hadith:tirmidhi:2777",
+    "hadith:ahmad:1853"
+  ],
+  "revelation_context": {
+    "surah_an_nur": "Surah 24 (An-Nur) revealed in late 5-6 AH, after incident of ifk (slander of Aisha). The surah addresses sexual ethics, social boundaries, and protection of honor.",
+    "chronology": "These verses came after hijab legislation (33:53, 33:59) was revealed, adding behavioral dimensions to the dress code",
+    "purpose": "To create a chaste society free from zina and its precursors (premarital/extramarital sexual relations)",
+    "comprehensive_system": "Dress code (hijab) + Behavioral code (lowering gaze, avoiding khalwa) = Complete system of haya (modesty) and iffah (chastity)"
+  },
+  "key_terms": {
+    "ghadd_al_basar": {
+      "arabic": "غَضُّ الْبَصَرِ",
+      "meaning": "Lowering the gaze, averting the eyes",
+      "scope": "Refraining from looking at what is forbidden",
+      "commanded_to": "Both men (24:30) and women (24:31)"
+    },
+    "hifz_al_furuj": {
+      "arabic": "حِفْظُ الْفُرُوجِ",
+      "meaning": "Guarding the private parts, protecting chastity",
+      "connection": "Lowering gaze leads to guarding chastity (mentioned together in 24:30-31)"
+    },
+    "khalwa": {
+      "arabic": "خَلْوَة",
+      "meaning": "Seclusion, being alone",
+      "technical_definition": "A non-mahram man and woman alone together in a place where others cannot see or enter easily",
+      "ruling": "Haram (prohibited) by consensus based on hadith"
+    },
+    "ikhtilat": {
+      "arabic": "إِخْتِلَاط",
+      "meaning": "Free-mixing, intermingling of sexes",
+      "scholarly_debate": "Unrestricted casual mixing is prohibited; necessary interaction with guidelines is permitted",
+      "distinction": "Mere presence in same space (marketplace, masjid) vs. unnecessary casual socializing"
+    },
+    "mahram": {
+      "arabic": "مَحْرَم",
+      "meaning": "Unmarriageable kin - those one cannot marry due to close relation",
+      "examples": "Father, son, brother, uncle, nephew, father-in-law, son-in-law",
+      "significance": "Khalwa with mahram is permissible; most interaction restrictions don't apply"
+    }
+  },
+  "quranic_evidence": {
+    "lowering_the_gaze": {
+      "verse_24_30": {
+        "text": "Tell the believing men to lower their gaze and guard their private parts. That is purer for them. Indeed, Allah is Acquainted with what they do.",
+        "addressed_to": "Men first (showing their primary responsibility)",
+        "command_1": "Lower their gaze (ghadd al-basar)",
+        "command_2": "Guard their chastity (hifz al-furuj)",
+        "reason": "Purity and spiritual cleanliness",
+        "note": "Men commanded before women, indicating their greater responsibility in preventing fitnah"
+      },
+      "verse_24_31": {
+        "text": "And tell the believing women to lower their gaze and guard their private parts...",
+        "parallel_command": "Same command given to women",
+        "followed_by": "Detailed hijab requirements (covering adornment, etc.)",
+        "sequence": "Internal discipline (gaze) before external discipline (dress)"
+      }
+    },
+    "speech_regulation": {
+      "verse_33_32": {
+        "text": "O wives of the Prophet, you are not like anyone among women. If you fear Allah, then do not be soft in speech [to men], lest he in whose heart is disease should covet, but speak with appropriate speech.",
+        "addressed_to": "Wives of the Prophet specifically",
+        "command": "Do not be soft/flirtatious in speech (la takhda'na bil-qawl)",
+        "reason": "Lest those with diseased hearts be tempted",
+        "positive_command": "Speak with appropriate/business-like speech (qawlan ma'rufa)",
+        "scholars_on_extension": "While specific to Prophet's wives in strongest degree, principle applies to all women - speak professionally, not flirtatiously, with non-mahram men"
+      }
+    }
+  },
+  "hadith_evidence": {
+    "prohibition_of_khalwa": {
+      "bukhari_5232": {
+        "narration": "Ibn Abbas reported: The Prophet ﷺ said: 'No man should be alone with a woman except when there is a mahram with her.'",
+        "ruling": "Clear prohibition of khalwa",
+        "condition": "Presence of mahram eliminates khalwa"
+      },
+      "tirmidhi_2777_ahmad_1853": {
+        "grading": "Hasan Sahih",
+        "narration": "The Prophet ﷺ said: 'Beware of entering upon women.' A man from the Ansar said, 'O Messenger of Allah, what about the in-law (husband's brother, etc.)?' He said, 'The in-law is death.'",
+        "teaching": "Strong warning against khalwa; even husband's relatives are danger (because they have access to house)",
+        "implication": "Khalwa prohibition is strict - even close in-laws are not mahram"
+      },
+      "ahmad_177": {
+        "grading": "Sahih",
+        "narration": "The Prophet ﷺ said: 'No man is alone with a woman but Satan is the third of them.'",
+        "wisdom": "Satan uses khalwa situation to tempt toward sin",
+        "universal_application": "Applies to all men and women, regardless of piety"
+      }
+    },
+    "zina_of_the_eyes": {
+      "muslim_2172": {
+        "narration": "Abu Huraira reported: The Prophet ﷺ said: 'Allah has decreed for the son of Adam his share of zina, which he will inevitably commit. The zina of the eyes is looking, the zina of the tongue is speaking, the zina of the ears is listening, the zina of the hand is touching, the zina of the foot is walking [toward it], and the heart desires and wishes, and the private parts confirm or deny that.'",
+        "teaching": "Unlawful gazing is 'zina of the eyes' - a lesser form of the major sin",
+        "progression": "Looking → Speaking → Listening → Touching → Walking → Act",
+        "implication": "Lowering gaze prevents the chain that leads to zina"
+      }
+    },
+    "permissible_looking": {
+      "bukhari_5240": {
+        "context": "The Prophet ﷺ allowed looking at a woman for marriage consideration",
+        "narration": "The Prophet ﷺ told someone who proposed to a woman: 'Go and look at her, for it is more likely to create harmony between you.'",
+        "exception": "Looking for purpose of marriage proposal is permitted (face and hands, scholars differ on extent)"
+      },
+      "bukhari_5569": {
+        "incident": "Fatimah bint Qays came to the Prophet for marriage advice about two men who proposed",
+        "ruling": "The Prophet knew both men and advised her about their character",
+        "implication": "Necessary conversation for legitimate purposes (marriage, business, learning) is permitted"
+      }
+    }
+  },
+  "what_constitutes_khalwa": {
+    "definition": "Non-mahram man and woman alone in a situation where:",
+    "conditions": [
+      "No third person present (adult mahram for either, or multiple other people)",
+      "Others cannot easily see or enter",
+      "Reasonable possibility of temptation or suspicion"
+    ],
+    "examples_of_khalwa": [
+      "Man and woman alone in closed office",
+      "Alone in car during travel",
+      "Alone in house/apartment",
+      "Alone in private/secluded area",
+      "Video call when both are in private spaces alone (modern extension)"
+    ],
+    "not_khalwa": [
+      "Public place where people can see (though still limits on interaction)",
+      "Presence of adult mahram",
+      "Presence of multiple other people (3+ total according to some scholars)",
+      "Open office with windows/glass where others can see",
+      "Emergency medical situation (see exceptions below)"
+    ]
+  },
+  "exceptions_and_legitimate_needs": {
+    "medical_necessity": {
+      "principle": "Necessities permit prohibited acts",
+      "ruling": "Male doctor can treat female patient, female doctor can treat male patient when needed",
+      "conditions": [
+        "Genuine medical need",
+        "Mahram or nurse present when possible",
+        "Professional boundaries maintained",
+        "Same-gender provider preferred when available and equally qualified"
+      ],
+      "evidence": "The Prophet ﷺ had female companions treat wounded male warriors in battles"
+    },
+    "business_transactions": {
+      "evidence": "The Prophet ﷺ worked for Khadijah (RA) before marriage - business relationship between non-mahram",
+      "permissibility": "Business dealings between men and women are permissible",
+      "conditions": [
+        "Professional purpose",
+        "Not in khalwa",
+        "Modest dress and behavior",
+        "Speech is business-like (qawl ma'ruf), not soft/flirtatious"
+      ]
+    },
+    "education": {
+      "evidence": "The Prophet ﷺ taught both male and female companions; sometimes had dedicated sessions for women",
+      "permissibility": "Learning and teaching between genders is permitted",
+      "conditions": [
+        "Educational purpose",
+        "Professional environment (not khalwa)",
+        "Islamic adab maintained",
+        "Barrier/distance when practical (online, through screen, separated seating)"
+      ]
+    },
+    "dawah": {
+      "evidence": "The Prophet ﷺ taught Islam to women, and women taught others",
+      "permissibility": "Calling to Islam may require cross-gender communication",
+      "conditions": "Same as business/education - purposeful, professional, not khalwa"
+    },
+    "emergency": {
+      "principle": "Necessity makes forbidden things permissible",
+      "examples": [
+        "Saving someone from danger",
+        "Medical emergency",
+        "Preventing greater harm"
+      ],
+      "extent": "Only what is necessary"
+    }
+  },
+  "guidelines_for_permissible_interaction": {
+    "when_interaction_is_necessary": [
+      "Avoid khalwa (ensure others present or in public view)",
+      "Lower gaze - look at face when speaking if needed, but avoid staring",
+      "Speak professionally and purposefully (qawl ma'ruf)",
+      "Maintain physical distance - no unnecessary touching",
+      "Keep conversation relevant to the purpose",
+      "Observe proper hijab/modesty",
+      "Avoid situations that could lead to fitnah",
+      "Prefer electronic/written communication when possible"
+    ],
+    "prophetic_example": {
+      "aishah_teaching": "Aisha (RA) taught male companions from behind a curtain when possible",
+      "public_interaction": "The Prophet ﷺ spoke to women in public settings, at masjid, during Eid",
+      "business_pledge": "Women gave bay'ah (pledge) to the Prophet verbally, not by handshake (men shook hands, women gave verbal pledge)"
+    }
+  },
+  "impermissible_interactions": {
+    "casual_socializing": {
+      "description": "Unnecessary friendly mixing between non-mahram men and women",
+      "examples": [
+        "Casual hangouts with no legitimate purpose",
+        "Parties with free-mixing and casual interaction",
+        "Unnecessary chatting/messaging"
+      ],
+      "ruling": "Prohibited - leads to fitnah"
+    },
+    "emotional_relationships": {
+      "description": "Romantic or emotional attachments outside marriage",
+      "forms": [
+        "Dating relationships",
+        "Emotional affairs",
+        "Intimate conversations",
+        "Secret communications"
+      ],
+      "ruling": "Haram - direct path to zina or heartbreak"
+    },
+    "physical_contact": {
+      "handshakes": {
+        "ruling": "Prohibited between non-mahram",
+        "evidence": "The Prophet ﷺ said, 'It is better for a man to be stabbed in the head with an iron needle than to touch a woman who is not permissible to him' (al-Tabarani, authenticated by al-Albani)",
+        "note": "Women's bay'ah was verbal, not physical handshake"
+      },
+      "other_touching": "All non-necessary physical contact between non-mahram is prohibited"
+    },
+    "soft_speech": {
+      "basis": "Quran 33:32 - 'Do not be soft in speech'",
+      "application": "Flirtatious, overly friendly, sweet-talking to non-mahram",
+      "ruling": "Prohibited - arouses desire in diseased hearts"
+    }
+  },
+  "contemporary_applications": {
+    "workplace": {
+      "permissible": "Working in mixed-gender environments for legitimate need",
+      "guidelines": [
+        "Professional boundaries",
+        "No khalwa (keep office door open, or glass walls, or others present)",
+        "Business-like communication",
+        "Avoid unnecessary personal conversations",
+        "Modest dress (hijab for women)",
+        "Limit non-essential after-hours contact"
+      ]
+    },
+    "education": {
+      "permissible": "Attending mixed-gender classes/universities if necessary",
+      "preferred": "Single-gender institutions when available and practical",
+      "guidelines": [
+        "Purposeful interaction (academic only)",
+        "Sit separately when possible",
+        "Study groups should have multiple people (avoid khalwa)",
+        "Virtual learning can reduce direct interaction"
+      ]
+    },
+    "online_communication": {
+      "ruling": "Same principles apply",
+      "khalwa_online": "Video call alone with non-mahram in private is khalwa",
+      "messaging": "Purposeful, professional messages permissible; casual chatting discouraged",
+      "social_media": "Avoid unnecessary friending/following of non-mahram; keep interactions professional/purposeful"
+    },
+    "ridesharing_taxis": {
+      "khalwa_concern": "Riding alone with non-mahram driver/passenger is khalwa",
+      "solution": "Have mahram accompany, or multiple passengers present, or avoid if possible",
+      "necessity_exception": "If no alternative and necessity requires (some scholars permit with safeguards)"
+    }
+  },
+  "scholarly_positions": {
+    "on_khalwa": {
+      "consensus": "All four madhahib agree khalwa with non-mahram is haram",
+      "basis": "Clear hadith (Bukhari, Ahmad, Tirmidhi)",
+      "modern_application": "Contemporary scholars extend prohibition to phone calls and video calls when both parties are alone in private"
+    },
+    "on_necessary_interaction": {
+      "majority_view": "Necessary interaction (business, education, medical) is permitted with proper adab",
+      "evidence": "Prophetic example, companions' practice, Quranic allowances",
+      "limits": "Must be genuinely necessary and conducted within Islamic guidelines"
+    },
+    "on_gaze": {
+      "first_glance": "Accidental glance is forgiven; must immediately avert",
+      "hadith": "Ali (RA) said: 'I asked the Prophet about the accidental glance. He said, \"Avert your gaze.\"' (Abu Dawud 2149)",
+      "staring": "Deliberately looking or staring is haram",
+      "face_during_speech": "Scholars differ - some permit looking at face during necessary conversation; others say lower gaze even then; all agree on avoiding lustful looks"
+    },
+    "on_handshakes": {
+      "majority": "Prohibited based on hadith and Prophetic practice (women's bay'ah was verbal)",
+      "some_modern_scholars": "Argue cultural context, but majority maintain prohibition",
+      "safer_opinion": "Avoid handshakes; explain politely if needed"
+    }
+  },
+  "wisdom_and_benefits": {
+    "protection_from_zina": "Primary purpose - preventing adultery/fornication and its precursors",
+    "guarding_honor": "Protects reputation and honor of individuals and families",
+    "spiritual_purity": "Maintains purity of heart and intentions",
+    "social_stability": "Creates healthy boundaries that protect marriages and families",
+    "prevention_of_fitnah": "Reduces temptation and trials",
+    "dignified_relationships": "Elevates relationships beyond mere physical attraction",
+    "prophetic_wisdom": "The rules anticipate human nature and provide realistic protections"
+  },
+  "balance_not_extremes": {
+    "not_complete_segregation": {
+      "evidence": "Women prayed in masjid, participated in public life, conducted business, learned knowledge",
+      "mistake": "Claiming women must never leave home or interact with society"
+    },
+    "not_unrestricted_mixing": {
+      "evidence": "Clear boundaries established - lowering gaze, no khalwa, modest dress and behavior",
+      "mistake": "Claiming 'Islam allows everything' with no boundaries"
+    },
+    "middle_path": {
+      "principle": "Necessary interaction with proper Islamic guidelines",
+      "examples": "Women at masjid (separate areas), business (professional boundaries), education (modest conduct)",
+      "quote": "Islam is the middle path between extremes"
+    }
+  },
+  "relationship_to_hijab_commit": {
+    "hijab_modesty_legislation": {
+      "id": "hijab-modesty-legislation",
+      "focus": "External - dress code (hijab, jilbab, khimar)"
+    },
+    "gender_interaction": {
+      "id": "gender-interaction",
+      "focus": "Internal and behavioral - lowering gaze, avoiding khalwa, proper speech and conduct"
+    },
+    "together": "Complete system: Dress code (external) + Behavioral code (internal/interpersonal) = Comprehensive haya (modesty) and iffah (chastity)"
+  },
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "This legislation provides comprehensive framework for gender interaction that balances protection from fitnah with practical needs of life. The command to lower the gaze comes FIRST to men (24:30) before women (24:31), indicating male responsibility. The khalwa prohibition is unambiguous in hadith and agreed upon by all schools. The key distinction is between necessary interaction (with guidelines) vs. unnecessary casual mixing (prohibited). The Prophet's ﷺ own example shows business (Khadijah), education (teaching female companions), and public presence of women (masjid, Eid, battles as nurses) were normal, but with clear boundaries. Contemporary challenges (workplace, online, etc.) are addressed by applying the same principles. The wisdom is evident - these rules, when followed, genuinely protect from zina and its precursors while allowing normal social and economic participation."
+}

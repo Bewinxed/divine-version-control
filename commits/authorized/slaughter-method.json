@@ -1,0 +1,218 @@
+{
+  "id": "slaughter-method",
+  "parent_ids": [
+    "final-dietary-laws"
+  ],
+  "branch_id": "main",
+  "title": "Dhabīḥah - Islamic Slaughter Method Requirements",
+  "description": "Allah established specific method for slaughtering animals (dhabīḥah/dhabḥ) to render meat permissible (ḥalāl) for consumption. The Quran prohibits carrion, blood, pork, and animals slaughtered without invoking Allah's name (5:3, 6:121). The Sunnah details the proper method: (1) Pronounce 'Bismillāh, Allāhu Akbar' (In Allah's name, Allah is Greatest) at the time of slaughter, (2) Use sharp knife/blade to ensure swift death and minimize suffering, (3) Cut the throat (ḥalq) and esophagus (marīʾ), and the two jugular veins (wadajayn), (4) Allow blood to drain completely - consuming blood is prohibited, (5) Animal should be alive at time of slaughter (not already dead), (6) Slaughterer should be Muslim, Christian, or Jew (Ahl al-Kitāb) - 5:5 permits food of People of the Book. The method ensures: animal dies swiftly with minimal suffering, blood is drained (blood consumption prohibited), Allah's name is invoked (distinguishing from pagan practices and expressing gratitude to Creator). Stunning before slaughter is debated - if it renders animal dead before throat-cutting, meat is prohibited as carrion; if animal remains alive and throat is cut properly, scholars differ on permissibility. The legislation balances mercy to animals (swift humane death), human dietary needs (permissible meat), and spiritual consciousness (invoking Allah's name).",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "animal_slaughter_method",
+    "previous_state": "Pre-Islamic Arabia had various slaughter methods, including some that caused prolonged suffering. Some methods were associated with pagan practices (sacrificing to idols, letting blood for idols). No standardized Islamic method existed initially.",
+    "new_state": "Islamic slaughter method (dhabīḥah) established with specific requirements: sharp knife, swift cutting of throat/windpipe/blood vessels, invoking Allah's name, blood drainage, animal must be alive at slaughter. This ensures both humane treatment and ritual purity. Meat slaughtered without these requirements is prohibited as carrion or improperly slaughtered."
+  },
+  "quranic_basis": {
+    "prohibited_foods": {
+      "5_3": "'Prohibited to you are dead animals (maytah), blood, the flesh of swine, and that which has been dedicated to other than Allah, and [those animals] killed by strangling or by a violent blow or by a head-long fall or by the goring of horns, and those from which a wild animal has eaten, except what you [are able to] slaughter [before its death]...'",
+      "key_points": [
+        "Maytah (carrion/dead animals) - includes animal that dies without proper slaughter",
+        "Blood prohibited",
+        "Pork prohibited",
+        "Dedicated to other than Allah - idolatrous slaughter prohibited",
+        "Various violent deaths described - animal must be properly slaughtered",
+        "Exception: if animal attacked by beast but you slaughter it before it dies, permissible"
+      ]
+    },
+    "invoking_allahs_name": {
+      "6_118": "'So eat of that [meat] upon which the name of Allah has been mentioned, if you are believers in His verses.'",
+      "6_121": "'And do not eat of that upon which the name of Allah has not been mentioned, for indeed, it is grave disobedience.'",
+      "key_principle": "Allah's name (tasmiyah) must be pronounced at slaughter. Omitting it makes meat prohibited."
+    },
+    "food_of_people_of_book": {
+      "5_5": "'This day [all] good foods have been made lawful, and the food of those who were given the Scripture (Ahl al-Kitāb) is lawful for you and your food is lawful for them.'",
+      "implication": "Meat slaughtered by Jews and Christians is permissible for Muslims (if their method meets basic requirements - they also invoke God's name and slaughter properly per their tradition)"
+    },
+    "sharpening_knife": {
+      "not_explicit_quran": "Quran doesn't detail method, but hadith provides specifics",
+      "quranic_mercy": "General Quranic principle of mercy (raḥmah) and avoiding harm extends to animal treatment"
+    }
+  },
+  "hadith_requirements": {
+    "sharp_knife": {
+      "hadith": "The Prophet ﷺ said: 'Indeed Allah has prescribed excellence (iḥsān) in everything. So when you kill, kill well; and when you slaughter, slaughter well. Let each one of you sharpen his blade and let him spare suffering to the animal he slaughters.' (Muslim 1955)",
+      "meaning": "Blade must be sharp enough to cut swiftly, not cause prolonged suffering",
+      "sharpening_required": "Sharpening the knife is part of being merciful to the animal",
+      "prohibition": "Don't sharpen knife in front of the animal (causes distress)"
+    },
+    "pronouncing_bismillah": {
+      "hadith": "The Prophet ﷺ said: 'Whoever slaughters and mentions the name of Allah, eat from it.' (Abu Dawud 2810, Ahmad - sahih)",
+      "minimum": "At minimum, say 'Bismillāh' (In the name of Allah)",
+      "recommended": "Say 'Bismillāh, Allāhu Akbar' (In the name of Allah, Allah is Greatest)",
+      "if_forgotten": "If genuinely forgotten unintentionally, majority scholars say meat still permissible. If deliberately omitted, prohibited.",
+      "purpose": "Distinguishes from pagan practices, expresses gratitude to Allah, reminds that life is sacred and taken only by Allah's permission"
+    },
+    "what_to_cut": {
+      "hadith_basis": "From Prophetic practice and companion narrations",
+      "minimum_requirement": "Cut the ḥalq (throat/windpipe) and marīʾ (esophagus) and the two wadajayn (jugular veins)",
+      "four_vessels": "Complete cut requires severing all four: windpipe, esophagus, two jugular veins",
+      "minimum_for_validity": "DISPUTED - Hanafi: three of four sufficient. Shafi'i/Hanbali/Maliki: all four should be cut, but majority say three minimum. Two is insufficient per all madhabs.",
+      "swift_death": "Cutting jugulars causes rapid blood pressure drop and unconsciousness within seconds, then death"
+    },
+    "blood_drainage": {
+      "requirement": "Blood must drain out - consuming blood is prohibited (6:145)",
+      "method_facilitates": "Throat-cutting allows blood to drain by gravity and muscle contractions",
+      "residual_blood": "Small amount remaining in meat after draining is pardoned (unavoidable)",
+      "prohibition": "Spilled/flowing blood (dam masfūḥ) is prohibited, not traces in meat"
+    },
+    "animal_must_be_alive": {
+      "hadith": "The Prophet ﷺ: 'That which is cut off from a living animal is dead meat (maytah).' (Abu Dawud 2858 - sahih)",
+      "meaning": "Animal must be alive at time of slaughter. If already dead, it's carrion.",
+      "signs_of_life": "Movement, breathing, eye response - any sign that animal is alive before slaughter",
+      "post_stun": "If animal is stunned but still alive when throat is cut, debated (see modern issues)"
+    },
+    "facing_qibla": {
+      "recommended_not_required": "Prophet ﷺ would face animal toward qibla when slaughtering, but this is sunnah mustahabb (recommended), not wājib (obligatory)",
+      "hadith": "Anas reported Prophet ﷺ sacrificed two rams, said 'Bismillāh Allāhu Akbar', and faced them toward qibla (Bukhari 5565)"
+    },
+    "kindness_to_animal": {
+      "dont_drag": "Don't drag animal roughly to slaughter place",
+      "dont_slaughter_in_front": "Don't slaughter one animal while another watches",
+      "give_water": "Give animal water before slaughter if thirsty",
+      "lay_gently": "Lay animal on its left side gently (leaving right side free for better blood flow)",
+      "act_swiftly": "Don't delay between laying animal and cutting - do it swiftly"
+    }
+  },
+  "who_can_slaughter": {
+    "muslim": "Muslim slaughterer is always permissible if method is correct",
+    "ahl_al_kitab": "Christian or Jew slaughterer is permissible (5:5) - their food is lawful for Muslims",
+    "conditions_for_ahl_kitab": {
+      "genuine_belief": "Must genuinely be practicing Christian or Jew, not just by name",
+      "invoke_god": "Should invoke God's name (their practice - 'In the name of God'). If they omit God's name, scholars differ.",
+      "no_dedication_to_other": "Cannot dedicate slaughter to Jesus, saints, or anything other than God Alone",
+      "proper_method": "Should use proper slaughter method (cut throat, drain blood)"
+    },
+    "mushrik_polytheist": "Slaughter by polytheist/pagan is prohibited - they don't invoke Allah alone",
+    "atheist": "Slaughter by atheist/non-believer is prohibited - they deny God entirely",
+    "qualifications": {
+      "sanity": "Must be sane (slaughter by insane person invalid)",
+      "age": "Must understand what they're doing (very young child's slaughter invalid)",
+      "intention": "Must intend to slaughter for food (accidental killing doesn't make it halal)"
+    }
+  },
+  "types_of_animals": {
+    "livestock": "Cattle, sheep, goats, camels, buffalo - standard dhabīḥah method applies",
+    "poultry": "Chickens, ducks, turkeys - same method (cut throat, invoke name)",
+    "hunted_animals": {
+      "different_rules": "Game animals hunted have different rulings",
+      "trained_hunting_animals": "If trained dog or falcon catches prey and you said Bismillah when releasing, permissible even if they kill it (5:4)",
+      "wounded_by_hunting": "If you shoot/wound animal and reach it alive, you must slaughter it properly. If it dies before you reach, permissible if you said Bismillah when shooting.",
+      "fish_and_sea_animals": "Fish and sea creatures don't require slaughter - dead fish from sea is permissible (hadith: 'Its water is pure and its dead are permissible' - Abu Dawud 83)"
+    },
+    "locusts": "Permissible without slaughter per hadith (Ibn Majah 3218)"
+  },
+  "modern_issues": {
+    "stunning": {
+      "debate": "Modern slaughterhouses often stun animals before slaughter",
+      "types_of_stunning": {
+        "captive_bolt": "Penetrating bolt to brain - often kills animal. If animal dies from stunning, meat is maytah (prohibited). If still alive and throat cut properly, disputed.",
+        "electric_stunning": "Electric shock to render unconscious. If reversible (animal would recover) and throat cut while alive, many scholars permit. If irreversible/fatal, prohibited.",
+        "gas_stunning": "CO2 or other gas. Same principle - if animal dies from gas, prohibited. If alive when cut, debated."
+      },
+      "positions": {
+        "prohibited": "Some scholars say any stunning prohibited as it's not Prophetic method and may kill animal before slaughter",
+        "permissible_if_alive": "Majority contemporary scholars: if animal remains alive (heart beating, blood flowing) when throat is cut, permissible even if unconscious from stunning",
+        "required_in_some_countries": "Some Western countries legally require stunning. Muslims must ensure animal is alive at throat-cutting."
+      },
+      "practical_solution": "Many halal certifiers verify: stun is non-lethal, animal's heart still beating, throat cut immediately after stun, proper tasmiyah said"
+    },
+    "mechanical_slaughter": {
+      "rotating_blade": "Industrial slaughter using machine with rotating blade cutting many chickens",
+      "tasmiyah_question": "Can one Bismillah at start cover all animals, or must each have individual invocation?",
+      "positions": {
+        "prohibited": "Some scholars say each animal requires individual Bismillah - machine cannot do this",
+        "permissible": "Others say if Muslim operates machine and says Bismillah continuously or at intervals, permissible",
+        "compromise": "Some certifiers require Muslim present saying Bismillah for each animal or each batch"
+      }
+    },
+    "halal_certification": {
+      "need": "In non-Muslim countries, Muslims need assurance meat is halal",
+      "certification_bodies": "Islamic organizations inspect slaughterhouses and certify halal compliance",
+      "criteria": "Check: Muslim slaughterer, Bismillah pronounced, animal alive at slaughter, proper cutting, no contamination with pork/haram",
+      "trust_issues": "Some certifications are rigorous, others are lax. Muslims should research certifier's standards."
+    },
+    "kosher_meat": {
+      "question": "Is kosher meat halal?",
+      "jewish_method": "Jews use similar method (shechita) - swift throat cut, blood drainage, invoke God's name",
+      "positions": {
+        "permissible": "5:5 permits food of People of Book. Kosher method is similar to halal. Many scholars permit.",
+        "concerns": "Some raise concerns: do modern Jews invoke Allah's name? Do they dedicate to other than Allah? Kosher certifiers should be investigated.",
+        "practical": "Many Muslims eat kosher when halal unavailable, relying on 5:5 permission"
+      }
+    },
+    "packaged_meat": {
+      "supermarket_meat": "Most supermarket meat is not halal - not slaughtered by Muslim/Ahl al-Kitab with proper method",
+      "asking": "If you don't know slaughter method, asking is required per scholars. Cannot assume it's halal.",
+      "when_in_doubt": "Majority scholars: if in doubt, avoid unless necessity (starvation)"
+    },
+    "necessity_exceptions": {
+      "starvation": "If facing starvation and only non-halal meat available, it becomes permissible to preserve life (darurah)",
+      "hospital": "If hospital only provides non-halal and no alternative, scholars permit for medical necessity",
+      "principle": "Necessities make prohibited things permissible (al-daruratu tubeehu al-mahdhurat)"
+    }
+  },
+  "animal_welfare_principles": {
+    "ihsan_in_slaughter": "Prophet ﷺ: 'Allah prescribed excellence in everything. When you slaughter, slaughter well' (Muslim 1955)",
+    "sharp_knife": "Ensures swift death, minimal suffering",
+    "swift_action": "Don't delay - cut quickly and decisively",
+    "mercy": "Don't cause unnecessary stress or pain to animal",
+    "gratitude": "Saying Bismillah expresses gratitude to Allah for providing sustenance",
+    "respect_for_life": "Taking life is serious - only done by Allah's permission, for legitimate need, with proper method",
+    "prohibitions": {
+      "dont_sharpen_in_view": "Don't sharpen knife where animal can see",
+      "dont_break_neck_before_death": "Wait until animal is dead before skinning or breaking neck",
+      "dont_cut_spinal_cord": "Only cut throat area, not entire neck/spine (causes instant paralysis and prevents blood drainage)"
+    }
+  },
+  "spiritual_dimensions": {
+    "tasmiyah": "Invoking Allah's name reminds that life belongs to Allah, we take it only by His permission",
+    "gratitude": "Expressing thankfulness for provision",
+    "distinction_from_paganism": "Pagan Arabs would slaughter to idols. Islam requires slaughter to Allah Alone.",
+    "consciousness": "Keeps Muslims conscious of Allah in daily acts (eating meat)",
+    "test_of_obedience": "Following specific method even when inconvenient is test of obedience to Allah's commands"
+  },
+  "ayat_ids": [
+    "5:3",
+    "5:4",
+    "5:5",
+    "6:118",
+    "6:121",
+    "6:145",
+    "22:36"
+  ],
+  "source_ids": [
+    "quran:5:3",
+    "quran:5:4",
+    "quran:5:5",
+    "quran:6:118",
+    "quran:6:121",
+    "quran:6:145",
+    "quran:22:36",
+    "hadith:muslim:1955",
+    "hadith:bukhari:5565",
+    "hadith:abu_dawud:2810",
+    "hadith:abu_dawud:2858",
+    "hadith:tirmidhi:1409",
+    "tafsir:ibn_kathir:5:3",
+    "tafsir:qurtubi:5:3",
+    "tafsir:tabari:6:121"
+  ],
+  "created_at": "2025-12-30T12:30:00Z",
+  "updated_at": "2025-12-30T12:30:00Z",
+  "status": "complete",
+  "research_notes": "Islamic slaughter method (dhabīḥah) represents sophisticated balance between mercy to animals, human dietary needs, and spiritual consciousness. The method is both humane and ritualistic.\n\nQURAN 5:3 lists PROHIBITIONS extensively: 'Prohibited to you are: dead animals (maytah), blood (dam), the flesh of swine (laḥm al-khinzīr), and that which has been dedicated to other than Allah (mā uhilla li-ghayri llāhi bihi), and [those animals] killed by strangling (al-munkhaniqah) or by a violent blow (al-mawqūdhah) or by a head-long fall (al-mutaraddiyah) or by the goring of horns (al-naṭīḥah), and those from which a wild animal has eaten (mā akala s-sabuʿu), except what you [are able to] slaughter [before its death]...' This comprehensive list shows WHAT IS PROHIBITED and implies what is permissible. The exception clause 'except what you slaughter' (illā mā dhakkaytum) indicates that if you reach a wounded/dying animal and slaughter it properly before it dies, it becomes permissible.\n\nThe TASMIYAH requirement comes from 6:118 ('eat of that upon which the name of Allah has been mentioned') and 6:121 ('do not eat of that upon which the name of Allah has not been mentioned, for indeed, it is grave disobedience'). The phrase 'grave disobedience' (fisq) shows seriousness of eating meat slaughtered without Allah's name. This distinguishes Islamic slaughter from: (1) Pagan slaughter to idols, (2) Secular slaughter with no divine reference, (3) Slaughter dedicated to created beings (Jesus, saints, etc.). The tasmiyah is DECLARATION that we slaughter by Allah's permission alone, to Allah's name alone.\n\nThe AHL AL-KITAB provision (5:5) - 'the food of those who were given the Scripture is lawful for you' - permits eating meat slaughtered by Jews and Christians. This is mercy and practicality - Muslims living in Christian/Jewish lands can eat their meat. CONDITIONS scholars derive: (1) They must be genuine practicing Christians/Jews, not just nominally, (2) They should invoke God's name (their tradition), (3) They cannot dedicate slaughter to Jesus, saints, or other beings - must be to God Alone, (4) Method should be similar (cut throat, drain blood). MODERN KOSHER debate: Jewish shechita method is very similar to halal dhabīḥah - swift throat cut, sharp knife, blood drainage, invoke God's name. Many scholars permit kosher meat. Concerns: Do modern Jews invoke God's name? Do they add other dedications? Investigation of specific kosher certifier required.\n\nThe IḤSĀN HADITH (Muslim 1955) is foundational: 'Indeed Allah has prescribed iḥsān (excellence, perfection) in everything (inna llāha kataba l-iḥsāna ʿalā kulli shayʾin). So when you kill, kill well (fa-idhā qataltum fa-aḥsinū l-qitlah); and when you slaughter, slaughter well (wa-idhā dhabaḥtum fa-aḥsinū dh-dhabḥah). Let each one of you sharpen his blade (wa-l-yuḥidda aḥadukum shafratahu) and let him spare suffering to the animal he slaughters (wa-l-yuriḥ dhabīḥatahu).' This establishes ANIMAL WELFARE as religious duty. The command to sharpen the blade ensures swift cut, quick death, minimal suffering. The phrase 'spare suffering' (yuriḥ - give rest/comfort) shows mercy is goal.\n\nThe SHARP KNIFE requirement has practical wisdom: sharp blade cuts cleanly through throat/vessels in one swift motion, causing rapid blood pressure drop, unconsciousness within 2-3 seconds, death within seconds more. Dull blade requires sawing, prolongs suffering, may not sever vessels completely. Modern veterinary science confirms: properly executed throat-cutting with sharp blade causes rapid unconsciousness from cerebral ischemia (blood loss to brain). Animal experiences minimal pain if blade is sharp and cut is swift.\n\nThe FOUR VESSELS (windpipe, esophagus, two jugular veins) requirement ensures: (1) Complete blood drainage - jugulars are main blood vessels, (2) Rapid death - severing both jugulars causes massive blood pressure drop, (3) Humane death - animal doesn't suffocate slowly. The madhab differences (Hanafi: 3 of 4 sufficient, others: all 4 required) are minor - all agree majority of vessels must be severed.\n\nThe BLOOD DRAINAGE is both practical and ritualistic: PRACTICAL - blood spoils quickly, carries disease, changes meat taste. Draining blood improves meat preservation and quality. RITUALISTIC - Quran prohibits consuming blood (6:145 - 'Say: I do not find in what is revealed to me anything prohibited to a consumer except dead animal or spilled blood...'). The method facilitates complete drainage. Residual blood in meat after drainage is pardoned (tawābi' - unavoidable traces).\n\nThe ANIMAL MUST BE ALIVE requirement prevents abuse: cannot kill animal by other means then claim you 'slaughtered' it. The hadith 'what is cut off from a living animal is dead meat' (Abu Dawud 2858) establishes life is prerequisite. STUNNING debate arises here: If stunning kills animal before throat is cut, meat is maytah (carrion). If animal is alive (heart beating, blood flowing) when throat is cut, many contemporary scholars permit it, arguing the throat-cutting is what caused death, not the stunning. Conservative scholars prohibit any stunning as it's not Prophetic method. PRACTICAL solution: halal certifiers verify animal is alive at throat-cutting (heart monitors, blood flow verification).\n\nThe MECHANICAL SLAUGHTER debate in industrial settings: Can one Bismillah cover all chickens on assembly line? CONSERVATIVE view: Each animal requires individual invocation - this is not possible mechanically, so mechanical slaughter is problematic. MODERATE view: If Muslim operates machine and says Bismillah continuously or at intervals with intention for all animals, permissible. COMPROMISE: Some certifiers require Muslim worker present saying Bismillah for each animal or each batch. This remains debated.\n\nThe FACING QIBLA sunnah: Prophet ﷺ would face sacrificial animals toward Makkah (Bukhari 5565). This is mustahabb (recommended), not wājib (obligatory). Shows reverence and connection to spiritual center.\n\nThe KINDNESS requirements show comprehensive animal welfare: (1) Don't sharpen knife in animal's view (causes fear), (2) Don't slaughter one animal while another watches (causes distress to observer), (3) Give water if thirsty, (4) Lay gently on left side, (5) Don't delay between laying and cutting, (6) Don't break neck or skin until animal is dead. These rules predated modern animal welfare movements by 1,400 years.\n\nThe HUNTING exception (5:4): 'So eat of what they catch for you and mention the name of Allah upon it' - if trained dog or falcon catches prey, permissible if you said Bismillah when releasing them. Shows flexibility for different contexts. FISH exception: Sea animals don't require slaughter - Prophet ﷺ about sea: 'Its water is pure and its dead are permissible' (Abu Dawud 83).\n\nMODERN SUPERMARKET meat in non-Muslim countries: Most is NOT halal - not slaughtered by Muslim/Ahl al-Kitab, no Bismillah, often stunned to death. Muslims should seek halal-certified meat or kosher (with conditions). NECESSITY exception: If facing starvation and only non-halal available, it becomes permissible (2:173 - 'whoever is forced by necessity, neither desiring nor transgressing, there is no sin upon him'). Medical necessity in hospitals similarly applies.\n\nThe SPIRITUAL dimension: Tasmiyah (invoking Allah's name) keeps Muslim conscious of Allah in daily acts. Eating meat becomes connected to divine permission and gratitude. The specific method requirements are TEST OF OBEDIENCE - following Allah's commands even when inconvenient or not fully understood. The distinction from pagan practices (slaughtering to idols) maintains tawhīd (monotheism) even in food consumption.\n\nThe COMPREHENSIVE SYSTEM: Quranic prohibitions + Prophetic method + scholarly elaboration create complete framework ensuring: (1) MERCY to animals through swift humane death, (2) HEALTH through blood drainage and avoiding diseased meat, (3) SPIRITUAL consciousness through invoking Allah's name, (4) SOCIAL cohesion through shared dietary standards, (5) DISTINCTION from other practices (pagan, secular), (6) FLEXIBILITY for different contexts (hunting, sea animals, People of Book's meat). This is holistic legislation addressing physical, spiritual, and social dimensions of food consumption."
+}

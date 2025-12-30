@@ -2,33 +2,29 @@
   "id": "ibrahimic-law",
   "name": "Ibrahimic Law",
   "name_arabic": "شريعة إبراهيم",
-
   "authorized": true,
   "branch_type": "prophetic",
-
   "forked_from": "main",
   "fork_point_commit": "initial-tawheed",
   "merged_to": "main",
   "merge_commit": "ibrahim-v1-merge",
-
   "prophet": "Ibrahim",
   "era_start": "~2000 BCE (approximate)",
   "era_end": "~1400 BCE (Musa's mission begins)",
-
   "protected": false,
   "stale": true,
   "still_active": false,
-
   "commit_ids": [
     "hanif-monotheism",
     "circumcision",
     "hajj-origins",
+    "ishaq-prophethood",
+    "kaaba-construction",
     "sacrifice-instituted",
-    "kaaba-construction"
+    "ismail-prophethood",
+    "yaqub-prophethood"
   ],
-
   "description": "The divine law revealed to Ibrahim (عليه السلام), the father of the prophets. Ibrahim was neither a Jew nor a Christian, but a Hanif (upright monotheist) who submitted to Allah (Quran 3:67). His legislation established circumcision as the covenant sign, the origins of Hajj pilgrimage, and the construction of the Ka'bah with his son Ismail. His legacy was inherited by both lines - through Ishaq (leading to Bani Israel and later prophets) and through Ismail (leading to the Arabs and Muhammad ﷺ).",
-
   "created_at": "2024-01-15T10:00:00Z",
   "updated_at": "2024-01-15T10:00:00Z",
   "status": "complete"

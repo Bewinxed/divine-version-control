@@ -1,11 +1,11 @@
 {
   "id": "suhoor-iftar",
-  "parent_ids": ["fasting-prescribed"],
-  "type": "addition",
+  "parent_ids": [
+    "fasting-prescribed"
+  ],
   "category": "worship",
   "subcategory": "fasting",
-  "prophet": "muhammad",
-  "branch": "main",
+  "prophet": "Muhammad",
   "chronology": {
     "phase": "medinan",
     "year_ah": 2,
@@ -268,5 +268,25 @@
     "confidence": "high",
     "sources_count": 11,
     "scholarly_consensus": "unanimous"
-  }
+  },
+  "branch_id": "main",
+  "change_type": "addition",
+  "authorized": true,
+  "affects": {
+    "topic": "suhoor_iftar",
+    "previous_state": "No specific legislation on this matter before this revelation",
+    "new_state": "Prophetic guidance on the blessed pre-dawn meal (suhoor) and the manner of breaking the fast (iftar)."
+  },
+  "source_ids": [
+    "quran:2:187",
+    "hadith:bukhari:1923",
+    "hadith:muslim:1095",
+    "hadith:bukhari:1957",
+    "hadith:abudawud:2356",
+    "hadith:ibnmajah:1753",
+    "hadith:abudawud:2357",
+    "hadith:tirmidhi:807",
+    "hadith:bukhari:1921",
+    "hadith:bukhari:1922"
+  ]
 }

@@ -1,26 +1,26 @@
 {
   "id": "musharakah-partnership",
-  "parent_ids": [],
+  "parent_ids": [
+    "trade-commerce-ethics"
+  ],
   "branch_id": "main",
-
   "title": "Musharakah Partnership System (Joint Venture)",
   "description": "The Shariah established musharakah (also shirkah or partnership) - a joint venture where two or more parties contribute capital, and may contribute labor/expertise, to a business enterprise. All partners share profits according to a pre-agreed ratio (which may differ from capital contribution), and share losses in strict proportion to capital contribution. This differs from mudarabah where only one party provides capital. Musharakah represents the fundamental Islamic partnership model validated by Quranic principle and Prophetic hadith. Allah states: 'I am the third of two partners as long as one does not betray the other' (Hadith Qudsi). The Prophet ﷺ said: 'Allah's Hand is over two partners as long as they do not cheat each other' (Abu Dawud). Partners can all participate in management (shirkah 'inan) or some may be silent partners. The contract must specify: (1) capital contribution of each, (2) profit-sharing ratio, (3) scope of business, (4) management roles. Unlike conventional partnerships, profits can be distributed by ratio different from capital ratio, but losses must follow capital ratio exactly. Types include: Shirkah al-Amwal (capital partnership - all contribute money), Shirkah al-A'mal (labor partnership - contribute work), Shirkah al-Wujuh (creditworthiness partnership - contribute reputation/credit), and Shirkah Mufawadah (unlimited partnership - equal contributions and unlimited liability). Modern Islamic finance uses musharakah for project financing, real estate development, and equity participation.",
-
   "authorized": true,
   "change_type": "addition",
   "category": "fiqh",
-
   "prophet": "Muhammad",
   "revelation_source": "quran_and_sunnah",
-
   "affects": {
     "topic": "joint_venture_partnership",
     "previous_state": "Informal partnerships and joint trade existed without specific Shariah framework for profit/loss distribution, management rights, or partnership types",
     "new_state": "Comprehensive musharakah system established: multiple parties contribute capital and/or labor; profits shared by agreed ratio (can differ from capital ratio); losses shared proportional to capital only; different partnership types (amwal, a'mal, wujuh, mufawadah); divine blessing on honest partnerships; fiduciary duties between partners"
   },
-
-  "ayat_ids": ["38:24", "4:12", "4:29"],
-
+  "ayat_ids": [
+    "38:24",
+    "4:12",
+    "4:29"
+  ],
   "source_ids": [
     "quran:38:24",
     "quran:4:12",
@@ -29,10 +29,8 @@
     "hadith:qudsi:tirmidhi",
     "hadith:hakim:2:45"
   ],
-
   "created_at": "2025-12-29T14:30:00Z",
   "updated_at": "2025-12-29T14:30:00Z",
   "status": "complete",
-
   "research_notes": "QURANIC BASIS: 38:24 'Indeed many partners oppress one another, except those who believe and do righteous deeds' - acknowledges partnership (khultah/shuraka) as legitimate business form while warning against injustice. 4:12 uses inheritance partnership (shirkat) to show Shariah recognition of joint ownership and shared interests. 4:29 'trade by mutual consent' establishes foundational principle. HADITH QUDSI: Abu Dawud 3383 (hasan), also in Hakim, Bayhaqi - The Prophet ﷺ said Allah says: 'I am the third of two partners as long as one does not betray the other. When one betrays his companion, I depart from them.' This divine statement establishes that Allah's blessing rests on honest partnerships and departs from cheating partners. PROPHETIC HADITH: Abu Dawud 3383 - 'Allah's Hand is over two partners as long as one does not cheat each other.' Tirmidhi narrates similar. This shows divine favor toward honest business partnerships. COMPANION PRACTICE: Early Muslims, including major Sahabah, widely practiced partnership in trade. Abu Bakr and Umar had partnerships; Abdullah ibn Mas'ud practiced musharakah. The practice was so common that it constituted ijma' (consensus). TYPES OF SHIRKAH: (1) SHIRKAH AL-AMWAL (Capital Partnership): All partners contribute money. Most common type. Further divided into: (a) Shirkah al-'Inan: Unequal contributions, limited liability, flexible management - most flexible type. (b) Shirkah al-Mufawadah: Equal contributions, equal management, unlimited liability, equal profits - very strict conditions. (2) SHIRKAH AL-A'MAL (Labor Partnership/Shirkah al-Sana'i/Abdan): Partners contribute labor/skills only, no capital. Example: two carpenters pool their skills. Hanafi and Hanbali allow; Shafi'i restricted; Maliki allow with conditions. (3) SHIRKAH AL-WUJUH (Creditworthiness Partnership): Partners contribute reputation/credit to buy goods on credit and sell for profit. No capital contribution. Hanafi allow; Shafi'i reject; Maliki and Hanbali have conditions. (4) SHIRKAH AL-MUFAWADAH (Unlimited Partnership): Equal capital, equal authority, equal profits, unlimited liability, mutual agency, must be capable of agency. Very restrictive - rarely used. PROFIT DISTRIBUTION: Can be any agreed ratio - does NOT need to match capital contribution. Can be 70-30 even if capital is 50-50, provided all agree. This flexibility distinguishes Islamic partnership from conventional. LOSS DISTRIBUTION: MUST be proportional to capital contribution. If A contributed 60% capital, A bears 60% losses. Cannot be varied by agreement. This is strict rule in all madhhabs. MANAGEMENT: Partners can all manage (shirkah 'inan), or appoint managing partners, or hire external manager. Each partner is agent (wakil) of others within scope of partnership. CONDITIONS: (1) Capital must be specified and available. (2) Profit ratio must be specified. (3) Business must be halal. (4) Partners must have legal capacity. (5) Mutual consent. MODERN APPLICATIONS: (1) Islamic banks use musharakah for project financing - bank and client both contribute capital, share profits/losses. (2) Diminishing Musharakah (Musharakah Mutanaqisah): Used for home financing - bank and client jointly purchase property, client gradually buys bank's share, combining musharakah with ijarah (lease). (3) Equity investments, joint ventures, real estate development all use musharakah structures. DISTINCTION FROM MUDARABAH: Mudarabah has one investor (capital only) and one entrepreneur (labor only). Musharakah has multiple partners contributing capital (and possibly labor). Mudarabah investor bears all loss; musharakah partners share losses. FIQH POSITIONS: All four madhhabs accept musharakah in principle. Shafi'i school most restrictive (rejects shirkah al-a'mal and al-wujuh). Hanafi most flexible (accepts all types). Consensus exists on shirkah al-amwal (capital partnership)."
 }

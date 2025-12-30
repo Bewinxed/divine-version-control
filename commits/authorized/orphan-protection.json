@@ -2,15 +2,13 @@
   "id": "orphan-protection",
   "title": "Protection of Orphans - Hifz al-Yatama",
   "category": "fiqh/ethics",
-  "type": "addition",
-  "prophet": "muhammad",
+  "prophet": "Muhammad",
   "revelation_source": "quran",
   "chronology": {
     "primary_period": "medinan",
     "meccan_mentions": "Also emphasized in Meccan period",
     "note": "Extensive legislation in Medinan period, moral exhortation in Meccan"
   },
-  "parent_commits": ["inheritance-legislation"],
   "description": "Comprehensive Islamic legislation protecting orphans' rights, property, and welfare. Includes strict prohibitions on consuming orphan wealth, detailed inheritance rules, requirements for guardianship, and strong encouragement for their care and kind treatment.",
   "summary": "Islam established unprecedented legal protections for orphans, treating exploitation of orphan property as one of the gravest sins. The legislation covers guardianship obligations, property management, marriage rights, and social welfare, reflecting the Prophet's ﷺ own status as an orphan and his special concern for this vulnerable class.",
   "legal_rulings": {
@@ -327,8 +325,14 @@
     "parent-rights",
     "kinship-ties"
   ],
-  "branch": "main",
-  "tags": ["muhammad-v1", "fiqh", "family-law", "social-justice", "meccan", "medinan"],
+  "tags": [
+    "muhammad-v1",
+    "fiqh",
+    "family-law",
+    "social-justice",
+    "meccan",
+    "medinan"
+  ],
   "research_notes": {
     "confidence": "absolute",
     "primary_sources": "Extensive Quranic legislation (Surah al-Nisa especially) and mutawatir hadith",
@@ -336,5 +340,38 @@
     "historical_note": "This legislation was revolutionary in 7th century Arabia and remains comprehensive today",
     "key_insight": "The Prophet's ﷺ own orphan experience is not incidental - it was divine preparation for legislation that would protect orphans for all time. Surah al-Duha makes this explicit connection.",
     "terminology_note": "Yatim technically means one who lost their father (most common), but can also refer to one who lost mother or both parents. The legal protections apply to paternal orphans primarily due to father's role as financial provider in Islamic law."
-  }
+  },
+  "parent_ids": [
+    "inheritance-legislation"
+  ],
+  "branch_id": "main",
+  "change_type": "addition",
+  "authorized": true,
+  "affects": {
+    "topic": "orphan_protection",
+    "previous_state": "No specific legislation on this matter before this revelation",
+    "new_state": "Islam established unprecedented legal protections for orphans, treating exploitation of orphan property as one of the gravest sins. The legislation covers guardianship obligations, property management, marriage rights, and social welfare, reflecting the Prophet's ﷺ own status as an orphan and his special concern for this vulnerable class."
+  },
+  "source_ids": [
+    "quran:4:2",
+    "quran:4:3",
+    "quran:4:6",
+    "quran:4:10",
+    "quran:6:152",
+    "quran:17:34",
+    "quran:2:220",
+    "quran:93:9",
+    "quran:89:17",
+    "quran:107:2",
+    "quran:90:12",
+    "quran:90:13",
+    "quran:90:14",
+    "quran:90:15",
+    "quran:90:16",
+    "hadith:bukhari:38",
+    "hadith:muslim:7130",
+    "hadith:abudawud:5150",
+    "hadith:ahmad:7556",
+    "hadith:tirmidhi:1375"
+  ]
 }

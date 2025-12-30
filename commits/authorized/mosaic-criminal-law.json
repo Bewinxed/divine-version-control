@@ -1,0 +1,41 @@
+{
+  "id": "mosaic-criminal-law",
+  "parent_ids": [
+    "mosaic-civil-law"
+  ],
+  "branch_id": "mosaic-law",
+  "title": "Mosaic Criminal Law and Punishments",
+  "description": "Allah revealed detailed criminal law and punishments (hudud) to Bani Israel through the Torah. This included the principle of Qisas (retribution/lex talionis): 'a life for a life, an eye for an eye, a tooth for a tooth' (Exodus 21:23-25), which the Quran confirms was prescribed for them: 'We ordained for them therein: A life for a life, an eye for an eye, a nose for a nose, an ear for an ear, a tooth for a tooth, and for wounds is legal retribution' (5:45). The law also included capital punishment for murder, adultery, blasphemy, and Sabbath violation. Punishments for theft, false testimony, and other crimes were specified. The Quran acknowledges these laws were revealed: 'Indeed, We sent down the Torah, in which was guidance and light. The prophets who submitted judged by it for the Jews, as did the rabbis and scholars by that with which they were entrusted of the Scripture of Allah' (5:44). However, the Quran also criticizes Bani Israel for not implementing these laws consistently, showing favoritism and concealing judgments (5:42-43). Later, Islamic law would refine these principles - maintaining Qisas but adding the option of forgiveness and blood money (diyah), adjusting the evidential requirements, and removing some harsh punishments that were specific to Bani Israel.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Musa",
+  "revelation_source": "torah_original",
+  "affects": {
+    "topic": "criminal_justice",
+    "previous_state": "Basic tribal justice and customary law without detailed divine legislation",
+    "new_state": "Comprehensive criminal code with prescribed punishments, principle of proportional retribution (Qisas), and capital offenses defined"
+  },
+  "source_ids": [
+    "quran:5:32",
+    "quran:5:33",
+    "quran:5:38",
+    "quran:5:42",
+    "quran:5:43",
+    "quran:5:44",
+    "quran:5:45"
+  ],
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 5:32 - 'We decreed upon the Children of Israel that whoever kills a soul unless for a soul or for corruption in the land - it is as if he had slain mankind entirely.' This establishes the sanctity of life in Mosaic law and the limited justifications for taking life. Quran 5:33 - Describes punishment for 'those who wage war against Allah and His Messenger and spread corruption in the land' - execution, crucifixion, amputation, or exile. This severe punishment (hadd al-hirabah) has roots in Mosaic law. Quran 5:38 - 'As for the thief, male or female, amputate their hands in recompense for what they committed as a deterrent from Allah.' This punishment exists in Islamic law and had precedent in earlier legislation. Quran 5:42 - Describes how some among Bani Israel were 'avid listeners to falsehood, devourers of what is unlawful' - they would take bribes and pervert justice, showing they did not implement their own law fairly. Quran 5:43 - 'How do they come to you for judgment while they have the Torah, in which is the judgment of Allah? Then they turn away after that, and those are not believers.' This shows the Torah contained valid criminal law but was not being properly applied. Quran 5:44 - 'Indeed, We sent down the Torah, in which was guidance and light. The prophets who submitted judged by it for the Jews.' Affirms the divine origin and validity of Mosaic criminal law during its era. Quran 5:45 - 'We ordained for them therein: A life for a life, an eye for an eye, a nose for a nose, an ear for an ear, a tooth for a tooth, and for wounds is legal retribution. But whoever gives charity with it, it is an expiation for him.' The last part adds the concept of forgiveness - even in Mosaic law, retribution could be waived. Islamic law would expand this option significantly. The Mosaic criminal law was comprehensive and just for its time and people, though some punishments (like death for Sabbath violation) were specific to Bani Israel's covenant and not universal. The Quran preserves the core principle of proportional justice (Qisas) while refining its application.",
+  "ayat_ids": [
+    "5:32",
+    "5:33",
+    "5:38",
+    "5:42",
+    "5:43",
+    "5:44",
+    "5:45"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "ishaq-prophethood",
+  "parent_ids": [
+    "hanif-monotheism"
+  ],
+  "branch_id": "ibrahimic-law",
+  "title": "Prophet Ishaq - Glad Tidings and Covenant Line",
+  "description": "Allah granted prophethood to Ishaq (Isaac), the second son of Ibrahim through his wife Sarah. Ishaq's birth was itself a miracle - announced by angels who gave Ibrahim and Sarah the glad tidings of a knowledgeable son, despite their old age. Sarah laughed in wonder, saying 'Shall I give birth while I am an old woman?' but the angels confirmed Allah's decree. The Quran uniquely mentions that the glad tidings included not only Ishaq but also his son Ya'qub (Jacob), assuring the continuation of the prophetic line through two generations. Allah guided Ishaq and made him among the righteous, a leader by His command. Through Ishaq came the lineage of Bani Israel (Children of Israel), including prophets Ya'qub, Yusuf, Musa, Harun, Dawud, Sulaiman, and Isa. Ishaq is praised alongside other prophets as among 'the elect and the good' and as one whom Allah blessed.",
+  "authorized": true,
+  "change_type": "confirmation",
+  "category": "narrative",
+  "prophet": "Ishaq",
+  "revelation_source": "ibrahimic_revelation",
+  "affects": {
+    "topic": "prophetic_covenant_lineage",
+    "previous_state": "Ibrahimic covenant through general descendants",
+    "new_state": "Prophetic covenant established through Ishaq's line (Bani Israel), parallel to Ismail's line (Arabs), both upholding monotheism"
+  },
+  "confirms": {
+    "commit_id": "hanif-monotheism",
+    "notes": "Ishaq upheld the pure monotheism of his father Ibrahim and passed it to his descendants"
+  },
+  "source_ids": [
+    "quran:11:71-73",
+    "quran:37:112-113",
+    "quran:21:72-73",
+    "quran:19:49",
+    "quran:6:84",
+    "quran:38:45-47",
+    "quran:15:53-55"
+  ],
+  "ayat_ids": [
+    "11:71",
+    "11:72",
+    "11:73",
+    "37:112",
+    "37:113",
+    "21:72",
+    "21:73",
+    "19:49",
+    "6:84",
+    "38:45",
+    "38:46",
+    "38:47",
+    "15:53",
+    "15:54",
+    "15:55"
+  ],
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 11:71-73: 'And his wife was standing, and she laughed. Then We gave her good tidings of Ishaq, and after Ishaq, Ya'qub. She said, \"Shall I give birth while I am an old woman and this, my husband, is an old man? Indeed, this is an amazing thing!\" They said, \"Are you amazed at the decree of Allah? May the mercy of Allah and His blessings be upon you, people of the house. Indeed, He is Praiseworthy and Honorable.\"' Quran 37:112-113: 'And We gave him good tidings of Ishaq, a prophet from among the righteous. And We blessed him and Ishaq. But among their descendants is the doer of good and the one who is clearly unjust to himself.' Quran 21:72-73: 'And We gave him Ishaq and Ya'qub in addition, and all [of them] We made righteous. And We made them leaders guiding by Our command. And We inspired to them the doing of good deeds, establishment of prayer, and giving of zakah; and they were worshippers of Us.' Quran 19:49: 'And We gave him Ishaq and Ya'qub, and each [of them] We made a prophet.' Listed among the chosen ones in 6:84 and among 'Our chosen and good servants' in 38:45-47. Al-Qurtubi notes the unique double glad tidings (son and grandson) as a special blessing. The name Ishaq relates to Sarah's laughter (Arabic: dahika), commemorating the miraculous nature of his birth. Through Ishaq, the covenant continued to Bani Israel, establishing a parallel prophetic line to Ismail's Arab lineage."
+}

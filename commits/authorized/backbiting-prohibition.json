@@ -1,0 +1,180 @@
+{
+  "id": "backbiting-prohibition",
+  "parent_ids": [
+    "seal-of-prophethood"
+  ],
+  "branch_id": "main",
+  "title": "Prohibition of Backbiting (Gheebah)",
+  "description": "Allah prohibited backbiting (gheebah) in Surah Al-Hujurat 49:12, using one of the most vivid and repulsive metaphors in the Quran: 'Would one of you like to eat the flesh of his dead brother? You would detest it.' Backbiting is defined as mentioning something about your Muslim brother in his absence that he would dislike, even if it is true. If the statement is false, it becomes slander (buhtan), which is even worse. This prohibition protects the honor and reputation of Muslims, maintains social cohesion, and prevents gossip from destroying communities. The Prophet ﷺ explained that gheebah is to mention about your brother what he dislikes, clarifying that truth does not make it permissible. Exceptions exist only for legitimate purposes: seeking religious ruling (fatwa), seeking help against oppression, warning others of harm, identifying someone by a known description when no other means exists, or public sinfulness that the person openly commits. This commit establishes comprehensive protection of honor as a fundamental Islamic ethic.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "ethics",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "honor_protection_social_ethics",
+    "previous_state": "General ethical teachings against harming others, but no specific prohibition on backbiting with this vivid metaphor and definition",
+    "new_state": "Backbiting (gheebah) explicitly prohibited with severe metaphor comparing it to eating dead brother's flesh; clear definition provided; social honor protected"
+  },
+  "ayat_ids": [
+    "49:12"
+  ],
+  "source_ids": [
+    "quran:49:12",
+    "hadith:muslim:2589",
+    "hadith:abuDawud:4875",
+    "hadith:tirmidhi:1934"
+  ],
+  "revelation_context": {
+    "surah": "Al-Hujurat (The Chambers)",
+    "period": "Madani",
+    "approximate_date": "9 AH",
+    "historical_context": "Surah Al-Hujurat was revealed in the later Madani period, addressing proper Islamic social etiquette and ethics within the Muslim community. After the conquest of Makkah and with delegations coming to Madinah from across Arabia, the surah established comprehensive social ethics for the ummah. Verse 12 is part of a sequence addressing social vices: suspicion, spying, and backbiting - all interconnected behaviors that destroy community trust.",
+    "asbab_al_nuzul": "According to some narrations, the verses of Surah Al-Hujurat were revealed in response to various incidents of improper behavior among the companions, including raising voices in the Prophet's presence and other breaches of etiquette. The specific occasion for verse 12 may relate to incidents of backbiting that occurred in the community, though the verse is general in application."
+  },
+  "key_terms": {
+    "gheebah": {
+      "arabic": "غِيبَة",
+      "root": "غ ي ب (gh-y-b)",
+      "literal_meaning": "Absence, being absent",
+      "technical_meaning": "Mentioning your brother in his absence with something he would dislike",
+      "prophetic_definition": "The Prophet ﷺ was asked, 'What if what I say is true about him?' He said, 'If what you say is true, you have backbitten him. If it is not true, you have slandered him (bahatta).'"
+    },
+    "buhtan": {
+      "arabic": "بُهْتَان",
+      "meaning": "Slander, false accusation",
+      "comparison": "Worse than gheebah because it combines lying with harming honor"
+    },
+    "lahm_akhihi_maytan": {
+      "arabic": "لَحْمَ أَخِيهِ مَيْتًا",
+      "meaning": "The flesh of his dead brother",
+      "rhetorical_power": "Uses three intensifiers: 'flesh' (intimate violation), 'brother' (fellow Muslim), 'dead' (defenseless)"
+    }
+  },
+  "quranic_context": {
+    "full_verse_49_12": "O you who have believed, avoid much [negative] assumption. Indeed, some assumption is sin. And do not spy or backbite each other. Would one of you like to eat the flesh of his brother when dead? You would detest it. And fear Allah; indeed, Allah is Accepting of repentance and Merciful.",
+    "three_prohibitions": [
+      {
+        "command": "Avoid much suspicion (dhann)",
+        "reason": "Some suspicion is sin"
+      },
+      {
+        "command": "Do not spy (la tajassasu)",
+        "reason": "Investigating based on suspicion"
+      },
+      {
+        "command": "Do not backbite (la yaghtab)",
+        "reason": "Like eating dead brother's flesh"
+      }
+    ],
+    "progression": "Suspicion → Spying → Backbiting (each leads to the next)"
+  },
+  "hadith_evidence": [
+    {
+      "source": "Sahih Muslim 2589",
+      "narration": "Abu Huraira reported Allah's Messenger ﷺ as saying: 'Do you know what is backbiting?' They said, 'Allah and His Messenger know best.' Thereupon he said, 'Backbiting is talking about your (Muslim) brother in a manner which he dislikes.' It was said to him, 'What if my (Muslim) brother is as I say?' He said, 'If he is actually as you say, you have backbitten him, and if he is not, then you have slandered him (bahatta).'"
+    },
+    {
+      "source": "Abu Dawud 4875",
+      "narration": "The Prophet ﷺ said during the Farewell Pilgrimage: 'Your blood, your property, and your honor are sacred to you like the sacredness of this day of yours, in this month of yours, in this city of yours.'",
+      "relevance": "Establishes that honor (ird) is as sacred as blood and property"
+    },
+    {
+      "source": "Tirmidhi 1934",
+      "grading": "Hasan",
+      "narration": "Aisha said: 'I said to the Prophet, \"It is enough for you about Safiyyah that she is such and such\" - meaning that she was short. He said, \"You have said a word that if it were mixed with the water of the sea, it would pollute it.\"'",
+      "lesson": "Even a subtle reference to a person's physical characteristic is severe gheebah"
+    },
+    {
+      "source": "Sahih Bukhari 6056",
+      "narration": "The Prophet ﷺ said: 'Beware of suspicion, for suspicion is the worst of false tales; and do not look for the others' faults and do not spy, and do not be jealous of one another, and do not desert (cut your relation with) one another, and do not hate one another; and O Allah's worshippers! Be brothers.'",
+      "relevance": "Links prohibition of gheebah to broader social ethics"
+    }
+  ],
+  "legitimate_exceptions": [
+    {
+      "case": "Seeking Islamic ruling (istifta)",
+      "evidence": "Hadith of Hind bint Utbah who said to the Prophet, 'Abu Sufyan is a stingy man...' seeking ruling on taking from his wealth (Bukhari 5364)",
+      "condition": "For purpose of obtaining religious guidance"
+    },
+    {
+      "case": "Seeking help against oppression",
+      "evidence": "Quran 4:148 - 'Allah does not like public mention of evil except by one who has been wronged'",
+      "condition": "To stop ongoing harm or oppression"
+    },
+    {
+      "case": "Warning against harm",
+      "evidence": "Fatimah bint Qays was proposed to and she consulted the Prophet who said about one suitor, 'He beats women,' and about another, 'He is very poor' (Muslim 1480)",
+      "condition": "To protect someone from harm (e.g., marriage advice, business dealings)"
+    },
+    {
+      "case": "Identifying someone",
+      "evidence": "The Prophet ﷺ himself said 'What is wrong with them (i.e. the people)?' referring to Ibn Umm Maktum who was blind",
+      "condition": "When there is no other way to identify the person and no harm intended"
+    },
+    {
+      "case": "Public sinner",
+      "evidence": "One who commits sin openly and publicizes his evil",
+      "condition": "Only regarding the sin they openly commit, not other matters"
+    },
+    {
+      "case": "General warning without specification",
+      "evidence": "The Prophet ﷺ would say 'What is wrong with people who do such-and-such' without naming individuals",
+      "condition": "General advice without identifying specific persons"
+    }
+  ],
+  "scholarly_positions": {
+    "imam_ghazali": "Al-Ghazali in Ihya Ulum al-Din devotes extensive discussion to gheebah, listing the six legitimate exceptions above and warning that most people fall into this sin thinking they are doing good (like correcting others)",
+    "imam_nawawi": "Imam Nawawi in his commentary on Sahih Muslim emphasizes that gheebah is haram by consensus (ijma) and is one of the major sins, supported by Quran, Sunnah, and scholarly agreement",
+    "ibn_kathir_tafsir": "Ibn Kathir explains the metaphor 'Would you like to eat his dead flesh' shows three levels of horror: cannibalism (eating human flesh), eating your brother specifically, and eating him dead/defenseless. Just as this is physically repulsive, gheebah is spiritually repulsive."
+  },
+  "expiation": {
+    "quran_49_12_ending": "And fear Allah; indeed, Allah is Accepting of repentance and Merciful",
+    "requirements": [
+      "Stop the backbiting immediately",
+      "Sincere repentance to Allah (tawbah)",
+      "Seek forgiveness from the person if they found out (scholars differ on necessity if they don't know)",
+      "Replace with praise and good mention of them",
+      "Commitment not to repeat"
+    ],
+    "hadith_on_expiation": "According to some scholars, if the backbitten person is unaware, seeking forgiveness from Allah and praising them in gatherings where you backbit them is sufficient. If they are aware, you must seek their pardon."
+  },
+  "related_prohibitions": {
+    "nameemah": {
+      "arabic": "نَمِيمَة",
+      "meaning": "Tale-bearing, carrying tales between people to cause harm",
+      "severity": "The Prophet ﷺ said, 'No tale-bearer will enter Paradise' (Bukhari 6056)"
+    },
+    "lying": {
+      "connection": "If the backbiting statement is false, it becomes slander (buhtan/bahtan) which is lying combined with character assassination"
+    }
+  },
+  "contemporary_applications": [
+    "Social media posts and comments about others",
+    "Text messages and group chats discussing someone's faults",
+    "Workplace gossip and office politics",
+    "Discussing someone's past sins or mistakes",
+    "Criticizing people's appearance, choices, or circumstances",
+    "Even thinking 'Alhamdulillah I'm not like them' can be subtle kibr (pride) related to gheebah mentality"
+  ],
+  "relationship_to_other_hujurat_ethics": {
+    "verse_11": "Prohibition of mockery, insults, and offensive nicknames (to face)",
+    "verse_12_first_half": "Prohibition of suspicion and spying (private investigation)",
+    "verse_12_second_half": "Prohibition of backbiting (behind back)",
+    "verse_13": "Affirmation of human dignity and equality before Allah",
+    "comprehensive_system": "Together these verses form a complete ethical framework for Muslim social interaction"
+  },
+  "wisdom": [
+    "Protects community cohesion and trust",
+    "Preserves individual honor and dignity",
+    "Prevents spread of negativity and discord",
+    "Encourages husn al-dhann (good opinion) of others",
+    "Promotes self-reflection rather than criticism of others",
+    "Creates a culture of covering faults, not exposing them",
+    "Mirrors Allah's attribute of Sattar (The Concealer of faults)"
+  ],
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "This prohibition is one of the most emphasized in Islamic ethics. The vivid Quranic metaphor makes it unforgettable. The hadith literature extensively documents its definition, scope, and exceptions. Classical scholars like Ghazali devoted entire chapters to it. It remains highly relevant in modern times with social media amplifying the ease and reach of gheebah. The connection to the three-step progression (suspicion → spying → backbiting) in verse 49:12 shows the psychological path to this sin."
+}

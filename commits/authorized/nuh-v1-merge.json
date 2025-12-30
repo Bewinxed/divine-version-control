@@ -1,0 +1,36 @@
+{
+  "id": "nuh-v1-merge",
+  "parent_ids": ["nuh-covenant"],
+  "branch_id": "main",
+
+  "title": "Merge: Nuh's Era Complete - Post-Flood Covenant",
+  "description": "Nuh's prophetic era concludes with the establishment of humanity's covenant after the Great Flood. The nuh-law branch merges into main. After 950 years of da'wah, Nuh's mission culminates in divine judgment: the persistent rejectors are destroyed by the Flood, while Nuh and the believers are saved on the Ark. Allah establishes a covenant with Nuh, making his descendants the ancestors of all subsequent humanity. The fundamental principles are now embedded in human consciousness: (1) Tawheed is the eternal message of all prophets, (2) Shirk leads to destruction, (3) Allah gives prolonged warning before judgment, (4) Faith, not lineage, determines salvation, (5) Allah provides new beginnings after destroying corruption. As Quran 37:79 states: 'Peace upon Nuh among the worlds.' Main branch now ready for subsequent prophets leading to Ibrahim.",
+
+  "authorized": true,
+  "change_type": "addition",
+  "category": "narrative",
+
+  "prophet": "Nuh",
+  "revelation_source": "divine_revelation",
+
+  "affects": {
+    "topic": "prophetic_succession",
+    "previous_state": "Nuh's law active on separate branch during 950-year mission",
+    "new_state": "Post-flood covenant established; humanity renewed through Nuh's descendants; main branch ready for prophets leading to Ibrahim"
+  },
+
+  "source_ids": [
+    "quran:11:25-49",
+    "quran:23:23-30",
+    "quran:26:105-122",
+    "quran:29:14-15",
+    "quran:37:75-82",
+    "quran:54:9-17",
+    "quran:71:1-28"
+  ],
+
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "This merge commit represents the completion of Nuh's mission after 950 years (Quran 29:14). Surah Nuh (71) provides detailed account of his mission. Quran 11:25-49 narrates the flood and its aftermath. Quran 23:27 - Allah commanded Nuh to build the Ark. Quran 11:40 - 'Load upon it [the Ark] of each [creature] two mates and your family, except those about whom the word has preceded, and [include] whoever has believed.' Quran 11:48 - After the flood: 'It was said, \"O Nuh, disembark in security from Us and blessings upon you and upon nations [descending] from those with you.\"' Quran 37:77 - 'And We made his descendants those remaining [on the earth]' - establishing that all subsequent humanity descends from Nuh. The nuh-law branch established the precedent of divine judgment against persistent shirk and the renewal of humanity through righteous survivors."
+}

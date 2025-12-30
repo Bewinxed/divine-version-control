@@ -1,0 +1,41 @@
+{
+  "id": "belief-in-angels",
+  "parent_ids": [
+    "initial-tawheed"
+  ],
+  "branch_id": "main",
+  "title": "Belief in Angels - Article of Faith",
+  "description": "Belief in the existence of angels (mala'ika) is a fundamental article of Islamic faith. Angels are created from light (nur), devoid of free will, and obey Allah perfectly without disobedience. They perform various functions: Jibril (Gabriel) delivers revelation to the prophets, Mika'il controls sustenance and rain, Israfil will blow the trumpet on the Day of Judgment, Malak al-Mawt (Angel of Death) takes souls, Munkar and Nakir question the deceased in the grave, and guardian angels (Kiraman Katibin) record all deeds. Every prophet taught about the existence and role of angels. Disbelief in angels is disbelief in a pillar of iman. The Quran extensively mentions angels, their creation, their worship, and their obedience to Allah.",
+  "authorized": true,
+  "change_type": "confirmation",
+  "category": "aqeedah",
+  "prophet": "Adam",
+  "revelation_source": "divine_origin",
+  "affects": {
+    "topic": "unseen_realm",
+    "previous_state": "Foundational tawheed established",
+    "new_state": "Belief in angels as created beings who worship Allah and carry out His commands is established as article of faith"
+  },
+  "confirms": {
+    "commit_id": "initial-tawheed",
+    "notes": "Angels are part of the unseen realm (al-ghayb) that believers must affirm. They glorify Allah and carry out His divine will, reinforcing tawheed."
+  },
+  "source_ids": [
+    "quran:2:285",
+    "quran:35:1",
+    "quran:21:26-27",
+    "quran:66:6",
+    "hadith:muslim:2996"
+  ],
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:285 - 'The Messenger has believed in what was revealed to him from his Lord, and [so have] the believers. All of them have believed in Allah and His angels and His books and His messengers.' This verse lists the core articles of faith. Quran 35:1 - 'Praise be to Allah, Creator of the heavens and the earth, [who] made the angels messengers having wings, two or three or four.' Quran 21:26-27 describes angels as honored servants who never disobey. Hadith Muslim 2996 describes Jibril teaching the Prophet about iman, including belief in angels.",
+  "ayat_ids": [
+    "2:285",
+    "35:1",
+    "21:26",
+    "21:27",
+    "66:6"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "masjid-legislation",
+  "parent_ids": [
+    "prayer-times"
+  ],
+  "branch_id": "main",
+  "title": "Masjid Legislation - Mosque Rulings and Sanctity",
+  "description": "Allah revealed comprehensive legislation regarding masajid (mosques), establishing them as houses dedicated solely to His worship, with special sanctity, etiquette, and rulings. The Quran emphasizes that only believers truly maintain mosques, condemns those who prevent people from worshiping in them, and warns against building mosques for harm (like Masjid Dirar built by hypocrites). Mosques are for Allah alone - no one should be invoked besides Him there. The sanctity of masajid requires respectful conduct: maintaining cleanliness, beautifying oneself before entering, not raising voices unnecessarily, and refraining from worldly trade and frivolous activities during prayer times. Women are permitted to attend but not forbidden from praying at home. Masajid are sanctuaries where the angles descend, where prayers have multiplied reward (especially in the three sacred mosques: Masjid al-Haram, Masjid an-Nabawi, and Masjid al-Aqsa), and where i'tikaf (spiritual retreat) is performed. The Prophet ﷺ said the earth was made a masjid (place of prostration) for him, allowing prayer anywhere clean, but building dedicated masajid for congregational worship became a distinguishing feature of Muslim communities.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "masjid_rulings_etiquette",
+    "previous_state": "Places of worship existed for previous nations (temples, synagogues), but Islamic masjid legislation was not yet detailed",
+    "new_state": "Complete Islamic legislation for masajid established: sanctity of mosques, etiquette, who may maintain them, prohibition of preventing worship, allowance of i'tikaf, special status of three sacred mosques, earth made a place of prostration for this ummah"
+  },
+  "masjid_rulings": {
+    "sanctity": "Masajid are sacred spaces dedicated to Allah alone, must be kept clean and pure, no shirk or idol worship permitted",
+    "who_maintains": "Only true believers who believe in Allah and Last Day, establish prayer, give zakat, and fear none but Allah (Quran 9:18)",
+    "etiquette": "Remove bad odors (garlic, onions), beautify oneself, maintain silence during khutbah, fill gaps in rows, not step over people, not buy/sell during prayer times",
+    "masjid_dirar": "Hypocrites built mosque for harm and disbelief - such structures are condemned, must be demolished (Quran 9:107-108)",
+    "women_attending": "Permitted but not obligatory; Prophet said 'Do not prevent the female servants of Allah from the mosques of Allah' (Bukhari 900)",
+    "itikaf": "Spiritual retreat in mosque especially in last ten nights of Ramadan, following Prophetic example",
+    "three_sacred_mosques": "Masjid al-Haram (Makkah) - 100,000x reward, Masjid an-Nabawi (Madinah) - 1,000x reward, Masjid al-Aqsa (Jerusalem) - special sanctity, no journey for worship except to these three"
+  },
+  "ayat_ids": [
+    "9:17",
+    "9:18",
+    "9:19",
+    "9:107",
+    "9:108",
+    "2:114",
+    "72:18",
+    "24:36",
+    "24:37"
+  ],
+  "source_ids": [
+    "quran:9:17-19",
+    "quran:9:107-108",
+    "quran:2:114",
+    "quran:72:18",
+    "quran:24:36-37",
+    "hadith:bukhari:900",
+    "hadith:bukhari:435",
+    "hadith:bukhari:436",
+    "hadith:bukhari:1189",
+    "hadith:muslim:521",
+    "hadith:muslim:827",
+    "hadith:ibn_majah:750",
+    "hadith:tirmidhi:326"
+  ],
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 9:17-18: 'It is not for the polytheists to maintain the mosques of Allah while they witness against themselves disbelief. Those, their deeds have become worthless, and in the Fire they will abide eternally. The mosques of Allah are only to be maintained by those who believe in Allah and the Last Day and establish prayer and give zakah and do not fear except Allah, for it is expected that those will be of the [rightly] guided.' This establishes that maintaining masajid is an act of worship requiring true faith. Quran 9:107-108: 'And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allah and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allah testifies that indeed they are liars. Do not stand [for prayer] within it - ever. A mosque founded on righteousness from the first day is more worthy for you to stand in.' This refers to Masjid Dirar, built by hypocrites in Madinah to compete with Masjid Quba and cause division. The Prophet ordered it demolished. Quran 2:114: 'And who are more unjust than those who prevent the name of Allah from being mentioned in His mosques and strive toward their destruction? It is not for them to enter them except in fear. For them in this world is disgrace, and they will have in the Hereafter a great punishment.' Quran 72:18: 'And [He revealed] that the mosques are for Allah, so do not invoke with Allah anyone.' This emphasizes tawhid in worship spaces. Quran 24:36-37: 'In houses [i.e., mosques] which Allah has ordered to be raised and that His name be mentioned therein; exalting Him within them in the morning and the evenings are men whom neither commerce nor sale distracts from the remembrance of Allah and performance of prayer and giving of zakah.' Bukhari 435: The Prophet said: 'Whoever eats garlic or onions should stay away from our mosque.' Bukhari 436: 'Angels are offended by what offends the children of Adam (bad odors).' Muslim 827: 'Do not prevent the female servants of Allah from the mosques of Allah, but let them go out unadorned.' Bukhari 1189-1190: The Prophet would perform i'tikaf in the last ten days of Ramadan. Hadith on three mosques: 'Do not set out on a journey except for three mosques: Masjid al-Haram, my mosque [Masjid an-Nabawi], and Masjid al-Aqsa' (Bukhari 1189, Muslim 1397). Bukhari 3366: Prayer in Masjid al-Haram is 100,000 times better than elsewhere; Muslim 1394: Prayer in Masjid an-Nabawi is 1,000 times better than elsewhere (except Masjid al-Haram). The Prophet said: 'The earth has been made for me a masjid and a means of purification' (Bukhari 335, Muslim 521), meaning Muslims can pray anywhere clean, but congregational prayers are best performed in dedicated masajid."
+}

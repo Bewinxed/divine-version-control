@@ -1,0 +1,238 @@
+{
+  "id": "spying-prohibition",
+  "parent_ids": [
+    "suspicion-prohibition"
+  ],
+  "branch_id": "main",
+  "title": "Prohibition of Spying (Tajassus)",
+  "description": "Allah prohibited spying and investigating the private affairs of Muslims in Surah Al-Hujurat 49:12: 'And do not spy' (wa la tajassasu). This prohibition comes immediately after the prohibition of suspicion and before the prohibition of backbiting, revealing the causal chain: suspicion leads to spying, which leads to backbiting. Tajassus refers to investigating and searching for the faults, secrets, and private matters of others - whether through physical surveillance, eavesdropping, reading private correspondence, or any means of uncovering what others wish to keep private. The Islamic principle is that every Muslim's privacy is sacred, and their private affairs are protected unless they publicly commit sin or there is a legitimate legal/security need requiring investigation through proper authority. Umar ibn al-Khattab's famous incident demonstrates that even when spying reveals actual wrongdoing, the spy himself is sinful for violating privacy. This commit establishes comprehensive privacy protection as a fundamental Islamic right, creating a society where people feel secure that their private matters will not be investigated or exposed.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "ethics",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "privacy_rights_social_ethics",
+    "previous_state": "General respect for privacy, but no explicit Quranic prohibition on investigating others' private affairs",
+    "new_state": "Spying (tajassus) explicitly prohibited; privacy of Muslims protected; investigating private matters forbidden; only legitimate authority can investigate for valid legal/security reasons"
+  },
+  "ayat_ids": [
+    "49:12"
+  ],
+  "source_ids": [
+    "quran:49:12",
+    "quran:24:27",
+    "hadith:bukhari:6066",
+    "hadith:abuDawud:4888",
+    "hadith:ahmad:23244"
+  ],
+  "revelation_context": {
+    "surah": "Al-Hujurat (The Chambers)",
+    "period": "Madani",
+    "approximate_date": "9 AH",
+    "historical_context": "Part of the comprehensive social ethics framework in Surah Al-Hujurat. The growing Muslim community included people from various backgrounds, and this verse established privacy as a sacred right. The prohibition comes in the middle of verse 12, positioned between suspicion (internal sin) and backbiting (spoken sin), showing that spying is the action that bridges thought to speech."
+  },
+  "key_terms": {
+    "tajassus": {
+      "arabic": "تَجَسُّس",
+      "root": "ج س س (j-s-s)",
+      "meaning": "Spying, investigating, searching for hidden information",
+      "technical_definition": "Seeking to uncover the private affairs, faults, or secrets of others through investigation, surveillance, or inquiry",
+      "scope": "Includes all forms of intrusion into privacy - looking, listening, reading, asking, investigating"
+    },
+    "la_tajassasu": {
+      "arabic": "وَلَا تَجَسَّسُوا",
+      "grammatical_form": "Prohibitive imperative - strong prohibition",
+      "implication": "Absolute prohibition with no exceptions mentioned in the verse itself"
+    }
+  },
+  "quranic_context": {
+    "verse_49_12": "O you who have believed, avoid much [negative] assumption. Indeed, some assumption is sin. And do not spy or backbite each other. Would one of you like to eat the flesh of his brother when dead? You would detest it. And fear Allah; indeed, Allah is Accepting of repentance and Merciful.",
+    "three_stage_progression": [
+      {
+        "stage": 1,
+        "sin": "Suspicion (dhann)",
+        "location": "In the heart/mind",
+        "action": "Thinking badly of others"
+      },
+      {
+        "stage": 2,
+        "sin": "Spying (tajassus)",
+        "location": "In action/investigation",
+        "action": "Seeking to confirm the suspicion"
+      },
+      {
+        "stage": 3,
+        "sin": "Backbiting (gheebah)",
+        "location": "In speech",
+        "action": "Talking about what was discovered"
+      }
+    ],
+    "related_verse_24_27_28": {
+      "verse": "O you who have believed, do not enter houses other than your own houses until you ascertain welcome and greet their inhabitants. That is best for you; perhaps you will be reminded. And if you do not find anyone therein, do not enter them until permission has been given you. And if it is said to you, 'Go back,' then go back; it is purer for you. And Allah is Knowing of what you do.",
+      "connection": "Establishes privacy of homes; entering without permission is a form of physical tajassus"
+    }
+  },
+  "hadith_evidence": [
+    {
+      "source": "Sahih Bukhari 6066",
+      "narration": "The Prophet ﷺ said: 'Beware of suspicion, for suspicion is the most false of speech. Do not look for others' faults (wa la tahassasu), do not spy on one another (wa la tajassasu), do not compete with one another, do not envy one another, do not hate one another, and do not turn away from one another. Be servants of Allah as brothers.'",
+      "note": "Uses both 'tahassasu' and 'tajassasu' - looking for faults and spying"
+    },
+    {
+      "source": "Abu Dawud 4888",
+      "grading": "Sahih",
+      "narration": "The Messenger of Allah ﷺ said: 'If you seek out the faults of the people, you will corrupt them or you will nearly corrupt them.'",
+      "teaching": "Spying corrupts both the spy and the society"
+    },
+    {
+      "source": "Musnad Ahmad 23244",
+      "grading": "Hasan",
+      "narration": "The Prophet ﷺ said: 'O you who have believed with your tongues but faith has not yet entered your hearts, do not backbite the Muslims and do not search for their faults. For whoever searches for their faults, Allah will search for his faults, and if Allah searches for the faults of someone, He will expose him even if he is in his house.'",
+      "warning": "Divine retribution - Allah will expose those who expose others"
+    },
+    {
+      "source": "Abu Dawud 4891",
+      "grading": "Hasan",
+      "narration": "The Prophet ﷺ said: 'Whoever looks through the door of a people without their permission and they put out his eye, he has no right to blood money or retaliation.'",
+      "teaching": "Severe consequence allowed for violation of privacy; the spy has no legal recourse"
+    }
+  ],
+  "umar_incident": {
+    "full_account": "Umar ibn al-Khattab was walking at night when he heard noise from a house. He climbed the wall and found a man with a woman and wine. Umar said, 'O enemy of Allah! Did you think Allah would conceal you while you are sinning?' The man replied, 'O Amir al-Mu'minin, do not hasten. If I have disobeyed Allah in one thing, you have disobeyed Him in three: Allah said \"do not spy\" and you spied; He said \"enter houses from their doors\" and you climbed the wall; He said \"do not enter houses without permission\" and you entered without my permission.' Umar asked, 'Is there any good in you if I pardon you?' The man said, 'Yes, by Allah.' So Umar pardoned him and left.",
+    "sources": "Related by al-Bayhaqi, authenticated by scholars as authentic in meaning",
+    "legal_implications": [
+      "Even when spying reveals actual sin, the spy is wrong",
+      "Evidence obtained through illegal spying is invalid",
+      "The end does not justify the means in Islamic law",
+      "Privacy rights override the desire to prevent sin",
+      "Umar, the Khalifah, admitted his wrong and pardoned the man"
+    ],
+    "scholarly_commentary": "This incident is cited by jurists to establish that evidence obtained through violation of privacy is inadmissible, and that privacy is a protected right even for sinners (in their private space)"
+  },
+  "what_constitutes_tajassus": {
+    "physical_spying": [
+      "Peeping into houses or through windows",
+      "Eavesdropping on private conversations",
+      "Following someone to see where they go",
+      "Surveillance without legitimate authority"
+    ],
+    "informational_spying": [
+      "Reading someone's private messages, letters, or emails without permission",
+      "Checking someone's phone without permission",
+      "Asking others about someone's private affairs",
+      "Investigating someone's background without need",
+      "Stalking on social media"
+    ],
+    "social_spying": [
+      "Asking intrusive questions about private matters",
+      "Spreading questions to gather information about someone",
+      "Trying to uncover secrets or embarrassments",
+      "Fishing for information through indirect means"
+    ]
+  },
+  "what_is_not_tajassus": {
+    "public_information": "Information that someone has made public or is commonly known is not protected by this prohibition",
+    "legitimate_authority": "Proper legal authorities investigating crimes or security threats through legal channels (with evidence and due process)",
+    "parental_oversight": "Parents monitoring young children's activities for their protection and guidance (scholars differ on extent and age limits)",
+    "seeking_religious_ruling": "Asking about a situation for Islamic guidance without exposing specific identities",
+    "warning_against_harm": "When there is clear harm or danger (e.g., protecting someone from abuse), intervention may be required",
+    "public_sin": "Someone who openly commits sin in public has forfeited privacy regarding that specific public action"
+  },
+  "legitimate_investigation": {
+    "conditions": [
+      "Valid legal authority (not individual vigilantism)",
+      "Evidence or strong probable cause",
+      "Proper legal process and oversight",
+      "Proportionate means",
+      "Limited to specific investigation, not fishing expedition"
+    ],
+    "examples": [
+      "Judge investigating a case with proper evidence",
+      "Authorities investigating credible security threat",
+      "Police with warrant based on evidence"
+    ],
+    "limits": "Even legitimate authority must respect Islamic principles of justice, proportionality, and human dignity"
+  },
+  "privacy_as_islamic_right": {
+    "quranic_basis": [
+      "49:12 - Prohibition of spying",
+      "24:27-28 - Permission required to enter homes",
+      "17:36 - 'Do not pursue that of which you have no knowledge'"
+    ],
+    "prophetic_basis": [
+      "The Prophet ﷺ prohibited peeping into houses",
+      "He prohibited reading others' letters",
+      "He taught that every Muslim's honor, property, and blood are sacred"
+    ],
+    "fiqh_principle": "Al-asl fi 'l-asrar al-sitr - The default regarding private matters is concealment",
+    "comparison": "Islamic privacy protection predates modern privacy laws by 14 centuries"
+  },
+  "relationship_to_satr": {
+    "satr_concept": {
+      "arabic": "سَتْر",
+      "meaning": "Covering, concealing",
+      "application": "Allah is As-Sattar (The Concealer) - He conceals people's faults"
+    },
+    "prophetic_teaching": "Whoever conceals the faults of a Muslim, Allah will conceal his faults in this world and the Hereafter",
+    "opposite_of_spying": "Spying seeks to uncover; Islam commands to cover (satr)",
+    "divine_attribute": "By spying, you oppose Allah's attribute of As-Sattar; by concealing, you emulate it"
+  },
+  "modern_applications": {
+    "digital_age_challenges": [
+      "Social media stalking",
+      "Hacking or unauthorized access to accounts",
+      "Surveillance technology (cameras, tracking devices)",
+      "Data collection and privacy violations",
+      "Workplace monitoring beyond necessity",
+      "Spousal spying (checking phones, emails without permission)"
+    ],
+    "islamic_guidance": [
+      "Digital privacy is protected under tajassus prohibition",
+      "Trust is foundation of relationships - spying destroys it",
+      "If you have concerns, address them directly and openly",
+      "Passwords and locks signify expectation of privacy",
+      "Companies and governments must respect privacy within legitimate boundaries"
+    ]
+  },
+  "consequences_of_spying": {
+    "individual_level": [
+      "Sin against Allah",
+      "Breaks trust in relationships",
+      "Creates culture of suspicion",
+      "May lead to false conclusions",
+      "Spiritual corruption (Ahmad hadith)"
+    ],
+    "societal_level": [
+      "Erodes social cohesion",
+      "Creates surveillance society",
+      "Normalizes violation of privacy",
+      "Enables oppression and control",
+      "Destroys dignity and freedom"
+    ],
+    "divine_consequence": "Ahmad hadith warns - Allah will expose those who expose others"
+  },
+  "scholarly_positions": {
+    "imam_nawawi": "Tajassus is searching for the hidden faults of people and uncovering what they have concealed. This is haram by consensus.",
+    "ibn_kathir": "The prohibition of spying means do not pursue the secrets and private matters of the Muslims to expose them. Rather, avoid such things and seek covering (satr).",
+    "al_qurtubi": "It is not permissible to spy on the Muslims or to search for their secrets and shameful matters. Whoever does so, Allah will expose him even if he is in the innermost part of his house.",
+    "modern_scholars": "Contemporary scholars extend this prohibition explicitly to digital privacy, wiretapping, and electronic surveillance without legitimate legal authority"
+  },
+  "wisdom_and_benefits": {
+    "protects_dignity": "Every person deserves privacy as a basic human right from Allah",
+    "enables_repentance": "Private sins can be repented privately without public exposure",
+    "maintains_trust": "Society functions on trust, not surveillance",
+    "focuses_inward": "Discourages fault-finding in others, encourages self-examination",
+    "reflects_divine_mercy": "Allah conceals faults; His servants should do likewise",
+    "prevents_oppression": "Protects against tyranny and totalitarian control"
+  },
+  "connection_to_other_prohibitions": {
+    "suspicion": "Spying is often the action that results from suspicion",
+    "backbiting": "What is discovered through spying often leads to backbiting",
+    "sequential_sins": "The three prohibitions in 49:12 form a causal chain that must be broken at the first link (suspicion)"
+  },
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "The prohibition of tajassus is remarkable for its comprehensiveness and its recognition of privacy as a fundamental right 14 centuries before modern privacy laws. The Umar incident is particularly significant legally - it establishes that even legitimate authority figures cannot violate privacy without proper cause, and that evidence obtained through such violation is inadmissible. The positioning of this prohibition between suspicion and backbiting in verse 49:12 reveals deep psychological insight - spying is the bridge between thought and speech, the action that transforms suspicion into knowledge that can be shared. Modern applications to digital privacy are straightforward extensions of the same principle. The hadith warning that Allah will expose those who expose others creates a powerful spiritual deterrent."
+}

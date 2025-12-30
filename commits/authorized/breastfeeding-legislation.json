@@ -1,0 +1,157 @@
+{
+  "id": "breastfeeding-legislation",
+  "parent_ids": [
+    "marriage-legislation"
+  ],
+  "branch_id": "main",
+  "title": "Breastfeeding Legislation - Raḍāʿ Rights and Rules",
+  "description": "Allah legislated comprehensive rights and rulings regarding breastfeeding (raḍāʿ/riḍāʿah) in Quran 2:233, covering duration, responsibilities, and compensation. The verse establishes: (1) Mothers may breastfeed for two complete years (24 lunar months) for those who wish to complete the nursing period, (2) The father must provide for the mother's food and clothing during nursing according to reasonable standards, (3) No soul is burdened beyond its capacity - neither mother forced to nurse against her will nor father burdened with unreasonable expense, (4) Neither parent should be harmed because of their child - mother cannot refuse nursing to harm father, father cannot refuse support to harm mother, (5) If parents agree to weaning before two years by mutual consent and consultation, it is permissible, (6) If father is deceased or unable to nurse, other relatives bear the obligation, (7) If parents want a wet nurse, there is no blame if they pay fair compensation. This legislation protects child welfare (ensuring adequate nutrition), mother's rights (to compensation and freedom from harm), and father's obligations (to support nursing mother). Islamic law also establishes that breastfeeding creates milk kinship (raḍāʿ) with marriage prohibition implications - a woman who nurses a child becomes like mother, creating mahram relationships.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "breastfeeding_rights_obligations",
+    "previous_state": "Pre-Islamic customs varied on nursing duration and mother's rights. Wealthy families often used wet nurses. Poor mothers had to nurse with no formal rights to compensation. Fathers had no clear legal obligations for nursing mother's support.",
+    "new_state": "Comprehensive breastfeeding law established: maximum two years nursing period recommended, father must provide mother's food and clothing during nursing, mutual consent required for early weaning, wet nurse permissible with fair compensation, neither parent can harm the other using child as leverage, milk kinship (raḍāʿ) establishes permanent marriage prohibitions."
+  },
+  "quranic_basis": {
+    "primary_verse": "2:233 - 'Mothers may breastfeed their children two complete years for whoever wishes to complete the nursing [period]. Upon the father is their [the mothers'] provision and their clothing according to what is acceptable. No person is charged with more than his capacity. No mother should be harmed through her child, and no father through his child. And upon the [father's] heir is [a duty] like that [of the father]. And if they both desire weaning through mutual consent from both of them and consultation, there is no blame upon either of them. And if you wish to have your children nursed by a substitute, there is no blame upon you as long as you give payment according to what is acceptable. And fear Allah and know that Allah is Seeing of what you do.'",
+    "key_principles": [
+      "Two complete years (حَوْلَيْنِ كَامِلَيْنِ) as maximum nursing duration",
+      "Father's obligation for mother's provision (رِزْقُهُنَّ وَكِسْوَتُهُنَّ) during nursing",
+      "Standard of reasonableness (بِالْمَعْرُوفِ)",
+      "No burden beyond capacity (لَا تُكَلَّفُ نَفْسٌ إِلَّا وُسْعَهَا)",
+      "Mutual non-harm (لَا تُضَارَّ وَالِدَةٌ بِوَلَدِهَا وَلَا مَوْلُودٌ لَهُ بِوَلَدِهِ)",
+      "Mutual consent for early weaning (فِصَالًا عَن تَرَاضٍ مِّنْهُمَا وَتَشَاوُرٍ)",
+      "Wet nurse permissibility with fair pay (أَن تَسْتَرْضِعُوا أَوْلَادَكُمْ)"
+    ],
+    "supporting_verses": {
+      "31_14": "And We have enjoined upon man [care] for his parents. His mother carried him, [increasing her] in weakness upon weakness, and his weaning is in two years. Be grateful to Me and to your parents; to Me is the [final] destination. - Shows two years as weaning period.",
+      "46_15": "And We have enjoined upon man, to his parents, good treatment. His mother carried him with hardship and gave birth to him with hardship, and his gestation and weaning [period] is thirty months. - Pregnancy + nursing = 30 months; if pregnancy is 6-9 months, nursing is 21-24 months.",
+      "65_6": "Lodge them [divorced women] where you dwell according to your means and do not harm them in order to oppress them. And if they should be pregnant, then spend on them until they give birth. Then if they breastfeed for you, give them their compensation and confer among yourselves in the acceptable way. - Establishes divorced mother's right to nursing compensation."
+    }
+  },
+  "duration_of_nursing": {
+    "maximum": "Two complete years (24 lunar months)",
+    "not_obligatory_full_term": "The verse says 'for whoever wishes to complete the nursing' - indicating it's a maximum, not mandatory minimum",
+    "minimum": "DISPUTED - No explicit minimum in Quran. Scholars generally recommend at least 6 months to 1 year if possible for child's health.",
+    "early_weaning": "Permissible before two years if: (1) Both parents mutually consent, (2) They consult each other, (3) It won't harm the child",
+    "consultation_required": "'mutual consent and consultation' - both parents must agree and discuss what's best for child",
+    "delayed_weaning": "Can extend beyond two years if needed for child's health, but generally two years is maximum per Islamic guidance",
+    "medical_advice": "Modern scholars say parents should consider pediatric medical advice on weaning timing along with religious guidance"
+  },
+  "mothers_rights": {
+    "compensation_married": "While married and nursing: father must provide her food, clothing, and housing according to reasonable standards (2:233)",
+    "compensation_divorced": "If divorced and nursing child: father must pay her for nursing (65:6 - 'if they breastfeed for you, give them their compensation')",
+    "nursing_wage": "Divorced mother is entitled to wage/salary for nursing, negotiated fairly",
+    "right_to_refuse": "Mother cannot be forced to nurse against her will. If she refuses (without harming child out of spite), wet nurse can be hired.",
+    "priority": "Mother has first right to nurse her child (especially in divorce situations) if she wants to and is capable",
+    "protection_from_harm": "'No mother should be harmed through her child' - father cannot harm mother by withholding support or making demands beyond capacity",
+    "reasonable_standard": "The provision must be 'according to what is acceptable' (bil-maʿrūf) - reasonable food and clothing befitting family's status",
+    "no_forcing": "Cannot force mother to nurse if she's ill, unable, or unwilling - but she should consider child's welfare"
+  },
+  "fathers_obligations": {
+    "provision": "Must provide mother with food (rizq) during nursing period",
+    "clothing": "Must provide mother with clothing (kiswah) during nursing",
+    "housing": "Must provide suitable housing (part of provision)",
+    "according_to_means": "According to his financial capacity - wealthy provides more, poor provides what he can afford",
+    "bil_maruf": "Standard is 'maʿrūf' (reasonable, customary, appropriate to family's socioeconomic level)",
+    "no_excess_burden": "'No person is charged with more than his capacity' - father not required to provide beyond his means",
+    "if_deceased": "'upon the [father's] heir is [a duty] like that' - if father dies, his heirs (family/estate) bear the responsibility",
+    "nursing_wage_if_divorced": "If divorced, must pay nursing wage if mother agrees to nurse (65:6)",
+    "wet_nurse_cost": "If wet nurse is needed, father pays her wage",
+    "protection_from_harm": "'no father should be harmed through his child' - mother cannot demand unreasonable support or refuse nursing maliciously"
+  },
+  "wet_nurse_provisions": {
+    "permissibility": "Fully permissible - 'And if you wish to have your children nursed by a substitute, there is no blame upon you' (2:233)",
+    "fair_compensation": "Must pay wet nurse fair wage - 'as long as you give payment according to what is acceptable'",
+    "prophetic_example": "Prophet Muhammad ﷺ himself was nursed by wet nurse Halimah al-Saʿdiyyah - establishing it as accepted practice",
+    "when_used": [
+      "Mother unable to nurse (illness, death, insufficient milk)",
+      "Mother unwilling to nurse",
+      "Mother and father mutually agree wet nurse is better",
+      "Wealthy families historically used wet nurses (common practice)",
+      "Modern equivalent: formula feeding, milk banks"
+    ],
+    "conditions": "Wet nurse should be: healthy, moral, Muslim preferred (for Muslim child), properly compensated",
+    "raḍāʿ_implications": "Wet nurse becomes milk mother to child, creating mahram relationships and marriage prohibitions"
+  },
+  "milk_kinship_raḍāʿ": {
+    "principle": "Breastfeeding creates kinship (raḍāʿ/riḍāʿah) that establishes permanent marriage prohibitions",
+    "hadith_basis": "Prophet ﷺ: 'What is forbidden through blood relations is forbidden through breastfeeding' (Bukhari 2645, Muslim 1444)",
+    "milk_mother": "Woman who nurses child becomes like mother - marriage to her forbidden forever",
+    "milk_siblings": "Children nursed by same woman become like siblings - marriage between them forbidden",
+    "milk_father": "Husband of milk mother becomes like father - marriage to him forbidden",
+    "milk_aunts_uncles": "Milk mother's siblings become like aunts/uncles",
+    "conditions": {
+      "age": "Must occur before age two (some say before weaning, generally understood as up to two years)",
+      "amount": "DISPUTED - Majority: five complete nursing sessions minimum. Minority: any amount during infancy creates relationship.",
+      "full_sessions": "Hanafi: any amount counts. Shafi'i/Hanbali: five complete sessions (child drinks until satisfied and naturally lets go, five separate times)",
+      "direct_nursing": "Must be actual breastfeeding. Expressed milk fed by bottle has scholarly dispute on whether it creates raḍāʿ."
+    },
+    "documentation": "Important to document wet nurse relationships to prevent inadvertent marriage to milk relatives",
+    "prophet_milk_siblings": "Prophet ﷺ married Safiyyah after verifying no milk relationship existed"
+  },
+  "divorce_and_nursing": {
+    "mothers_right": "Divorced mother has first right to nurse if she wants to and child accepts (preferential right)",
+    "compensation": "Father must pay her fair nursing wage if she agrees to nurse (65:6)",
+    "negotiation": "Amount is negotiated - 'confer among yourselves in the acceptable way' (65:6)",
+    "if_mother_refuses": "If divorced mother refuses to nurse, father can hire wet nurse",
+    "if_demands_too_much": "If mother demands unreasonable wage, father can hire wet nurse for less",
+    "custody_tie": "Nursing often ties to custody - nursing mother typically has custody of infant",
+    "travel_restrictions": "Nursing mother's travel may be restricted to not separate child from father during nursing period"
+  },
+  "modern_applications": {
+    "formula_feeding": "Modern formula is considered analogous to wet nurse - permissible with father bearing cost. Does not create raḍāʿ relationships.",
+    "pumped_milk": "Expressed milk fed by bottle - DISPUTED whether creates raḍāʿ. Majority scholars: requires direct nursing. Some modern scholars: pumped milk can create raḍāʿ if before age two.",
+    "milk_banks": "Donated human milk from banks - creates raḍāʿ questions. Some scholars permit if necessity, but prefer formula to avoid raḍāʿ complications. Others say anonymous milk bank doesn't create raḍāʿ as donor is unknown.",
+    "maternity_leave": "Islamic law's two-year nursing period used by some Muslim scholars to support extended maternity leave policies",
+    "working_mothers": "Mothers who work: father still obligated to support. Can negotiate wet nurse/formula. Mother's right to nurse prioritized if she wants.",
+    "nursing_wage_calculation": "Contemporary scholars calculate based on local wet nurse/nanny rates or mother's lost income opportunity",
+    "documentation_importance": "In modern hospitals, wet nurse relationships should be documented to prevent future marriage issues",
+    "medical_benefits": "Modern medicine confirms two years breastfeeding has health benefits for child and mother, aligning with Islamic teaching"
+  },
+  "prohibited_practices": {
+    "harming_through_child": "Using child as leverage to harm other parent - mother refusing nursing to spite father, father withholding support to coerce mother",
+    "forced_nursing": "Forcing mother to nurse against her will or capacity",
+    "excessive_demands": "Father demanding mother nurse while providing insufficient support",
+    "weaponizing_custody": "Using nursing period to unreasonably restrict father's access to child",
+    "exploiting_wet_nurse": "Underpaying or mistreating wet nurse",
+    "ignoring_childs_welfare": "Weaning too early just to reduce father's financial burden at expense of child's health"
+  },
+  "wisdoms_and_purposes": {
+    "child_welfare": "Two years recommended for optimal infant nutrition and bonding (confirmed by modern pediatrics)",
+    "mother_protection": "Ensures nursing mother receives support - not left to struggle alone",
+    "father_responsibility": "Holds father accountable for supporting child and mother during vulnerable nursing period",
+    "balanced_rights": "Balances mother's right to compensation with father's obligation, prevents exploitation either way",
+    "flexibility": "Allows early weaning by mutual consent, wet nurse option, accommodates various circumstances",
+    "preventing_harm": "Prohibits using child as weapon in parental disputes",
+    "family_cohesion": "Encourages cooperation and consultation between parents for child's benefit",
+    "milk_kinship": "Creates extended family bonds through wet nursing, strengthening social fabric"
+  },
+  "ayat_ids": [
+    "2:233",
+    "31:14",
+    "46:15",
+    "65:6"
+  ],
+  "source_ids": [
+    "quran:2:233",
+    "quran:31:14",
+    "quran:46:15",
+    "quran:65:6",
+    "hadith:bukhari:2645",
+    "hadith:muslim:1444",
+    "hadith:muslim:1455",
+    "hadith:abu_dawud:2061",
+    "tafsir:ibn_kathir:2:233",
+    "tafsir:qurtubi:2:233",
+    "tafsir:tabari:2:233"
+  ],
+  "created_at": "2025-12-30T11:45:00Z",
+  "updated_at": "2025-12-30T11:45:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:233 is remarkably comprehensive legislation on breastfeeding, covering duration, parental rights/obligations, compensation, flexibility, and harm prevention - all in one verse. This demonstrates the Quran's detailed approach to family law.\n\nThe TWO YEARS maximum (ḥawlayn kāmilayn - two complete years) is supported by 31:14 ('his weaning is in two years') and 46:15 ('his gestation and weaning is thirty months' - with minimum 6-month pregnancy = 24-month nursing). Modern pediatric research confirms two years of breastfeeding provides optimal health benefits, aligning perfectly with 1,400-year-old Quranic guidance. WHO recommends breastfeeding up to two years or beyond.\n\nThe phrase 'for whoever wishes to complete the nursing' (liman arāda an yutimma r-raḍāʿah) shows this is a MAXIMUM, not mandatory. Parents can wean earlier if they mutually agree AND consult ('an tarāḍin minhumā wa tashāwur'). The dual requirement (consent + consultation) ensures both parents agree and they've discussed what's best for child.\n\nThe FATHER'S OBLIGATION is clear: 'ʿalā l-mawlūdi lahu rizquhunna wa kiswatuhunna' (upon the father is their provision and their clothing). This is during marriage. For divorced mothers, 65:6 adds: 'if they breastfeed for you, give them their compensation' (fa-ātūhunna ujūrahunna) - establishing nursing wage. The standard is 'bil-maʿrūf' (according to what is reasonable/acceptable) - varies by socioeconomic status. A wealthy father provides more comfortable support than poor father.\n\nThe CAPACITY limitation is merciful: 'lā tukallafu nafsun illā wusʿahā' (no soul is charged beyond its capacity). This protects both parents - father from excessive demands, mother from being forced to nurse beyond her ability.\n\nThe MUTUAL NON-HARM clause is crucial: 'lā tuḍārra wālidatun bi-waladihā wa lā mawlūdun lahu bi-waladihi' (no mother should be harmed through her child, nor father through his child). This prohibits: (1) Mother refusing to nurse out of spite to harm father, (2) Father withholding support or making unreasonable demands to harm mother, (3) Using child as leverage in disputes. This principle extends throughout family law.\n\nThe WET NURSE provision ('an tastarḍiʿū awlādakum' - to have your children nursed by substitute) shows FLEXIBILITY. Not every mother can or wants to nurse. Islam permits alternatives with fair compensation. The Prophet ﷺ himself was nursed by Halimah al-Saʿdiyyah, establishing wet nursing as honorable practice. His love for Halimah throughout his life showed respect for milk kinship.\n\nThe MILK KINSHIP (raḍāʿ) ruling comes from hadith: 'What is forbidden through blood relations (nasab) is forbidden through breastfeeding (raḍāʿah)' (Bukhari 2645, Muslim 1444). This creates permanent marriage prohibitions. If a woman nurses another's child, she becomes milk mother (umm min ar-raḍāʿah), her husband becomes milk father, her children become milk siblings. Marriage between milk siblings is forbidden like marriage between blood siblings. This creates extended kinship networks.\n\nThe FIVE FEEDINGS debate: Shafi'is and Hanbalis require five complete nursing sessions to establish raḍāʿ (based on hadith from Aisha about abrogation from ten to five - Muslim 1452). Hanafis say any nursing during infancy creates raḍāʿ. Malikis have nuanced position. Modern issue: hospital wet nurses nursing many babies - creates complex raḍāʿ relationships requiring documentation.\n\nThe AGE LIMIT for raḍāʿ: Majority scholars say before age two. After weaning/age two, nursing (if it occurs for medical reasons) doesn't create raḍāʿ. This is based on 2:233's two-year nursing period and hadith that raḍāʿ occurs during infancy.\n\nThe HEIR PROVISION ('wa ʿalā l-wārithi mithl dhālik' - and upon the heir is like that) means if father dies, his heirs/estate bear the nursing support obligation. The mother shouldn't be left without support.\n\nMODERN FORMULA question: Scholars generally agree formula feeding is permissible (analogous to wet nurse with non-human milk). Father bears cost. Does NOT create raḍāʿ relationships (no milk kinship). PUMPED MILK debate: If mother pumps milk and someone else feeds baby, does it create raḍāʿ? Majority classical scholars based raḍāʿ on direct nursing. Some contemporary scholars extend to pumped milk if fed during infancy. This affects milk bank donations.\n\nThe MILK BANK issue: Anonymous donor milk raises questions. If donor is unknown, how to document raḍāʿ relationships? Some scholars permit in medical necessity but prefer formula. Others say unknown donor doesn't create raḍāʿ obligation since relationship can't be established. This remains debated.\n\nThe WORKING MOTHER scenario: Modern reality is many mothers work. The law's principle: father must support nursing mother (if married) or pay nursing wage (if divorced). If mother works and wants to nurse, father still provides support. If she prefers formula/wet nurse due to work, that's permissible with father bearing cost. Mother's right to nurse takes priority if she wants it.\n\nThe NURSING WAGE calculation for divorced mothers: Contemporary scholars suggest considering: local wet nurse rates, mother's lost income opportunity if nursing prevents work, reasonable compensation befitting family status. Should be fair - not exploitative either way.\n\nThe CUSTODY connection: Nursing mothers typically have custody of infants during nursing period. After weaning, custody rules (ḥaḍānah) apply differently. This protects child's need for mother's care during infancy.\n\nThe HEALTH BENEFITS modern science confirms: Breastfeeding up to two years reduces infant mortality, increases immunity, promotes bonding, benefits mother's health (reduced cancer risk, etc.). The Quranic recommendation aligns perfectly with contemporary medical consensus.\n\nThe DOCUMENTATION importance: In classical Islamic societies, wet nurse relationships were well-documented to prevent future marriage issues. In modern hospitals with wet nurses or milk sharing, documentation crucial. Some families maintain records of milk relationships across generations.\n\nThe VERSE'S CONCLUSION: 'wa ttaqū llāha wa ʿlamū anna llāha bi-mā taʿmalūna baṣīr' (fear Allah and know that Allah is Seeing of what you do) - reminds parents that Allah watches their treatment of each other and child. This creates accountability beyond legal enforcement."
+}

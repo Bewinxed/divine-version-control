@@ -1,0 +1,135 @@
+{
+  "id": "sadaqah-voluntary",
+  "parent_ids": [
+    "zakat-obligatory"
+  ],
+  "branch_id": "main",
+  "title": "Sadaqah - Voluntary Charity Beyond Zakat",
+  "description": "While Zakat is obligatory wealth purification, the Quran and Sunnah extensively encourage voluntary charity (sadaqah tatawwuʿ) as a means of drawing closer to Allah, expiating sins, and supporting community welfare beyond mandatory obligations. The Quran uses 'infaq' (spending) and 'sadaqah' (charity) to describe voluntary giving, promising multiplied rewards: 'The example of those who spend their wealth in the way of Allah is like a seed [of grain] which grows seven spikes; in each spike is a hundred grains. And Allah multiplies [His reward] for whom He wills' (2:261). Sadaqah includes monetary charity, feeding people, teaching knowledge, removing harm from paths, kind words, smiling, helping others, and even intimate relations with one's spouse. The Prophet ﷺ said: 'Every Muslim must give sadaqah.' They asked: 'What if he cannot find anything?' He said: 'Let him work and benefit himself and give sadaqah.' They said: 'What if he cannot?' He said: 'Let him help one who is in dire need.' They said: 'What if he cannot do that?' He said: 'Let him enjoin what is good.' They said: 'What if he cannot do that?' He said: 'Let him refrain from evil, for that is sadaqah' (Bukhari 6022). This establishes sadaqah as comprehensive virtue transcending monetary giving. Special emphasis on sadaqah jariyah (ongoing charity) whose rewards continue after death - wells, schools, knowledge, righteous children.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "ethics",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "voluntary_charity",
+    "previous_state": "Pre-Islamic Arabs practiced voluntary charity but it was often for social prestige and tribal loyalty, sometimes in ways that hurt recipients' dignity. Jewish and Christian traditions had voluntary alms.",
+    "new_state": "Comprehensive Islamic framework for voluntary charity: given sincerely for Allah's pleasure, protects recipient's dignity, includes non-monetary forms, brings multiplied rewards (up to 700-fold), expiates sins, shades believer on Day of Judgment. Sadaqah jariyah (ongoing charity) concept established for perpetual rewards."
+  },
+  "types_of_sadaqah": {
+    "monetary": "Cash, food, clothing, any material assistance to those in need",
+    "sadaqah_jariyah": "Ongoing charity whose benefit continues: building wells, mosques, schools, hospitals; teaching beneficial knowledge; planting trees; writing beneficial books; raising righteous children",
+    "knowledge": "Teaching Quran, Islamic knowledge, any beneficial skill or information",
+    "physical_assistance": "Helping others with tasks, lending tools, providing service",
+    "social": "Smiling, kind words, greeting with salam, visiting sick, attending funerals, reconciling between people",
+    "environmental": "Removing harm from path, planting trees, feeding animals, conserving resources",
+    "personal_development": "Refraining from evil, enjoining good, patience in calamity",
+    "family": "Spending on family, being intimate with spouse (counted as sadaqah per hadith)"
+  },
+  "quran_on_voluntary_charity": {
+    "multiplied_rewards": "2:261 - Like grain that grows seven-fold, each grain 100 grains = 700-fold multiplication. 'And Allah multiplies for whom He wills.'",
+    "any_amount": "2:262-264 - Even small amounts accepted if given sincerely. Do not follow with hurt or reminders.",
+    "spending_from_beloved": "3:92 - 'Never will you attain righteousness until you spend from that which you love.'",
+    "open_and_secret": "2:271 - 'If you disclose your charitable expenditures, they are good; but if you conceal them and give them to the poor, it is better for you.'",
+    "seek_no_reward": "2:262 - 'Those who spend their wealth in the way of Allah and then do not follow up what they have spent with reminders [of it] or [other] injury will have their reward with their Lord.'",
+    "excellent_loan": "2:245 - 'Who is it that would loan Allah a goodly loan so He may multiply it for him many times over?'",
+    "compete_in_good": "2:148 - 'So race to [all that is] good.'",
+    "spend_in_ease_and_hardship": "3:134 - Describing the righteous: 'Who spend [in the cause of Allah] during ease and hardship.'"
+  },
+  "hadith_on_sadaqah": {
+    "shade_on_judgment_day": "Seven will be shaded by Allah on the Day when there is no shade except His... a man who gives charity and conceals it to such an extent that his left hand does not know what his right hand gives. (Bukhari 1423, Muslim 1031)",
+    "protection_from_hellfire": "Protect yourself from the Fire even with half a date [in charity]. (Bukhari 1417, Muslim 1016)",
+    "every_good_deed": "Every act of goodness is sadaqah. (Bukhari 6021, Muslim 1005)",
+    "daily_sadaqah": "Every Muslim must give sadaqah every day... even refraining from evil is sadaqah. (Bukhari 6022)",
+    "best_charity": "The best charity is that given when you are healthy and miserly, fearing poverty and hoping for wealth. (Bukhari 1419, Muslim 1032)",
+    "sadaqah_jariyah": "When a person dies, his deeds come to an end except for three: ongoing charity (sadaqah jariyah), beneficial knowledge, or a righteous child who prays for him. (Muslim 1631)",
+    "on_family": "When a man spends on his family seeking reward, it is sadaqah for him. (Bukhari 55, Muslim 1002)",
+    "smile": "Your smiling in the face of your brother is sadaqah. (Tirmidhi 1956 - hasan)",
+    "water": "Whoever digs a well will receive reward from it for as long as any human, jinn, or animal drinks from it. (Nasa'i - sahih)",
+    "planting": "No Muslim plants a tree or sows a seed, then a bird, person, or animal eats from it, except that it is charity for him. (Bukhari 2320, Muslim 1553)"
+  },
+  "etiquette_of_sadaqah": {
+    "sincerity": "Must be for Allah's pleasure alone, not for show or worldly benefit",
+    "dignity": "Preserve recipient's dignity - give quietly, no reminders, no harm afterward",
+    "best_wealth": "Give from good quality, not inferior items you wouldn't want yourself (2:267)",
+    "open_vs_secret": "Both permissible. Secret better for avoiding show-off. Open can encourage others.",
+    "to_whom": "Best to relatives in need (combines charity with maintaining ties), then neighbors, then broader community",
+    "amount": "Any amount accepted. Consistent small amounts better than rare large amounts.",
+    "timing": "Give when able. Special merit in Ramadan, ten days of Dhul-Hijjah, Fridays."
+  },
+  "sadaqah_jariyah_detail": {
+    "definition": "Charity whose benefit continues after the giver's death, generating perpetual rewards",
+    "examples": [
+      "Building/maintaining mosques, schools, hospitals, orphanages",
+      "Digging wells or providing water access",
+      "Writing/publishing beneficial books, Islamic content",
+      "Teaching knowledge that students pass on",
+      "Endowments (waqf) generating ongoing benefit",
+      "Planting trees/agriculture benefiting others",
+      "Raising righteous children who make dua and do good",
+      "Supporting scholars, students of knowledge",
+      "Building infrastructure (roads, bridges) benefiting travelers"
+    ],
+    "conditions": "Must be for legitimate benefit, properly maintained, not misused",
+    "rewards": "Continue as long as benefit continues, even centuries later"
+  },
+  "sadaqah_vs_zakat": {
+    "obligation": "Zakat: mandatory. Sadaqah: voluntary.",
+    "amount": "Zakat: fixed rates. Sadaqah: any amount.",
+    "recipient": "Zakat: eight categories only. Sadaqah: anyone in need, even non-Muslims.",
+    "timing": "Zakat: when due (yearly/harvest). Sadaqah: anytime.",
+    "nisab": "Zakat: requires nisab. Sadaqah: no minimum.",
+    "types": "Zakat: specific wealth types. Sadaqah: anything beneficial including non-monetary.",
+    "validity": "Zakat: specific rules for validity. Sadaqah: accepted even if small or given with minor imperfections."
+  },
+  "modern_applications": {
+    "micro_charity": "Regular small donations (daily/weekly) via apps - follows 'consistent small' principle",
+    "crowd_funding": "Permissible if cause is legitimate and transparent",
+    "charity_organizations": "Permissible as intermediaries if trustworthy and effective",
+    "skill_based": "Volunteering professional skills (legal aid, medical care, teaching) all count as sadaqah",
+    "digital_sadaqah": "Creating beneficial online content, apps, courses - can be sadaqah jariyah",
+    "environmental": "Conservation, recycling, renewable energy support all count as removing harm",
+    "non_muslim_recipients": "Permissible to give sadaqah to non-Muslims in need (unlike Zakat)"
+  },
+  "ayat_ids": [
+    "2:261",
+    "2:262",
+    "2:263",
+    "2:264",
+    "2:267",
+    "2:271",
+    "2:245",
+    "3:92",
+    "3:134",
+    "9:99",
+    "57:18",
+    "64:16"
+  ],
+  "source_ids": [
+    "quran:2:261",
+    "quran:2:262",
+    "quran:2:263",
+    "quran:2:264",
+    "quran:2:267",
+    "quran:2:271",
+    "quran:2:245",
+    "quran:3:92",
+    "quran:3:134",
+    "hadith:bukhari:1417",
+    "hadith:bukhari:1419",
+    "hadith:bukhari:1423",
+    "hadith:bukhari:2320",
+    "hadith:bukhari:6021",
+    "hadith:bukhari:6022",
+    "hadith:muslim:1005",
+    "hadith:muslim:1016",
+    "hadith:muslim:1031",
+    "hadith:muslim:1553",
+    "hadith:muslim:1631",
+    "hadith:tirmidhi:1956"
+  ],
+  "created_at": "2025-12-30T10:30:00Z",
+  "updated_at": "2025-12-30T10:30:00Z",
+  "status": "complete",
+  "research_notes": "Sadaqah in Islam transforms charity from mere material transaction into comprehensive spiritual and social practice. The Quran's 700-fold multiplication promise (2:261) is not metaphorical but literal divine promise, with Allah adding more 'for whom He wills' - effectively unlimited reward.\n\nThe BREADTH of sadaqah is remarkable: The hadith 'Every good deed is sadaqah' (Muslim 1005) and the hadith detailing non-monetary forms (smiling, removing harm, refraining from evil) show Islam's holistic view of charity. This democratizes virtue - even the poorest can give sadaqah through good behavior.\n\nSADAQAH JARIYAH is unique Islamic concept: charity continuing benefits after death. The hadith 'When a person dies, his deeds end except three...' (Muslim 1631) establishes three exceptions to the general rule that deeds cease at death. This motivated centuries of Islamic civilization's infrastructure - mosques, schools (madrasas), hospitals (bimaristans), libraries, waqf endowments, water systems (sabil). The Zamzam well, initially developed by Hagar, continues generating rewards. Books by classical scholars continue benefiting readers centuries later.\n\nThe ETIQUETTE emphasizes dignity: 2:263 - 'Kind words and forgiveness are better than charity followed by injury.' The Prophet ﷺ gave in ways that preserved dignity - sometimes calling payment 'purchase' rather than charity, giving at night secretly, using intermediaries. The hadith about concealing charity 'until left hand doesn't know what right hand gives' (Bukhari 1423) shows ideal of pure sincerity.\n\nThe MULTIPLIED REWARDS create divine economy: Allah presents charity as LOAN to Him (2:245) - 'Who will loan Allah a goodly loan so He may multiply it?' This reverses typical creditor-debtor relationship, making Allah the debtor (in metaphorical sense) and guarantor of return. The minimum 10-fold return (2:271), standard 700-fold (2:261), and unlimited 'multiplies for whom He wills' create incentive system unmatched by any worldly investment.\n\nThe HALF DATE hadith (Bukhari 1417) shows no amount too small. The Prophet ﷺ said woman entering hellfire for starving cat (Muslim 2619) and man entering paradise for giving dog water (Bukhari 2466) show small acts' significance.\n\nThe FAMILY spending hadith (Bukhari 55) is profound: man receives charity reward for spending on wife and children - his obligatory support counts as sadaqah if he intends reward. This makes daily living into worship.\n\nThe SHADE on Judgment Day (Bukhari 1423) - one of seven categories shaded is 'man who gives charity in secret' - shows divine special recognition of sincere givers.\n\nThe AGRICULTURAL sadaqah (Bukhari 2320, Muslim 1553) where planting generates ongoing rewards creates environmental incentive system. Every fruit eaten, shade enjoyed, animal fed generates reward - this motivated Islamic agricultural development and urban greening.\n\nThe PROTECTION from hellfire (Bukhari 1417) - 'even with half date' - makes charity a shield. The Prophet ﷺ said: 'Charity extinguishes sin as water extinguishes fire' (Tirmidhi 2616 - hasan).\n\nThe SADAQAH to NON-MUSLIMS: Unlike Zakat (restricted to eight Muslim categories, with muallafat qulub exception), sadaqah can be given to anyone in need. Allah prohibited Muslims from being unjust to anyone (60:8-9). The Prophet ﷺ approved charity to Jewish person (Abu Dawud 1668). This creates humanitarian outreach transcending religious boundaries.\n\nMODERN APPLICATIONS: Digital technology enables new forms - beneficial YouTube videos, online courses, open-source software, Wikipedia-type knowledge projects, even beneficial tweets can be sadaqah jariyah if they benefit people. Charity apps enable micro-donations, making daily sadaqah easy. Skill-based volunteering (pro bono legal, medical, educational services) combines professional excellence with worship.\n\nThe system's genius: it makes charity accessible to all (even poor can smile, remove harm), creates perpetual rewards (sadaqah jariyah), protects recipient dignity, encourages consistency over size, purifies giver's soul, builds social cohesion, and serves as expiation for sins and protection from hellfire. The promised multiplied returns make charity the ultimate investment. As the Prophet ﷺ said: 'Charity does not decrease wealth' (Muslim 2588) - despite mathematical impossibility, those who give generously often report this experientially."
+}

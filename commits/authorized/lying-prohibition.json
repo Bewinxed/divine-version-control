@@ -1,0 +1,384 @@
+{
+  "id": "lying-prohibition",
+  "parent_ids": [
+    "seal-of-prophethood"
+  ],
+  "branch_id": "main",
+  "title": "Prohibition of Lying and Falsehood",
+  "description": "Allah prohibited lying and all forms of falsehood throughout the Quran, establishing truthfulness (sidq) as a fundamental characteristic of believers. Multiple verses command truthfulness: 'O you who believe, fear Allah and be with the truthful' (9:119), 'Avoid false statement' (22:30), and severe warnings for lying about Allah (3:77-78). The Prophet ﷺ called lying a sign of hypocrisy and warned it leads to wickedness and Hell. He defined lying as 'speaking contrary to reality' and emphasized that even a single lie is prohibited. However, Islamic law recognizes three narrow exceptions based on authentic hadith: (1) lying in warfare to deceive the enemy, (2) lying to reconcile between people to restore peace, and (3) permissible ambiguity between spouses to maintain harmony. These exceptions are strictly limited in scope and do not permit general dishonesty. The prohibition extends to all forms of deception: false testimony, broken promises, false oaths, concealing truth when obligated to speak, and misleading speech even if technically true. This commit establishes truth as a pillar of Islamic ethics and lying as a major sin that corrupts individual character and society.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "ethics",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "truthfulness_honesty_ethics",
+    "previous_state": "General encouragement of truthfulness in earlier revelations, but comprehensive prohibition and detailed rulings not yet complete",
+    "new_state": "Comprehensive prohibition of all lying and falsehood; truthfulness (sidq) commanded as fundamental trait; severe warnings for lying about Allah; three narrow exceptions established; lying labeled as trait of hypocrites"
+  },
+  "ayat_ids": [
+    "9:119",
+    "22:30",
+    "3:77",
+    "3:78",
+    "16:105",
+    "2:42",
+    "2:283"
+  ],
+  "source_ids": [
+    "quran:9:119",
+    "quran:22:30",
+    "quran:3:77",
+    "hadith:bukhari:2682",
+    "hadith:muslim:2607",
+    "hadith:muslim:2605",
+    "hadith:bukhari:6094",
+    "hadith:abuDawud:4921"
+  ],
+  "revelation_context": {
+    "progressive_emphasis": "The prohibition of lying is present from early Makki surahs through late Madani revelation, showing its fundamental importance",
+    "surah_9_context": "Al-Tawbah (9:119) was revealed in 9 AH after Tabuk expedition, commanding believers to be with the truthful (as-sadiqin)",
+    "surah_22_context": "Al-Hajj (22:30) is mixed Makki-Madani, commanding avoidance of false statement (qawl al-zur)",
+    "surah_3_context": "Al-Imran (3:77-78) exposed those who lie about Allah and His covenant, promising severe punishment"
+  },
+  "key_terms": {
+    "sidq": {
+      "arabic": "صِدْق",
+      "root": "ص د ق (s-d-q)",
+      "meaning": "Truthfulness, honesty, sincerity",
+      "scope": "Truth in speech, actions, and intentions",
+      "status": "One of the highest Islamic virtues; attribute of prophets"
+    },
+    "kidhb": {
+      "arabic": "كِذْب",
+      "root": "ك ذ ب (k-dh-b)",
+      "meaning": "Lying, falsehood",
+      "definition": "Speaking contrary to reality with intent to deceive",
+      "status": "Major sin; trait of hypocrites"
+    },
+    "qawl_al_zur": {
+      "arabic": "قَوْل الزُّور",
+      "meaning": "False statement, false witness, perjury",
+      "scope": "Includes false testimony, lying oaths, and deceptive speech",
+      "verse": "Avoid false statement (22:30)"
+    },
+    "ifk": {
+      "arabic": "إِفْك",
+      "meaning": "Slander, fabricated lies, false accusation",
+      "example": "The incident of ifk - the slander against Aisha (Surah An-Nur 24:11-20)"
+    },
+    "buhtan": {
+      "arabic": "بُهْتَان",
+      "meaning": "Slander, monstrous falsehood",
+      "severity": "Extreme form of lying that combines falsehood with character assassination"
+    }
+  },
+  "quranic_evidence": {
+    "direct_commands": {
+      "9_119": {
+        "verse": "O you who have believed, fear Allah and be with the truthful (as-sadiqin).",
+        "implication": "Direct command to join the company of truthful people and adopt truthfulness"
+      },
+      "22_30": {
+        "verse": "So avoid the pollution of idols and avoid false statement (qawl al-zur).",
+        "implication": "False statement placed alongside idolatry in severity",
+        "context": "Part of Hajj rituals legislation, emphasizing purity in worship and speech"
+      }
+    },
+    "severe_warnings": {
+      "3_77": {
+        "verse": "Indeed, those who exchange the covenant of Allah and their [own] oaths for a small price will have no share in the Hereafter, and Allah will not speak to them or look at them on the Day of Resurrection, nor will He purify them; and they will have a painful punishment.",
+        "sin": "Lying about covenants and oaths for worldly gain"
+      },
+      "3_78": {
+        "verse": "And indeed, there is among them a party who alter the Scripture with their tongues so you may think it is from the Scripture, but it is not from the Scripture. And they say, 'This is from Allah,' but it is not from Allah. And they speak untruth about Allah while they know.",
+        "sin": "Lying about Allah and attributing falsehood to revelation"
+      },
+      "16_105": {
+        "verse": "They only invent falsehood who do not believe in the verses of Allah, and it is those who are the liars.",
+        "declaration": "Only disbelievers invent lies against Allah; true believers do not"
+      }
+    },
+    "prohibition_of_concealment": {
+      "2_42": {
+        "verse": "And do not mix the truth with falsehood or conceal the truth while you know [it].",
+        "addressed_to": "People of the Book",
+        "application": "Universal principle - concealing known truth is a form of lying"
+      },
+      "2_283": {
+        "verse": "And do not conceal testimony, for whoever conceals it - his heart is indeed sinful.",
+        "context": "Debt and business transactions",
+        "sin": "Concealing testimony when required to speak is lying by omission"
+      }
+    }
+  },
+  "hadith_evidence": {
+    "definition_and_prohibition": {
+      "bukhari_2682": {
+        "narration": "Abdullah ibn Mas'ud reported: The Prophet ﷺ said: 'Truthfulness leads to righteousness, and righteousness leads to Paradise. A man continues to tell the truth until he becomes a truthful person (siddiq). Lying leads to wickedness (fujur), and wickedness leads to the Hell-fire. A man may continue to tell lies till he is written before Allah as a liar.'",
+        "teaching": "Habitual lying corrupts the soul progressively until one is written as a liar with Allah"
+      },
+      "muslim_2607": {
+        "narration": "Abu Huraira reported: The Messenger of Allah ﷺ said: 'The signs of a hypocrite are three: When he speaks, he lies; when he makes a promise, he breaks it; and when he is entrusted, he betrays the trust.'",
+        "teaching": "Lying is the first sign of hypocrisy (nifaq)"
+      },
+      "bukhari_6094": {
+        "narration": "Abu Huraira reported: The Prophet ﷺ was asked: 'Can a believer be a coward?' He said, 'Yes.' He was asked, 'Can a believer be a miser?' He said, 'Yes.' He was asked, 'Can a believer be a liar?' He said, 'No.'",
+        "teaching": "Lying is incompatible with true faith (iman) in its completeness"
+      }
+    },
+    "severity_and_consequences": {
+      "tirmidhi_1972": {
+        "grading": "Hasan Sahih",
+        "narration": "Bahz ibn Hakim narrated from his father, from his grandfather, who said: 'I heard the Messenger of Allah ﷺ say: \"Woe to the one who tells lies to make people laugh. Woe to him! Woe to him!\"'",
+        "teaching": "Even lying for entertainment or jokes is condemned with 'woe' repeated three times"
+      },
+      "abuDawud_4921": {
+        "grading": "Hasan",
+        "narration": "Abdullah ibn Amir said: 'The Messenger of Allah ﷺ came to our house when I was a child. I went out to play and my mother said, \"Come here and I will give you something.\" The Messenger of Allah ﷺ asked her, \"What did you intend to give him?\" She said, \"I intended to give him a date.\" He said, \"If you had not given him anything, a lie would have been recorded against you.\"'",
+        "teaching": "Even lying to children is prohibited; promises to children must be kept"
+      }
+    },
+    "three_exceptions": {
+      "muslim_2605": {
+        "narration": "Umm Kulthum bint Uqbah reported: The Messenger of Allah ﷺ said: 'He is not a liar who reconciles between people and speaks good or conveys good.'",
+        "exception_1": "Lying to reconcile between fighting parties",
+        "note": "Imam Nawawi explains this means exaggerating good qualities or minimizing faults to bring peace, not fabricating entirely"
+      },
+      "bukhari_3030_muslim_1066": {
+        "context": "Warfare hadith compilation",
+        "narration": "The Prophet ﷺ said: 'War is deceit (al-harbu khud'ah).'",
+        "exception_2": "Deception (including lying) is permitted in warfare against enemies",
+        "examples": "Misleading enemies about troop numbers, plans, positions, alliances"
+      },
+      "muslim_2605_extended": {
+        "narration": "The same hadith from Umm Kulthum continues: '...and I did not hear him permit lying in anything except in three cases: in war, in reconciling between people, and the speech of a man to his wife and her speech to him.'",
+        "exception_3": "Permissible ambiguity between spouses",
+        "scope": "Harmless expressions to maintain marital harmony, not major deceptions about finances, fidelity, etc.",
+        "examples": "Exaggerating compliments, minimizing harmless issues, white lies to avoid hurt feelings"
+      }
+    }
+  },
+  "types_of_lying": {
+    "direct_lying": {
+      "definition": "Stating something contrary to known reality",
+      "ruling": "Haram (prohibited)",
+      "examples": [
+        "Saying you didn't do something you did",
+        "Claiming something happened that didn't",
+        "Denying something you witnessed"
+      ]
+    },
+    "false_testimony": {
+      "arabic": "شَهَادَة الزُّور (shahadah al-zur)",
+      "severity": "Among the gravest major sins",
+      "hadith": "Bukhari 2654 - The Prophet ﷺ said: 'Shall I not inform you of the gravest of the major sins?' We said, 'Yes, O Messenger of Allah.' He said, 'Associating others with Allah, disobedience to parents...' then he sat up and said, 'And false testimony! And false testimony!' He kept repeating it until we wished he would stop.",
+      "context": "Court testimony, business dealings, any official statement"
+    },
+    "broken_promises": {
+      "connection": "Making promises with no intent to fulfill is lying",
+      "hadith": "Muslim 2607 - Sign of hypocrite: when he promises, he breaks it",
+      "verses": "61:2-3 - 'O you who believe, why do you say what you do not do? Great is hatred in the sight of Allah that you say what you do not do.'"
+    },
+    "lying_oaths": {
+      "arabic": "حَلِف كَاذِب (hilf kadhib)",
+      "severity": "Major sin with expiation required",
+      "verses": "3:77, 16:91-92 - Severe punishment for false oaths",
+      "types": "Ghamoos (deliberate false oath), other false oaths"
+    },
+    "lying_by_omission": {
+      "definition": "Concealing truth when obligated to reveal it",
+      "verse": "2:283 - Concealing testimony is sinful",
+      "examples": [
+        "Not disclosing defects in goods being sold",
+        "Hiding testimony in court when called",
+        "Not warning of danger when required"
+      ]
+    },
+    "misleading_truth": {
+      "definition": "Technically true statements meant to deceive",
+      "ruling": "Haram if intent is deception",
+      "concept": "Tawriyah (ambiguity) is permissible only in the three exceptions; otherwise truthfulness is required",
+      "prophetic_guidance": "The Prophet ﷺ was never seen using tawriyah except in the three permitted cases"
+    },
+    "exaggeration": {
+      "definition": "Overstating reality significantly",
+      "ruling": "Can reach level of lying if extreme",
+      "hadith": "Tirmidhi 1972 warns against exaggeration for entertainment",
+      "acceptable": "Normal language expressions not intended to deceive (like 'I told you a thousand times')"
+    }
+  },
+  "three_exceptions_detailed": {
+    "warfare_deception": {
+      "basis": "Bukhari 3030 - 'War is deceit'",
+      "scope": "Against enemy combatants in state of war",
+      "examples": [
+        "Misleading enemies about troop strength or movements",
+        "False information to protect Muslim lives",
+        "Strategic deception in battle",
+        "Intelligence operations"
+      ],
+      "limits": [
+        "Only against actual enemies in warfare",
+        "Not against fellow Muslims or peaceful non-Muslims",
+        "Treaties and peace agreements must be honored truthfully",
+        "Not applicable to personal disputes or business"
+      ]
+    },
+    "reconciliation": {
+      "basis": "Muslim 2605 - Reconciling between people",
+      "scope": "Resolving disputes between Muslims",
+      "method": "Conveying good qualities, minimizing faults, encouraging forgiveness",
+      "examples": [
+        "Telling each party that the other spoke well of them (even if exaggerated)",
+        "Emphasizing positive aspects and downplaying negative",
+        "Creating atmosphere for forgiveness"
+      ],
+      "limits": [
+        "Only to restore peace and harmony",
+        "Not to deceive for personal gain",
+        "Should not create injustice or harm third parties",
+        "Cannot involve false testimony in court"
+      ]
+    },
+    "spousal_relations": {
+      "basis": "Muslim 2605 - Speech between spouses",
+      "scope": "Maintaining marital harmony",
+      "examples": [
+        "Complimenting spouse even with slight exaggeration",
+        "Downplaying minor issues",
+        "White lies about harmless matters",
+        "Expressing affection"
+      ],
+      "limits": [
+        "Cannot lie about major matters (finances, fidelity, health)",
+        "Cannot deceive to cause harm",
+        "Trust is foundation of marriage",
+        "Both spouses have this allowance"
+      ],
+      "scholarly_note": "Some scholars interpret this narrowly as harmless pleasantries only"
+    }
+  },
+  "tawriyah_concept": {
+    "definition": {
+      "arabic": "تَوْرِيَة",
+      "meaning": "Equivocation, saying something that has double meaning - one meaning is understood by listener, another (true) meaning intended by speaker"
+    },
+    "permissibility": {
+      "general_rule": "Makruh (disliked) without need, permissible only in the three exceptions",
+      "prophetic_example": "The Prophet ﷺ used it rarely and only in permitted cases",
+      "classical_example": "If someone asks 'Is so-and-so home?' and you say 'No' meaning 'Not available to speak with you' while they are physically present"
+    },
+    "conditions": [
+      "Must fall under one of three exceptions",
+      "Cannot cause injustice",
+      "The alternative meaning must be technically true",
+      "Should be avoided when direct truth is better"
+    ],
+    "scholarly_debate": "Some scholars discourage it entirely except in extreme necessity; others allow it in the three cases"
+  },
+  "april_fools_ruling": {
+    "question": "Is lying permissible on April Fools' Day or as jokes?",
+    "answer": "No - lying is not permissible even as jokes",
+    "evidence": [
+      "Tirmidhi 1972 - 'Woe to one who lies to make people laugh. Woe to him!'",
+      "General prohibition of lying has no 'joke' exception",
+      "Even lying to children is prohibited (Abu Dawud 4921)"
+    ],
+    "permissible_humor": "Jokes and humor that do not involve lying or deception are permissible"
+  },
+  "contemporary_applications": {
+    "business_ethics": [
+      "No lying about product qualities or defects",
+      "False advertising is haram",
+      "Concealing defects in sales is lying by omission",
+      "Exaggerated marketing claims are prohibited",
+      "Verse 2:188 prohibits consuming wealth through falsehood"
+    ],
+    "social_media": [
+      "No fake news or rumors (49:6 - verify information)",
+      "No false information even for 'likes' or followers",
+      "No catfishing or fake identities",
+      "Photoshopping to deceive is lying"
+    ],
+    "workplace": [
+      "Honesty in resume and qualifications",
+      "Truthful reporting",
+      "No false excuses for absence",
+      "Whistleblowing when required (concealing corruption can be lying by omission)"
+    ],
+    "legal_matters": [
+      "Absolute truthfulness in testimony",
+      "Honesty in contracts and agreements",
+      "Disclosure of material facts",
+      "False testimony is among gravest sins"
+    ]
+  },
+  "expiation_and_repentance": {
+    "for_lying": {
+      "steps": [
+        "Immediate cessation",
+        "Sincere repentance to Allah (tawbah)",
+        "Correct the lie if it caused harm or injustice",
+        "Inform those deceived if possible and necessary",
+        "Commit to truthfulness going forward",
+        "Develop habit of truth-telling"
+      ]
+    },
+    "for_false_oaths": {
+      "expiation": "Feeding 10 poor people, or clothing them, or freeing a slave; if unable, fast 3 days (Quran 5:89)",
+      "repentance": "Still required in addition to expiation"
+    },
+    "for_false_testimony": {
+      "correction": "Must retract testimony and correct the record",
+      "compensation": "If it caused harm, restitution may be required",
+      "repentance": "Sincere tawbah to Allah with firm resolve never to repeat"
+    }
+  },
+  "cultivation_of_truthfulness": {
+    "prophetic_guidance": "Bukhari 2682 - Continue telling truth until you become a siddiq (truthful person)",
+    "method": "Habitual practice of truth in all matters, small and large",
+    "spiritual_status": "Siddiq is among highest ranks - Prophets, then Siddiqoon (22:75, 4:69)",
+    "companions_example": "Abu Bakr given title 'As-Siddiq' for his immediate belief in Isra and Mi'raj",
+    "practical_steps": [
+      "Make truthfulness a core principle",
+      "Avoid even small lies",
+      "Keep all promises",
+      "Be honest even when difficult",
+      "Surround yourself with truthful people (9:119)"
+    ]
+  },
+  "scholarly_positions": {
+    "imam_nawawi": "Lying is haram by consensus except in the three cases mentioned in the hadith of Umm Kulthum. Even in those three cases, if one can achieve the objective through tawriyah (ambiguous truth) rather than outright lying, that is better.",
+    "ibn_qayyim": "Lying is of the vilest character traits and among the worst sins. It corrupts the soul, destroys trust, and is the foundation of hypocrisy. The three exceptions are strictly limited.",
+    "ibn_hajar": "The statement 'war is deceit' permits strategic deception against enemies but does not permit treachery in treaties or agreements.",
+    "ibn_uthaymin": "Even the permissible 'lying' in the three cases should preferably be done through tawriyah rather than direct falsehood when possible."
+  },
+  "wisdom_and_benefits": {
+    "individual_level": [
+      "Purifies the soul and builds character",
+      "Brings barakah (blessing) in life",
+      "Protects from hypocrisy",
+      "Earns trust and respect",
+      "Leads to Paradise (Bukhari 2682)"
+    ],
+    "societal_level": [
+      "Builds trust and social cohesion",
+      "Enables functioning markets and contracts",
+      "Ensures justice in legal system",
+      "Creates reliable information environment",
+      "Foundation of civilization"
+    ],
+    "spiritual_level": [
+      "Emulates prophets who were all truthful (as-sadiqin)",
+      "Pleases Allah who is Al-Haqq (The Truth)",
+      "Opposite of hypocrisy (nifaq)",
+      "Sign of complete iman",
+      "Path to highest ranks (siddiqiyyah)"
+    ]
+  },
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "The prohibition of lying is one of the most emphasized ethics in Islam, mentioned repeatedly in Quran and Sunnah. The three exceptions are well-established but strictly limited - scholars emphasize they should not be used to justify general dishonesty. The progression in Bukhari 2682 ('continues to lie until written as liar') shows lying corrupts the soul over time. The equation of lying with hypocrisy in multiple hadiths (Muslim 2607, Bukhari 6094) demonstrates its severity. The placement of false testimony alongside shirk and disobedience to parents (Bukhari 2654) shows it among the gravest sins. Modern applications to business, media, and digital communications are direct extensions. The cultivation of sidq (truthfulness) as a path to the rank of siddiq shows that ethics are not merely prohibitions but means of spiritual elevation."
+}

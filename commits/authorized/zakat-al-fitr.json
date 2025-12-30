@@ -1,11 +1,11 @@
 {
   "id": "zakat-al-fitr",
-  "parent_ids": ["fasting-prescribed"],
-  "type": "addition",
+  "parent_ids": [
+    "fasting-prescribed"
+  ],
   "category": "worship",
   "subcategory": "fasting",
-  "prophet": "muhammad",
-  "branch": "main",
+  "prophet": "Muhammad",
   "chronology": {
     "phase": "medinan",
     "year_ah": 2,
@@ -259,5 +259,22 @@
     "confidence": "high",
     "sources_count": 8,
     "scholarly_consensus": "strong"
-  }
+  },
+  "branch_id": "main",
+  "change_type": "addition",
+  "authorized": true,
+  "affects": {
+    "topic": "zakat_al_fitr",
+    "previous_state": "No specific legislation on this matter before this revelation",
+    "new_state": "Obligatory charity given at the end of Ramadan before the Eid prayer."
+  },
+  "source_ids": [
+    "quran:9:60",
+    "hadith:abudawud:1609",
+    "hadith:bukhari:1503",
+    "hadith:bukhari:1506",
+    "hadith:bukhari:1511",
+    "hadith:bukhari:1509",
+    "hadith:muslim:984"
+  ]
 }

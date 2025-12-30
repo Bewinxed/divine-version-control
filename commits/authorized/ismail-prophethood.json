@@ -1,0 +1,50 @@
+{
+  "id": "ismail-prophethood",
+  "parent_ids": [
+    "sacrifice-instituted"
+  ],
+  "branch_id": "ibrahimic-law",
+  "title": "Prophet Ismail - Submission and Ka'bah Foundation",
+  "description": "Allah granted prophethood to Ismail (Ishmael), the first son of Ibrahim through Hajar. Ismail demonstrated ultimate submission (Islam) when he willingly agreed to be sacrificed by his father in obedience to Allah's command. When both father and son submitted completely, Allah ransomed Ismail with a great sacrifice, establishing the enduring tradition of Udhiyah. Ismail assisted his father Ibrahim in raising the foundations of the Ka'bah, the Sacred House in Makkah, making du'a for Allah's acceptance and for a messenger to come from their descendants (fulfilled through Muhammad ﷺ). Ismail became the ancestor of the Arab peoples and the prophetic line leading to Muhammad ﷺ. He is praised in the Quran as being true to his promise, a messenger and a prophet, who enjoined his family to establish prayer and give zakah.",
+  "authorized": true,
+  "change_type": "confirmation",
+  "category": "narrative",
+  "prophet": "Ismail",
+  "revelation_source": "ibrahimic_revelation",
+  "affects": {
+    "topic": "prophetic_lineage_and_worship_foundation",
+    "previous_state": "Ibrahimic monotheism and sacrifice instituted",
+    "new_state": "Ismail confirmed as prophet, co-builder of Ka'bah, ancestor of Muhammad's line, model of submission and covenant faithfulness"
+  },
+  "confirms": {
+    "commit_id": "hanif-monotheism",
+    "notes": "Ismail upheld pure monotheism and established prayer as commanded by Allah (Quran 19:54-55)"
+  },
+  "source_ids": [
+    "quran:2:125-127",
+    "quran:37:102-107",
+    "quran:19:54-55",
+    "quran:21:85",
+    "quran:38:48",
+    "hadith:bukhari:3364"
+  ],
+  "ayat_ids": [
+    "2:125",
+    "2:126",
+    "2:127",
+    "37:102",
+    "37:103",
+    "37:104",
+    "37:105",
+    "37:106",
+    "37:107",
+    "19:54",
+    "19:55",
+    "21:85",
+    "38:48"
+  ],
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 37:102-107 narrates the sacrifice story: When Ismail reached the age of working with his father, Ibrahim saw in a dream that he must sacrifice him. Ismail replied, 'O my dear father! Do as you are commanded. You will find me, if Allah wills, of the steadfast.' When both submitted and Ibrahim laid him down, Allah called out that the vision was fulfilled and ransomed him with a great sacrifice. This was the clear trial. Quran 2:127: 'And [mention] when Ibrahim was raising the foundations of the House and [with him] Ismail, [saying], \"Our Lord, accept [this] from us. Indeed, You are the Hearing, the Knowing.\"' Quran 19:54-55 confirms Ismail as a messenger and prophet: 'And mention in the Book, Ismail. Indeed, he was true to his promise, and he was a messenger and a prophet. And he used to enjoin on his people prayer and zakah and was to his Lord pleasing.' Listed among the patient ones (21:85) and the chosen and good (38:48). Islamic tradition holds that it was Ismail, not Ishaq, who was to be sacrificed, though the Quran does not explicitly name which son. The Maqam Ibrahim near the Ka'bah preserves the footprints from when he stood on a stone while building with Ismail."
+}

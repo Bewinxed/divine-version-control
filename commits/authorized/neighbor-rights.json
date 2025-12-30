@@ -2,15 +2,13 @@
   "id": "neighbor-rights",
   "title": "Rights of Neighbors - Huquq al-Jar",
   "category": "ethics",
-  "type": "addition",
-  "prophet": "muhammad",
+  "prophet": "Muhammad",
   "revelation_source": "quran_and_hadith",
   "chronology": {
     "quranic_mention": "Medinan (Surah al-Nisa 4:36)",
     "extensive_hadith": "Throughout Meccan and Medinan periods",
     "note": "Quranic verse establishes principle; hadith provides detailed application"
   },
-  "parent_commits": ["parent-rights"],
   "description": "Islamic legislation establishing comprehensive rights of neighbors, including rights to kindness, assistance, privacy, and protection from harm. Neighbors are categorized by proximity and relationship, with corresponding levels of obligation.",
   "summary": "Islam gave neighbors specific rights over each other, making good treatment of neighbors an obligation and harm to neighbors a major sin. The legislation is so emphatic that the Prophet ﷺ said he thought Allah might make neighbors inherit from each other. Rights extend to all neighbors regardless of religion, with Muslim neighbors having additional rights.",
   "legal_rulings": {
@@ -333,8 +331,12 @@
     "kinship-ties",
     "orphan-protection"
   ],
-  "branch": "main",
-  "tags": ["muhammad-v1", "ethics", "social-law", "medinan"],
+  "tags": [
+    "muhammad-v1",
+    "ethics",
+    "social-law",
+    "medinan"
+  ],
   "research_notes": {
     "confidence": "absolute",
     "primary_sources": "Quran (4:36) and mutawatir meaning in extensive sahih hadith",
@@ -342,5 +344,31 @@
     "key_insight": "The emphasis on neighbors in Islam is so strong that Jibreel's repeated exhortations made the Prophet ﷺ think neighbors might be made heirs. This shows neighbors are almost on the level of family in Islamic ethics.",
     "practical_note": "This is one of the most visible aspects of Islamic ethics - non-Muslims can directly observe Muslims' treatment of neighbors as evidence of faith",
     "hadith_sources": "Extensive sahih hadith in Bukhari, Muslim, and Al-Adab al-Mufrad (Bukhari's dedicated ethics compilation)"
-  }
+  },
+  "parent_ids": [
+    "parent-rights"
+  ],
+  "branch_id": "main",
+  "change_type": "addition",
+  "authorized": true,
+  "affects": {
+    "topic": "neighbor_rights",
+    "previous_state": "No specific legislation on this matter before this revelation",
+    "new_state": "Islam gave neighbors specific rights over each other, making good treatment of neighbors an obligation and harm to neighbors a major sin. The legislation is so emphatic that the Prophet ﷺ said he thought Allah might make neighbors inherit from each other. Rights extend to all neighbors regardless of religion, with Muslim neighbors having additional rights."
+  },
+  "source_ids": [
+    "quran:4:36",
+    "hadith:bukhari:29",
+    "hadith:muslim:73",
+    "hadith:bukhari:28",
+    "hadith:muslim:6516",
+    "hadith:bukhari:2463",
+    "hadith:muslim:6517",
+    "hadith:bukhari:2331",
+    "hadith:adabmufrad:112",
+    "hadith:adabmufrad:103",
+    "hadith:abudawud:5152",
+    "hadith:adabmufrad:128",
+    "hadith:ahmad:8030"
+  ]
 }

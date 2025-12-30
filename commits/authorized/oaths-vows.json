@@ -2,15 +2,13 @@
   "id": "oaths-vows",
   "title": "Legislation on Oaths and Vows - Ahkam al-Ayman wal-Nudhur",
   "category": "fiqh/ethics",
-  "type": "addition",
-  "prophet": "muhammad",
+  "prophet": "Muhammad",
   "revelation_source": "quran_and_hadith",
   "chronology": {
     "primary_period": "medinan",
     "meccan_foundations": "Basic prohibition of false oaths established early",
     "medinan_details": "Detailed expiation rules and vow legislation in Medina"
   },
-  "parent_commits": ["testimony-witnesses"],
   "description": "Islamic legislation governing the making of oaths (yamin/qasam) and vows (nadhr), including conditions for validity, binding nature, permissibility of breaking oaths, expiation (kaffara) for broken oaths, and rules for fulfilling or annulling vows. Distinguishes between different types of oaths and vows with corresponding rulings.",
   "summary": "Islam regulated the serious matter of oaths and vows, which invoke Allah's name. The legislation makes valid oaths binding but allows expiation for breaking them when benefit requires it, prohibits vowing to do haram or abstain from wajib, requires fulfillment of permissible vows, and strongly discourages casual oath-taking. The system balances honoring Allah's name with practical flexibility and preventing harm.",
   "legal_rulings": {
@@ -440,8 +438,12 @@
     "marriage-legislation",
     "divorce-legislation"
   ],
-  "branch": "main",
-  "tags": ["muhammad-v1", "fiqh", "ethics", "medinan"],
+  "tags": [
+    "muhammad-v1",
+    "fiqh",
+    "ethics",
+    "medinan"
+  ],
   "research_notes": {
     "confidence": "absolute",
     "primary_sources": "Explicit Quranic legislation (2:224-225, 5:89, 66:2) and mutawatir hadith",
@@ -450,5 +452,36 @@
     "practical_importance": "This legislation affects daily life - Muslims should avoid casual oath-taking and understand expiation rules",
     "modern_relevance": "In age of contracts and legal systems, understanding Islamic oath rules helps navigate testimony, promises, and commitments",
     "linguistic_note": "Yamin (oath) literally means 'right hand' - from practice of raising right hand or clasping right hands when swearing. Nadhr (vow) means to dedicate/devote."
-  }
+  },
+  "parent_ids": [
+    "testimony-witnesses"
+  ],
+  "branch_id": "main",
+  "change_type": "addition",
+  "authorized": true,
+  "affects": {
+    "topic": "oaths_vows",
+    "previous_state": "No specific legislation on this matter before this revelation",
+    "new_state": "Islam regulated the serious matter of oaths and vows, which invoke Allah's name. The legislation makes valid oaths binding but allows expiation for breaking them when benefit requires it, prohibits vowing to do haram or abstain from wajib, requires fulfillment of permissible vows, and strongly discourages casual oath-taking. The system balances honoring Allah's name with practical flexibility and preventing harm."
+  },
+  "source_ids": [
+    "quran:2:224",
+    "quran:2:225",
+    "quran:5:89",
+    "quran:16:91",
+    "quran:66:2",
+    "quran:22:29",
+    "quran:76:7",
+    "hadith:bukhari:5",
+    "hadith:muslim:4194",
+    "hadith:bukhari:641",
+    "hadith:bukhari:7",
+    "hadith:muslim:4183",
+    "hadith:muslim:4189",
+    "hadith:muslim:4206",
+    "hadith:bukhari:22",
+    "hadith:abudawud:3253",
+    "hadith:bukhari:4911",
+    "hadith:nasai:3805"
+  ]
 }

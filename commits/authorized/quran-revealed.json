@@ -1,0 +1,47 @@
+{
+  "id": "quran-revealed",
+  "parent_ids": [
+    "muhammad-v1-merge"
+  ],
+  "branch_id": "main",
+  "title": "The Quran - Final Divine Revelation",
+  "description": "The complete revelation of the Quran to Prophet Muhammad ﷺ over 23 years (610-632 CE). This is the final, complete, and perfectly preserved word of Allah. Unlike previous scriptures, the Quran is guaranteed by Allah Himself to be protected from corruption: 'Indeed, it is We who sent down the Reminder (Quran), and indeed, We will be its Guardian' (15:9). The Quran was revealed in stages, addressing events as they occurred, providing guidance for all of humanity until the Day of Judgment. It confirms the truth in previous scriptures, corrects their corruptions, and completes the final message. The Quran is recited in the exact Arabic words that Allah revealed through angel Jibreel to Muhammad ﷺ. It contains 114 surahs, 6,236 ayat, covering aqeedah, fiqh, stories of previous nations, moral guidance, and descriptions of the Hereafter.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "aqeedah",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "scripture",
+    "previous_state": "Previous scriptures (Torah, Zabur, Injeel) corrupted or lost",
+    "new_state": "Final, complete, perfectly preserved revelation in Arabic - the Quran"
+  },
+  "source_ids": [
+    "quran:15:9",
+    "quran:2:2",
+    "quran:3:3-4",
+    "quran:41:41-42",
+    "quran:56:77-80",
+    "quran:85:21-22",
+    "hadith:bukhari:5",
+    "hadith:muslim:160"
+  ],
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 15:9 - Divine guarantee of preservation. Quran 2:2 - 'This is the Book about which there is no doubt, a guidance for the righteous.' Quran 3:3-4 - Confirms previous scriptures: 'He has sent down upon you the Book in truth, confirming what was before it. And He revealed the Torah and the Injeel before as guidance for the people.' Quran 41:41-42 - 'Falsehood cannot approach it from before it or from behind it.' Quran 56:77-80 - 'Indeed, it is a noble Quran, in a Register well-protected; none touch it except the purified.' Quran 85:21-22 - 'But this is an honored Quran, in a Preserved Tablet.' Hadith Bukhari 5 - First revelation (Iqra) in Cave Hira. Hadith Muslim 160 - Jibreel's appearances to the Prophet. The Quran was memorized by thousands during the Prophet's lifetime, compiled into written form by Abu Bakr, and standardized under Uthman. Millions have memorized it completely (huffadh) from the Prophet's time to today, ensuring perfect preservation.",
+  "ayat_ids": [
+    "15:9",
+    "2:2",
+    "3:3",
+    "3:4",
+    "41:41",
+    "41:42",
+    "56:77",
+    "56:78",
+    "56:79",
+    "56:80",
+    "85:21",
+    "85:22"
+  ]
+}

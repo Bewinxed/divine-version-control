@@ -1,26 +1,24 @@
 {
   "id": "bay-salam",
-  "parent_ids": [],
+  "parent_ids": [
+    "trade-commerce-ethics"
+  ],
   "branch_id": "main",
-
   "title": "Bay' al-Salam - Forward Sale Contract System",
   "description": "The Prophet ﷺ permitted bay' al-salam (also called bay' al-salaf) - a forward sale where the buyer pays the full price in advance for goods to be delivered at a specified future date. This was originally prohibited as a form of gharar (excessive uncertainty), but the Prophet specifically exempted and permitted salam transactions due to genuine need, particularly in Madinah's agricultural economy where farmers needed capital before harvest. The authentic hadith states: 'Whoever pays in advance for something (aslafa), let him do so for a known quantity, known weight, and known time period' (Bukhari, Muslim). The contract requires: (1) Full price paid in advance at contract time (not deferred), (2) Goods described precisely by type, quality, quantity, and measurable attributes, (3) Delivery date specified and delayed (not immediate), (4) The commodity must be commonly available and not specific item, (5) Delivery location specified if relevant. The seller must be able to deliver the described goods at maturity - cannot sell what doesn't exist or is uncertain. However, salam is specifically exempted from the prohibition on 'selling what you don't possess' because the specifications are precise and the need is genuine. Salam cannot be made on specific identified items (e.g., 'this particular car'), only generic described commodities (e.g., '1000 kg of Grade A wheat'). Modern Islamic banks use salam for agricultural financing and commodity trading.",
-
   "authorized": true,
   "change_type": "addition",
   "category": "fiqh",
-
   "prophet": "Muhammad",
   "revelation_source": "sunnah",
-
   "affects": {
     "topic": "forward_sale_contracts",
     "previous_state": "Prohibition on bay' al-gharar (uncertain sales) and selling non-existent goods applied broadly, preventing advance-payment forward contracts",
     "new_state": "Bay' al-Salam specifically permitted as exception to gharar prohibition: full advance payment for future delivery allowed if commodity precisely specified (type, quality, quantity, weight/measure) and delivery date/location fixed; enables agricultural financing and commodity trade; seller obligated to deliver described generic goods"
   },
-
-  "ayat_ids": ["2:282"],
-
+  "ayat_ids": [
+    "2:282"
+  ],
   "source_ids": [
     "quran:2:282",
     "hadith:bukhari:2253",
@@ -28,10 +26,8 @@
     "hadith:bukhari:2240",
     "hadith:abu_dawud:3468"
   ],
-
   "created_at": "2025-12-29T14:45:00Z",
   "updated_at": "2025-12-29T14:45:00Z",
   "status": "complete",
-
   "research_notes": "FOUNDATIONAL HADITH: Bukhari 2253, Muslim 1604 - Ibn Abbas reported: 'When the Prophet ﷺ came to Madinah, people used to pay in advance for fruits to be delivered within one or two years. He said: Whoever pays in advance for something (man aslafa fi shay'), let him pay for a known quantity (fi kayl ma'lum), and known weight (wa wazn ma'lum), to a known time period (ila ajal ma'lum).' This hadith establishes the fundamental conditions. CONTEXT: When Prophet arrived in Madinah, people practiced advance payment for dates and agricultural produce to be delivered after harvest. This was risky and could involve gharar (uncertainty). The Prophet didn't prohibit it entirely due to genuine need - farmers needed capital before harvest, buyers wanted to secure future supply. Instead, he regulated it strictly to eliminate uncertainty. QURANIC BASIS: 2:282 'When you contract a debt for a specified term, write it down' - this verse on documenting debts extends to salam contracts which involve deferred obligations. The verse emphasizes specification and documentation. CORE CONDITIONS (from hadith and fiqh): (1) PRICE: Must be paid IN FULL at time of contract. Cannot be deferred even partially. Must be specific known amount. (2) COMMODITY: Must be precisely described by: (a) Type/Species (genus and species - e.g., wheat, not just grain). (b) Quality/Grade (e.g., Grade A, premium). (c) Quantity - by weight, volume, or count as appropriate. (d) Measurable attributes that affect value. Cannot be vague. (3) DELIVERY TIME: Must be specified future date/period. Cannot be immediate. Must be realistic timeframe for commodity to exist/be delivered. (4) COMMODITY CHARACTERISTICS: (a) Must be GENERIC (described in specifications), not SPECIFIC identified item. Cannot say 'this particular camel' but can say 'a camel of X breed, Y age, Z characteristics.' (b) Must be normally available at delivery time - not rare or uncertain. (c) Must be deliverable without dispute. (5) DELIVERY LOCATION: Should be specified if it affects value/cost. PROHIBITION ON DOUBLE SALAM: Bukhari 2253 - Prophet prohibited the seller from making a salam contract for the same goods before delivering them. Cannot use salam goods as capital for another salam. WHY SALAM IS PERMITTED DESPITE GHARAR: (1) GENUINE NEED (hajah): Agricultural economies needed this mechanism. (2) GHARAR ELIMINATED: Strict specifications remove uncertainty. (3) MUTUAL BENEFIT: Farmers get working capital, buyers lock in price. (4) PROPHETIC REGULATION: Rather than prohibit, the Prophet regulated to make it fair. CONTRAST WITH PROHIBITED SALES: (1) Prophet prohibited 'selling what you don't possess' (bay' ma laysa 'indak) - Tirmidhi 1232. Salam is exception because it's precisely specified. (2) Prophet prohibited gharar sales (Muslim 1513) - Salam is exception because uncertainty is removed via specification. TYPES: (1) Salam in fungibles - agricultural produce (dates, wheat), commodities (gold, silver if by weight), manufactured goods if precisely describable. (2) Not permitted in non-fungibles or specific items. FIQH DEVELOPMENT: (1) HANAFI: Very flexible, allow salam in most describable goods. (2) SHAFI'I: Strict on descriptions, require commodity be available in location at time of contract. (3) MALIKI: Allow salam, emphasize specifications. (4) HANBALI: Similar to Shafi'i with strict conditions. All madhhabs agree on permissibility with disagreement on details. PARALLEL SALAM: Can a seller make a parallel salam (separate contract with third party to obtain goods for delivery)? Classical: Prohibited if linked. Modern: Many scholars allow if completely separate contract, not conditional. MODERN APPLICATIONS: (1) AGRICULTURAL FINANCE: Islamic banks pay farmers in advance for crops to be delivered post-harvest. (2) COMMODITY TRADING: Salam contracts for oil, metals, agricultural commodities. (3) MANUFACTURING: Advance payment for goods to be manufactured if precisely specified. DOCUMENTATION: 2:282 emphasizes writing debts/obligations. Salam contracts should be written with full specifications to prevent disputes."
 }

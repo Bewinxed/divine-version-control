@@ -1,0 +1,104 @@
+{
+  "id": "fidyah-fasting",
+  "parent_ids": [
+    "fasting-prescribed"
+  ],
+  "branch_id": "main",
+  "title": "Fidyah - Compensation for Those Unable to Fast",
+  "description": "Allah provided exemption mechanism (fidyah) for those genuinely unable to fast in Ramadan due to permanent conditions. Quran 2:184 states: 'And upon those who are able [to fast, but with hardship] - a ransom [as substitute] of feeding a poor person [each day].' While this verse's general application was abrogated by 2:185 making fasting obligatory for all able-bodied Muslims, the fidyah option remained valid for specific categories per Ibn Abbas and scholarly consensus: (1) the elderly who cannot fast without severe hardship, (2) the chronically ill with incurable conditions, (3) pregnant women fearing harm to themselves or baby, (4) nursing mothers if fasting harms milk production or baby. The fidyah amount is feeding one poor person per missed day with approximately 2kg (or monetary equivalent) of staple food (wheat, rice, dates, etc.) from what the family normally eats. This represents divine mercy - those genuinely unable to fulfill the physical act of fasting can still participate spiritually and support the poor, fulfilling both obligations. Temporary inability (travel, temporary illness, menstruation, postnatal bleeding) requires making up (qaḍāʾ) the missed days later, not fidyah.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "fasting_exemptions",
+    "previous_state": "2:184 initially allowed anyone who could fast with difficulty to pay fidyah instead. This was abrogated by 2:185 for healthy people.",
+    "new_state": "Fidyah established as permanent exemption only for: elderly unable to fast, chronically ill with permanent conditions, pregnant/nursing women fearing harm. They feed one poor person per missed day. Temporary inability (travel, illness, menstruation) requires making up days, not fidyah."
+  },
+  "who_can_pay_fidyah": {
+    "elderly": {
+      "criteria": "Old person who cannot fast without severe hardship or health danger",
+      "ruling": "May pay fidyah instead of fasting",
+      "basis": "Ibn Abbas said about 2:184: 'It was not abrogated - it is for the old man and old woman who are unable to fast, so they should feed a poor person for each day.' (Bukhari, in various narrations)",
+      "details": "If elderly person can fast with difficulty but without danger, majority say should fast. If causes severe hardship or health risk, fidyah permitted."
+    },
+    "chronically_ill": {
+      "criteria": "Person with incurable illness for whom fasting causes severe harm or unbearable hardship",
+      "ruling": "May pay fidyah instead of fasting",
+      "examples": "Advanced diabetes, kidney disease, cancer, severe heart conditions, chronic conditions requiring regular medication/food",
+      "condition": "Must be confirmed by knowledgeable Muslim doctor that condition is permanent/incurable and fasting would cause harm",
+      "if_cured_later": "If the condition is later cured, must make up (qada) those days; the fidyah paid counts as extra charity"
+    },
+    "pregnant_women": {
+      "criteria": "Pregnant woman who fears harm to herself or her baby from fasting",
+      "ruling": "DISPUTED - Majority: Must make up days later (qada). Can delay until after childbirth and nursing. Shafi'i opinion: If she fears for baby (not herself), may pay fidyah instead.",
+      "basis": "Abu Dawud 2408: 'Allah has relieved the traveler of half the prayer and of the fast, and the pregnant and nursing women of the fast.' Scholars differ whether 'relieved' means postpone (qada) or substitute (fidyah).",
+      "practical": "Most madhabs require qada when able. Some allow fidyah if multiple pregnancies/nursing make qada impossible before next Ramadan."
+    },
+    "nursing_mothers": {
+      "criteria": "Nursing mother who fears harm to herself or her baby if she fasts (due to decreased milk production)",
+      "ruling": "Same as pregnant - disputed. Majority: qada later. Shafi'i view: fidyah if fearing for baby.",
+      "practical_application": "If woman has back-to-back pregnancies/nursing for years, making qada becomes impossible - scholars allow fidyah in such cases as necessity."
+    }
+  },
+  "who_cannot_pay_fidyah": {
+    "healthy_adult": "Must fast. No exemption.",
+    "temporary_illness": "Must make up (qada) missed days when recovered. Cannot pay fidyah to avoid qada.",
+    "traveler": "May break fast during travel but must make up days later (qada). Cannot substitute fidyah.",
+    "menstruating_women": "Forbidden to fast during menstruation. Must make up days after period ends. Cannot pay fidyah.",
+    "postnatal_bleeding": "Forbidden to fast during nifas. Must make up days after bleeding stops. Cannot pay fidyah.",
+    "person_who_simply_finds_fasting_difficult": "Difficulty alone does not permit fidyah unless reaching level of severe unbearable hardship for elderly/chronically ill. Healthy person must fast despite difficulty."
+  },
+  "fidyah_amount": {
+    "per_day": "Feed one poor person one full day's meal OR give staple food equivalent",
+    "quantity_food": "Approximately 2kg (4.4 lbs) or 1.5-2 liters of staple food per day (wheat, rice, dates, barley, whatever locality uses)",
+    "basis": "Measure is mudd (handful) of Prophet ﷺ - scholars estimate 600-750g per meal, two meals = 1.5-2kg per day",
+    "quality": "Should be from what family normally eats (2:267 - 'from the good things you have earned'). Should not be inferior quality.",
+    "monetary_equivalent": "Can pay cash equivalent of food cost in recipient's locality. Calculate daily food cost for one person.",
+    "can_combine": "Can give 30 days' fidyah to one poor person, or split among multiple poor people, or give one day to each of 30 poor people",
+    "timing": "DISPUTED - Majority: can pay before, during, or after Ramadan. Some scholars: should pay during Ramadan when possible so poor can enjoy Ramadan benefits."
+  },
+  "fidyah_vs_kaffarah": {
+    "fidyah": "Compensation for inability to fast due to legitimate excuse (old age, chronic illness)",
+    "kaffarah": "Expiation for deliberately breaking fast without valid excuse. Must fast 60 consecutive days OR feed 60 poor people if unable to fast.",
+    "difference": "Fidyah is 1 person per day = 30 people for month. Kaffarah for one day is 60 people or 60 days consecutive fasting - much more severe.",
+    "when_kaffarah_applies": "Deliberately breaking fast with intercourse specifically. Other deliberate breaks require qada + tawba (repentance). Classical scholars detail scenarios."
+  },
+  "modern_questions": {
+    "diabetic": "Type 1 diabetes where fasting causes severe hypoglycemia/danger: fidyah permitted. Type 2 controlled by diet/pills: should consult knowledgeable Muslim doctor. If manageable, should fast.",
+    "chemotherapy": "If ongoing permanent condition, fidyah. If temporary treatment with hope of recovery, qada when recovered.",
+    "psychiatric_medication": "If medication necessary and cannot be taken at night, and condition is permanent: fidyah. If temporary: qada.",
+    "elderly_with_dementia": "If aware enough to intend fast: may use fidyah. If not aware: no obligation, no fidyah required.",
+    "paying_organization": "Can pay fidyah through trustworthy Islamic charity organization that feeds poor. Must verify they actually provide food/meals to poor.",
+    "cumulative_years": "If elderly person hasn't fasted for years and only now learns about fidyah: should calculate missed years and pay accumulated fidyah. If unable due to number/cost, pay what possible and seek Allah's forgiveness.",
+    "pregnant_every_ramadan": "Woman pregnant every Ramadan for years making qada impossible: scholars permit fidyah as necessity (darurah). Should still make qada if ever possible."
+  },
+  "scholarly_basis": {
+    "ibn_abbas_tafsir": "The most important basis. Ibn Abbas, scholar of Quran, cousin of Prophet ﷺ, said about 2:184: 'It was not abrogated. It is for the old man and old woman who cannot fast, so they should feed a poor person for each day.' (Bukhari in various places, also narrated by Bayhaqi and others - sahih)",
+    "companions_practice": "Anas ibn Malik (ra) in his old age stopped fasting and fed poor person each day (Daraqutni - sahih chain). Other companions did same.",
+    "hanafi": "Elderly and chronically ill may give fidyah. Pregnant/nursing must make qada.",
+    "maliki": "Similar to Hanafi. Pregnant/nursing make qada when able.",
+    "shafi": "Elderly and chronically ill: fidyah. Pregnant/nursing: if fear for themselves, qada; if fear for baby, fidyah + qada per some, fidyah only per others.",
+    "hanbali": "Elderly and chronically ill: fidyah. Pregnant/nursing who fear for baby: fidyah. If fear for self: qada.",
+    "modern_councils": "Fiqh councils generally follow madhab positions with allowance for medical consultation on chronic illness determination."
+  },
+  "ayat_ids": [
+    "2:184",
+    "2:185"
+  ],
+  "source_ids": [
+    "quran:2:184",
+    "quran:2:185",
+    "hadith:bukhari:4505",
+    "hadith:abu_dawud:2408",
+    "hadith:daraqutni:2266",
+    "tafsir:ibn_kathir:2:184",
+    "tafsir:tabari:2:184",
+    "tafsir:qurtubi:2:184"
+  ],
+  "created_at": "2025-12-30T10:45:00Z",
+  "updated_at": "2025-12-30T10:45:00Z",
+  "status": "complete",
+  "research_notes": "Fidyah represents divine mercy's balance with obligation. The Quranic progression shows gradual legislation: 2:183 establishes obligation, 2:184 provides initial flexibility, 2:185 mandates fasting for all able, but 2:184's fidyah provision remains for those permanently unable.\n\nThe key is IBN ABBAS'S TAFSIR. As the Prophet's ﷺ cousin and one of the greatest Quran scholars, his interpretation carries immense weight. His statement that 2:184 'was not abrogated' for elderly and chronically ill is found in Bukhari's Tafsir section and widely narrated. This is ijma' (consensus) basis for fidyah.\n\nThe ELDERLY provision recognizes human limitation. An 80-year-old for whom fasting causes severe hardship or health risk is not required to harm themselves. The fidyah allows spiritual participation and social welfare contribution even when physical fast is impossible.\n\nThe CHRONICALLY ILL category requires medical verification. Modern fiqh councils emphasize consulting knowledgeable Muslim doctors to determine if condition is truly permanent and fasting truly harmful. The principle: where fasting causes significant harm, fidyah is permitted. If there's hope of cure, qada (making up later) is better.\n\nThe PREGNANT/NURSING debate shows healthy fiqh diversity. Hanafis/Malikis require qada (making up later) as these are temporary states. Shafi'is/Hanbalis allow fidyah when fear is for the baby (not mother), reasoning that she's breaking fast for another's sake, similar to elderly unable to fast. The practical reality of back-to-back pregnancies/nursing for years makes qada impossible - scholars invoke darurah (necessity) principle allowing fidyah.\n\nThe AMOUNT (feeding one poor person per day) is based on hadith measurements. The mudd (double handful) of Prophet ﷺ is calculated as 600-750g. Two meals per day = approximately 2kg staple food. Alternatively, monetary equivalent of one person's daily food cost. The quality should be good - not refuse or inferior items (2:267).\n\nThe TEMPORARY vs PERMANENT distinction is crucial: Temporary illness, travel, menstruation, postnatal bleeding require QADA (making up), not fidyah. Fidyah is ONLY for permanent inability. This prevents abuse - healthy person can't just pay fidyah to avoid fasting.\n\nThe KAFFARAH vs FIDYAH distinction: Kaffarah (60 days consecutive fast or 60 people fed) is expiation for deliberately breaking fast with intercourse. This is punishment/expiation. Fidyah (1 person per day) is compassionate accommodation for inability. Completely different.\n\nMODERN MEDICAL questions require case-by-case evaluation: Diabetics range from well-controlled to severe. Severe hypoglycemia risk = fidyah. Well-controlled type 2 = should fast. Cancer patients in ongoing chemotherapy = likely fidyah. Cancer in remission = qada when healthy. Mental illness requiring medication: permanent severe condition = fidyah, temporary = qada. The principle: medical necessity combined with permanence determines fidyah eligibility.\n\nThe ACCUMULATED YEARS question: Elderly person who didn't fast for years and didn't know about fidyah should calculate and pay. If amount is overwhelming, pay what possible - Allah accepts according to ability. The Prophet ﷺ: 'If I command you with something, do it as much as you can' (Bukhari 7288).\n\nThe ORGANIZATIONS question: Modern fidyah often paid through Islamic charities running Ramadan feeding programs. This is permitted if organization is trustworthy and actually feeds poor. Verify they don't just stockpile money.\n\nThe SPIRITUAL dimension: Fidyah isn't just transaction - it connects unable-to-fast person with poor people, maintains social cohesion, and keeps fasting spirit alive even when physical fast is impossible. The elderly person feeding poor remains connected to Ramadan through charity.\n\nScholar consensus (ijma') exists on core concept (elderly/chronically ill may use fidyah). Differences exist on pregnant/nursing details. This diversity is mercy - different madhabs suit different circumstances. The unifying principle: Allah does not burden beyond capacity (2:286), but those able must fulfill obligation. Fidyah is narrow exception, not wide permission."
+}

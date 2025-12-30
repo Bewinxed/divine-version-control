@@ -1,0 +1,36 @@
+{
+  "id": "treaty-agreements",
+  "parent_ids": ["fighting-rules"],
+  "branch_id": "main",
+
+  "title": "Treaty Obligations and Covenant Sanctity in Warfare",
+  "description": "Allah legislated comprehensive rules regarding treaties and covenants in the context of warfare and international relations. Key rulings: (1) HONOR TREATIES TO COMPLETION: Those polytheists who have honored their treaty with Muslims and not supported enemies against them must have their treaty completed to its full term - 'Indeed, Allah loves the righteous who fear Him' (9:4). (2) FULFILLMENT IS SACRED: 'Fulfill the covenant of Allah when you have taken it, and do not break oaths after their confirmation while you have made Allah your surety' (16:91) - every covenant with humans is as if made with Allah Himself. (3) TREACHERY FORBIDDEN: Even if you fear treachery from a treaty partner, you cannot break the treaty unilaterally - you must publicly declare its termination first: 'If you fear treachery from any people, throw back their covenant at them publicly. Indeed, Allah does not love the treacherous' (8:58). (4) SIGN OF FAITH: Fulfilling covenants is a sign of true faith - 'Successful indeed are the believers who faithfully observe their trusts and their covenants' (23:8). (5) ACCOUNTABILITY: 'Fulfill every covenant, for the covenant will be the subject of inquiry on the Day of Judgment' (17:34). The Prophet ﷺ embodied this in the Treaty of Hudaybiyyah (628 CE), honoring even disadvantageous terms until the Quraysh violated it by attacking Muslim allies (Banu Khuza'ah). Only after their breach did Muslims act. The Prophet's principle: 'Do not be treacherous even to him who is treacherous to you.' Breaking treaties is hypocrisy; honoring them even when politically costly is taqwa. These rules predate modern international law by centuries.",
+
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+
+  "affects": {
+    "topic": "treaty_obligations_covenants_warfare",
+    "previous_state": "Rules of engagement established; general command to fight aggressors and cease when they cease",
+    "new_state": "Comprehensive legislation on treaty sanctity: (1) Treaties with those who honor them must be fulfilled to completion (2) Covenant fulfillment is sacred obligation to Allah (3) Unilateral breach forbidden even when treachery suspected - public declaration required (4) Violating treaties is sign of hypocrisy (5) Treaties will be subject to Divine inquiry"
+  },
+
+  "source_ids": [
+    "quran:9:4",
+    "quran:8:58",
+    "quran:16:91",
+    "quran:17:34",
+    "quran:23:8",
+    "historical:treaty-hudaybiyyah",
+    "hadith:prophet-no-treachery"
+  ],
+
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "This commit documents the Islamic legal framework (fiqh) for treaties and covenants in warfare and international relations. CENTRAL PRINCIPLE: Covenant fulfillment is a sacred religious obligation that cannot be violated even when politically disadvantageous or when the other party is suspected of planning treachery. KEY VERSES: (1) Quran 9:4 - Commands Muslims to complete treaties with polytheists who honor them, calling this taqwa (righteousness). This verse was revealed during the 'declaration of immunity' period but EXEMPTED those who kept their treaties. (2) Quran 8:58 - If treachery is feared, Muslims CANNOT simply break the treaty; they must 'throw it back publicly' (declare its termination openly) before any hostile action. The Prophet's hadith: 'Whoever is bound in treaty with a people may not dissolve it until either its term expires, or he flings it at them publicly.' (3) Quran 16:91 - General command to fulfill all covenants made in Allah's name, treating them as if made with Allah Himself. (4) Quran 17:34 - Covenants will be investigated on Day of Judgment. (5) Quran 23:8 - Covenant fulfillment is a characteristic of true believers. HISTORICAL APPLICATION: Treaty of Hudaybiyyah (6 AH/628 CE) - The Prophet ﷺ accepted terms that appeared disadvantageous to Muslims, including returning any Meccan who came to Medina without guardian permission, while Meccans were not required to reciprocate. Despite complaints from companions, the Prophet honored every term. The treaty was only nullified when Quraysh's allies (Banu Bakr) attacked Muslim allies (Banu Khuza'ah) with Quraysh support - a clear violation. Even then, the Prophet sent ultimatum before acting. Another historical example: Mu'awiyah attempted a surprise attack on Byzantine Romans immediately after treaty expiry; Companion 'Amr ibn 'Anbasah opposed this as treachery, and Mu'awiyah withdrew. PROHIBITION OF TREACHERY: The Prophet consistently commanded: 'Do not be treacherous even to him who is treacherous to you.' This is absolute - Muslims cannot respond to treachery with treachery. SIGNIFICANCE: This legislation established international law principles 1300+ years before Geneva Conventions: pacta sunt servanda (treaties must be honored), good faith in treaty obligations, requirement for formal declaration before hostilities, and prohibition of perfidy. The requirement to honor treaties even when the enemy might not is revolutionary ethical warfare."
+}

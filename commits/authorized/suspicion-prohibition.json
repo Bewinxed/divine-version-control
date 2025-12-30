@@ -1,0 +1,198 @@
+{
+  "id": "suspicion-prohibition",
+  "parent_ids": [
+    "seal-of-prophethood"
+  ],
+  "branch_id": "main",
+  "title": "Prohibition of Negative Suspicion (Su' al-Dhann)",
+  "description": "Allah prohibited acting on negative suspicion (su' al-dhann) about fellow Muslims in Surah Al-Hujurat 49:12: 'O you who have believed, avoid much [negative] assumption. Indeed, some assumption is sin.' This verse distinguishes between baseless suspicion (which is sinful) and legitimate caution based on evidence. The Islamic ethical framework requires Muslims to adopt husn al-dhann (good opinion, giving benefit of doubt) toward fellow believers unless clear evidence proves otherwise. The Prophet ﷺ warned that suspicion (dhann) is the most false of speech, as it leads to investigating others (spying) and ultimately to backbiting. This prohibition targets the root of social discord - the inner attitude of the heart toward others. When suspicion is unavoidable due to strong indicators, the believer must keep it private, not act upon it, and seek Allah's guidance. Only when evidence is established should appropriate action be taken through proper channels. This commit establishes psychological and spiritual protection of the Muslim community from the poison of baseless suspicion.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "ethics",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "social_ethics_interpersonal_relations",
+    "previous_state": "General teaching to think well of others, but no explicit Quranic prohibition on negative suspicion",
+    "new_state": "Negative suspicion (su' al-dhann) about Muslims explicitly prohibited; requirement to give benefit of doubt (husn al-dhann); distinction made between sinful suspicion and legitimate caution"
+  },
+  "ayat_ids": [
+    "49:12"
+  ],
+  "source_ids": [
+    "quran:49:12",
+    "quran:24:12",
+    "hadith:bukhari:6066",
+    "hadith:muslim:2563",
+    "hadith:abuDawud:4917"
+  ],
+  "revelation_context": {
+    "surah": "Al-Hujurat (The Chambers)",
+    "period": "Madani",
+    "approximate_date": "9 AH",
+    "historical_context": "Part of the comprehensive social ethics framework revealed in Surah Al-Hujurat during the later Madani period. The Muslim community had grown significantly, including many new Muslims from various tribes and backgrounds. The surah addresses social cohesion, proper conduct, and the ethical foundations needed for a healthy community. This verse specifically addresses the internal attitudes (suspicion) that lead to external sins (spying, backbiting)."
+  },
+  "key_terms": {
+    "dhann": {
+      "arabic": "ظَنّ",
+      "meaning": "Assumption, suspicion, conjecture, opinion without certain knowledge",
+      "context_in_verse": "Negative suspicion without basis"
+    },
+    "su_al_dhann": {
+      "arabic": "سُوء الظَّنّ",
+      "meaning": "Negative/bad suspicion, thinking ill of others",
+      "opposite": "Husn al-dhann (حُسْن الظَّنّ) - good opinion, thinking well of others"
+    },
+    "ithm": {
+      "arabic": "إِثْم",
+      "meaning": "Sin, wrongdoing",
+      "significance": "Allah declares some suspicion is actual sin, not merely disliked"
+    },
+    "katheeran": {
+      "arabic": "كَثِيرًا",
+      "meaning": "Much, many",
+      "implication": "Much (not all) suspicion is to be avoided - allows for legitimate caution"
+    }
+  },
+  "quranic_context": {
+    "verse_49_12_opening": "O you who have believed, avoid much [negative] assumption. Indeed, some assumption is sin.",
+    "connection_to_following_prohibitions": "This verse lists three related sins in sequence: (1) Negative suspicion → (2) Spying (investigating based on suspicion) → (3) Backbiting (speaking badly after confirming suspicions). Each sin leads to the next.",
+    "related_verse_24_12": {
+      "context": "Incident of the slander (ifk) against Aisha",
+      "verse": "Why, when you heard it, did not the believing men and believing women think good of themselves and say, 'This is an obvious falsehood'?",
+      "teaching": "When rumors spread about Aisha, the believers should have immediately adopted husn al-dhann (good opinion) and rejected the slander"
+    }
+  },
+  "hadith_evidence": [
+    {
+      "source": "Sahih Bukhari 6066",
+      "narration": "The Prophet ﷺ said: 'Beware of suspicion (dhann), for suspicion is the most false of speech (akdhab al-hadith). Do not look for others' faults, do not spy on one another, do not compete with one another, do not envy one another, do not hate one another, and do not turn away from one another. Be servants of Allah as brothers.'",
+      "key_teaching": "Suspicion is called 'the most false of speech' because it is baseless conjecture presented as fact in one's mind"
+    },
+    {
+      "source": "Sahih Muslim 2563",
+      "narration": "Abu Huraira reported: The Messenger of Allah ﷺ said: 'Beware of suspicion, for suspicion is the gravest lie in talk. Do not eavesdrop, do not spy, do not bid against one another with a view to raising the price, do not be jealous of one another, do not nurse hatred against one another, do not turn away from one another, but be fellow-brothers and servants of Allah.'",
+      "emphasis": "Links suspicion to a cascade of social evils"
+    },
+    {
+      "source": "Abu Dawud 4917",
+      "grading": "Sahih",
+      "narration": "The Prophet ﷺ said: 'If you have suspicion, do not let it become a certainty (la tahaqaq)' - meaning do not investigate to verify your suspicion",
+      "teaching": "Even if suspicion arises, you must not act on it by investigating"
+    },
+    {
+      "source": "Musnad Ahmad 7669",
+      "grading": "Sahih",
+      "narration": "Umar ibn al-Khattab said: 'Do not think badly of a word that comes from your brother's mouth when you can find a good interpretation for it.'",
+      "teaching": "Companion's application - always seek the best interpretation"
+    }
+  ],
+  "types_of_dhann": {
+    "sinful_suspicion": {
+      "definition": "Baseless negative assumptions about a Muslim's intentions, actions, or character",
+      "examples": [
+        "Assuming someone is insincere in their worship",
+        "Thinking someone has evil intentions without evidence",
+        "Believing rumors without verification",
+        "Attributing worst motives to ambiguous actions"
+      ],
+      "ruling": "Haram (prohibited)"
+    },
+    "neutral_permissible_assumptions": {
+      "definition": "Everyday assumptions needed for normal functioning",
+      "examples": [
+        "Assuming water is pure unless you see impurity",
+        "Assuming food is halal in Muslim lands unless proven otherwise",
+        "Normal business assumptions"
+      ],
+      "ruling": "Permissible (mubah)"
+    },
+    "legitimate_caution": {
+      "definition": "Protective measures based on patterns or strong indicators, without making definitive judgments",
+      "examples": [
+        "Being cautious with someone who has a history of lying (without assuming they're currently lying)",
+        "Taking precautions based on suspicious circumstances (while maintaining innocence until proven)",
+        "Parental vigilance"
+      ],
+      "ruling": "Permissible and sometimes required (wajib) as protection",
+      "key_distinction": "Caution in action while maintaining husn al-dhann in the heart"
+    }
+  },
+  "husn_al_dhann_requirement": {
+    "definition": "The obligation to think well of fellow Muslims and give benefit of doubt",
+    "quranic_basis": "Verse 24:12 - 'Why did the believing men and women not think good of themselves' (regarding ifk incident)",
+    "prophetic_guidance": "Make 70 excuses for your brother - if your heart is unable to do this, then blame yourself for the deficiency",
+    "scholarly_consensus": "There is ijma (consensus) that husn al-dhann toward Muslims whose righteousness is apparent is obligatory",
+    "practical_application": [
+      "When you see something questionable, seek the best interpretation",
+      "If someone's action is 99% likely bad but 1% could be good, hold to the 1%",
+      "Focus on their good deeds and overlook the ambiguous",
+      "Remember that Allah knows hearts, you do not"
+    ]
+  },
+  "incident_of_ifk": {
+    "event": "The slander against Aisha during Bani Mustaliq expedition (5 AH)",
+    "what_happened": "Aisha was left behind and returned to camp escorted by a young companion, Safwan ibn Mu'attal. Hypocrites spread rumors of impropriety. The slander lasted about a month before Quranic verses cleared her name.",
+    "quranic_response": "Surah An-Nur 24:11-20 was revealed, including verse 12 which said believers should have immediately thought well of Aisha and rejected the slander",
+    "lesson": "This is the prime example of what husn al-dhann looks like in practice - when faced with rumors about a righteous person, immediately think the best",
+    "punishment_established": "80 lashes for those who spread the slander without four witnesses (qadhf)"
+  },
+  "umar_example": {
+    "incident": "Umar once looked through a window and saw a man with a woman and wine. The man said, 'O Amir al-Mu'minin, if I have committed one sin, you have committed three: Allah says do not spy, and you spied; He says enter houses from their doors, and you climbed; He says do not enter houses without permission, and you entered without permission.'",
+    "umar_response": "Umar admitted his wrong, pardoned the man, and left",
+    "lesson": "Even when suspicion is confirmed, the means of confirmation may be sinful (spying). The end does not justify the means."
+  },
+  "scholarly_positions": {
+    "imam_nawawi": "Some suspicion is obligatory to avoid (haram), such as baseless negative thoughts about Muslims. Some suspicion is recommended to have, such as caution in uncertain situations. The verse addresses the first type.",
+    "ibn_hajar": "The statement 'some assumption is sin' means that which has no basis or evidence. As for suspicion based on clear signs and strong indicators, this is not the prohibited type, but one should still not act on it without verification.",
+    "ibn_kathir": "The command 'avoid much assumption' means avoid acting on negative suspicion about your believing brothers without evidence. Keep your opinion to yourself and do not build actions upon it."
+  },
+  "relationship_to_spying": {
+    "connection": "Suspicion leads to spying - when you suspect someone of evil, you are tempted to investigate and verify your suspicion",
+    "prohibition_of_both": "The verse prohibits both: (1) entertaining the suspicion in your heart, and (2) acting on it by investigating",
+    "hadith_connection": "The Prophet's ﷺ hadith always mentions suspicion and spying together, showing the causal link"
+  },
+  "modern_challenges": {
+    "social_media": "Constant exposure to partial information, out-of-context posts, and others' opinions makes it easy to form negative suspicions",
+    "news_and_rumors": "24-hour news cycle and viral rumors require constant vigilance against baseless suspicion",
+    "workplace": "Office politics and competition can breed suspicion",
+    "family_relations": "Misunderstandings and communication gaps can lead to suspicion between family members",
+    "islamic_response": "Verify before believing (49:6), think well until proven otherwise, seek clarification directly"
+  },
+  "expiation_and_remedy": {
+    "for_the_sin": [
+      "Recognize that the suspicion is from Shaytan",
+      "Seek refuge in Allah from such thoughts",
+      "Immediately replace with husn al-dhann",
+      "Make dua for the person you suspected",
+      "Remember your own faults instead of focusing on others",
+      "Repent to Allah (tawbah)"
+    ],
+    "prophetic_teaching": "If a bad thought about your brother comes to you, increase your good opinion of him and make dua for him"
+  },
+  "wisdom_and_benefits": {
+    "individual_level": [
+      "Purifies the heart from negativity",
+      "Protects from sin of wrongful judgment",
+      "Brings peace of mind",
+      "Increases Allah's mercy toward you (as you show mercy to others)"
+    ],
+    "community_level": [
+      "Maintains trust and cohesion",
+      "Prevents false accusations",
+      "Protects reputations",
+      "Creates atmosphere of mutual respect",
+      "Breaks cycle of suspicion, spying, and backbiting"
+    ],
+    "spiritual_level": [
+      "Teaches tawakkul (reliance on Allah, not on assumptions)",
+      "Develops good character",
+      "Reflects Allah's attribute of mercy",
+      "Prepares for Day of Judgment when intentions are revealed"
+    ]
+  },
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "This prohibition is foundational to Islamic social ethics. It addresses the internal state (what you think) before the external actions (spying, backbiting). The distinction between prohibited baseless suspicion and legitimate caution is crucial - Islam doesn't require naivety, but it requires justice. The incident of ifk provides the clearest practical example of how husn al-dhann should operate even in the face of apparent evidence. The Prophet's statement that suspicion is 'the most false of speech' is profound - though suspicion is silent (in the heart), it is more false than spoken lies because it masquerades as insight or wisdom while being baseless conjecture."
+}

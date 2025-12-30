@@ -76,7 +76,7 @@ def validate_commit(filepath, all_commits, all_branches):
 
     # Source IDs format
     for sid in data.get('source_ids', []):
-        if not any(sid.startswith(p) for p in ['quran:', 'hadith:', 'tafsir:', 'scholarly:']):
+        if not any(sid.startswith(p) for p in ['quran:', 'hadith:', 'tafsir:', 'scholarly:', 'historical:']):
             warnings.append(f"Unusual source_id format: {sid}")
 
     # Affects section

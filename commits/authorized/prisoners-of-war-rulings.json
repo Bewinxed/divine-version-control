@@ -1,33 +1,32 @@
 {
   "id": "prisoners-of-war-rulings",
-  "parent_ids": ["spoils-legislation"],
+  "parent_ids": [
+    "spoils-legislation"
+  ],
   "branch_id": "main",
-
   "title": "Prisoners of War Treatment and Ransom Rulings",
   "description": "Allah established rulings regarding prisoners of war (asra) captured at the Battle of Badr. The ruling addressed the debate between Abu Bakr (who suggested taking ransom) and Umar (who suggested execution of enemy leaders). Allah admonished that taking many prisoners before thoroughly subduing the enemy shows preference for worldly gain over the Hereafter. However, Allah permitted ransom due to a prior decree allowing it, and Muslims were allowed to benefit from the ransom lawfully. This established the principle that prisoners may be ransomed, but the primary objective must be establishing Islam firmly, not material gain. The Prophet accepted ransom for most Badr prisoners, with some freed in exchange for teaching Muslims to read and write.",
-
   "authorized": true,
   "change_type": "addition",
   "category": "fiqh",
-
   "prophet": "Muhammad",
   "revelation_source": "quran",
-
   "affects": {
     "topic": "prisoners_of_war_treatment",
     "previous_state": "No Islamic ruling on treatment of prisoners of war",
     "new_state": "Prisoners may be taken but not as primary goal; ransom is permitted by prior divine decree; balance between mercy and establishing Islam firmly; worldly gain must not override religious objectives"
   },
-
-  "ayat_ids": ["8:67", "8:68", "8:69"],
-
+  "ayat_ids": [
+    "8:67",
+    "8:68",
+    "8:69"
+  ],
   "source_ids": [
     "quran:8:67",
     "quran:8:68",
     "quran:8:69",
-    "event:rev-battle-badr"
+    "historical:battle-badr"
   ],
-
   "created_at": "2025-12-29T12:00:00Z",
   "updated_at": "2025-12-29T12:00:00Z",
   "status": "complete",

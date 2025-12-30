@@ -1,0 +1,185 @@
+{
+  "id": "maintenance-nafaqah",
+  "parent_ids": [
+    "marriage-legislation"
+  ],
+  "branch_id": "main",
+  "title": "Nafaqah - Husband's Obligation to Provide Maintenance",
+  "description": "Allah established the husband's comprehensive obligation to provide maintenance (nafaqah) for his wife, covering housing, food, clothing, and reasonable needs according to his financial means. Quran 65:6-7 commands: 'Lodge them [divorced women in ʿiddah] where you dwell according to your means... Let a man of wealth spend from his wealth, and he whose provision is restricted - let him spend from what Allah has given him. Allah does not charge a soul except [according to] what He has given it.' This establishes tiered obligation based on financial capacity. The nafaqah is wife's RIGHT, not husband's charity - she can demand it legally. The obligation continues as long as marriage exists and wife fulfills her marital duties (makes herself available, doesn't engage in nushūz/defiance). The nafaqah includes: (1) Suitable housing - private residence befitting family's status, (2) Food - adequate nutritious meals according to local customs, (3) Clothing - appropriate clothing for seasons and occasions, (4) Reasonable personal needs - hygiene items, household basics, medical care. The standard is 'bil-maʿrūf' (according to what is acceptable/customary) based on husband's wealth and local norms. Wealthy husband provides more; poor husband provides basic minimum. Wife is not obligated to spend her own wealth on household - even if wealthy, maintenance is husband's duty. The Prophet ﷺ told Hind bint ʿUtbah whose husband was miserly: 'Take what is sufficient for you and your children according to what is reasonable' (Bukhari 5364, Muslim 1714).",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "marital_maintenance_obligations",
+    "previous_state": "Pre-Islamic customs varied - some men provided well, others neglected wives. Women had no legal recourse to demand maintenance. Wealthy women sometimes had to use own wealth for household.",
+    "new_state": "Husband's maintenance obligation made legally binding religious duty: must provide housing, food, clothing, and reasonable needs according to his financial capacity. Wife's right to nafaqah is enforceable - she can seek judicial intervention if husband fails to provide. Wife's personal wealth remains hers; she's not obligated to spend it on household."
+  },
+  "quranic_basis": {
+    "primary_verses": {
+      "65_6": "'Lodge them [in ʿiddah] where you dwell according to your means and do not harm them in order to oppress them. And if they should be pregnant, then spend on them until they give birth.' - Establishes housing and spending obligations even for divorced women in ʿiddah.",
+      "65_7": "'Let a man of wealth spend from his wealth, and he whose provision is restricted - let him spend from what Allah has given him. Allah does not charge a soul except [according to] what He has given it. Allah will bring about, after hardship, ease.' - Tiered obligation based on financial capacity.",
+      "2_233": "'Upon the father is their [mothers'] provision and their clothing according to what is acceptable.' - Establishes provision/clothing obligation for nursing mothers.",
+      "4_34": "'Men are in charge of women by [right of] what Allah has given one over the other and what they spend [for maintenance] from their wealth.' - Links male authority to spending obligation."
+    },
+    "key_principles": [
+      "Housing obligation - 'lodge them where you dwell'",
+      "According to means - wealthy provide more, poor provide basic",
+      "No harm/oppression - cannot withhold to hurt wife",
+      "Pregnant women entitled to full maintenance",
+      "Bil-maʿrūf standard - according to what is reasonable/customary",
+      "Allah doesn't burden beyond capacity - adjusted to husband's means"
+    ]
+  },
+  "components_of_nafaqah": {
+    "housing": {
+      "requirement": "Must provide suitable private residence",
+      "standard": "Where he dwells - similar to his own living standards",
+      "privacy": "Should have privacy - not forced to live with in-laws unless she agrees",
+      "safety": "Must be safe, clean, appropriate to climate and locality",
+      "utilities": "Includes water, electricity, heating/cooling as needed",
+      "furniture": "Basic necessary furniture and household items",
+      "proportionate_to_wealth": "Wealthy: comfortable home. Poor: basic shelter. Must match his means."
+    },
+    "food": {
+      "requirement": "Adequate nutritious food daily",
+      "standard": "According to local customs and family's socioeconomic level",
+      "quality": "Good quality food - from 'what the family eats', not inferior",
+      "quantity": "Sufficient for sustenance and health",
+      "variety": "Reasonable variety according to norms - not just bread and water",
+      "special_needs": "Dietary needs, pregnancy cravings (reasonable), medical dietary requirements"
+    },
+    "clothing": {
+      "requirement": "Appropriate clothing for seasons and occasions",
+      "standard": "According to customary standards for her social status and locality",
+      "occasions": "Daily wear, going out, seasonal (winter/summer), religious occasions",
+      "modesty": "Islamic requirements for modest covering",
+      "quality": "Good quality befitting family status, not inferior/worn",
+      "replacement": "When worn out or seasons change, replaced appropriately"
+    },
+    "personal_needs": {
+      "hygiene": "Soap, shampoo, feminine hygiene products, basic personal care items",
+      "medical": "Medical care, medications, treatments as needed",
+      "household_basics": "Cleaning supplies, cooking utensils, necessities for household management",
+      "reasonable_requests": "Items that are customary and reasonable for family's status",
+      "servants_if_norm": "If wife comes from family that has servants and husband can afford, he should provide (debated among scholars)"
+    }
+  },
+  "standard_bil_maruf": {
+    "meaning": "'Bil-maʿrūf' = according to what is acceptable, customary, reasonable, recognized as good",
+    "factors_determining": [
+      "Husband's financial capacity - wealthy vs. poor",
+      "Wife's social background - princess needs differ from peasant",
+      "Local customs and norms - varies by culture and region",
+      "Time period - standards change over time",
+      "Specific circumstances - pregnancy, illness, children's needs"
+    ],
+    "three_tiers": {
+      "wealthy_husband": "Should provide comfortable life - spacious housing, abundant food, quality clothing, servants if customary, luxuries according to status",
+      "middle_husband": "Provides adequate moderate lifestyle - decent housing, sufficient food, appropriate clothing, basic needs met",
+      "poor_husband": "Provides minimum necessary - basic shelter, basic food, basic clothing. Even if poor, must provide something according to his means."
+    },
+    "not_wifes_desires": "Standard is customary norm, not wife's unlimited wants. If she demands Lamborghini but husband's means are bicycle, he provides bicycle-level transport.",
+    "not_husbands_miserliness": "Cannot provide less than his means allow just to save money. If wealthy but provides poverty-level, he's sinful and she can complain."
+  },
+  "wifes_rights": {
+    "legal_entitlement": "Nafaqah is wife's LEGAL RIGHT, not charity. She can demand it and seek judicial enforcement.",
+    "her_wealth_protected": "Wife's personal wealth remains hers. She's not obligated to spend it on household even if rich and husband is poor.",
+    "can_work": "If wife works, her income is hers. Husband still obligated to provide nafaqah (unless she agrees to contribute).",
+    "withholding_intimacy": "If husband doesn't provide nafaqah, wife can withhold herself (some scholars permit this as bargaining right)",
+    "judicial_recourse": "Can take husband to Islamic court for non-payment of nafaqah",
+    "nafaqah_debt": "Unpaid nafaqah becomes debt on husband that accumulates and must be paid",
+    "divorce_grounds": "Prolonged failure to provide nafaqah can be grounds for judicial divorce (fasakh)",
+    "hind_precedent": "Prophet ﷺ told Hind bint ʿUtbah to take from husband's wealth what's sufficient for her and children 'bil-maʿrūf' when husband was miserly (Bukhari 5364) - establishes self-help right in extreme cases"
+  },
+  "husbands_obligations": {
+    "primary_duty": "Nafaqah is fundamental duty tied to marriage contract",
+    "cannot_delegate": "Cannot say 'go work for your food' - his obligation regardless of her abilities",
+    "continuous": "Obligation continues throughout marriage as long as she's available and not rebellious (nāshiz)",
+    "even_if_rich_wife": "Even if wife is wealthier than him, he must provide from his means",
+    "proportionate": "Rich husband provides rich lifestyle, poor husband provides poor lifestyle - each according to capacity",
+    "no_excess_burden": "Not required beyond his financial capacity (65:7)",
+    "if_unable": "If genuinely unable (poverty, unemployment), she can seek judicial help or divorce, but he's not sinful for genuine inability. Sinful if able but refuses.",
+    "tied_to_qiwamah": "4:34 links men's authority to 'what they spend from their wealth' - leadership tied to financial responsibility"
+  },
+  "when_nafaqah_not_owed": {
+    "nushuz": "If wife is rebellious (nāshiz) - refuses to fulfill marital duties without valid excuse, leaves home without permission, prevents intimacy unjustly - she loses nafaqah rights during rebellion period",
+    "before_consummation_if_she_refuses": "If marriage contracted but she refuses to move to marital home or consummate without valid excuse, nafaqah may not be owed until she makes herself available (disputed)",
+    "after_irrevocable_divorce_if_not_pregnant": "After irrevocable divorce, if wife is not pregnant, majority scholars say no nafaqah (disputed - some say housing still required)",
+    "wife_traveling_without_permission": "If wife travels without husband's permission for non-emergency, may lose nafaqah during that period",
+    "wife_imprisoned_for_crime": "If wife is imprisoned for crime, husband's nafaqah obligation may be suspended"
+  },
+  "nafaqah_in_divorce": {
+    "during_iddah_revocable": "Full nafaqah owed - housing, food, clothing (she's still technically wife during ʿiddah)",
+    "during_iddah_irrevocable_pregnant": "Full nafaqah required (65:6 - 'if they should be pregnant, spend on them until they give birth')",
+    "during_iddah_irrevocable_not_pregnant": "DISPUTED - Majority: no nafaqah for non-pregnant in irrevocable divorce. Some: basic housing. Shafi'i: housing but not food/clothing.",
+    "after_iddah": "No nafaqah owed - she's no longer wife",
+    "child_support": "Separate from nafaqah - father must support children after divorce"
+  },
+  "enforcement": {
+    "judicial_complaint": "Wife can complain to Islamic judge (qadi) about non-payment",
+    "judge_investigation": "Judge investigates husband's financial capacity",
+    "court_order": "Judge can order specific nafaqah amount based on husband's means and local norms",
+    "debt_accumulation": "If husband doesn't pay, it accumulates as debt he must repay",
+    "imprisonment": "Some Islamic legal systems historically jailed husbands for persistent nafaqah non-payment",
+    "forced_sale": "Judge may order sale of husband's assets to pay nafaqah",
+    "divorce_option": "Wife can request judicial divorce (fasakh/talaq tafwīḍ) if husband persistently fails to provide",
+    "self_help": "Hind hadith establishes limited self-help - wife can take what's reasonable from husband's accessible wealth if he's miserly"
+  },
+  "special_cases": {
+    "husband_traveling": "If husband travels for work/business, must leave nafaqah provision or send it regularly",
+    "husband_imprisoned": "If imprisoned, obligation continues from his wealth/income if any. If no wealth, wife may seek judicial dissolution.",
+    "husband_missing": "If husband missing (mafqūd), wife initially supported from his wealth if accessible. Long-term, may seek judicial declaration of presumed death and remarriage.",
+    "husband_disabled": "If disabled and unable to earn, provides from wealth if any. If truly unable, wife may seek divorce or agree to support herself.",
+    "polygamy": "Each wife entitled to nafaqah according to husband's means, divided fairly. Cannot impoverish one to enrich another.",
+    "wife_working": "Even if wife works and earns, husband's obligation continues unless she voluntarily agrees to waive it or contribute.",
+    "wife_disabled": "If wife is disabled/ill, husband's obligation continues and may include extra medical care costs.",
+    "separate_residences": "If couple lives separately by mutual agreement or necessity, husband still provides housing and nafaqah to her location."
+  },
+  "modern_applications": {
+    "dual_income_families": "Many modern Muslim couples both work. Wife can volunteer to contribute, but legally not obligated. Nafaqah remains husband's duty.",
+    "prenuptial_agreements": "Some couples specify nafaqah expectations in prenup, though Islamic minimum cannot be waived",
+    "secular_court_enforcement": "In Muslim-minority contexts, nafaqah can be pursued as spousal support in family court",
+    "calculating_amounts": "Modern Islamic courts use formulas considering income, family size, locality costs to determine nafaqah amounts",
+    "inflation_adjustment": "Fixed nafaqah amounts should be adjusted for inflation/cost of living increases",
+    "unemployment": "If husband loses job, nafaqah obligation continues at reduced level matching new capacity. Wife can choose to support family temporarily or seek judicial relief.",
+    "high_earning_wives": "Even if wife earns more than husband, his obligation continues from his means. Social expectation vs. legal obligation differ.",
+    "educational_expenses": "Children's education: DISPUTED - some include in nafaqah, others see as separate obligation. Generally father's responsibility.",
+    "luxury_vs_necessity": "Modern debates: Is internet necessity? Car? Smartphone? Determined by local norms and family status.",
+    "domestic_help": "If wife comes from background with domestic help and husband can afford, scholars debate obligation. General principle: provide comparable lifestyle."
+  },
+  "wisdoms": {
+    "family_stability": "Financial security allows wife to focus on family without economic stress",
+    "role_clarity": "Defines husband's primary financial responsibility for household",
+    "protects_wifes_wealth": "Wife keeps her own wealth for herself - not exploited for household",
+    "prevents_exploitation": "Wife cannot be left destitute while husband is comfortable",
+    "tiered_justice": "Rich and poor treated differently - each according to capacity, no rigid amounts",
+    "incentive_structure": "Links male authority (qiwāmah) to financial responsibility - with authority comes obligation",
+    "child_welfare": "Ensures stable home environment with adequate resources for children",
+    "prevents_abandonment": "Financial obligation makes abandonment costly - discourages neglect"
+  },
+  "ayat_ids": [
+    "2:233",
+    "4:34",
+    "65:6",
+    "65:7"
+  ],
+  "source_ids": [
+    "quran:2:233",
+    "quran:4:34",
+    "quran:65:6",
+    "quran:65:7",
+    "hadith:bukhari:5364",
+    "hadith:muslim:1714",
+    "hadith:bukhari:5207",
+    "hadith:abu_dawud:2137",
+    "tafsir:ibn_kathir:65:6",
+    "tafsir:qurtubi:65:6-7",
+    "tafsir:tabari:4:34"
+  ],
+  "created_at": "2025-12-30T12:00:00Z",
+  "updated_at": "2025-12-30T12:00:00Z",
+  "status": "complete",
+  "research_notes": "Nafaqah legislation establishes comprehensive financial rights and obligations in marriage, protecting wives from economic exploitation while holding husbands accountable to their means.\n\nQURAN 65:6-7 provides the framework. Verse 6: 'Lodge them where you dwell according to your means' (min ḥaythu sakantum min wujdikum) - the phrase 'according to your means' (min wujdikum) establishes proportionality. Wealthy man provides wealthy-level housing; poor man provides poor-level. The prohibition 'do not harm them in order to oppress them' (wa-lā tuḍārrūhunna li-tuḍayyiqū ʿalayhinna) specifically forbids withholding nafaqah as weapon to coerce or harm wife.\n\nVerse 7 is explicit about TIERED OBLIGATION: 'li-yunfiq dhū saʿatin min saʿatihi wa man qudira ʿalayhi rizquhu fa-l-yunfiq mimmā ātāhu llāh' (Let a man of wealth spend from his wealth, and he whose provision is restricted - let him spend from what Allah has given him). Then the mercy: 'lā yukallifu llāhu nafsan illā mā ātāhā' (Allah does not charge a soul except according to what He has given it). This prevents both extremes - rich man cannot be stingy claiming poverty; poor man cannot be demanded to provide like rich man.\n\nThe HIND HADITH (Bukhari 5364, Muslim 1714) is landmark case law. Hind bint ʿUtbah complained to Prophet ﷺ that her husband Abu Sufyan was miserly and didn't give sufficient nafaqah. The Prophet ﷺ told her: 'Khud hī mā yakfīki wa waladaki bil-maʿrūf' (Take what is sufficient for you and your child according to what is reasonable). This establishes: (1) Wife can complain about insufficient nafaqah, (2) She has right to 'sufficiency' (mā yakfī), (3) Standard is 'bil-maʿrūf' (reasonable), (4) In extreme cases, she can take from his accessible wealth without explicit permission if he's being miserly. Scholars debate extent of this self-help right - most say only in extremis when judicial recourse unavailable.\n\nThe BIL-MAʿRUF standard is flexible genius. It's not fixed amount (500 dirhams/month) but rather 'what is customary and acceptable.' This allows law to adapt across: time periods (Medieval vs. modern standards), cultures (Arabian vs. Indonesian norms), economic classes (nobility vs. merchants vs. laborers), individual circumstances (pregnancy, illness, children's needs). A Qurayshi aristocrat wife expects different standard than Bedouin wife - both entitled to 'bil-maʿrūf' for their respective contexts.\n\nThe WIFE'S WEALTH PROTECTION is revolutionary for 7th century. Pre-Islamic practices sometimes forced women to contribute their dowries or inheritances to household. Islam establishes: wife's mahr is hers, her inheritance is hers, her business income is hers, her wealth remains her private property. Even if she's rich and husband is poor, legally he must provide nafaqah from HIS means (she can voluntarily contribute, but not obligated). This gave women financial independence.\n\nThe CONNECTION TO QIWāMAH (4:34) - 'Men are in charge of women by what Allah has given one over the other and by what they spend from their wealth' - links male authority/responsibility to financial provision. The 'qawwāmūn' (maintainers/providers) role comes with 'spending from wealth' obligation. This creates balance: with authority comes financial burden. Husband leads but must PAY for the household.\n\nThe NUSHUZ exception: If wife is 'nāshiz' (rebellious - refuses marital duties without valid excuse, leaves home without permission, denies intimacy unjustly), she loses nafaqah rights during rebellion period. This prevents abuse - wife can't refuse all duties while demanding full support. But rebellion must be clear and unjustified. If wife has valid excuse (husband's abuse, illness, legitimate need to leave), she's not nāshiz.\n\nThe DIVORCE scenarios show complexity: (1) Revocable divorce during ʿiddah: Full nafaqah - she's technically still wife. (2) Irrevocable divorce, pregnant: Full nafaqah until delivery (65:6 explicit). (3) Irrevocable divorce, not pregnant: Disputed - majority say no nafaqah, some say housing only. The distinction: revocable divorce maintains marriage bond, so full rights continue. Irrevocable severs bond, so obligations end (except pregnancy).\n\nThe JUDICIAL ENFORCEMENT: Wife can take husband to qadi (Islamic judge). Judge investigates husband's income/wealth, determines appropriate nafaqah amount, orders payment. If husband refuses, historically could be: jailed, assets seized/sold, or wife granted judicial divorce. This makes nafaqah enforceable, not mere moral duty. Modern Islamic family courts continue this practice with formal proceedings.\n\nThe ACCUMULATING DEBT aspect: If husband fails to provide nafaqah for months, it accumulates as debt he owes wife. This debt must be repaid even after divorce. Wife can sue for back nafaqah. This prevents strategy of withholding support to coerce wife.\n\nThe POLYGAMY application: Husband with multiple wives must provide nafaqah to EACH according to his means, distributed fairly. Cannot impoverish wife #2 to lavish on wife #1. Each entitled to bil-maʿrūf for her status. If he cannot afford to maintain multiple wives adequately, he shouldn't practice polygamy.\n\nMODERN DUAL-INCOME question: Many Muslim families have working wives. Islamically, wife's income is HERS. Husband's nafaqah obligation continues. Wife can VOLUNTARILY contribute (and many do for family welfare), but she's not legally required. In practice, many modern couples pool incomes by mutual agreement, but legal obligation remains husband's.\n\nThe UNEMPLOYMENT scenario: If husband loses job, his obligation continues at reduced level matching new (lower) capacity. Wife's options: (1) Support family temporarily from her own wealth voluntarily, (2) Be patient waiting for his situation to improve, (3) Seek judicial relief/divorce if hardship is severe and prolonged. Islamic courts consider genuine inability vs. willful refusal.\n\nThe MISSING HUSBAND (mafqūd) case: If husband disappears, wife initially supported from his accessible wealth. If no wealth and he's missing long-term, scholars allow judicial processes: after waiting period (varies: 4 years per some, until death is probable per others), she can be declared widow and remarry. The nafaqah issue is what often drives these cases - she needs support.\n\nThe MODERN CALCULATION methods: Contemporary Islamic courts use formulas considering: husband's net income, number of dependents, local cost of living indices, wife's background/social status. Example formula: 30-40% of husband's income for one wife (higher percentage for multiple dependents). This provides predictability while maintaining bil-maʿrūf principle.\n\nThe STANDARD OF LIVING question: Must husband maintain wife's pre-marriage standard if he's poorer than her family? DISPUTED. Some scholars: Yes, she married expecting comparable lifestyle. Others: No, nafaqah is according to HIS means, not her family's wealth. Practical: often negotiated pre-marriage - if princess marries poor man, understanding should exist.\n\nThe WISDOM is multifaceted: Financial security allows wife to focus on family/children without economic stress. Protects her wealth from exploitation. Creates clear responsibility structure. Makes abandonment/neglect costly. Ensures children live in adequately resourced household. Balances male authority with financial obligation. Prevents scenario of comfortable husband with destitute wife. The law protects the vulnerable (wife dependent on husband) while not overburdening (according to capacity)."
+}

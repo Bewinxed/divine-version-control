@@ -1,0 +1,257 @@
+{
+  "id": "mockery-prohibition",
+  "parent_ids": [
+    "seal-of-prophethood"
+  ],
+  "branch_id": "main",
+  "title": "Prohibition of Mockery, Insults, and Offensive Nicknames",
+  "description": "Allah prohibited mockery, insults, and offensive nicknames in Surah Al-Hujurat 49:11: 'O you who have believed, let not a people ridicule [another] people; perhaps they may be better than them; nor let women ridicule [other] women; perhaps they may be better than them. And do not insult one another and do not call each other by [offensive] nicknames.' This verse establishes comprehensive protection of human dignity in face-to-face interactions. Mockery (sukhriyyah) is forbidden because it humiliates others based on their appearance, speech, actions, poverty, or any characteristic - yet those being mocked may be superior in Allah's sight. The verse specifically addresses both men's gatherings and women's gatherings, showing this is a universal human tendency. Insulting (lamz) includes direct insults, indirect jabs, and gestures of contempt. Offensive nicknames (tanabuz bil-alqab) refers to calling people by names they dislike, especially those highlighting defects or past sins. The verse concludes that such behavior is 'fusooq' (evil wickedness) and those who don't repent are the wrongdoers (dhaalimoon). This legislation creates a culture of mutual respect, dignity, and honor within the Muslim community.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "ethics",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "interpersonal_ethics_dignity_respect",
+    "previous_state": "General teaching to honor and respect others, but no specific Quranic prohibition on mockery, insults, and offensive nicknames",
+    "new_state": "Mockery (sukhriyyah), insults (lamz), and offensive nicknames (tanabuz bil-alqab) explicitly prohibited; human dignity protected; behavior labeled as fusooq (wickedness)"
+  },
+  "ayat_ids": [
+    "49:11"
+  ],
+  "source_ids": [
+    "quran:49:11",
+    "quran:49:12",
+    "hadith:muslim:2564",
+    "hadith:abuDawud:4875",
+    "hadith:bukhari:6032"
+  ],
+  "revelation_context": {
+    "surah": "Al-Hujurat (The Chambers)",
+    "period": "Madani",
+    "approximate_date": "9 AH",
+    "historical_context": "Surah Al-Hujurat establishes comprehensive social ethics for the Muslim community. By 9 AH, the Muslim community was diverse - Arabs, non-Arabs, freed slaves, Muhajirun, Ansar, various tribes - creating potential for ethnic, class, and factional mockery. This verse addresses the human tendency to belittle others, establishing that true superiority is in taqwa (God-consciousness), not worldly attributes.",
+    "placement_in_surah": "Verse 11 begins the social ethics section, addressing face-to-face interactions (mockery, insults, nicknames), followed by verse 12 on hidden sins (suspicion, spying, backbiting), then verse 13 on the equality of all humans before Allah."
+  },
+  "key_terms": {
+    "sukhriyyah": {
+      "arabic": "سُخْرِيَّة",
+      "root": "س خ ر (s-kh-r)",
+      "meaning": "Mockery, ridicule, making fun of, derision",
+      "technical_definition": "Belittling others in a way that makes them appear contemptible, whether through words, gestures, or imitation",
+      "examples": [
+        "Making fun of someone's appearance",
+        "Mocking speech impediments or accents",
+        "Ridiculing someone's poverty or lack of education",
+        "Laughing at someone's mistakes",
+        "Imitating someone to make others laugh at them"
+      ]
+    },
+    "lamz": {
+      "arabic": "لَمْز",
+      "root": "ل م ز (l-m-z)",
+      "meaning": "Insulting, finding fault, criticizing with contempt",
+      "scope": "Both verbal insults and non-verbal gestures (pointing, eye-rolling, facial expressions of contempt)",
+      "distinction_from_gheebah": "Lamz is to the face; gheebah is behind the back"
+    },
+    "tanabuz_bil_alqab": {
+      "arabic": "تَنَابُز بِالْأَلْقَابِ",
+      "literal": "Calling each other by nicknames",
+      "technical_meaning": "Calling someone by a nickname they dislike, especially one that highlights a defect, past sin, or negative trait",
+      "examples": [
+        "Calling someone by a name related to past sins (even if repented)",
+        "Using nicknames that highlight physical defects",
+        "Ethnic or tribal slurs",
+        "Calling converts by their old religious names to shame them"
+      ]
+    },
+    "fusooq": {
+      "arabic": "فُسُوق",
+      "meaning": "Wickedness, evil conduct, transgression, departure from obedience",
+      "significance": "This is the term used in the verse to characterize mockery/insults/offensive nicknames - showing its severity"
+    }
+  },
+  "quranic_context": {
+    "full_verse_49_11": "O you who have believed, let not a people ridicule [another] people; perhaps they may be better than them; nor let women ridicule [other] women; perhaps they may be better than them. And do not insult one another and do not call each other by [offensive] nicknames. Wretched is the name of disobedience after [one's] faith. And whoever does not repent - then it is those who are the wrongdoers.",
+    "structure": {
+      "address": "Ya ayyuha alladhina amanu - O you who have believed (direct address to Muslims)",
+      "prohibition_1": "Let not men mock men",
+      "reason_1": "Perhaps they are better than them (in Allah's sight)",
+      "prohibition_2": "Nor women mock women",
+      "reason_2": "Perhaps they are better than them",
+      "prohibition_3": "Do not insult one another (lamz - both genders)",
+      "prohibition_4": "Do not use offensive nicknames",
+      "characterization": "Wretched is the name of 'wickedness' after faith",
+      "warning": "Whoever does not repent - they are the wrongdoers (dhaalimoon)"
+    },
+    "gendered_address": {
+      "men_and_women_separately": "The verse addresses men and women separately regarding mockery",
+      "reason": "Both men's gatherings and women's gatherings can fall into this sin",
+      "universal_application": "Shows this is a human tendency regardless of gender"
+    }
+  },
+  "hadith_evidence": [
+    {
+      "source": "Sahih Muslim 2564",
+      "narration": "Abu Huraira reported Allah's Messenger ﷺ as saying: 'It is enough evil for a Muslim to look down upon his brother Muslim. All of a Muslim is sacred to another Muslim: his blood, his property, and his honor.'",
+      "key_teaching": "Looking down on others (which is the essence of mockery) is sufficient evil; honor is sacred like blood and property"
+    },
+    {
+      "source": "Abu Dawud 4875",
+      "narration": "The Prophet ﷺ said in his Farewell Sermon: 'Your blood, your property, and your honor are sacred to you like the sacredness of this day of yours, in this month of yours, in this city of yours.'",
+      "significance": "Said during the Farewell Pilgrimage - among the final comprehensive teachings - establishing sanctity of honor"
+    },
+    {
+      "source": "Sahih Bukhari 6032",
+      "narration": "The Prophet ﷺ said: 'He who has in his heart even an atom's weight of pride shall not enter Paradise.' A man said, 'But a man likes that his dress should be fine, and his shoes should be fine.' He said, 'Verily, Allah is Beautiful and loves beauty. Pride is to reject the truth and look down upon people.'",
+      "connection": "Mockery stems from pride and looking down on others - the essence of kibr"
+    },
+    {
+      "source": "Tirmidhi 2502",
+      "grading": "Hasan Sahih",
+      "narration": "Abdullah ibn Mas'ud reported: The Messenger of Allah ﷺ said: 'The believer does not insult the honor of others, nor curse, nor commit fahishah (indecency), nor is he foul.'",
+      "teaching": "Direct prohibition of insulting and foul language as contrary to the character of a believer"
+    }
+  ],
+  "reasons_for_prohibition": {
+    "stated_in_verse": {
+      "perhaps_better": "The one you mock may be better than you in Allah's sight",
+      "hidden_reality": "You see outward appearance; Allah sees hearts and deeds",
+      "spiritual_danger": "By mocking someone better than you, you invite Allah's displeasure"
+    },
+    "from_hadith_and_tafsir": {
+      "sacred_honor": "Every Muslim's honor is sacred (hadith above)",
+      "kibr_pride": "Mockery stems from arrogance and pride - major sins",
+      "harms_brotherhood": "Destroys the bond of Islamic brotherhood",
+      "creates_enmity": "Leads to hatred, revenge, and social discord",
+      "divine_warning": "Those who don't repent are labeled 'wrongdoers' (dhaalimoon)"
+    }
+  },
+  "asbab_al_nuzul": {
+    "incident_of_bani_tameem": {
+      "narration": "It is narrated that some Companions mocked certain poor Muslims, including those wearing simple garments or of humble status. The verse was revealed prohibiting this behavior.",
+      "source": "Ibn Kathir and al-Tabari mention various similar incidents"
+    },
+    "safiyyah_incident": {
+      "event": "Some wives of the Prophet mocked Safiyyah bint Huyayy for being daughter of a Jewish chief",
+      "response": "The Prophet ﷺ taught her to respond, 'My father is Harun (Aaron), my uncle is Musa (Moses), and my husband is Muhammad'",
+      "lesson": "Even lineage is no basis for mockery when Allah has honored someone with Islam"
+    },
+    "general_application": "While specific incidents may have prompted revelation, the verse is general in wording and eternally applicable"
+  },
+  "types_of_forbidden_mockery": {
+    "based_on_appearance": [
+      "Physical features (height, weight, looks)",
+      "Disabilities or defects",
+      "Clothing or poverty",
+      "Age (mocking elderly or youth)"
+    ],
+    "based_on_abilities": [
+      "Lack of knowledge or education",
+      "Speech impediments or accents",
+      "Clumsiness or mistakes",
+      "Professional or skill deficiencies"
+    ],
+    "based_on_background": [
+      "Ethnicity or race",
+      "Family or lineage",
+      "Past sins (especially after repentance)",
+      "Convert status"
+    ],
+    "based_on_circumstances": [
+      "Poverty or low social status",
+      "Trials or difficulties they face",
+      "Simple lifestyle or piety"
+    ]
+  },
+  "offensive_nicknames": {
+    "definition": "Any nickname the person dislikes",
+    "examples_from_classical_sources": [
+      "Calling someone by names related to their pre-Islamic past",
+      "Nicknames highlighting physical defects",
+      "Names referring to past sins they've repented from",
+      "Ethnic or tribal slurs",
+      "Calling someone 'Jew' or 'Christian' after they've accepted Islam as a taunt"
+    ],
+    "exception": "Nicknames that are liked or accepted by the person, or are honorific (like Abu Bakr, Ibn Taymiyyah, etc.)"
+  },
+  "verse_49_13_connection": {
+    "verse_13": "O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allah is the most righteous of you. Indeed, Allah is Knowing and Acquainted.",
+    "connection": "After prohibiting mockery and labels (v. 11), Allah establishes the true standard: taqwa (righteousness), not race, tribe, wealth, or lineage",
+    "message": "Since superiority is only in taqwa (which you cannot see), you have no basis to mock anyone",
+    "farewell_sermon_echo": "The Prophet ﷺ echoed this in his Farewell Sermon: 'No Arab has superiority over a non-Arab, nor does a non-Arab have superiority over an Arab; nor does a white have superiority over a black, nor does a black have superiority over a white - except by taqwa.'"
+  },
+  "scholarly_positions": {
+    "ibn_kathir": "Allah forbids the believers from mocking one another. Perhaps the one being mocked is better and more beloved to Allah than the one mocking, even if outwardly he appears lower in status, wealth, or physical appearance.",
+    "al_qurtubi": "Mockery is haram by consensus. It involves belittling the Muslim and making him appear despicable, which is oppression. The Prophet ﷺ said 'All of a Muslim is sacred to another Muslim.'",
+    "al_tabari": "The prohibition includes mockery through words, actions, and gestures. It also includes imitating someone to make others laugh at them.",
+    "ibn_uthaymin": "Mockery can occur through words, actions, or gestures. It is forbidden in all forms. Even winking or pointing in a way that belittles someone is included."
+  },
+  "modern_applications": {
+    "social_media": [
+      "Mocking memes about individuals",
+      "Cyberbullying and online ridicule",
+      "Comments mocking people's posts or photos",
+      "Creating parody accounts to ridicule"
+    ],
+    "workplace_and_school": [
+      "Bullying based on appearance or abilities",
+      "Making fun of accents or language skills",
+      "Mocking someone's ideas in meetings",
+      "Excluding or ridiculing the 'different' person"
+    ],
+    "comedy_and_entertainment": [
+      "Stand-up comedy that ridicules specific groups",
+      "Satirical content that crosses into mockery",
+      "Jokes about people's appearance or ethnicity"
+    ],
+    "general_interactions": [
+      "Sarcasm intended to hurt",
+      "Eye-rolling and dismissive gestures",
+      "Laughing at someone's sincere efforts",
+      "Using someone's weaknesses for entertainment"
+    ]
+  },
+  "permissible_vs_prohibited": {
+    "prohibited": {
+      "intent_to_belittle": "Any humor or comment intended to make someone appear contemptible",
+      "hurtful_even_if_joking": "Even if 'just joking,' if it hurts the person, it's prohibited",
+      "group_mockery": "Mocking an entire group (ethnic, social, etc.)"
+    },
+    "permissible": {
+      "light_humor": "Good-natured humor that doesn't belittle or hurt",
+      "self_deprecating": "Making fun of oneself (though excessive is makruh)",
+      "agreed_banter": "Among close friends where both parties enjoy and accept the banter",
+      "condition": "The moment someone is hurt or objects, it must stop immediately"
+    }
+  },
+  "repentance": {
+    "verse_ending": "And whoever does not repent - then it is those who are the wrongdoers",
+    "implication": "The sin can be forgiven through repentance, but failure to repent makes one a wrongdoer (dhaalim)",
+    "steps": [
+      "Stop the behavior immediately",
+      "Sincere repentance to Allah (tawbah)",
+      "Seek forgiveness from the person you mocked/insulted",
+      "Publicly praise them if you mocked them publicly",
+      "Commit never to repeat"
+    ]
+  },
+  "wisdom_and_benefits": {
+    "individual_dignity": "Protects every person's inherent worth and honor",
+    "social_cohesion": "Prevents divisions and enmity in the community",
+    "humility": "Trains believers to see themselves as potentially lower, not higher, than others",
+    "focus_on_taqwa": "Redirects attention from superficial attributes to what truly matters - righteousness",
+    "psychological_health": "Creates environment of acceptance and safety, not ridicule and shame",
+    "mirrors_divine_mercy": "Allah conceals faults; servants should not expose or mock them"
+  },
+  "relationship_to_other_hujurat_ethics": {
+    "verse_11": "Mockery, insults, nicknames (to the face)",
+    "verse_12": "Suspicion, spying, backbiting (behind the back)",
+    "verse_13": "All humans equal; only taqwa matters (foundation)",
+    "comprehensive_system": "Together they protect dignity in all scenarios: public (v11), private (v12), and establishing the true standard (v13)"
+  },
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "This prohibition is comprehensive and eternal. The verse addresses the core human tendency to elevate oneself by putting others down. The specific mention of both men and women shows this is a universal human weakness. The reasoning 'perhaps they are better than you' is profound - it forces the would-be mocker to confront the reality that apparent superiority (wealth, beauty, status) means nothing to Allah, and the apparently inferior person may be superior in taqwa. The connection to verse 13 (true nobility is in taqwa only) provides the theological foundation for this ethics. Modern applications to cyberbullying and social media mockery are straightforward extensions of the same principle. The label 'fusooq' (wickedness) and 'dhaalimoon' (wrongdoers) for those who don't repent shows how seriously Allah takes this sin."
+}

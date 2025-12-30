@@ -1,0 +1,119 @@
+{
+  "id": "mahr-legislation",
+  "parent_ids": [
+    "marriage-legislation"
+  ],
+  "branch_id": "main",
+  "title": "Mahr (Dower) - Mandatory Bridal Gift in Islamic Marriage",
+  "description": "Allah established the mahr (ṣadāq, bride-gift) as an essential component of Islamic marriage contract and an exclusive right of the bride in multiple Quranic verses. Quran 4:4 commands: 'And give the women [upon marriage] their bridal gifts graciously. But if they give up willingly to you anything of it, then take it in satisfaction and ease.' This revolutionized pre-Islamic practice where mahr went to the bride's father/guardian. Islam made the mahr the woman's personal property, not her family's. The mahr serves multiple purposes: (1) manifests husband's commitment and willingness to sacrifice for the marriage, (2) provides the wife with financial security, (3) elevates the woman's dignity by recognizing her value, (4) distinguishes lawful marriage from unlawful relationships. The amount has no maximum limit - can be as much as mutually agreed. The minimum is whatever has value - the Prophet ﷺ approved marriage with mahr of an iron ring, and another with teaching Quran. The mahr can be immediate (muqaddam) or deferred (muʾakhkhar), wholly or partially. The wife owns the mahr absolutely and it cannot be taken back except by her free choice. If the husband divorces before consummation, the wife receives half the mahr (2:237). If the wife initiates divorce (khulʿ), she typically returns the mahr.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "marital_rights_mahr",
+    "previous_state": "Pre-Islamic Arabia: mahr (called sadāq) was paid to bride's father/guardian, not to the bride herself. It was compensation to the father for losing her labor/presence. The woman had no ownership of it.",
+    "new_state": "Mahr made mandatory obligation upon the husband, paid TO THE WIFE as her exclusive personal property. The mahr cannot be given to her father/guardian unless she freely chooses to give it. This transformed the woman's status in marriage from commodity to dignified partner with financial rights."
+  },
+  "quranic_basis": {
+    "primary_verse": "4:4 - 'And give the women [upon marriage] their bridal gifts graciously (niḥlah). But if they give up willingly to you anything of it, then take it in satisfaction and ease.'",
+    "her_free_choice": "The 'willingly' clause establishes the mahr belongs to her; only by her free choice can husband benefit from it. No coercion permitted.",
+    "divorce_before_consummation": "2:237 - 'And if you divorce them before you have touched them and you have already specified for them an obligation [mahr], then [give] half of what you specified - unless they forego the right or the one in whose hand is the marriage contract foregoes it.'",
+    "no_taking_back": "4:20-21 - 'But if you want to replace one wife with another and you have given one of them a great amount [in gifts], do not take [back] from it anything. Would you take it in injustice and manifest sin? And how could you take it while you have gone in unto each other and they have taken from you a solemn covenant [mīthāq ghalīẓ]?'",
+    "temporary_marriage_requires_mahr": "4:24 - Even in what was initially mut'ah (later abrogated), mahr was required: 'And for that which you enjoy of them, give them their compensation as an obligation.'",
+    "mahr_for_slave_marriages": "4:25 - Even when marrying enslaved women, mahr required: 'And if you fear that you will not be just, then [marry] only one or those your right hands possess. That is more suitable that you may not incline [to injustice]. And give them their compensation according to what is acceptable.'"
+  },
+  "amount_of_mahr": {
+    "no_maximum": "Can be any amount mutually agreed upon. No upper limit. The Prophet ﷺ approved varying amounts.",
+    "minimum": "Anything that has value in Islamic law. Classical minimum: 10 dirhams (Hanafi). Majority: any valuable item.",
+    "small_mahr_examples": {
+      "iron_ring": "Prophet ﷺ married man to woman with mahr of iron ring: 'Look for something, even if it is an iron ring' (Bukhari 5135, Muslim 1425)",
+      "teaching_quran": "A man came wanting to marry but had nothing. Prophet ﷺ asked what Quran he knew. He knew some surahs. Prophet ﷺ said: 'I marry her to you for what you know of the Quran' (Bukhari 5087, 5135)",
+      "shoes": "Umar's daughter married with mahr of two shoes (reported in classical texts as example of minimal mahr)"
+    },
+    "large_mahr_examples": {
+      "prophets_wives": "Prophet ﷺ gave his wives 400-500 dirhams generally",
+      "umar_limiting_attempt": "Umar wanted to limit mahr amounts, but a woman challenged him citing 4:20 (giving 'qintar' - great amount). Umar admitted he was wrong and the woman was right. (Reported by Ibn Kathir and others - lesson that mahr amount is private right, not state-regulated)",
+      "wealthy_companions": "Some companions gave substantial amounts - Umar gave Ali 480 dirhams for marrying Fatimah"
+    },
+    "recommended": "Not excessive (to avoid hardship on grooms and class barriers to marriage), but not so minimal as to devalue the wife. The Prophet ﷺ said: 'The best of mahrs is the simplest/easiest' (Ibn Majah 1887 - hasan). Balance between honor and facilitation."
+  },
+  "types_and_timing": {
+    "muqaddam": "Prompt mahr - paid before or at time of marriage contract. Wife can refuse consummation until this is paid.",
+    "muakhkhar": "Deferred mahr - payment agreed for later time (specific date, at divorce, at husband's death, etc.). This becomes debt on husband.",
+    "split_payment": "Common practice: part immediate (muqaddam), part deferred (muakhkhar). For example: $5,000 now, $20,000 deferred (due at divorce or death).",
+    "payment_forms": "Can be cash, gold, property, or any asset with value. Should be clearly specified in contract."
+  },
+  "ownership_and_rights": {
+    "wife_exclusive_owner": "The mahr belongs entirely to the wife. It is her personal property to use, save, invest, or give away as she wishes.",
+    "family_has_no_claim": "Father, mother, siblings have no right to the mahr unless wife freely gives them some. This was revolutionary change from jahiliyyah.",
+    "husband_cannot_take_back": "4:20-21 prohibits taking back mahr even in divorce except in case of khul' (wife-initiated divorce) where she may return it as compensation.",
+    "gifting_back": "If wife freely chooses to gift some or all of mahr back to husband (4:4 - 'if they give up willingly'), he may accept it. But no pressure or coercion allowed.",
+    "inheritance": "If wife dies, the mahr (if paid) is part of her estate and is inherited per inheritance laws. If unpaid, it's a debt on husband that must be paid to her heirs.",
+    "divorce_rights": {
+      "talaq_before_consummation": "If husband divorces before consummation, wife gets half the specified mahr (2:237). The other half is remitted unless she forgoes her right.",
+      "talaq_after_consummation": "Wife keeps the entire mahr.",
+      "khul_divorce": "If wife initiates divorce (khul'), she typically returns the mahr as compensation to husband for releasing her from marriage. This is negotiated.",
+      "wife_fault_divorce": "If wife causes divorce through nushuz (serious disobedience), husband may seek return of mahr through khul' process."
+    }
+  },
+  "purposes_and_wisdoms": {
+    "commitment": "Demonstrates groom's seriousness and willingness to sacrifice for marriage. Distinguishes marriage from casual relationships.",
+    "financial_security": "Gives wife immediate capital/security. Especially important historically when women had limited earning opportunities.",
+    "dignity": "Elevates woman's value and dignity. She is not given away free; the mahr acknowledges her worth.",
+    "legal_distinction": "Differentiates lawful nikah from zinā (fornication). The mahr is part of what makes marriage a legal contract.",
+    "family_tie": "Creates material bond and interdependence between spouses, strengthening marriage.",
+    "deterrent_to_divorce": "Deferred mahr (muakhkhar) can deter hasty divorce by husband, as he must pay the deferred amount upon divorce."
+  },
+  "special_cases": {
+    "mahr_not_specified": "If couple marries without specifying mahr amount (rare and disliked but valid per majority), wife entitled to 'mahr al-mithl' - the customary mahr for women of her status, family, and locality.",
+    "mahr_al_mithl": "The comparable/customary mahr. Used when: (1) marriage contract doesn't specify amount, (2) specified amount is disputed, (3) in some fiqh schools for marriages without proper witnesses.",
+    "consummation_without_mahr_paid": "Marriage valid. Consummation establishes wife's right to full mahr even if not yet paid. It becomes debt on husband.",
+    "husband_dies_before_paying": "Mahr is debt on his estate, paid before inheritance distribution (debts are paid before heirs receive shares).",
+    "excessive_vs_insufficient": "No specific maximums/minimums in Shariah beyond 'anything of value.' Cultural norms vary. Excessive mahr can create barriers to marriage. Scholars recommend moderation.",
+    "bride_refuses_small_mahr": "She has right to refuse marriage if proposed mahr is unacceptable to her. Marriage requires mutual agreement including on mahr.",
+    "groom_cannot_afford_large_mahr": "Some cultures expect large mahrs creating hardship. Islamic teaching is simplicity. The Prophet ﷺ: 'The best marriage is the one that is simplest' (Ibn Majah 1887). Communities should avoid excessive mahr culture."
+  },
+  "modern_applications": {
+    "gold_jewelry": "Common form of mahr. Wife owns it absolutely. Family cannot claim it.",
+    "property": "House, land, car can be mahr. Must be clearly specified and legally transferred to her name.",
+    "stock_investments": "Modern forms of wealth like stocks, bonds, retirement account contributions can constitute mahr if agreed.",
+    "education_funding": "Some negotiate husband funding wife's education as part of mahr. Valid if clearly specified.",
+    "mahr_inflation": "Some cultures have problematic mahr inflation, pricing young men out of marriage. Scholars call for return to Prophetic simplicity.",
+    "written_contracts": "Modern practice documents mahr in written marriage contract (especially important in secular legal systems). Should specify: total amount, muqaddam (prompt), muakhkhar (deferred), payment schedule.",
+    "secular_legal_recognition": "In some jurisdictions, mahr is legally enforceable as part of pre-nuptial agreement. Muslims should document properly for both Islamic and civil validity."
+  },
+  "mahr_vs_dowry": {
+    "mahr_islamic": "Paid BY groom TO bride. Her property. Sign of honor and commitment.",
+    "dowry_south_asian": "Paid BY bride's family TO groom/groom's family. Cultural practice, NOT Islamic. In fact, contradicts Islamic teaching. Scholars condemn this practice as un-Islamic.",
+    "jahili_practice": "Pre-Islamic mahr went to bride's father. Islam changed this - mahr must go to bride herself. Any family taking daughter's mahr is sinful unless she freely gives it."
+  },
+  "ayat_ids": [
+    "4:4",
+    "4:20",
+    "4:21",
+    "4:24",
+    "4:25",
+    "2:237"
+  ],
+  "source_ids": [
+    "quran:4:4",
+    "quran:4:20",
+    "quran:4:21",
+    "quran:4:24",
+    "quran:4:25",
+    "quran:2:237",
+    "hadith:bukhari:5087",
+    "hadith:bukhari:5135",
+    "hadith:muslim:1425",
+    "hadith:ibn_majah:1887",
+    "tafsir:ibn_kathir:4:4",
+    "tafsir:qurtubi:4:4",
+    "tafsir:tabari:4:4"
+  ],
+  "created_at": "2025-12-30T11:00:00Z",
+  "updated_at": "2025-12-30T11:00:00Z",
+  "status": "complete",
+  "research_notes": "The mahr legislation represents one of Islam's most significant reforms of women's rights. Pre-Islamic Arabia treated the bride price (sadāq) as payment to the father for loss of his daughter - effectively commodifying women. Islam radically transformed this.\n\nQURAN 4:4 - 'And give the women their bridal gifts graciously (niḥlah)' - the key word is 'niḥlah' which means a gift given freely, not as price or compensation. This establishes mahr as gift TO THE WOMAN, not payment to her family. The verse commands giving it 'graciously' - with good will, not begrudgingly.\n\nThe phrase 'if they give up willingly to you anything of it' (4:4) establishes two principles: (1) The mahr belongs to her, (2) Only by her free choice, without coercion, can the husband benefit from any part of it. Classical scholars emphasize 'willingly' (ṭibnā) - must be genuine free choice, not family pressure or spousal coercion.\n\nQURAN 4:20-21 strongly prohibits taking back mahr: 'Would you take it in injustice and manifest sin? And how could you take it while you have gone in unto each other and they have taken from you a solemn covenant (mīthāq ghalīẓ)?' The term 'mīthāq ghalīẓ' (solemn covenant) is used only for most serious covenants - same term used for covenant with prophets. This elevates marriage and the mahr within it to sacred level.\n\nThe IRON RING hadith (Bukhari 5135) shows no amount is too small if given sincerely and accepted graciously. A man wanted to marry but had nothing. Prophet ﷺ asked if he had anything, even an iron ring. The point: the mahr must exist (distinguishing marriage from zinā), but its value can be minimal if that's what both parties agree to.\n\nThe TEACHING QURAN mahr (Bukhari 5087) shows mahr can be service, not just goods. The man had no wealth but knew some Quran. Prophet ﷺ said: 'I marry her to you for what you know of the Quran' - meaning he would teach her. This established that mahr can be education, teaching, or service with clear value.\n\nThe UMAR STORY is crucial: Umar (ra) as Caliph tried to limit mahr amounts, concerned about excessive costs. A woman stood in the mosque and challenged him, citing 4:20 where Allah mentions giving 'qinṭār' (heap/large amount) as mahr. Umar admitted: 'The woman is right, and Umar is wrong.' This established that mahr amount is private right between spouses, not subject to state regulation. It's social concern, not legal limit.\n\nThe MUQADDAM vs MUAKHKHAR system provides flexibility. Prompt mahr (muqaddam) gives wife immediate security and legal leverage (she can refuse consummation until paid). Deferred mahr (muakhkhar) serves as divorce deterrent - husband must pay it upon divorce, creating financial consequence for talaq. This protects women in cultures where men divorce easily.\n\nThe DIVORCE provisions (2:237) show divine justice: divorce before consummation = wife gets half mahr (she's released but compensated for the broken contract and social implications). Divorce after consummation = wife keeps full mahr (she fulfilled her side of marriage contract). KHUL' (wife-initiated divorce) typically involves returning mahr because she's seeking release - the mahr return is compensation to husband for agreeing to divorce.\n\nThe MAHR AL-MITHL concept (comparable mahr) protects women when no mahr was specified or specified amount is disputed. Courts can determine fair mahr based on bride's family status, education, beauty, locality customs. This prevents exploitation.\n\nThe PURPOSES are multifaceted: (1) LEGAL - distinguishes marriage from fornication, (2) FINANCIAL - provides wife security, (3) PSYCHOLOGICAL - demonstrates commitment, (4) SOCIAL - honors the woman, (5) SPIRITUAL - the 'solemn covenant' language shows marriage as sacred bond.\n\nMODERN ISSUES: (1) MAHR INFLATION in some cultures has made marriage unaffordable, contradicting Prophetic teaching of simplicity. Scholars strongly criticize this. (2) DOWRY PRACTICE (bride's family paying groom) in South Asian cultures is completely un-Islamic and condemned. It reverses Islamic teaching. (3) LEGAL ENFORCEABILITY in Western countries varies - some recognize mahr as prenup, others don't. Muslims should document for both Islamic and civil validity.\n\nThe WOMEN'S RIGHTS dimension: In 7th century Arabia, women had minimal rights. The mahr legislation: (1) made woman owner of substantial property at marriage start, (2) prevented fathers from profiting from daughters' marriages, (3) gave women financial independence within marriage, (4) created legal protection in divorce scenarios. This was revolutionary.\n\nThe contrast with DOWRY practice (common in South Asia but un-Islamic): Islamic mahr flows FROM groom TO bride (honors her). Dowry flows FROM bride's family TO groom (burdens her family and commodifies her). The Prophet ﷺ said: 'The best women are those with the most beautiful faces and the least expensive mahrs' (Bayhaqi - hasan chain). Scholars use this to critique both excessive mahr demands and dowry practices.\n\nThe BALANCE: Islam encourages reasonable mahr that honors the bride without creating barriers to marriage. The Prophet's ﷺ practice varied - his wives received 400-500 dirhams, some companions gave more, some gave less. The principle: agreed upon amount that demonstrates commitment without causing hardship or preventing marriage."
+}

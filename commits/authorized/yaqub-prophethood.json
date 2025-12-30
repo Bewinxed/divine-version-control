@@ -1,0 +1,57 @@
+{
+  "id": "yaqub-prophethood",
+  "parent_ids": [
+    "ishaq-prophethood"
+  ],
+  "branch_id": "ibrahimic-law",
+  "title": "Prophet Ya'qub (Israel) - Father of Twelve Tribes and Tawheed Covenant",
+  "description": "Allah granted prophethood to Ya'qub ibn Ishaq (Jacob, son of Isaac), grandson of Ibrahim. Ya'qub was given the additional name 'Israel' by Allah, and his twelve sons became the fathers of the twelve tribes of Bani Israel (Children of Israel). Ya'qub is most prominently featured in the Quran through the story of his son Yusuf, demonstrating profound patience (sabr) when separated from his beloved son for years, trusting in Allah's plan. On his deathbed, Ya'qub gathered his sons and made them bear witness to tawheed - the worship of One God - explicitly linking the pure monotheism of Ibrahim, Ismail, and Ishaq, and commanding his descendants to die only as Muslims (submitters to Allah). This deathbed testimony (Quran 2:132-133) established the covenant of tawheed for all Children of Israel. Allah made Ya'qub a righteous leader guiding by divine command, inspired him to do good deeds, establish prayer, and give zakah. Through Ya'qub's descendants came numerous prophets including Musa, Harun, Dawud, Sulaiman, and Isa.",
+  "authorized": true,
+  "change_type": "confirmation",
+  "category": "aqeedah",
+  "prophet": "Yaqub",
+  "revelation_source": "ibrahimic_revelation",
+  "affects": {
+    "topic": "covenant_of_tawheed_for_bani_israel",
+    "previous_state": "Prophetic lineage through Ishaq",
+    "new_state": "Formal covenant of tawheed established for Bani Israel through Ya'qub's final testimony; twelve tribes formed as basis of Israelite nation"
+  },
+  "confirms": {
+    "commit_id": "hanif-monotheism",
+    "notes": "Ya'qub's deathbed testimony (2:132-133) explicitly reaffirmed pure monotheism and commanded his sons to worship the One God of Ibrahim, Ismail, and Ishaq"
+  },
+  "source_ids": [
+    "quran:2:132-133",
+    "quran:12:1-111",
+    "quran:21:72-73",
+    "quran:19:49",
+    "quran:6:84",
+    "quran:38:45-47",
+    "quran:3:84",
+    "quran:12:67-68"
+  ],
+  "ayat_ids": [
+    "2:132",
+    "2:133",
+    "2:136",
+    "3:84",
+    "6:84",
+    "12:6",
+    "12:38",
+    "12:67",
+    "12:68",
+    "12:87",
+    "12:92",
+    "19:49",
+    "21:72",
+    "21:73",
+    "29:27",
+    "38:45",
+    "38:46",
+    "38:47"
+  ],
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:132-133: 'And this was the legacy that Ibrahim left to his sons, and so did Ya'qub; \"O my sons! Allah has chosen for you the [true] religion, then die not except in the Faith of Islam (as Muslims).\" Or were you witnesses when death approached Ya'qub? When he said to his sons, \"What will you worship after me?\" They said, \"We shall worship your God, the God of your fathers, Ibrahim, Ismail, and Ishaq, One God, and to Him we submit (as Muslims).\"' This deathbed testimony is crucial - Ya'qub ensured the continuation of pure monotheism among his descendants. Quran 12 contains extensive narrative of Ya'qub and Yusuf, showing Ya'qub's patience when losing Yusuf, his wisdom in advising his sons (12:67), and his unwavering trust in Allah (12:87). Quran 21:72-73: 'And We gave him Ishaq and Ya'qub in addition, and all [of them] We made righteous. And We made them leaders guiding by Our command.' Quran 19:49: 'And We gave him [Ibrahim] Ishaq and Ya'qub, and each [of them] We made a prophet.' Quran 29:27: 'And We gave to him [Ibrahim] Ishaq and Ya'qub and placed in his descendants prophethood and scripture.' Listed among chosen servants in 38:45-47. The twelve sons (tribes) are mentioned in various narrations, though not all named in Quran. Ya'qub's title 'Israel' means 'servant of Allah' or 'one who strives with Allah' according to Islamic tradition. His story emphasizes sabr (patience), tawakkul (reliance on Allah), hikma (wisdom), and above all, tawheed."
+}

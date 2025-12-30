@@ -1,0 +1,174 @@
+{
+  "id": "debt-documentation",
+  "parent_ids": [
+    "contracts-obligations"
+  ],
+  "branch_id": "main",
+  "title": "Dayn Documentation - Recording Debts and Contracts (Longest Ayah)",
+  "description": "Allah revealed the longest verse in the Quran (2:282 - 'Ayat al-Dayn', the Verse of Debt) legislating comprehensive debt documentation and contract witnessing procedures. This verse establishes mandatory written documentation for deferred-payment transactions, witness requirements, liability principles, and protections for both creditor and debtor. The verse commands: When you contract debt for a specified term, write it down. A scribe should write between the parties with justice. The scribe should not refuse to write. The one who owes (debtor) should dictate while fearing Allah and not diminishing anything of the obligation. If the debtor is incompetent/weak/unable, his guardian should dictate with justice. Two male witnesses, or one man and two women (so if one errs, the other can remind her). Witnesses must not refuse when called. Do not be too weary to write it down, whether small or large, including its specified term. This is more just in Allah's sight, more reliable for testimony, and more likely to prevent doubt. Exception: immediate hand-to-hand transactions need not be written. Verse 283 addresses taking collateral (rahn) if traveling and no scribe available. This legislation protects against disputes, fraud, and memory failures, establishing professional standards for business documentation that became foundation of Islamic commercial law and influenced global trade practices.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "debt_contract_documentation",
+    "previous_state": "Pre-Islamic Arabia relied primarily on oral agreements and trust. Disputes over debts were common. Witnesses used but no systematic documentation. Powerful could exploit weak in contract disputes.",
+    "new_state": "Comprehensive documentation system mandated: written contracts required for deferred-payment debts, specified witness requirements (two men or one man + two women), scribe procedures, debtor protections, creditor protections, collateral provisions. This created reliable commercial framework and reduced disputes."
+  },
+  "the_verse": {
+    "reference": "2:282 - Longest verse in Quran (approximately 550 words in Arabic)",
+    "arabic_opening": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰٓ أَجَلٍۢ مُّسَمًّۭى فَٱكْتُبُوهُ",
+    "translation_opening": "O you who have believed, when you contract a debt for a specified term, write it down",
+    "why_longest": "The extensive detail shows importance Allah places on protecting commercial transactions, preventing disputes, and establishing justice in business dealings",
+    "commands_within": [
+      "Write down deferred-payment debts",
+      "Scribe should write with justice",
+      "Debtor should dictate the terms",
+      "Scribe must not refuse",
+      "Fear Allah and don't diminish the obligation",
+      "Guardian dictates if debtor is incapable",
+      "Bring two male witnesses or one man and two women",
+      "Witnesses must not refuse when called",
+      "Write down all details, small or large, including term",
+      "Don't be weary of writing",
+      "Take collateral if traveling without scribe",
+      "If immediate hand-to-hand, no need to write"
+    ]
+  },
+  "key_requirements": {
+    "written_documentation": {
+      "when_required": "When you contract debt (tadāyantum bi-daynin) for a specified term (ilā ajalin musammā)",
+      "command": "Write it down (fa-uktubūhu) - imperative command, strongest language",
+      "what_to_write": "All terms: principal amount, interest (prohibited but replaced with profit-sharing in Islamic finance), payment schedule, term/deadline, collateral if any, parties' details",
+      "who_writes": "A scribe (kātib) - neutral party who writes with justice (bil-ʿadl)",
+      "language": "Clear unambiguous language both parties understand",
+      "copies": "Scholars recommend both parties get copies (implied in 'between them')"
+    },
+    "scribe_duties": {
+      "write_with_justice": "Must be fair, not favor one party over another",
+      "cannot_refuse": "'Let not the scribe refuse to write' - scribes have duty to assist in documentation",
+      "as_allah_taught_him": "'Let a scribe write between you with justice as Allah has taught him' - should write correctly and fairly",
+      "professional_obligation": "Establishes scribal profession as essential service to community",
+      "fee": "Scholars say scribe can charge reasonable fee for services"
+    },
+    "debtor_role": {
+      "must_dictate": "'Let the one who owes the right dictate' - debtor states the terms (to prevent creditor from adding unfair terms)",
+      "fear_allah": "'Let him fear Allah his Lord' - consciousness that Allah watches",
+      "dont_diminish": "'and not leave anything out of it' - must state full obligation truthfully, not try to reduce it",
+      "prevents_fraud": "By having debtor dictate, he cannot later claim he didn't agree or didn't understand"
+    },
+    "guardian_for_incapable": {
+      "if_debtor_incapable": "If debtor is 'safīh' (foolish/incompetent), 'ḍaʿīf' (weak), or unable to dictate",
+      "examples": "Minor, mentally disabled, very ill, doesn't speak language, uneducated",
+      "guardian_dictates": "His guardian (walī) must dictate with justice (bil-ʿadl)",
+      "protection": "Prevents exploitation of vulnerable parties"
+    }
+  },
+  "witness_requirements": {
+    "two_male_witnesses": "Primary option: two men (rajulayn)",
+    "one_man_two_women": "Alternative: one man and two women (rajul wa-imraʾatān)",
+    "qualification": "'From among those you accept as witnesses' (mimman tarḍawna min ash-shuhadāʾ) - must be reliable, trustworthy, Muslim (per most scholars)",
+    "women_explanation": "'So that if one of the two women errs, then the other can remind her' (an taḍilla iḥdāhumā fa-tudhakkira iḥdāhumā l-ukhrā)",
+    "scholarly_understanding": {
+      "context_7th_century": "In 7th century Arabia, women generally less involved in commercial transactions, less familiar with business terminology/practice",
+      "memory_backup": "Two women create backup system - if one forgets detail, other reminds. This is mercy/protection, not deficiency statement",
+      "not_all_contexts": "This specific to financial witness testimony. Other witness scenarios (zina accusation, etc.) have different rules",
+      "modern_application": "Contemporary scholars debate whether women experienced in business can serve as single witnesses given changed social reality. Traditional position maintains Quranic specification."
+    },
+    "witnesses_must_not_refuse": "'And let not the witnesses refuse when they are called' - civic duty to witness when requested",
+    "witness_reliability": "Must be ʿudūl (upright, trustworthy). Testimony of known liars/sinners not accepted."
+  },
+  "what_to_document": {
+    "small_and_large": "'And do not be [too] weary to write it, whether it is small or large' - even minor debts should be documented",
+    "specified_term": "'for its [specified] term' (ilā ajalihi) - deadline/payment schedule must be clearly stated",
+    "all_details": "Principal amount, terms, payment schedule, collateral if any, interest (prohibited in Islam), conditions",
+    "clarity": "Terms must be unambiguous to prevent later disputes"
+  },
+  "purposes_and_wisdoms": {
+    "most_just": "'That is more just in the sight of Allah' (dhālikum aqsaṭu ʿinda llāh) - closest to justice",
+    "most_reliable": "'and more reliable for testimony' (wa-aqwamu li-sh-shahādah) - written + witnessed testimony is strongest evidence",
+    "prevents_doubt": "'and more likely to prevent doubt among you' (wa-adnā allā tartābū) - reduces later disputes about terms",
+    "protects_creditor": "Creditor has written proof of debt and witnesses",
+    "protects_debtor": "Terms are clear, debtor dictated so cannot be misrepresented, witnesses ensure fairness",
+    "protects_witnesses": "Written document means witnesses don't rely solely on memory years later",
+    "social_stability": "Reduces commercial disputes, enables trust, facilitates trade",
+    "accountability": "Creates paper trail, discourages fraud when people know it's documented"
+  },
+  "exceptions": {
+    "immediate_transactions": "'Except when it is an immediate transaction which you conduct among yourselves' (illā an takūna tijāratan ḥāḍiratan tudīrūnahā baynakum) - if cash-on-delivery, immediate payment, no credit involved, documentation not required",
+    "hand_to_hand": "When both parties fulfill obligations immediately (payment and goods exchange simultaneously), writing not obligatory",
+    "witnessing_recommended": "'For there is no blame upon you if you do not write it. But take witnesses when you conclude a contract' (fa-laysa ʿalaykum junāḥun allā taktubūhā wa-ashhidū idhā tabāyaʿtum) - even immediate transactions should have witnesses"
+  },
+  "collateral_provisions": {
+    "verse_283": "Next verse (2:283) addresses collateral (rahn)",
+    "when_traveling": "'And if you are on a journey and cannot find a scribe, then a security deposit [should be] taken' (fa-rihānun maqbūḍah)",
+    "in_lieu_of_writing": "If travel prevents written documentation, collateral (pledge/pawn) can substitute",
+    "possession_required": "Maqbūḍah = possessed - creditor must take physical possession of collateral",
+    "trust_emphasized": "'But if one of you entrusts another, then let him who is entrusted discharge his trust' - even with collateral, trustworthiness (amānah) essential",
+    "modern_application": "Collateral/security for loans - mortgages, liens, pledges all derive from this principle"
+  },
+  "commercial_law_foundations": {
+    "professional_scribes": "Created class of professional scribes/notaries in Islamic civilization",
+    "witness_profession": "Established professional witnesses (shuhūd) who could be called for transactions",
+    "contract_law": "Foundation of Islamic contract law (ʿuqūd) with formality requirements",
+    "documentation_culture": "Islamic civilization became highly document-centric - contracts, waqf deeds, marriage contracts, divorce documents, etc.",
+    "trade_facilitation": "Reliable documentation enabled long-distance trade - Muslim merchants could enforce contracts across regions",
+    "legal_courts": "Created need for qadis (judges) who could adjudicate based on written contracts and witness testimony",
+    "influenced_global_commerce": "Islamic commercial documentation practices influenced European trade law through contact during Crusades and Reconquista"
+  },
+  "modern_applications": {
+    "written_contracts": "Modern business contracts, loan agreements, promissory notes all fulfill this Quranic command",
+    "notarization": "Notary publics serve scribe function - neutral party verifying and documenting",
+    "witness_signatures": "Contract witnesses, notary witnesses fulfill shahādah requirement",
+    "electronic_documentation": "Scholars generally permit electronic contracts and digital signatures as fulfilling written requirement",
+    "blockchain_smart_contracts": "Contemporary scholars discussing whether blockchain contracts fulfill transparency/witnessing requirements",
+    "islamic_banks": "Islamic financial institutions have extensive documentation for murābahah, ijārah, mushārakah contracts",
+    "microfinance": "Even small loans should be documented per 'small or large' command - microfinance institutions provide written loan agreements",
+    "verbal_contracts_validity": "Islamic law considers verbal contracts valid BUT writing is strongly recommended and sometimes required (deferred payment debts)",
+    "burden_of_proof": "In disputes, written documentation shifts burden - party denying must prove, not party asserting"
+  },
+  "fiqh_principles_derived": {
+    "kitābah_requirement": "Written documentation (kitābah) required for deferred-payment debts - this is wājib (obligatory) per majority madhabs",
+    "shahādah_requirement": "Witness testimony (shahādah) required for contracts - protects all parties",
+    "debtor_dictates": "Prevents creditor from unfairly stating terms - debtor must articulate what he owes",
+    "justice_standard": "Scribe must write with justice (bil-ʿadl) - cannot favor either party",
+    "small_debts_matter": "Even small amounts deserve proper documentation - prevents 'too small to bother' mentality that leads to disputes",
+    "specified_term_required": "Debt must have clear deadline (ajal musammā) - open-ended debts prohibited in sale contracts",
+    "rahn_permissibility": "Collateral/pledges permitted and encouraged when documentation not possible",
+    "amānah_emphasis": "Even with contracts and collateral, trustworthiness (amānah) remains core - 'let him who is entrusted discharge his trust' (2:283)"
+  },
+  "linguistic_and_legal_terms": {
+    "dayn": "Debt, obligation, loan",
+    "tadāyantum": "You contract debt with one another (mutual debt creation)",
+    "ajal_musammā": "Specified term, defined deadline",
+    "kātib": "Scribe, writer, notary",
+    "bil_adl": "With justice, fairly",
+    "shuhadāʾ": "Witnesses (plural of shāhid)",
+    "tardaw": "You accept, approve of (as reliable)",
+    "tadilla": "She errs, forgets, makes mistake",
+    "tudhakkir": "She reminds",
+    "rihān": "Collateral, security deposit, pledge",
+    "maqbūḍah": "Possessed, held (collateral must be in creditor's possession)",
+    "amānah": "Trust, trustworthiness, that which is entrusted"
+  },
+  "ayat_ids": [
+    "2:282",
+    "2:283"
+  ],
+  "source_ids": [
+    "quran:2:282",
+    "quran:2:283",
+    "hadith:bukhari:2287",
+    "hadith:bukhari:2292",
+    "hadith:muslim:1715",
+    "hadith:abu_dawud:3336",
+    "tafsir:ibn_kathir:2:282",
+    "tafsir:qurtubi:2:282",
+    "tafsir:tabari:2:282"
+  ],
+  "created_at": "2025-12-30T12:15:00Z",
+  "updated_at": "2025-12-30T12:15:00Z",
+  "status": "complete",
+  "research_notes": "Ayat al-Dayn (2:282) being the LONGEST verse in Quran (approximately 550 words) despite dealing with 'mundane' commercial matters demonstrates Allah's concern for justice in daily transactions. The level of detail shows that proper business conduct is fundamental to Islamic civilization, not secondary to worship.\n\nThe STRUCTURE of the verse is legislative masterpiece: (1) Command to write, (2) Scribe's role and duties, (3) Debtor's role in dictating, (4) Guardian provision for incapable, (5) Witness requirements with options, (6) Obligation of witnesses to serve, (7) Encouragement to write even small debts, (8) Rationale for requirements, (9) Exception for immediate transactions, (10) Recommendation to witness even immediate sales. This comprehensive coverage prevents loopholes.\n\nThe WRITTEN DOCUMENTATION command ('fa-uktubūhu') uses imperative, indicating strong obligation. Classical scholars debated whether this is wājib (obligatory) or mandūb (strongly recommended). Majority view: obligatory for deferred-payment debts to protect both parties. The phrase 'when you contract debt for a specified term' (idhā tadāyantum bi-daynin ilā ajalin musammā) specifically targets credit transactions, not immediate exchanges.\n\nThe SCRIBE's role is crucial. The verse says 'let a scribe write between you with justice' (wa-l-yaktub baynakum kātibun bil-ʿadl). The 'baynakum' (between you) indicates the scribe is neutral intermediary. The 'bil-ʿadl' (with justice) requires fairness - not favoring creditor or debtor. The phrase 'as Allah has taught him' (kamā ʿallamahu llāh) implies the scribe has knowledge/training and should use it properly. The command 'let not the scribe refuse to write' (wa-lā yaʾba kātibun an yaktuba) establishes civic duty - literate people should assist in documentation when called upon. This created professional scribe class in Islamic civilization.\n\nThe DEBTOR DICTATES principle is protective: 'Let the one who owes the right dictate' (wa-l-yumlili lladhī ʿalayhi l-ḥaqq). This prevents creditor from stating terms unfairly or adding conditions. By having debtor articulate the obligation, he cannot later claim ignorance or dispute terms. The requirements 'let him fear Allah' and 'not leave anything out' create divine accountability beyond legal enforcement.\n\nThe GUARDIAN provision shows mercy to vulnerable: 'If the one who owes the right is safīh or ḍaʿīf or unable to dictate, let his guardian dictate with justice.' The terms 'safīh' (foolish, incompetent), 'ḍaʿīf' (weak), and 'unable to dictate' cover: minors, mentally disabled, severely ill, illiterate, non-Arabic speakers in Arabic context. The guardian (walī) must be someone protecting the incompetent person's interests and must dictate 'with justice' - not exploiting the vulnerable party.\n\nThe WITNESS REQUIREMENTS are specific: 'And bring two witnesses from among your men (rajulayn). And if there are not two men, then one man and two women from among those whom you accept as witnesses' (mimman tarḍawna min ash-shuhadāʾ). The qualification 'whom you accept' means witnesses must be reliable (ʿudūl - upright, trustworthy). Known liars, habitual sinners, or biased parties are not accepted.\n\nThe TWO WOMEN explanation: 'so that if one of the two women errs, then the other can remind her' (an taḍilla iḥdāhumā fa-tudhakkira iḥdāhumā l-ukhrā). The verb 'taḍilla' means to err, forget, make mistake. The other 'reminds' (tudhakkira) her. Classical scholars explain this in 7th century context: women generally were not involved in commerce, unfamiliar with business terminology/practices, so two women create backup system. If one forgets a detail, the other reminds. This is MERCY/PROTECTION, ensuring accurate testimony.\n\nMODERN SCHOLARLY DEBATE on women witnesses: Some contemporary scholars argue that in modern contexts where women are educated in business and actively involved in commerce, the reason (lack of commercial experience) no longer applies, so one woman should suffice as one man. Traditional scholars maintain the Quranic specification is eternal regardless of societal changes. This debate continues. IMPORTANT: This ruling is specific to FINANCIAL/COMMERCIAL witness testimony. Other witness scenarios have different rules (e.g., zinā accusation requires four male witnesses).\n\nThe WITNESSES MUST NOT REFUSE command ('wa-lā yaʾba sh-shuhadāʾu idhā mā duʿū') establishes civic duty. When called to witness a transaction, one should not refuse. This creates communal responsibility for maintaining honest commerce.\n\nThe SMALL AND LARGE command ('wa-lā tasʾamū an taktubūhu ṣaghīran aw kabīran ilā ajalihi') is significant. Don't be 'weary/lazy' to write it down whether small or large amount. This prevents 'oh it's just $20, no need to formalize' mentality that later causes disputes. The clause 'ilā ajalihi' (to its term) emphasizes the deadline must be written.\n\nThe THREE WISDOMS stated: (1) 'dhālikum aqsaṭu ʿinda llāh' (that is more just in the sight of Allah) - closer to justice, (2) 'wa-aqwamu li-sh-shahādah' (and more reliable for testimony) - written + witnessed testimony is strongest evidence, (3) 'wa-adnā allā tartābū' (and more likely to prevent doubt) - reduces later disputes. These are utilitarian AND moral justifications.\n\nThe IMMEDIATE TRANSACTION exception ('illā an takūna tijāratan ḥāḍiratan tudīrūnahā baynakum') shows the law's logic: if transaction is completed immediately (cash-and-carry, no credit), writing not obligatory. The risk factors (delayed payment, memory failure, death) don't exist in immediate exchange. But even then, 'take witnesses when you conclude a contract' - witnessing still recommended.\n\nThe COLLATERAL provision (2:283): 'If you are on a journey and cannot find a scribe, then a security deposit taken' (fa-rihānun maqbūḍah). The 'maqbūḍah' (possessed) is key - creditor must take physical possession of collateral, not just promise of collateral. This verse established rahn (pledge/pawn) as lawful. Modern applications: mortgages (house as collateral for loan), car loans (car as collateral), pawn shops, liens.\n\nThe TRUST emphasis even with collateral: 'But if one of you entrusts another, then let him who is entrusted discharge his trust' (fa-in amina baʿḍukum baʿḍan fa-l-yuʾaddi lladhī tumina amānatahu). Even when contracts are documented and collateral taken, TRUSTWORTHINESS (amānah) remains foundational. The system relies on moral character, not just legal enforcement.\n\nThe HISTORICAL IMPACT: This verse created documentation culture in Islamic civilization. Contracts, waqf deeds, marriage documents, divorce certificates, witness statements - all became standardized and archived. Islamic courts (maḥkamat) developed extensive records. This spread through trade - Muslim merchants carried contracts, European traders encountered this practice, and it influenced development of modern commercial law. Concepts like notarization, written contracts, witness requirements, collateral - all have roots in Quranic commercial legislation.\n\nMODERN APPLICATIONS: (1) WRITTEN CONTRACTS in business fully align with this verse. (2) NOTARY PUBLIC serves scribe function - neutral party verifying/documenting. (3) ELECTRONIC CONTRACTS - scholars generally permit as fulfilling 'written' requirement since permanence and verifiability are achieved. (4) BLOCKCHAIN/SMART CONTRACTS - ongoing scholarly discussion whether self-executing contracts fulfill transparency and witnessing requirements. (5) ISLAMIC BANKING documentation - murābahah, ijārah, mushārakah contracts are extensively documented per this verse. (6) MICROFINANCE - even small loans get written agreements.\n\nThe VERBAL CONTRACT question: Islamic law considers verbal contracts generally valid (offer-acceptance creates binding contract). But this verse establishes WRITING as obligatory for deferred-payment debts. So verbal debt contract is sinful (violates Quranic command) but may still be binding if both parties admit to it. However, in disputes, written documented contracts shift burden of proof - party with documentation is believed over party without.\n\nThe FIQH MAXIM: 'al-bayyinah ʿalā l-mudda'ī wa-l-yamīn ʿalā man ankara' (the proof is upon the claimant, and the oath is upon the denier). Written contracts provide 'bayyinah' (clear proof), strengthening claimant's case. Without documentation, disputes become oath-based, inviting dishonesty.\n\nThe verse's length and detail show that Islam is not only concerned with prayer and fasting, but equally with JUSTICE IN TRANSACTIONS. The fact that Allah devoted the longest Quranic verse to commercial documentation demonstrates that honest business dealings are fundamental to Islamic civilization."
+}

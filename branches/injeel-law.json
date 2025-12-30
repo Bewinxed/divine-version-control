@@ -2,33 +2,28 @@
   "id": "injeel-law",
   "name": "Injeel Law (Gospel Law)",
   "name_arabic": "شريعة الإنجيل",
-
   "authorized": true,
   "branch_type": "prophetic",
-
   "forked_from": "main",
   "fork_point_commit": "musa-v1-merge",
   "merged_to": "main",
   "merge_commit": "isa-v1-merge",
-
   "prophet": "Isa",
   "era_start": "~1 CE (Isa's mission begins)",
   "era_end": "~610 CE (Muhammad's ﷺ mission begins)",
-
   "protected": false,
   "stale": true,
   "still_active": false,
-
   "commit_ids": [
     "isa-confirms-tawheed",
     "dietary-relaxation-isa",
     "spirit-over-letter",
+    "isa-ascension",
     "mercy-emphasis",
-    "isa-ascension"
+    "zakariyyah-prayer",
+    "yahya-prophethood"
   ],
-
   "description": "The divine teachings revealed to Isa ibn Maryam (عليه السلام) through the Injeel (Gospel). Isa came confirming the Torah that preceded him (Quran 3:50) while making lawful some things that had been forbidden. His message emphasized the spirit of the law over rigid literalism, and mercy alongside justice. Isa was a prophet to Bani Israel, confirming pure tawheed - he never claimed divinity (Quran 5:116-117). He was not crucified but raised by Allah (Quran 4:157-158). After his ascension, his teachings were corrupted (christianity-tahreef branch).",
-
   "created_at": "2024-01-15T10:00:00Z",
   "updated_at": "2024-01-15T10:00:00Z",
   "status": "complete"

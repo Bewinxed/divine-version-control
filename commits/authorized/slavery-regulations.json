@@ -2,15 +2,13 @@
   "id": "slavery-regulations",
   "title": "Islamic Regulations on Bondage and Manumission",
   "category": "fiqh/social",
-  "type": "amendment",
-  "prophet": "muhammad",
+  "prophet": "Muhammad",
   "revelation_source": "quran_and_hadith",
   "chronology": {
     "primary_period": "medinan",
     "meccan_foundations": "Early emphasis on freeing slaves as virtuous act",
     "note": "Gradual transformation of slavery institution through legal restrictions and moral incentives"
   },
-  "parent_commits": ["prisoners-of-war-rulings"],
   "description": "Islamic legislation that fundamentally transformed the institution of slavery from what existed in pre-Islamic Arabia and ancient world. Rather than immediate abolition (which would have caused economic collapse), Islam restricted sources, expanded pathways to freedom, mandated humane treatment, and created strong incentives for manumission, establishing trajectory toward eventual elimination.",
   "summary": "Islam did not invent slavery - it was a universal institution in the ancient world. What Islam did was revolutionary: it drastically restricted who could be enslaved (only POWs from justified wars), gave slaves unprecedented rights and dignity, made freeing slaves one of the highest acts of worship, and created multiple obligatory and recommended pathways to manumission. The trajectory was clearly toward elimination through incremental reform.",
   "legal_rulings": {
@@ -424,8 +422,13 @@
     "orphan-protection",
     "inheritance-legislation"
   ],
-  "branch": "main",
-  "tags": ["muhammad-v1", "fiqh", "social-law", "meccan", "medinan"],
+  "tags": [
+    "muhammad-v1",
+    "fiqh",
+    "social-law",
+    "meccan",
+    "medinan"
+  ],
   "research_notes": {
     "confidence": "absolute",
     "primary_sources": "Extensive Quranic legislation and mutawatir hadith",
@@ -434,5 +437,38 @@
     "key_insight": "Islam didn't abolish slavery overnight, but it transformed it so fundamentally and created such strong incentives for freedom that it set the trajectory toward elimination. The proof: Islamic societies eventually moved away from slavery through these very mechanisms.",
     "historical_note": "The Companions competed in freeing slaves as the highest form of charity. Abu Bakr spent most of his wealth freeing slaves. This culture of liberation is Islam's real stance, not the institution itself.",
     "modern_application": "Contemporary scholars nearly universally agree the institution is ended. The rulings remain in books as historical fiqh, but POWs today are handled through Geneva Conventions and international law, which is consistent with Islamic principles of justice and mercy."
-  }
+  },
+  "parent_ids": [
+    "prisoners-of-war-rulings"
+  ],
+  "branch_id": "main",
+  "change_type": "amendment",
+  "authorized": true,
+  "affects": {
+    "topic": "slavery_regulations",
+    "previous_state": "Previous state varied",
+    "new_state": "Islam did not invent slavery - it was a universal institution in the ancient world. What Islam did was revolutionary: it drastically restricted who could be enslaved (only POWs from justified wars), gave slaves unprecedented rights and dignity, made freeing slaves one of the highest acts of worship, and created multiple obligatory and recommended pathways to manumission. The trajectory was clearly toward elimination through incremental reform."
+  },
+  "source_ids": [
+    "quran:90:12",
+    "quran:90:13",
+    "quran:24:33",
+    "quran:4:36",
+    "quran:2:177",
+    "quran:9:60",
+    "quran:4:92",
+    "quran:58:3",
+    "quran:5:89",
+    "hadith:bukhari:2517",
+    "hadith:muslim:1661",
+    "hadith:muslim:4079",
+    "hadith:bukhari:2548",
+    "hadith:bukhari:69",
+    "hadith:muslim:4082",
+    "hadith:bukhari:5224",
+    "hadith:abudawud:5155",
+    "hadith:ibnmajah:2692",
+    "hadith:tirmidhi:1547",
+    "hadith:muslim:3901"
+  ]
 }

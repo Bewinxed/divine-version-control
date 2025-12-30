@@ -1,0 +1,50 @@
+{
+  "id": "resurrection-affirmed",
+  "parent_ids": [
+    "belief-in-last-day"
+  ],
+  "branch_id": "main",
+  "title": "Bodily Resurrection Affirmed - al-Ba'th",
+  "description": "The bodily resurrection (al-Ba'th) is a core component of belief in the Last Day. Allah will resurrect all humans in their physical bodies from their graves to stand before Him for judgment. The Quran extensively argues for the reality and possibility of resurrection against the deniers who said, 'When we are bones and crumbled particles, will we really be resurrected as a new creation?' Allah responds with multiple arguments: (1) He who created you the first time can recreate you; (2) He who gives life to dead earth can give life to dead bodies; (3) Nothing is difficult for Allah. The resurrection will be complete - even the fingertips will be perfectly recreated (Quran 75:4). People will emerge from their graves like scattered locusts, hastening to the Caller. Bodies and souls will be reunited. This is not merely spiritual resurrection but physical, bodily return to life. Every prophet taught bodily resurrection, though some previous communities denied it. The Quran recounts the story of the man who passed by a ruined town and wondered how Allah could resurrect it - Allah caused him to die for 100 years then resurrected him as a sign (Quran 2:259). Another powerful proof is the story of Ibrahim asking to see how Allah gives life to the dead (Quran 2:260).",
+  "authorized": true,
+  "change_type": "confirmation",
+  "category": "aqeedah",
+  "prophet": "All prophets",
+  "revelation_source": "divine_origin",
+  "affects": {
+    "topic": "resurrection",
+    "previous_state": "Belief in the Last Day established in general",
+    "new_state": "Bodily resurrection explicitly affirmed - all will be raised from graves in physical form for judgment"
+  },
+  "confirms": {
+    "commit_id": "belief-in-last-day",
+    "notes": "Resurrection is the mechanism by which the Last Day occurs. Without bodily resurrection, there can be no Day of Judgment where people are held accountable."
+  },
+  "source_ids": [
+    "quran:75:3-4",
+    "quran:36:78-79",
+    "quran:50:3-5",
+    "quran:17:49-51",
+    "quran:2:259",
+    "quran:2:260",
+    "hadith:bukhari:4935"
+  ],
+  "created_at": "2025-12-30T00:00:00Z",
+  "updated_at": "2025-12-30T00:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 75:3-4 - 'Does man think that We will not assemble his bones? Yes. [We are] Able [even] to proportion his fingertips.' This refutes those who denied bodily resurrection. Quran 36:78-79 addresses the skeptic who asks how bones can be revived, responding that He who created them the first time will recreate them. Quran 50:3-5 addresses the claim that resurrection after decay is impossible. Quran 17:49-51 records the deniers' disbelief and Allah's response. The stories in 2:259 and 2:260 provide tangible demonstrations of Allah's power over life and death. Bukhari 4935 describes the resurrection process in detail based on the Prophet's teachings.",
+  "ayat_ids": [
+    "75:3",
+    "75:4",
+    "36:78",
+    "36:79",
+    "50:3",
+    "50:4",
+    "50:5",
+    "17:49",
+    "17:50",
+    "17:51",
+    "2:259",
+    "2:260"
+  ]
+}

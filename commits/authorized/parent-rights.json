@@ -2,14 +2,12 @@
   "id": "parent-rights",
   "title": "Rights of Parents - Birr al-Walidayn",
   "category": "ethics/fiqh",
-  "type": "confirmation",
-  "prophet": "muhammad",
+  "prophet": "Muhammad",
   "revelation_source": "quran",
   "chronology": {
     "meccan_and_medinan": true,
     "note": "Emphasized throughout both Meccan and Medinan periods"
   },
-  "parent_commits": ["seal-of-prophethood"],
   "description": "Obligation to honor, respect, obey (in lawful matters), and care for parents, especially in old age. This is a confirmation and strong emphasis of a principle present in all previous scriptures, elevated to the highest rank after worship of Allah alone.",
   "summary": "Islamic law confirms and emphasizes the rights of parents over children, making kindness to parents obligatory and disobedience a major sin. The command to honor parents is consistently mentioned immediately after the command to worship Allah alone, indicating its supreme importance in the moral hierarchy.",
   "legal_rulings": {
@@ -221,13 +219,43 @@
     "neighbor-rights",
     "kinship-ties"
   ],
-  "branch": "main",
-  "tags": ["muhammad-v1", "ethics", "family-law", "meccan", "medinan"],
+  "tags": [
+    "muhammad-v1",
+    "ethics",
+    "family-law",
+    "meccan",
+    "medinan"
+  ],
   "research_notes": {
     "confidence": "absolute",
     "primary_sources": "Quran (multiple surahs), Mutawatir meaning in hadith",
     "scholarly_consensus": "Ijma' on obligation",
     "chronological_note": "This teaching appears throughout the Meccan and Medinan periods, showing its fundamental importance",
     "key_insight": "The progression from 'worship Allah alone' to 'be kind to parents' in multiple ayat shows this is the second pillar of Islamic ethics after tawheed itself"
-  }
+  },
+  "parent_ids": [
+    "seal-of-prophethood"
+  ],
+  "branch_id": "main",
+  "change_type": "confirmation",
+  "authorized": true,
+  "affects": {
+    "topic": "parent_rights",
+    "previous_state": "Previous state varied",
+    "new_state": "Islamic law confirms and emphasizes the rights of parents over children, making kindness to parents obligatory and disobedience a major sin. The command to honor parents is consistently mentioned immediately after the command to worship Allah alone, indicating its supreme importance in the moral hierarchy."
+  },
+  "source_ids": [
+    "quran:17:23",
+    "quran:17:24",
+    "quran:31:14",
+    "quran:31:15",
+    "quran:46:15",
+    "quran:2:83",
+    "quran:4:36",
+    "hadith:bukhari:2",
+    "hadith:muslim:6180",
+    "hadith:bukhari:3",
+    "hadith:muslim:6500",
+    "hadith:ibnmajah:3662"
+  ]
 }

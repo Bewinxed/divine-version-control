@@ -1,0 +1,164 @@
+{
+  "id": "iddah-legislation",
+  "parent_ids": [
+    "divorce-legislation"
+  ],
+  "branch_id": "main",
+  "title": "ʿIddah - Mandatory Waiting Periods After Marriage Dissolution",
+  "description": "Allah legislated precise waiting periods (ʿiddah) that women must observe after divorce or widowhood before remarrying. The ʿiddah serves multiple critical purposes: (1) establishing whether the woman is pregnant (paternity certainty), (2) providing time for potential reconciliation in revocable divorce, (3) honoring the deceased husband's memory, (4) allowing emotional adjustment. The Quran specifies three types of ʿiddah: (1) For divorced women who menstruate: three complete menstrual cycles (3 qurūʾ) - 2:228, (2) For divorced women who don't menstruate (pre-puberty, post-menopause, medical conditions): three lunar months - 65:4, (3) For pregnant women (divorced or widowed): until childbirth, even if it's hours or months - 65:4, (4) For widows: four months and ten days (4 months 10 days) - 2:234. During ʿiddah, the divorced woman (in revocable divorce) remains in the marital home unless she commits fahishah (lewdness), the husband must provide maintenance (housing, sustenance), and both spouses can reconcile without new contract. For widows, the ʿiddah is primarily spiritual observance (mourning) with specific restrictions. The legislation balances biological reality (pregnancy detection), social welfare (reconciliation opportunity), emotional wellbeing (adjustment time), and family law (paternity certainty).",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "post_marriage_waiting_periods",
+    "previous_state": "Pre-Islamic Arabia had some waiting periods (ʿiddah) but they were not standardized, often based on tribal customs. Widows observed long mourning periods (sometimes a year) with severe restrictions.",
+    "new_state": "Precise ʿiddah periods divinely legislated: 3 menstrual cycles for menstruating divorced women, 3 lunar months for non-menstruating, until delivery for pregnant, 4 months 10 days for widows. Rules for residence, maintenance, reconciliation, and remarriage clearly established."
+  },
+  "types_of_iddah": {
+    "divorced_menstruating": {
+      "period": "Three complete menstrual cycles (qurūʾ)",
+      "quranic_basis": "2:228 - 'Divorced women remain in waiting for three periods (thalāthata qurūʾ)'",
+      "quruʾ_meaning": "DISPUTED - Hanafi/Hanbali: qurʾ = period of purity between menstruations. Shafi'i/Maliki: qurʾ = menstruation itself. Practical difference: when exactly ʿiddah ends.",
+      "counting": "Most scholars: three complete cycles. Starts from when divorce is pronounced. Ends at completion of third cycle.",
+      "purpose": "Time to detect pregnancy, allow reconciliation in revocable divorce",
+      "reconciliation": "During this period, husband can take wife back (rujūʿ) without new contract in revocable divorce (first or second talaq)"
+    },
+    "divorced_non_menstruating": {
+      "period": "Three lunar months (qamarī months, not solar)",
+      "quranic_basis": "65:4 - 'And those who no longer expect menstruation among your women - if you doubt, their ʿiddah is three months, and [also for] those who have not menstruated.'",
+      "applies_to": [
+        "Pre-puberty girls (if married - rare in Islamic law, requires puberty or near-puberty per scholars)",
+        "Post-menopausal women",
+        "Women with medical conditions preventing menstruation"
+      ],
+      "calculation": "Three complete lunar months from date of divorce. Lunar month = 29-30 days, total approximately 88-90 days.",
+      "if_menstruation_returns": "If woman who was thought post-menopausal menstruates during the three months, her ʿiddah switches to three-cycle rule."
+    },
+    "pregnant_divorced": {
+      "period": "Until childbirth (delivery)",
+      "quranic_basis": "65:4 - 'And those who are pregnant - their term is until they give birth.'",
+      "even_if_short": "If divorce occurs and she gives birth minutes later, ʿiddah ends. Paternity established.",
+      "even_if_long": "If pregnancy extends months or years (rare medical cases), ʿiddah continues until delivery.",
+      "miscarriage": "DISPUTED - Majority: if recognizable human features (after ~120 days), counts as delivery, ʿiddah ends. If early miscarriage without features, ʿiddah continues as non-pregnant divorce.",
+      "twins_multiple": "ʿIddah ends with delivery of last child if twins/triplets."
+    },
+    "widow": {
+      "period": "Four months and ten days (4 lunar months + 10 days = approximately 130 days)",
+      "quranic_basis": "2:234 - 'And those who are taken in death among you and leave wives behind - they [the wives] wait four months and ten [days].'",
+      "applies_to": "All widows regardless of age or menstruation status",
+      "pregnant_widow": "DISPUTED - Majority: waits longer of (1) four months ten days, or (2) until delivery. Minority (Ibn Abbas view): delivery ends ʿiddah even if shorter than four months ten days. Most scholars: she completes both - mourning period AND delivery.",
+      "purpose": "Honor deceased husband's memory, ensure no pregnancy (by husband's death + time for embryo development detection), emotional adjustment.",
+      "mourning_restrictions": "During widow's ʿiddah: no adornment, perfume, beautification, leaving home except necessity. More restrictive than divorce ʿiddah."
+    },
+    "divorced_before_consummation": {
+      "period": "NO ʿiddah required",
+      "quranic_basis": "33:49 - 'O you who have believed, when you marry believing women and then divorce them before you have touched them, then there is not for you any waiting period to count concerning them. So provide for them and give them a gracious release.'",
+      "rationale": "No possibility of pregnancy, therefore no need for waiting period",
+      "immediate_remarriage": "Woman can remarry immediately after divorce if no consummation occurred",
+      "mahr": "She receives half the agreed mahr (2:237)"
+    },
+    "khul_divorce": {
+      "period": "DISPUTED - Majority: same as regular divorce (3 cycles/months). Some scholars: one menstrual cycle only since it's irrevocable.",
+      "ibn_abbas_view": "One menstrual cycle sufficient for khulʿ (wife-initiated divorce) as there's no reconciliation possibility.",
+      "majority_view": "Same as talaq ʿiddah (3 cycles/months) for pregnancy detection and finality.",
+      "modern_practice": "Follows madhab - most apply three cycles/months rule"
+    }
+  },
+  "residence_during_iddah": {
+    "divorced_revocable": {
+      "residence": "MUST remain in marital home (33:1) - 'Do not evict them from their homes, nor should they leave unless they commit a clear immorality.'",
+      "husband_obligation": "Husband must provide residence and maintenance (65:6)",
+      "purpose": "Facilitates reconciliation, maintains dignity, protects from pregnancy difficulties without support",
+      "leaving_home": "She can leave for necessities (work, errands, medical) but residence must be marital home",
+      "eviction": "Husband cannot evict her during ʿiddah (65:1). If he does, he is sinful."
+    },
+    "divorced_irrevocable": {
+      "residence": "DISPUTED - Majority: same rule, must stay in home. Some scholars: if irrevocable (three talaqs or khulʿ), she may leave.",
+      "maintenance": "DISPUTED - Majority: entitled to maintenance if pregnant only. Not pregnant: no maintenance in irrevocable divorce per many scholars. Others: maintains maintenance rights during all ʿiddah."
+    },
+    "widow": {
+      "residence": "DISPUTED - Majority: must remain in marital home during ʿiddah. Some scholars: may leave as there's no reconciliation possibility.",
+      "maintenance": "From inheritance if deceased's estate. No requirement on husband (he's deceased).",
+      "mourning": "Must observe mourning restrictions wherever she stays"
+    }
+  },
+  "maintenance_during_iddah": {
+    "revocable_divorce": "Full maintenance required - housing, food, clothing (65:6). Marriage bond still technically exists until ʿiddah ends or husband dies.",
+    "irrevocable_divorce_pregnant": "Housing and maintenance required (65:6 specifically mentions pregnant divorced women)",
+    "irrevocable_divorce_not_pregnant": "DISPUTED - Majority: no maintenance (marriage bond completely severed). Some scholars: housing requirement remains.",
+    "widow": "No maintenance from deceased (he's gone). She inherits from his estate per inheritance laws."
+  },
+  "reconciliation_during_iddah": {
+    "revocable_divorce": "Husband can take wife back (rujūʿ) during ʿiddah without her permission and without new contract or mahr (2:228 - 'their husbands have more right to take them back'). She cannot refuse rujūʿ in first or second talaq.",
+    "how": "Simply declaring intention to reconcile. Should have witnesses (65:2). Does not require wife's permission but should treat her with kindness.",
+    "after_iddah_ends": "After ʿiddah completes, rujūʿ no longer possible. If they want to remarry, requires new contract with her consent and new mahr.",
+    "irrevocable_divorce": "No rujūʿ possible. If they want to remarry after ʿiddah, requires new contract with her consent. If it was third talaq, she cannot remarry him until she marries another man, consummates, and that marriage ends naturally (2:230)."
+  },
+  "restrictions_during_iddah": {
+    "divorced_woman": {
+      "residence": "Must stay in marital home",
+      "remarriage": "Cannot marry anyone else until ʿiddah completes",
+      "engagement": "Cannot accept engagement proposals (65:1 implies waiting)",
+      "adornment": "DISPUTED - Most scholars: may beautify herself (especially for reconciliation in revocable divorce). Some: should avoid excessive adornment.",
+      "leaving_home": "May leave for necessities but residence is marital home"
+    },
+    "widow": {
+      "residence": "Should stay in marital home (disputed)",
+      "remarriage": "Cannot marry until ʿiddah completes",
+      "engagement": "Can be subtly approached (2:235 - 'There is no blame upon you for that to which you allude concerning a proposal')",
+      "adornment": "Prohibited - no jewelry, perfume, beautification, nice clothing (mourning observance)",
+      "kohl_eye_makeup": "Prohibited except medicinal necessity",
+      "leaving_home": "Only for necessity (work, errands, medical). Should minimize.",
+      "mourning_clothes": "Should wear simple, plain, dark clothing (not necessarily black - cultural)"
+    }
+  },
+  "purposes_and_wisdoms": {
+    "paternity_certainty": "Primary purpose - establishes whether woman is pregnant, ensuring child's lineage is clear",
+    "reconciliation_opportunity": "For revocable divorce, allows cooling-off period where couple may reconcile",
+    "emotional_adjustment": "Provides time for psychological transition from married to unmarried state",
+    "honoring_deceased": "Widow's mourning shows respect for deceased husband and their relationship",
+    "preventing_hasty_remarriage": "Prevents woman from immediately remarrying, which could cause confusion about paternity or appear disrespectful (for widows)",
+    "social_order": "Creates clear family law structure - everyone knows when woman is married, in ʿiddah, or free to remarry",
+    "protecting_women": "Divorced woman gets maintenance during ʿiddah, not left destitute immediately",
+    "child_welfare": "If pregnant, ensures child has clear father and mother has support during pregnancy"
+  },
+  "modern_issues": {
+    "pregnancy_tests": "Modern pregnancy tests can detect pregnancy within weeks. But ʿiddah remains obligatory - it's divine law, not just practical measure. The reconciliation, adjustment, and respect purposes remain even with modern technology.",
+    "dna_testing": "Could resolve paternity disputes, but ʿiddah still required as act of worship and for other purposes beyond paternity.",
+    "widow_moving": "In modern contexts where woman must move for work/family, scholars discuss necessity exemptions, but default is remaining in home.",
+    "maintenance_disputes": "Modern courts can enforce maintenance during ʿiddah. In secular systems, may require separate civil judgment.",
+    "domestic_violence": "If marital home is dangerous (violence, abuse), scholars permit woman leaving for safety while maintaining ʿiddah observance elsewhere.",
+    "long_distance_marriage": "If couple lived in different countries and divorce occurs, scholars discuss whether she must move to his country for ʿiddah or can observe where she is."
+  },
+  "ayat_ids": [
+    "2:228",
+    "2:234",
+    "2:235",
+    "33:49",
+    "65:1",
+    "65:4",
+    "65:6"
+  ],
+  "source_ids": [
+    "quran:2:228",
+    "quran:2:234",
+    "quran:2:235",
+    "quran:33:49",
+    "quran:65:1",
+    "quran:65:4",
+    "quran:65:6",
+    "hadith:bukhari:5334",
+    "hadith:muslim:1486",
+    "hadith:abu_dawud:2300",
+    "hadith:abu_dawud:2302",
+    "tafsir:ibn_kathir:2:228",
+    "tafsir:ibn_kathir:2:234",
+    "tafsir:qurtubi:65:1"
+  ],
+  "created_at": "2025-12-30T11:15:00Z",
+  "updated_at": "2025-12-30T11:15:00Z",
+  "status": "complete",
+  "research_notes": "The ʿiddah legislation represents sophisticated family law addressing biological, social, and emotional dimensions of marriage dissolution. The Quran provides detailed specifications showing divine wisdom in different scenarios.\n\nQURAN 2:228 - 'Divorced women remain in waiting (yatarabbaṣna) for three periods (thalāthata qurūʾin)' - the word 'qurūʾ' is famously ambiguous. Hanafis/Hanbalis interpret it as 'periods of purity between menstruations' (ṭuhr), meaning three complete clean periods. Shafi'is/Malikis interpret as 'menstruations' themselves (ḥayḍ), meaning three complete menstrual bleedings. This creates practical difference in when ʿiddah ends, but both are legitimate interpretations.\n\nThe THREE CYCLES/MONTHS standard is optimal for pregnancy detection. In pre-modern era, three menstrual cycles' absence was strong indication of pregnancy. For non-menstruating women, three months provides sufficient time for pregnancy signs to manifest.\n\nQURAN 65:4 - 'And those who are pregnant - their term is until they give birth' - this is absolute. Whether pregnancy is obvious or hidden, whether birth is hours or months away, the ʿiddah is tied to delivery. This absolutely establishes paternity - the child is the husband's. The verse continues: 'And those who no longer expect menstruation among your women - if you doubt, their period is three months' - covering post-menopausal and pre-puberty scenarios.\n\nThe WIDOW's ʿiddah (2:234) - 'four months and ten days' - is unique. It's not primarily about pregnancy detection (though that's included), but about honoring the deceased. The PREGNANT WIDOW creates scholarly dispute: Should she complete four months ten days OR give birth, whichever is longer? Majority view: she completes both obligations - the mourning period (four months ten days) AND the pregnancy term if it extends beyond. Minority view (attributed to Ibn Abbas): delivery ends her ʿiddah immediately even if it's one day after husband's death, based on case of Subayʿah al-Aslamiyyah who gave birth weeks after husband's death and Prophet ﷺ told her she could remarry (Bukhari 5318, Muslim 1485).\n\nThe NO ʿIDDAH for divorce before consummation (33:49) shows the law's logic: with no consummation, no pregnancy possible, no need for waiting period. She can remarry immediately. This is mercy - she isn't burdened with waiting when there's no purpose.\n\nThe RESIDENCE requirement (65:1) - 'Do not evict them from their homes, nor should they leave' - serves multiple purposes: (1) facilitates reconciliation (they're still in same home), (2) protects woman from having to find housing while in limbo state, (3) maintains family structure if reconciliation occurs, (4) provides support if she's pregnant. The phrase 'unless they commit a clear immorality' allows eviction only for serious lewdness (some say zinā, others say any major immoral act disrupting household).\n\nThe MAINTENANCE during ʿiddah (65:6) - 'Lodge them where you dwell according to your means and do not harm them in order to oppress them. And if they should be pregnant, then spend on them until they give birth' - establishes husband's financial obligation. The pregnant woman's maintenance is explicit. Non-pregnant divorced woman's maintenance in irrevocable divorce is disputed - some say the verse implies pregnant only get maintenance, others say basic residence is still required.\n\nThe RECONCILIATION right (2:228) - 'their husbands have more right to take them back in this [period] if they want reconciliation' - gives husband unilateral rujūʿ (taking back) right in revocable divorce. He doesn't need her permission, doesn't need new contract, doesn't need new mahr. This encourages reconciliation - if every divorce required re-negotiating everything, couples might not reconcile. But after ʿiddah ends, this right expires - then remarriage requires her full consent and new contract.\n\nThe WIDOW'S MOURNING restrictions come from hadith: She cannot wear jewelry, use perfume, beautify herself, or wear eye kohl (makeup) except medicinal. Reported in Bukhari 5334, Muslim 1486. This shows respect for deceased husband. The hadith describes case of woman whose husband died, and she asked about using kohl for eye problem. She was told to wait until ʿiddah completes unless medical necessity. The restrictions honor the marriage and allow proper grieving.\n\nThe ENGAGEMENT during widow's ʿiddah (2:235) - 'There is no blame upon you for that to which you allude concerning a proposal to women during their waiting period or for what you conceal within yourselves. Allah knows that you will have them in mind. But do not promise them secretly except for saying a proper saying' - permits subtle expressions of interest but prohibits explicit engagement proposals during ʿiddah. This balances allowing future prospects with respecting the mourning period.\n\nMODERN TECHNOLOGY question: If pregnancy tests can detect pregnancy within days, why maintain three-month ʿiddah? Multiple answers: (1) ʿIddah is worship (ʿibādah), not just practical measure - it's obligatory regardless of technology, (2) The reconciliation purpose remains crucial, (3) The emotional adjustment period is still needed, (4) DNA testing and pregnancy tests can be false negatives early on, (5) It's divine law transcending human reasoning.\n\nThe DOMESTIC VIOLENCE scenario: Scholars agree that if the home is dangerous (physical abuse, threat to life), the woman may leave for safety while maintaining ʿiddah observance elsewhere. Necessity (ḍarūrah) allows exceptions. The verse 65:1 says 'do not harm them' - this prohibits making the home dangerous.\n\nThe LAW'S GENIUS: Different scenarios get different rules, each optimized for that scenario. Menstruating: three cycles (biological marker). Non-menstruating: three months (time-based equivalent). Pregnant: delivery (absolute paternity marker). Widow: four months ten days (mourning period). Before consummation: no ʿiddah (no need). Each rule serves its purposes perfectly."
+}
