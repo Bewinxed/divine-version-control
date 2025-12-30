@@ -1,0 +1,54 @@
+{
+  "id": "2:6",
+  "surah_number": 2,
+  "ayah_number": 6,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ",
+    "arabic_simple": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ سَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Indeed, those who disbelieve - it is all the same for them whether you warn them or do not warn them - they will not believe.",
+    "en_pickthall": "As for the Disbelievers, Whether thou warn them or thou warn them not it is all one for them; they believe not.",
+    "en_yusuf_ali": "As to those who reject Faith, it is the same to them whether thou warn them or do not warn them; they will not believe."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 87,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

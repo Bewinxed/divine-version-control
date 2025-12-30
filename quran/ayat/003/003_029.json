@@ -1,0 +1,54 @@
+{
+  "id": "3:29",
+  "surah_number": 3,
+  "ayah_number": 29,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "قُلْ إِن تُخْفُوا۟ مَا فِى صُدُورِكُمْ أَوْ تُبْدُوهُ يَعْلَمْهُ ٱللَّهُ ۗ وَيَعْلَمُ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَٱللَّهُ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+    "arabic_simple": "قُلْ إِن تُخْفُوا۟ مَا فِى صُدُورِكُمْ أَوْ تُبْدُوهُ يَعْلَمْهُ ٱللَّهُ ۗ وَيَعْلَمُ مَا فِى ٱلسَّمَـوَتِ وَمَا فِى ٱلْأَرْضِ ۗ وَٱللَّهُ عَلَى كُلِّ شَىْءٍ قَدِيرٌ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Say, \"Whether you conceal what is in your breasts or reveal it, Allāh knows it. And He knows that which is in the heavens and that which is on the earth. And Allāh is over all things competent.",
+    "en_pickthall": "Say, (O Muhammad): Whether ye hide that which is in your breasts or reveal it, Allah knoweth it. He knoweth that which is in the heavens and that which is in the earth, and Allah is Able to do all things.",
+    "en_yusuf_ali": "Say: \"Whether ye hide what is in your hearts or reveal it, Allah knows it all: He knows what is in the heavens, and what is on earth. And Allah has power over all things."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 89,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

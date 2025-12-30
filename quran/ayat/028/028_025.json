@@ -1,0 +1,54 @@
+{
+  "id": "28:25",
+  "surah_number": 28,
+  "ayah_number": 25,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَجَآءَتْهُ إِحْدَىٰهُمَا تَمْشِى عَلَى ٱسْتِحْيَآءٍ قَالَتْ إِنَّ أَبِى يَدْعُوكَ لِيَجْزِيَكَ أَجْرَ مَا سَقَيْتَ لَنَا ۚ فَلَمَّا جَآءَهُۥ وَقَصَّ عَلَيْهِ ٱلْقَصَصَ قَالَ لَا تَخَفْ ۖ نَجَوْتَ مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+    "arabic_simple": "فَجَآءَتْهُ إِحْدَىهُمَا تَمْشِى عَلَى ٱسْتِحْيَآءٍ قَالَتْ إِنَّ أَبِى يَدْعُوكَ لِيَجْزِيَكَ أَجْرَ مَا سَقَيْتَ لَنَا ۚ فَلَمَّا جَآءَهُ وَقَصَّ عَلَيْهِ ٱلْقَصَصَ قَالَ لَا تَخَفْ ۖ نَجَوْتَ مِنَ ٱلْقَوْمِ ٱلظَّـلِمِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Then one of the two women came to him walking with shyness. She said, \"Indeed, my father invites you that he may reward you for having watered for us.\" So when he came to him and related to him the story, he said, \"Fear not. You have escaped from the wrongdoing people.\"",
+    "en_pickthall": "Then there came unto him one of the two women, walking shyly. She said: Lo! my father biddeth thee, that he may reward thee with a payment for that thou didst water (the flock) for us. Then, when he came unto him and told him the (whole) story, he said: Fear not! Thou hast escaped from the wrongdoing folk.",
+    "en_yusuf_ali": "Afterwards one of the (damsels) came (back) to him, walking bashfully. She said: \"My father invites thee that he may reward thee for having watered (our flocks) for us.\" So when he came to him and narrated the story, he said: \"Fear thou not: (well) hast thou escaped from unjust people.\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 49,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

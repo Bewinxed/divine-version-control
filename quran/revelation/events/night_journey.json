@@ -1,0 +1,287 @@
+{
+  "id": "rev-isra-miraj",
+  "ayah_ids": ["17:1", "53:1", "53:2", "53:3", "53:4", "53:5", "53:6", "53:7", "53:8", "53:9", "53:10", "53:11", "53:12", "53:13", "53:14", "53:15", "53:16", "53:17", "53:18"],
+
+  "event": "Al-Isra wal-Mi'raj (The Night Journey and Ascension)",
+  "event_arabic": "الإسراء والمعراج",
+
+  "date": {
+    "hijri": "One year before Hijra (approximately 11 years after prophethood)",
+    "gregorian": "621 CE",
+    "month": "27th of Rajab (according to some scholars, though date is disputed)",
+    "precision": "year_known_date_disputed"
+  },
+
+  "location": "Started from Makkah (Masjid al-Haram), traveled to Jerusalem (Masjid al-Aqsa), then ascended through the seven heavens",
+
+  "context": "The Night Journey and Ascension occurred during what is known as the 'Year of Sorrow' (Aam al-Huzn), when the Prophet had lost his beloved wife Khadijah and his protective uncle Abu Talib, and had faced severe rejection and physical harm in Ta'if. In this difficult time, Allah honored His Prophet with the greatest spiritual journey ever granted to a human being. In a single night, the Prophet was taken from Makkah to Jerusalem (Isra), where he led all the previous prophets in prayer at Masjid al-Aqsa, then ascended through the seven heavens (Mi'raj), meeting various prophets, seeing Paradise and Hell, witnessing the greatest signs of Allah, and meeting Allah directly where he received the commandment of five daily prayers. This journey was both physical and spiritual, demonstrating the Prophet's unique status and the reality of the unseen world.",
+
+  "triggered_by": "Divine honor and comfort for the Prophet during a time of intense hardship, and to establish the commandment of five daily prayers",
+
+  "key_figures": [
+    "Prophet Muhammad (peace be upon him)",
+    "Angel Jibreel (Gabriel) - accompanied the Prophet",
+    "Prophets met in the heavens: Adam, Yahya (John), Isa (Jesus), Yusuf (Joseph), Idris (Enoch), Harun (Aaron), Musa (Moses), Ibrahim (Abraham)",
+    "Al-Buraq - the miraculous mount",
+    "Malik - keeper of Hellfire"
+  ],
+
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari - Multiple narrations",
+      "text": "Detailed narrations of ascending through the heavens and meeting earlier prophets."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim - Multiple narrations",
+      "text": "Detailed account of the bargaining over the number of daily prayers - from fifty initially prescribed down to five."
+    },
+    {
+      "type": "hadith",
+      "reference": "Multiple companion narrations",
+      "narrators": "Anas ibn Malik, Malik ibn Sa'sa'ah, Abu Dharr al-Ghifari, Abu Hurayrah, Umar, Ali, Abdullah ibn Mas'ud, Abdullah ibn Abbas, Abu Sa'id al-Khudri, Hudhayfah ibn al-Yaman, Aisha",
+      "text": "Approximately 25 companions narrated various aspects of this event, with most exhaustive reports from Anas, Malik ibn Sa'sa'ah, Abu Dharr and Abu Hurayrah."
+    },
+    {
+      "type": "quran",
+      "reference": "17:1",
+      "text": "Clear reference to the night journey from Makkah to Jerusalem."
+    },
+    {
+      "type": "quran",
+      "reference": "53:1-18",
+      "text": "Reference to the Mi'raj (ascension) phase and what the Prophet witnessed."
+    }
+  ],
+
+  "quranic_verses": {
+    "17:1": "Exalted is He who took His Servant by night from al-Masjid al-Haram to al-Masjid al-Aqsa, whose surroundings We have blessed, to show him of Our signs. Indeed, He is the Hearing, the Seeing.",
+    "53:1-3": "By the star when it descends, your companion [Muhammad] has not strayed, nor has he erred, nor does he speak from [his own] inclination.",
+    "53:4-5": "It is not but a revelation revealed, taught to him by one intense in strength [Gabriel].",
+    "53:6-9": "One of soundness. And he rose to [his] true form while he was in the higher [part of the] horizon. Then he approached and descended and was at a distance of two bow lengths or nearer.",
+    "53:10-12": "And he revealed to His Servant what he revealed. The heart did not lie [about] what it saw. So will you dispute with him over what he saw?",
+    "53:13-18": "And he certainly saw him in another descent at the Lote Tree of the Utmost Boundary - near it is the Garden of Refuge - when there covered the Lote Tree that which covered [it]. The sight [of the Prophet] did not swerve, nor did it transgress [its limit]. He certainly saw of the greatest signs of his Lord."
+  },
+
+  "two_parts_of_journey": {
+    "al_isra": {
+      "name": "The Night Journey",
+      "route": "From Masjid al-Haram in Makkah to Masjid al-Aqsa in Jerusalem",
+      "distance": "Approximately 1,240 kilometers (770 miles)",
+      "duration": "Part of a single night",
+      "mount": "Al-Buraq - a white animal, smaller than a mule but larger than a donkey, that could place its hoof at the farthest point its eye could see",
+      "quranic_reference": "17:1 explicitly mentions this journey"
+    },
+    "al_miraj": {
+      "name": "The Ascension",
+      "route": "From Jerusalem through the seven heavens to Sidrat al-Muntaha and beyond",
+      "means": "Accompanied by Angel Jibreel, using a ladder (mi'raj)",
+      "quranic_reference": "53:1-18 provides subtle but clear reference"
+    }
+  },
+
+  "detailed_journey": {
+    "start_makkah": {
+      "location": "The Prophet was at the Ka'bah, some narrations say sleeping in the Hijr",
+      "angel_arrival": "Jibreel came with Al-Buraq",
+      "preparation": "Some narrations mention the Prophet's chest being opened and his heart washed with Zamzam water"
+    },
+    "journey_to_jerusalem": {
+      "mount": "Rode Al-Buraq from Makkah to Jerusalem",
+      "duration": "Reached Jerusalem in the same night",
+      "arrival": "Arrived at Masjid al-Aqsa (Bayt al-Maqdis)"
+    },
+    "at_masjid_alaqsa": {
+      "tethering_buraq": "The Prophet tethered Al-Buraq at the ring used by previous prophets",
+      "prayer_gathering": "Found all the prophets gathered inside",
+      "leading_prayer": "Led all the prophets in prayer - establishing his role as the seal of prophets and imam of all messengers",
+      "significance": "Symbolic passing of leadership of divine message to the final prophet"
+    },
+    "ascension_begins": {
+      "ladder": "A ladder (mi'raj) was presented",
+      "first_heaven": "Ascended with Jibreel to the first heaven"
+    }
+  },
+
+  "meetings_in_heavens": {
+    "first_heaven": {
+      "prophet_met": "Adam (AS) - father of mankind",
+      "greeting": "Adam welcomed him and acknowledged his prophethood",
+      "vision": "Saw souls of righteous on the right and wicked on the left"
+    },
+    "second_heaven": {
+      "prophets_met": "Isa (Jesus) and Yahya (John) - maternal cousins",
+      "greeting": "They welcomed him as a righteous brother and prophet"
+    },
+    "third_heaven": {
+      "prophet_met": "Yusuf (Joseph)",
+      "description": "The Prophet said he was given half of all beauty",
+      "greeting": "Welcomed him as a righteous brother and prophet"
+    },
+    "fourth_heaven": {
+      "prophet_met": "Idris (Enoch)",
+      "quranic_connection": "Referenced in Quran as raised to a high station"
+    },
+    "fifth_heaven": {
+      "prophet_met": "Harun (Aaron)",
+      "greeting": "Welcomed him as a righteous brother and prophet"
+    },
+    "sixth_heaven": {
+      "prophet_met": "Musa (Moses)",
+      "interaction": "Had significant interaction; Musa later advised him about the prayers",
+      "musa_weeping": "When the Prophet left, Musa wept. Asked why, he said: 'A young man sent after me will have more of his ummah enter Paradise than mine.'"
+    },
+    "seventh_heaven": {
+      "prophet_met": "Ibrahim (Abraham)",
+      "description": "The Prophet saw Ibrahim with his back against Bayt al-Ma'mur (the Frequented House)",
+      "bayt_almamur": "The celestial Ka'bah visited daily by 70,000 angels who never return to it"
+    }
+  },
+
+  "beyond_seventh_heaven": {
+    "sidrat_almuntaha": {
+      "name": "The Lote Tree of the Utmost Boundary",
+      "description": "A tree at the boundary - beyond which no creation has passed",
+      "covering": "Covered by indescribable colors, lights, and angels",
+      "location": "Near the Garden of Refuge (Jannat al-Ma'wa)",
+      "significance": "The furthest point in creation; marks the boundary of the created realm"
+    },
+    "vision_of_jibril": {
+      "true_form": "The Prophet saw Jibreel in his true form with 600 wings",
+      "occurrence": "This was the second time; first was early in prophethood"
+    },
+    "paradise_and_hell": {
+      "paradise": "Was shown Paradise and its bounties",
+      "hell": "Was shown Hell and its punishments",
+      "people_seen": "Saw various people being punished for specific sins and rewarded for specific good deeds"
+    },
+    "divine_audience": {
+      "meeting_allah": "The Prophet proceeded beyond where even Jibreel could not go",
+      "speech": "Spoke directly with Allah without intermediary",
+      "nature": "The exact nature of this meeting is beyond human comprehension",
+      "result": "Received the command of five daily prayers"
+    }
+  },
+
+  "prescription_of_salah": {
+    "initial_command": "Allah initially prescribed fifty prayers per day and night",
+    "descent": "The Prophet descended from the divine presence",
+    "musa_intercession": {
+      "first_meeting": "Passed by Musa who asked: 'What were you commanded?' Replied: 'Fifty prayers.'",
+      "musa_advice": "Musa said: 'I have experience with people. I tested the Children of Israel. Your nation cannot handle this. Return to your Lord and ask for reduction.'",
+      "return": "The Prophet returned and Allah reduced it by five"
+    },
+    "repeated_returns": {
+      "pattern": "This happened repeatedly - each time the Prophet returned to Musa, Musa advised him to go back",
+      "reductions": "Allah reduced by five each time",
+      "total_returns": "Nine times total",
+      "final_number": "Reduced from fifty to five prayers"
+    },
+    "final_exchange": {
+      "musa_final": "When it reached five, Musa still said: 'Return and ask for more reduction.'",
+      "prophet_response": "The Prophet said: 'I have asked my Lord until I feel ashamed. I am content and submit.'",
+      "divine_decree": "A voice called out: 'I have imposed My obligation and lightened the burden on My servants. Each prayer will be rewarded as ten, so they are fifty in reward but five in practice.'"
+    }
+  },
+
+  "return_journey": {
+    "descent": "Descended from the heavens back to Jerusalem",
+    "buraq_ride": "Rode Al-Buraq back to Makkah",
+    "arrival": "Arrived back in Makkah the same night",
+    "timing": "Some narrations say his bed was still warm when he returned"
+  },
+
+  "morning_after": {
+    "prophet_tells": "The next morning, the Prophet told the Quraysh about his night journey",
+    "mockery": "Many mocked him, some who had believed left Islam",
+    "abu_bakr_reaction": {
+      "told_news": "When told that Muhammad claimed to have gone to Jerusalem and back in one night",
+      "immediate_belief": "Said: 'If he said it, then it is true.'",
+      "title_earned": "Earned the title 'As-Siddiq' (The Truthful) for his unwavering belief"
+    },
+    "proof_demanded": "The Quraysh demanded proof since many of them had been to Jerusalem",
+    "description_given": {
+      "challenge": "They asked him to describe Masjid al-Aqsa",
+      "concern": "The Prophet said: 'They asked me about details I had not specifically focused on.'",
+      "divine_help": "Allah showed him a vision of Masjid al-Aqsa and he described it accurately",
+      "verification": "Those who had been to Jerusalem confirmed his description was exact"
+    },
+    "caravan_proof": {
+      "claim": "The Prophet mentioned passing a caravan on the way back",
+      "details": "Described their location, what happened (they lost a camel, he drank from their water)",
+      "prophecy": "Said when the caravan would arrive",
+      "fulfillment": "The caravan arrived exactly as he described, confirming all details"
+    }
+  },
+
+  "physical_or_spiritual": {
+    "consensus": "Scholarly consensus (ijma') that the Isra was physical - in body and soul",
+    "evidence": [
+      "The Quran says 'his servant' - referring to body and soul together",
+      "Use of Al-Buraq (a physical mount) indicates physical journey",
+      "Describing Masjid al-Aqsa required physical vision",
+      "It being a test of faith only makes sense if physically miraculous",
+      "If only spiritual, there would be no reason for disbelievers to deny it"
+    ],
+    "miraj_debate": "Some early scholars debated whether the Mi'raj was physical or spiritual",
+    "majority_view": "The majority hold that both Isra and Mi'raj were physical journeys in body and soul"
+  },
+
+  "significance": [
+    "Demonstrated the Prophet's unique status among all prophets",
+    "Established the five daily prayers - the pillar of Islam",
+    "Linked the three holy mosques (Makkah, Jerusalem, Heaven)",
+    "Confirmed the reality of the unseen world",
+    "Honored the Prophet during his darkest time",
+    "Established Jerusalem's significance in Islam",
+    "Proved the possibility of miracles beyond normal physical laws",
+    "Test of faith for the believers",
+    "The Prophet leading all prophets in prayer symbolized the finality of his message",
+    "Direct divine communication to establish prayers shows their importance"
+  ],
+
+  "legal_rulings_established": [
+    "Five daily prayers as obligatory",
+    "The times of prayers",
+    "The significance of prayer as a gift directly from Allah (not via Jibreel)",
+    "Connection between earthly worship and heavenly reality",
+    "The special status of Masjid al-Aqsa in Islam"
+  ],
+
+  "scholarly_notes": "Al-Isra wal-Mi'raj is established by explicit Quranic text (17:1) and mutawatir (mass-transmitted) hadith narrations. Classical scholars note this was one of the greatest miracles given to the Prophet. The fact that it occurred during the Year of Sorrow shows Allah's mercy - when worldly support was removed, divine honor was increased. The prescription of prayers through direct meeting with Allah (not via Jibreel like other revelations) emphasizes their supreme importance. The reduction from fifty to five demonstrates Allah's mercy and the special nature of this ummah. Musa's repeated advice shows the prophets' brotherhood and care for each others' communities. Abu Bakr's immediate belief earned him eternal honor as As-Siddiq. Some narrations differ in details, but the core story is universally accepted.",
+
+  "lessons": [
+    "Allah honors His servants in times of greatest difficulty",
+    "The unseen realm is as real as the seen",
+    "Miracles are possible for Allah regardless of physical laws",
+    "Prayer is the gift of Mi'raj for every believer - through it we have our own ascension",
+    "True faith believes without demanding proof",
+    "Tests separate true believers from hypocrites",
+    "The Prophet's unique status as leader of all prophets",
+    "Allah's mercy - making obligations light upon this ummah",
+    "Jerusalem's importance in Islam - the third holiest site",
+    "Direct communication with Allah is the highest honor"
+  ],
+
+  "theological_significance": {
+    "prophecy_seal": "Leading all prophets in prayer confirmed Muhammad as the seal of prophets",
+    "divine_proximity": "Demonstrated that divine proximity is possible for humans",
+    "prayer_importance": "Prayers being prescribed directly (not through Jibreel) shows their supreme importance",
+    "test_of_faith": "Those who left Islam over this showed weak faith; those who believed without seeing showed strong faith",
+    "unity_of_prophets": "All prophets welcomed Muhammad, showing one unified message",
+    "mercy_of_allah": "Reducing prayers from fifty to five demonstrates divine mercy and consideration"
+  },
+
+  "jerusalem_connection": {
+    "masjid_alaqsa": "Established as the third holiest site in Islam",
+    "qibla_history": "Was the first qibla before it changed to Makkah",
+    "blessed_surroundings": "Quran describes its surroundings as blessed (17:1)",
+    "prophetic_legacy": "Where previous prophets prayed and gathered",
+    "symbolic_link": "Links the three holy sites: Makkah (start), Jerusalem (middle), Heaven (end)"
+  },
+
+  "modern_relevance": "The Night Journey reminds Muslims that worldly difficulties are temporary and divine honor is eternal. The direct prescription of prayers emphasizes their importance - they are not just a ritual but a spiritual Mi'raj for every believer. The linking of Makkah and Jerusalem reminds Muslims of their duty toward both holy sites. Abu Bakr's immediate belief is a model for faith - believing in the unseen based on trust in the Prophet's truthfulness.",
+
+  "created_at": "2025-12-29T00:00:00Z"
+}

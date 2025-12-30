@@ -1,0 +1,54 @@
+{
+  "id": "14:36",
+  "surah_number": 14,
+  "ayah_number": 36,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "رَبِّ إِنَّهُنَّ أَضْلَلْنَ كَثِيرًا مِّنَ ٱلنَّاسِ ۖ فَمَن تَبِعَنِى فَإِنَّهُۥ مِنِّى ۖ وَمَنْ عَصَانِى فَإِنَّكَ غَفُورٌ رَّحِيمٌ",
+    "arabic_simple": "رَبِّ إِنَّهُنَّ أَضْلَلْنَ كَثِيرًا مِّنَ ٱلنَّاسِ ۖ فَمَن تَبِعَنِى فَإِنَّهُ مِنِّى ۖ وَمَنْ عَصَانِى فَإِنَّكَ غَفُورٌ رَّحِيمٌ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "My Lord, indeed they have led astray many among the people. So whoever follows me - then he is of me; and whoever disobeys me - indeed, You are [yet] Forgiving and Merciful.",
+    "en_pickthall": "My Lord! Lo! they have led many of mankind astray. But whoso followeth me, he verily is of me. And whoso disobeyeth me - Still Thou art Forgiving, Merciful.",
+    "en_yusuf_ali": "\"O my Lord! they have indeed led astray many among mankind; He then who follows my (ways) is of me, and he that disobeys me,- but Thou art indeed Oft-forgiving, Most Merciful."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 72,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

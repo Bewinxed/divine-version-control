@@ -1,0 +1,54 @@
+{
+  "id": "20:71",
+  "surah_number": 20,
+  "ayah_number": 71,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "قَالَ ءَامَنتُمْ لَهُۥ قَبْلَ أَنْ ءَاذَنَ لَكُمْ ۖ إِنَّهُۥ لَكَبِيرُكُمُ ٱلَّذِى عَلَّمَكُمُ ٱلسِّحْرَ ۖ فَلَأُقَطِّعَنَّ أَيْدِيَكُمْ وَأَرْجُلَكُم مِّنْ خِلَـٰفٍ وَلَأُصَلِّبَنَّكُمْ فِى جُذُوعِ ٱلنَّخْلِ وَلَتَعْلَمُنَّ أَيُّنَآ أَشَدُّ عَذَابًا وَأَبْقَىٰ",
+    "arabic_simple": "قَالَ ءَامَنتُمْ لَهُ قَبْلَ أَنْ ءَاذَنَ لَكُمْ ۖ إِنَّهُ لَكَبِيرُكُمُ ٱلَّذِى عَلَّمَكُمُ ٱلسِّحْرَ ۖ فَلَأُقَطِّعَنَّ أَيْدِيَكُمْ وَأَرْجُلَكُم مِّنْ خِلَـفٍ وَلَأُصَلِّبَنَّكُمْ فِى جُذُوعِ ٱلنَّخْلِ وَلَتَعْلَمُنَّ أَيُّنَآ أَشَدُّ عَذَابًا وَأَبْقَى",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "[Pharaoh] said, \"You believed him [i.e., Moses] before I gave you permission. Indeed, he is your leader who has taught you magic. So I will surely cut off your hands and your feet on opposite sides, and I will crucify you on the trunks of palm trees, and you will surely know which of us is more severe in [giving] punishment and more enduring.\"",
+    "en_pickthall": "(Pharaoh) said: Ye put faith in him before I give you leave. Lo! he is your chief who taught you magic. Now surely I shall cut off your hands and your feet alternately, and I shall crucify you on the trunks of palm trees, and ye shall know for certain which of us hath sterner and more lasting punishment.",
+    "en_yusuf_ali": "(Pharaoh) said: \"Believe ye in Him before I give you permission? Surely this must be your leader, who has taught you magic! be sure I will cut off your hands and feet on opposite sides, and I will have you crucified on trunks of palm-trees: so shall ye know for certain, which of us can give the more severe and the more lasting punishment!\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 45,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

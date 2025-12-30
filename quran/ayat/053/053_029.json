@@ -1,0 +1,54 @@
+{
+  "id": "53:29",
+  "surah_number": 53,
+  "ayah_number": 29,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَأَعْرِضْ عَن مَّن تَوَلَّىٰ عَن ذِكْرِنَا وَلَمْ يُرِدْ إِلَّا ٱلْحَيَوٰةَ ٱلدُّنْيَا",
+    "arabic_simple": "فَأَعْرِضْ عَن مَّن تَوَلَّى عَن ذِكْرِنَا وَلَمْ يُرِدْ إِلَّا ٱلْحَيَوةَ ٱلدُّنْيَا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "So turn away from whoever turns his back on Our message and desires not except the worldly life.",
+    "en_pickthall": "Then withdraw (O Muhammad) from him who fleeth from Our remembrance and desireth but the life of the world.",
+    "en_yusuf_ali": "Therefore shun those who turn away from Our Message and desire nothing but the life of this world."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 23,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

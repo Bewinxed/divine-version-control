@@ -1,0 +1,76 @@
+{
+  "id": "zakat-obligatory",
+  "parent_ids": [
+    "muhammad-v1-merge"
+  ],
+  "branch_id": "main",
+  "title": "Zakat - Obligatory Charity",
+  "description": "Zakat (purifying alms) was made obligatory in Madinah in 2 AH as the third pillar of Islam. It is a compulsory annual payment of 2.5% on wealth that has reached the nisab (minimum threshold) and been held for one lunar year. Zakat purifies wealth, reduces inequality, and supports eight categories of recipients specified in the Quran. Unlike voluntary sadaqah, Zakat is a right of the poor upon the wealthy and is enforceable by the Islamic state. The Quran links Zakat with Salah in over 80 verses, showing their inseparable connection. Zakat on gold/silver, trade goods, livestock, crops, and extracted wealth each have specific rulings. Refusal to pay Zakat while claiming Islam is a major sin; Abu Bakr fought those who separated Zakat from Salah after the Prophet's death.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "obligatory_charity",
+    "previous_state": "Voluntary charity (sadaqah) encouraged in earlier scriptures; Mosaic law had various tithes and offerings",
+    "new_state": "Zakat made obligatory with specific nisab thresholds (85g gold/595g silver equivalent), 2.5% annual rate on savings, varying rates on livestock/crops/trade goods, eight categories of recipients, enforced by state"
+  },
+  "nisab_and_rates": {
+    "gold": "85 grams - 2.5%",
+    "silver": "595 grams - 2.5%",
+    "cash_and_trade_goods": "Equivalent to silver nisab - 2.5%",
+    "livestock_camels": "5 camels minimum, varying rates",
+    "livestock_cattle": "30 cattle minimum, varying rates",
+    "livestock_sheep_goats": "40 sheep/goats minimum, varying rates",
+    "crops_irrigated": "653 kg (1 wasq) minimum - 5%",
+    "crops_rain_fed": "653 kg (1 wasq) minimum - 10%",
+    "extracted_wealth": "Minerals, treasure - 20%"
+  },
+  "recipients": {
+    "eight_categories": [
+      "1. Al-Fuqara (the poor) - those with insufficient means",
+      "2. Al-Masakin (the needy) - those in difficulty",
+      "3. Al-Amilina alayha (Zakat collectors) - those who administer Zakat",
+      "4. Al-Muallafatu qulubuhum (new Muslims/those inclined to Islam) - to reconcile hearts",
+      "5. Ar-Riqab (freeing slaves) - to liberate captives/slaves",
+      "6. Al-Gharimun (debtors) - those burdened with debt",
+      "7. Fi sabilillah (in the path of Allah) - those fighting/working for Allah's cause",
+      "8. Ibn as-Sabil (travelers) - stranded travelers in need"
+    ],
+    "quran_source": "9:60"
+  },
+  "ayat_ids": [
+    "2:43",
+    "2:110",
+    "2:177",
+    "2:267",
+    "9:60",
+    "9:103",
+    "23:4",
+    "24:56",
+    "41:6-7",
+    "51:19"
+  ],
+  "source_ids": [
+    "quran:2:43",
+    "quran:2:110",
+    "quran:2:177",
+    "quran:2:267",
+    "quran:9:60",
+    "quran:9:103",
+    "quran:23:4",
+    "quran:24:56",
+    "quran:41:6-7",
+    "quran:51:19",
+    "hadith:bukhari:1395",
+    "hadith:bukhari:1399",
+    "hadith:muslim:19",
+    "hadith:abu_dawud:1556",
+    "hadith:tirmidhi:625"
+  ],
+  "created_at": "2025-12-29T14:00:00Z",
+  "updated_at": "2025-12-29T14:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:43 - 'And establish prayer and give Zakat...' - one of many verses linking Salah and Zakat. Quran 2:110 - 'And establish prayer and give Zakat. And whatever good you put forward for yourselves - you will find it with Allah.' Quran 2:177 - 'Righteousness is... to give wealth, in spite of love for it, to relatives, orphans, the needy, the traveler, those who ask [for help], and for freeing slaves; [and to be] of those who establish prayer and give Zakat...' Quran 9:60 - 'Zakah expenditures are only for the poor and for the needy and for those employed to collect [Zakat] and for bringing hearts together [for Islam] and for freeing captives [or slaves] and for those in debt and for the cause of Allah and for the [stranded] traveler - an obligation [imposed] by Allah. And Allah is Knowing and Wise.' This verse specifies the eight categories. Quran 9:103 - 'Take, [O Muhammad], from their wealth a charity by which you purify them and cause them increase...' The word 'Zakat' linguistically means purification and growth. Quran 41:6-7 - 'And woe to those who associate others with Allah, those who do not give Zakat, and in the Hereafter they are disbelievers.' This links Zakat refusal with kufr. The Prophet ﷺ sent Mu'adh to Yemen saying: 'Inform them that Allah has made Zakat obligatory upon them, to be taken from their rich and given to their poor' (Bukhari 1395). The nisab amounts are established from hadith - 20 dinars (gold), 200 dirhams (silver). Scholars converted these to grams: approximately 85g gold, 595g silver. The Hanafi, Maliki, Shafi'i, and Hanbali schools agree on core Zakat obligations with minor differences in details."
+}

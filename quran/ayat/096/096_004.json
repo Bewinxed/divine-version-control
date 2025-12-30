@@ -1,0 +1,116 @@
+{
+  "id": "96:4",
+  "surah_number": 96,
+  "ayah_number": 4,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ",
+    "arabic_simple": "ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Who taught by the pen",
+    "en_pickthall": "Who teacheth by the pen,",
+    "en_yusuf_ali": "He Who taught (the use of) the pen,-"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 1,
+    "asbab_al_nuzul": "Part of the first revelation in Cave Hira. Revealed as continuation emphasizing knowledge and literacy.",
+    "historical_context": "Fourth verse of the first revelation. Highlights the pen as instrument of knowledge, establishing Islam's emphasis on learning and literacy from the very beginning.",
+    "revelation_date": "Ramadan, 610 CE (likely last 10 nights, possibly 21st or 27th)",
+    "revelation_event": "rev-first-iqra",
+    "asbab_source_ids": [
+      "bukhari:3",
+      "bukhari:4953",
+      "muslim:160"
+    ]
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "After describing Himself as the Most Generous, Allah now explains a manifestation of that generosity: 'Who taught by the pen.' This is one of Allah's greatest favors upon humanity - that He taught them writing, which is the means of preserving and transmitting knowledge across time and distance. Were it not for writing, knowledge from previous generations would be lost, sciences could not be recorded, and religion could not be properly transmitted. The pen (al-qalam) represents all instruments and means of recording knowledge. Some scholars said this refers to the first pen that Allah created and commanded to write the divine decree. Others said it refers generally to teaching humanity the use of writing. Both meanings are valid - Allah taught by the Pen that wrote the decree, and He taught humans to use pens for their worldly and religious knowledge.",
+        "al_tabari": "The meaning of 'alladhi 'allama bi'l-qalam' is that Allah taught His servants knowledge through writing with the pen. This is among the greatest of divine blessings, for through the pen, knowledge is preserved from loss, sciences are compiled, and benefits are transmitted from one land to another and from one generation to the next. Writing is the means by which Allah's Book is preserved, prophetic traditions are recorded, and the affairs of both religion and worldly life are maintained. The scholars noted that Allah mentioned the pen specifically in the very first revelation, demonstrating the high status of writing in Islam even before any law was revealed.",
+        "al_qurtubi": "By mentioning 'who taught by the pen,' immediately after describing Himself as the Most Generous, Allah shows that teaching through writing is one of the chief manifestations of divine generosity. The pen is the instrument that conquers ignorance, preserves wisdom, and enables civilization. Allah took an oath by the pen in Surah al-Qalam (68:1): 'Nun. By the pen and what they inscribe,' indicating its tremendous importance. The mention of the pen in the first revelation is significant - it establishes that Islam values literacy, documentation, and the preservation of knowledge through writing. This distinguished Islam from the beginning as a religion of learning, not of ignorance."
+      },
+      "linguistic_notes": "'Alladhi (الَّذِى) is a relative pronoun meaning 'who' or 'the one who,' referring back to Allah and further describing His attributes. 'Allama (عَلَّمَ) is the verb 'to teach' in the past tense, form II (fa''ala pattern), which indicates causative or intensive action - 'He taught, caused to know, imparted knowledge.' The preposition 'bi' (by/with/through) before 'al-qalam' indicates the instrument or means: He taught 'by means of' or 'through' the pen. Al-qalam (القَلَم) means 'the pen,' from the root q-l-m which means to cut or trim (as pens were cut from reeds). The definite article 'al' can indicate: (1) a specific pen (the Pen that wrote the divine decree), (2) the category/genus (pens in general as instruments of writing), or (3) the concept/principle (writing as a means of preserving knowledge).",
+      "key_terms": [
+        {
+          "arabic": "القَلَم",
+          "transliteration": "Al-Qalam",
+          "meaning": "The pen, writing instrument",
+          "significance": "Symbolizes writing, documentation, literacy, and the preservation of knowledge. Allah took an oath by the pen (68:1), showing its elevated status. The mention of the pen in the first revelation establishes Islam's emphasis on literacy and written knowledge from the very beginning."
+        },
+        {
+          "arabic": "عَلَّمَ",
+          "transliteration": "Allama",
+          "meaning": "Taught, imparted knowledge",
+          "significance": "This verb appears twice in verses 4-5, emphasizing that Allah is the ultimate teacher. All human knowledge, whether divine revelation or acquired learning, ultimately comes from Allah's teaching."
+        }
+      ],
+      "themes": [
+        "knowledge_preservation",
+        "writing_and_literacy",
+        "divine_teaching",
+        "importance_of_documentation",
+        "pen_as_tool_of_knowledge",
+        "civilization_and_learning",
+        "divine_generosity_in_teaching"
+      ],
+      "related_ayat": [
+        "68:1",
+        "2:31",
+        "55:1-4",
+        "16:78",
+        "17:36",
+        "18:109",
+        "31:27"
+      ],
+      "scholarly_notes": "The mention of the pen in the very first revelation is profoundly significant. In 7th century Arabia, literacy rates were extremely low - writing was a rare skill. Yet Allah chose to emphasize the pen and writing at the inception of His final message, signaling that Islam would be a religion of literacy, learning, and documentation. This verse inspired Islamic civilization's extraordinary emphasis on writing, books, libraries, and scholarship. Within decades of this revelation, Muslims were recording hadith, compiling the Quran in written form, and developing sophisticated systems of textual preservation. The hadith literature, with its rigorous chains of narration and verification, represents perhaps history's most meticulous system of oral and written preservation. The establishment of the 'House of Wisdom' (Bayt al-Hikmah) in Baghdad and countless libraries across the Muslim world can trace their spiritual foundation to this verse. Ibn Abbas noted that Allah mentioned writing (the pen) even before mentioning what is written, showing the instrument's importance. Al-Hasan al-Basri said: 'Allah knew that the welfare of His servants' religion and worldly affairs could not be maintained except through writing, so He reminded them of His blessing in teaching them the pen.' The pen here encompasses all means of recording knowledge - from ancient reed pens to modern digital technologies. The principle remains: Allah has taught humanity to preserve and transmit knowledge through writing.",
+      "source_ids": [
+        "bukhari:3",
+        "bukhari:4953",
+        "muslim:160",
+        "tafsir:ibn_kathir:96:4",
+        "tafsir:al_tabari:96:4",
+        "tafsir:al_qurtubi:96:4",
+        "quran:68:1"
+      ]
+    },
+    "core": {
+      "summary": "Allah taught humanity through the pen - the instrument of writing that preserves knowledge, enables learning, and allows wisdom to be transmitted across time and space.",
+      "category": "aqeedah",
+      "themes": [
+        "writing",
+        "literacy",
+        "knowledge_preservation",
+        "divine_teaching"
+      ],
+      "key_message": "The pen is a divine gift and primary tool for preserving and transmitting knowledge, establishing Islam's emphasis on literacy from the first revelation."
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam",
+    "abrogates": null,
+    "abrogated_by": null,
+    "notes": null
+  },
+  "related_ayat": [
+    "68:1",
+    "2:31",
+    "55:1-4",
+    "16:78",
+    "31:27"
+  ],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete"
+}

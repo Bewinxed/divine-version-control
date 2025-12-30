@@ -1,0 +1,99 @@
+{
+  "id": "5:38",
+  "surah_number": 5,
+  "ayah_number": 38,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَٱلسَّارِقُ وَٱلسَّارِقَةُ فَٱقْطَعُوٓا۟ أَيْدِيَهُمَا جَزَآءًۢ بِمَا كَسَبَا نَكَـٰلًا مِّنَ ٱللَّهِ ۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
+    "arabic_simple": "وَٱلسَّارِقُ وَٱلسَّارِقَةُ فَٱقْطَعُوٓا۟ أَيْدِيَهُمَا جَزَآءًۢ بِمَا كَسَبَا نَكَـلًا مِّنَ ٱللَّهِ ۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "[As for] the thief, the male and the female, amputate their hands in recompense for what they earned [i.e., committed] as a deterrent [punishment] from Allāh. And Allāh is Exalted in Might and Wise.",
+    "en_pickthall": "As for the thief, both male and female, cut off their hands. It is the reward of their own deeds, an exemplary punishment from Allah. Allah is Mighty, Wise.",
+    "en_yusuf_ali": "As to the thief, Male or female, cut off his or her hands: a punishment by way of example, from Allah, for their crime: and Allah is Exalted in power."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 112,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "This verse prescribes the hadd (fixed punishment) for theft: amputation of the hand. Both male and female thieves are subject to this punishment when they steal property that meets the nisab (minimum threshold, which is one-quarter of a dinar or three dirhams according to the Prophet's explanation). The punishment is described as 'recompense for what they earned' - meaning what they committed of the crime, and as 'a deterrent from Allah' - to deter others from committing this crime. The scholars agree that certain conditions must be met: the stolen item must reach the nisab value, it must be taken from a secure location (hirz), and the thief must have no valid claim to the property. Allah ends the verse with two of His names: 'Exalted in Might' (able to punish) and 'Wise' (His legislation is based on wisdom).",
+        "al_qurtubi": "The hand to be cut is the right hand, severed from the wrist according to the majority of scholars. This is derived from the Sunnah. The punishment applies when specific conditions are met: (1) The stolen property must be worth at least one-quarter of a dinar (about 3 grams of gold) or three dirhams, (2) It must be taken from a secure storage (hirz), (3) The theft must be proven by confession or two reliable witnesses, (4) The thief must be an adult of sound mind. The punishment does not apply if the thief has a valid claim to the property (such as a father stealing from his son's wealth) or in cases of dire necessity (extreme hunger). This hadd is a purification for the thief in this world and saves them from punishment in the hereafter if they repent.",
+        "al_tabari": "Allah commands that the hands of thieves be cut as a punishment and as a warning to others. This is one of the hudud (fixed punishments) established by Allah. The wisdom behind this punishment is that the hand is the instrument of theft, so it is severed as recompense. The punishment serves both as retribution (jazaa) and as a deterrent (nakal) to prevent others from stealing. The severity of the punishment reflects the seriousness of theft in violating people's property rights and disrupting social security."
+      },
+      "linguistic_notes": "The word 'al-sariq (السَّارِقُ)' and 'al-sariqah (السَّارِقَةُ)' are definite nouns referring to 'the thief' (male and female). 'Iqta'u (اقْطَعُوا)' is the imperative form meaning 'cut/sever/amputate'. 'Aydiyahuma (أَيْدِيَهُمَا)' literally means 'their hands' - the dual form indicates two hands, but scholars understand this to mean cutting one hand from each thief (the right hand). 'Nakal (نَكَالًا)' means a deterrent punishment or exemplary warning. The phrase 'Aziz Hakim (عَزِيزٌ حَكِيمٌ)' - Exalted in Might and Wise - appears frequently after punishments, indicating both Allah's power to enforce and the wisdom in His legislation.",
+      "key_terms": [
+        {
+          "term": "al-sariq",
+          "arabic": "السَّارِقُ",
+          "definition": "The thief (male) - one who takes property unlawfully from a secure place"
+        },
+        {
+          "term": "al-sariqah",
+          "arabic": "السَّارِقَةُ",
+          "definition": "The thief (female)"
+        },
+        {
+          "term": "qat' al-yad",
+          "arabic": "قَطْعُ الْيَدِ",
+          "definition": "Cutting/amputation of the hand - the hadd punishment for theft"
+        },
+        {
+          "term": "nakal",
+          "arabic": "نَكَال",
+          "definition": "Deterrent, exemplary punishment meant to prevent others from the same crime"
+        }
+      ],
+      "themes": ["hudud", "criminal_law", "theft", "property_rights", "deterrence"],
+      "related_ayat": ["5:33", "24:2"],
+      "scholarly_notes": "This verse establishes the hadd (fixed punishment) for theft. Scholars have established strict conditions that must be met before this punishment can be applied: (1) The stolen property must reach the nisab - one-quarter of a dinar (approximately 1.06 grams of gold) or three dirhams, based on authentic hadith. (2) The property must be stolen from a secure location (hirz). (3) There must be no shubhah (doubt) - the thief cannot have a valid claim to the property. (4) The thief must be of sound mind and adult. (5) The theft cannot be due to extreme necessity (starvation). The punishment is severing the right hand from the wrist. If the person steals again, the left foot is cut, then the left hand, then the right foot. This severe punishment serves as both retribution and deterrence, protecting property rights and social security. During times of famine or severe hardship, Umar ibn al-Khattab suspended this punishment, showing that the conditions must be met. The punishment is a mercy - it purifies the thief in this world and saves them from hellfire if they repent.",
+      "source_ids": ["tafsir:ibn_kathir:5:38", "tafsir:al_qurtubi:5:38", "tafsir:al_tabari:5:38", "bukhari:6795", "muslim:1684"]
+    },
+    "core": {
+      "summary": "Allah prescribes amputation of the hand as punishment for theft (male and female thieves equally). This serves as both recompense for the crime and a deterrent to others. Strict conditions must be met before this punishment is applied.",
+      "category": "fiqh",
+      "themes": ["hudud", "criminal_law", "theft", "property_rights"],
+      "key_message": "Theft is a serious crime that violates property rights and social security, warranting a severe but just punishment that serves as deterrence."
+    },
+    "commandment": {
+      "has_hukm": true,
+      "commandments": [
+        {
+          "id": "cmd-theft-hadd-001",
+          "ayah_id": "5:38",
+          "type": "hadd",
+          "ruling_area": "criminal_law",
+          "command_arabic": "وَالسَّارِقُ وَالسَّارِقَةُ فَاقْطَعُوا أَيْدِيَهُمَا",
+          "description": "Hadd punishment for theft: amputation of the right hand when strict conditions are met (nisab reached, stolen from secure place, no valid claim, sound mind, adult, not due to necessity). Applies equally to male and female thieves.",
+          "still_applicable": true,
+          "conditions": [
+            "Stolen property must reach nisab (1/4 dinar or 3 dirhams, ~1.06g gold)",
+            "Must be taken from secure storage (hirz)",
+            "No shubhah (doubt/valid claim to property)",
+            "Thief must be adult and of sound mind",
+            "Not stolen due to extreme necessity (starvation)",
+            "Proven by confession or two witnesses"
+          ]
+        }
+      ],
+      "addressed_to": "muslim_authorities"
+    }
+  },
+  "naskh": {
+    "status": "muhkam",
+    "abrogates": null,
+    "abrogated_by": null
+  },
+  "related_ayat": ["5:33", "24:2"],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "enriched"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "12:12",
+  "surah_number": 12,
+  "ayah_number": 12,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "أَرْسِلْهُ مَعَنَا غَدًا يَرْتَعْ وَيَلْعَبْ وَإِنَّا لَهُۥ لَحَـٰفِظُونَ",
+    "arabic_simple": "أَرْسِلْهُ مَعَنَا غَدًا يَرْتَعْ وَيَلْعَبْ وَإِنَّا لَهُ لَحَـفِظُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Send him with us tomorrow that he may eat well and play. And indeed, we will be his guardians.\"",
+    "en_pickthall": "Send him with us to-morrow that he may enjoy himself and play. And lo! we shall take good care of him.",
+    "en_yusuf_ali": "\"Send him with us tomorrow to enjoy himself and play, and we shall take every care of him.\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 53,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

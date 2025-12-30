@@ -1,0 +1,54 @@
+{
+  "id": "17:72",
+  "surah_number": 17,
+  "ayah_number": 72,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَمَن كَانَ فِى هَـٰذِهِۦٓ أَعْمَىٰ فَهُوَ فِى ٱلْـَٔاخِرَةِ أَعْمَىٰ وَأَضَلُّ سَبِيلًا",
+    "arabic_simple": "وَمَن كَانَ فِى هَـذِهِۦٓ أَعْمَى فَهُوَ فِى ٱلْـَٔاخِرَةِ أَعْمَى وَأَضَلُّ سَبِيلًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And whoever is blind in this [life] will be blind in the Hereafter and more astray in way.",
+    "en_pickthall": "Whoso is blind here will be blind in the Hereafter, and yet further from the road.",
+    "en_yusuf_ali": "But those who were blind in this world, will be blind in the hereafter, and most astray from the Path."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 50,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

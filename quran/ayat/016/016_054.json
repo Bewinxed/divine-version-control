@@ -1,0 +1,54 @@
+{
+  "id": "16:54",
+  "surah_number": 16,
+  "ayah_number": 54,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "ثُمَّ إِذَا كَشَفَ ٱلضُّرَّ عَنكُمْ إِذَا فَرِيقٌ مِّنكُم بِرَبِّهِمْ يُشْرِكُونَ",
+    "arabic_simple": "ثُمَّ إِذَا كَشَفَ ٱلضُّرَّ عَنكُمْ إِذَا فَرِيقٌ مِّنكُم بِرَبِّهِمْ يُشْرِكُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Then when He removes the adversity from you, at once a party of you associates others with their Lord",
+    "en_pickthall": "And afterward, when He hath rid you of the misfortune, behold! a set of you attribute partners to their Lord,",
+    "en_yusuf_ali": "Yet, when He removes the distress from you, behold! some of you turn to other gods to join with their Lord-"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 70,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

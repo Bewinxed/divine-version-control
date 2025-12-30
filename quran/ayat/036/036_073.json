@@ -1,0 +1,54 @@
+{
+  "id": "36:73",
+  "surah_number": 36,
+  "ayah_number": 73,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَلَهُمْ فِيهَا مَنَـٰفِعُ وَمَشَارِبُ ۖ أَفَلَا يَشْكُرُونَ",
+    "arabic_simple": "وَلَهُمْ فِيهَا مَنَـفِعُ وَمَشَارِبُ ۖ أَفَلَا يَشْكُرُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And for them therein are [other] benefits and drinks, so will they not be grateful?",
+    "en_pickthall": "Benefits and (divers) drinks have they from them. Will they not then give thanks?",
+    "en_yusuf_ali": "And they have (other) profits from them (besides), and they get (milk) to drink. Will they not then be grateful?"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 41,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

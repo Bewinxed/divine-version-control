@@ -1,0 +1,54 @@
+{
+  "id": "37:125",
+  "surah_number": 37,
+  "ayah_number": 125,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "أَتَدْعُونَ بَعْلًا وَتَذَرُونَ أَحْسَنَ ٱلْخَـٰلِقِينَ",
+    "arabic_simple": "أَتَدْعُونَ بَعْلًا وَتَذَرُونَ أَحْسَنَ ٱلْخَـلِقِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Do you call upon Baʿl and leave the best of creators -",
+    "en_pickthall": "Will ye cry unto Baal and forsake the Best of creators,",
+    "en_yusuf_ali": "\"Will ye call upon Baal and forsake the Best of Creators,-"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 56,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

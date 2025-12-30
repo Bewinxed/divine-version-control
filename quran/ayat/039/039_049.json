@@ -1,0 +1,54 @@
+{
+  "id": "39:49",
+  "surah_number": 39,
+  "ayah_number": 49,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَإِذَا مَسَّ ٱلْإِنسَـٰنَ ضُرٌّ دَعَانَا ثُمَّ إِذَا خَوَّلْنَـٰهُ نِعْمَةً مِّنَّا قَالَ إِنَّمَآ أُوتِيتُهُۥ عَلَىٰ عِلْمٍۭ ۚ بَلْ هِىَ فِتْنَةٌ وَلَـٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ",
+    "arabic_simple": "فَإِذَا مَسَّ ٱلْإِنسَـنَ ضُرٌّ دَعَانَا ثُمَّ إِذَا خَوَّلْنَـهُ نِعْمَةً مِّنَّا قَالَ إِنَّمَآ أُوتِيتُهُ عَلَى عِلْمٍۭ ۚ بَلْ هِىَ فِتْنَةٌ وَلَـكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And when adversity touches man, he calls upon Us; then when We bestow on him a favor from Us, he says, \"I have only been given it because of [my] knowledge.\" Rather, it is a trial, but most of them do not know.",
+    "en_pickthall": "Now when hurt toucheth a man he crieth unto Us, and afterward when We have granted him a boon from Us, he saith: Only by force of knowledge I obtained it. Nay, but it is a test. But most of them know not.",
+    "en_yusuf_ali": "Now, when trouble touches man, he cries to Us: But when We bestow a favour upon him as from Ourselves, he says, \"This has been given to me because of a certain knowledge (I have)!\" Nay, but this is but a trial, but most of them understand not!"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 59,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

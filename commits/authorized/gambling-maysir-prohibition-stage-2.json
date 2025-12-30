@@ -1,0 +1,41 @@
+{
+  "id": "gambling-maysir-prohibition-stage-2",
+  "parent_ids": [
+    "gambling-maysir-prohibition-stage-1"
+  ],
+  "branch_id": "main",
+  "title": "Prohibition of Gambling and Maysir - Stage 2 (Final)",
+  "description": "Complete and absolute prohibition of gambling (maysir) and divining arrows (azlam) - declared as 'rijs' (filth/abomination) from the work of Satan, alongside wine and idolatrous practices. Satan uses these to cause enmity, hatred, and heedlessness of Allah and prayer. Command to abstain completely. This is the final prohibition.",
+  "authorized": true,
+  "change_type": "abrogation",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "ayat_ids": [
+    "5:90",
+    "5:91"
+  ],
+  "affects": {
+    "topic": "gambling_maysir_prohibition",
+    "previous_state": "First indication gambling is problematic - contains benefit but sin is greater. Believers begin to question the practice.",
+    "new_state": "Complete and absolute prohibition - gambling declared rijs (abomination) from Satan's work. Commanded to abstain. Violating this is from Satan's plan to cause enmity and divert from Allah."
+  },
+  "abrogates": {
+    "commit_id": "gambling-maysir-prohibition-stage-1",
+    "reason": "The acknowledgment of 'some benefit' is superseded by categorical prohibition. All forms of gambling now absolutely forbidden."
+  },
+  "source_ids": [
+    "quran:5:90",
+    "quran:5:91",
+    "hadith:muslim:1598",
+    "hadith:bukhari:5515",
+    "tafsir:ibn_kathir:5:90-91",
+    "tafsir:qurtubi:5:90"
+  ],
+  "ruling_track_id": "gambling-prohibition",
+  "stage_number": 2,
+  "created_at": "2025-12-29T13:15:00Z",
+  "updated_at": "2025-12-29T13:15:00Z",
+  "status": "complete",
+  "research_notes": "Quran 5:90-91: 'O you who have believed, indeed, intoxicants, gambling, [sacrificing on] stone alters [to other than Allah], and divining arrows are but defilement from the work of Satan, so avoid it that you may be successful. Satan only wants to cause between you animosity and hatred through intoxicants and gambling and to avert you from the remembrance of Allah and from prayer. So will you not desist?'\n\nKEY ELEMENTS:\n\n1. CATEGORICAL PROHIBITION:\n- Gambling (maysir) listed alongside khamr (wine), ansab (stone altars for idols), and azlam (divining arrows)\n- All four declared 'rijs' - abomination, filth, impurity\n- All four 'min 'amal ash-shaytan' - from the work of Satan\n- Command: 'fajtanibuhu' - avoid it completely\n\n2. SATAN'S OBJECTIVES THROUGH GAMBLING:\n- Cause enmity and hatred between people (through financial disputes, winner/loser dynamics)\n- Divert from remembrance of Allah (addiction, obsession)\n- Prevent prayer (time consumed, mental preoccupation)\n\n3. RHETORICAL QUESTION:\n- 'So will you not desist?' (fa-hal antum muntahun?) - powerful call to stop immediately\n- According to hadith, when this verse was revealed, the Companions immediately said: 'Intahayna, Intahayna!' (We have desisted, we have desisted!)\n\n4. TYPES OF GAMBLING PROHIBITED:\n- Maysir (general gambling, games of chance)\n- Azlam (divining arrows, lottery)\n- By extension: all games of pure chance where money is wagered\n- Modern applications: lotteries, casino games, betting, speculative trading\n\nHADITH EVIDENCE:\n- Muslim 1598: 'Whoever says to his companion: Come, let us gamble, should give charity [as expiation]' - even the invitation to gamble requires expiation\n- Abu Dawud 3764: The Prophet ﷺ forbade the sale of fruit until it ripens, stating 'What if Allah prevents the fruit? By what right would you take your brother's money?' - prohibition of gharar (excessive uncertainty) extends gambling principle to business\n\nSCHOLARLY CONSENSUS:\nThe 'ulama have ijma' (consensus) that:\n1. All gambling is haram (forbidden)\n2. This includes games of pure chance where money is at stake\n3. Even games of skill become haram when money is wagered on them\n4. Exception: Prizes allowed in archery, horse racing, camel racing - things that aid jihad (hadith: 'No prizes except in archery, camel racing, or horse racing')\n5. Modern financial instruments involving speculation/gambling are prohibited (conventional options, futures when used speculatively)\n\nWISDOM OF PROHIBITION:\n- Protects wealth from wastage\n- Prevents addiction\n- Maintains social harmony\n- Keeps focus on Allah and worship\n- Encourages productive economic activity over chance-based gains\n\nMODERN APPLICATIONS:\n- State lotteries: haram\n- Casino gambling: haram  \n- Sports betting: haram\n- Speculative stock trading (day trading on margin, naked options): scholars differ, many say haram\n- Prize draws for marketing: scholars differ (majority allow if no purchase required)\n- Islamic finance alternatives: Risk-sharing partnerships (musharakah, mudarabah) instead of gambling on markets"
+}

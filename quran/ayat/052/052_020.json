@@ -1,0 +1,54 @@
+{
+  "id": "52:20",
+  "surah_number": 52,
+  "ayah_number": 20,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "مُتَّكِـِٔينَ عَلَىٰ سُرُرٍ مَّصْفُوفَةٍ ۖ وَزَوَّجْنَـٰهُم بِحُورٍ عِينٍ",
+    "arabic_simple": "مُتَّكِـِٔينَ عَلَى سُرُرٍ مَّصْفُوفَةٍ ۖ وَزَوَّجْنَـهُم بِحُورٍ عِينٍ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "They will be reclining on thrones lined up, and We will marry them to fair women with large, [beautiful] eyes.",
+    "en_pickthall": "Reclining on ranged couches. And we wed them unto fair ones with wide, lovely eyes.",
+    "en_yusuf_ali": "They will recline (with ease) on Thrones (of dignity) arranged in ranks; and We shall join them to Companions, with beautiful big and lustrous eyes."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 76,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

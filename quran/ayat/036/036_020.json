@@ -1,0 +1,54 @@
+{
+  "id": "36:20",
+  "surah_number": 36,
+  "ayah_number": 20,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+    "arabic_simple": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌ يَسْعَى قَالَ يَـقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers.",
+    "en_pickthall": "And there came from the uttermost part of the city a man running. He cried: O my people! Follow those who have been sent!",
+    "en_yusuf_ali": "Then there came running, from the farthest part of the City, a man, saying, \"O my people! Obey the messengers:"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 41,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

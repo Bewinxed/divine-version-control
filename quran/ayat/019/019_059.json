@@ -1,0 +1,54 @@
+{
+  "id": "19:59",
+  "surah_number": 19,
+  "ayah_number": 59,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "۞ فَخَلَفَ مِنۢ بَعْدِهِمْ خَلْفٌ أَضَاعُوا۟ ٱلصَّلَوٰةَ وَٱتَّبَعُوا۟ ٱلشَّهَوَٰتِ ۖ فَسَوْفَ يَلْقَوْنَ غَيًّا",
+    "arabic_simple": "۞ فَخَلَفَ مِنۢ بَعْدِهِمْ خَلْفٌ أَضَاعُوا۟ ٱلصَّلَوةَ وَٱتَّبَعُوا۟ ٱلشَّهَوَتِ ۖ فَسَوْفَ يَلْقَوْنَ غَيًّا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "But there came after them successors [i.e., later generations] who neglected prayer and pursued desires; so they are going to meet evil -",
+    "en_pickthall": "Now there hath succeeded them a later generation whom have ruined worship and have followed lusts. But they will meet deception.",
+    "en_yusuf_ali": "But after them there followed a posterity who missed prayers and followed after lusts soon, then, will they face Destruction,-"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 44,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

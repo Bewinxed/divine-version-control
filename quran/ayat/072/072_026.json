@@ -1,0 +1,54 @@
+{
+  "id": "72:26",
+  "surah_number": 72,
+  "ayah_number": 26,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "عَـٰلِمُ ٱلْغَيْبِ فَلَا يُظْهِرُ عَلَىٰ غَيْبِهِۦٓ أَحَدًا",
+    "arabic_simple": "عَـلِمُ ٱلْغَيْبِ فَلَا يُظْهِرُ عَلَى غَيْبِهِۦٓ أَحَدًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "[He is] Knower of the unseen, and He does not disclose His [knowledge of the] unseen to anyone",
+    "en_pickthall": "(He is) the Knower of the Unseen, and He revealeth unto none His secret,",
+    "en_yusuf_ali": "\"He (alone) knows the Unseen, nor does He make any one acquainted with His Mysteries,-"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 40,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

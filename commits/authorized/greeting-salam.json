@@ -1,0 +1,36 @@
+{
+  "id": "greeting-salam",
+  "parent_ids": [
+    "seal-of-prophethood"
+  ],
+  "branch_id": "main",
+  "title": "Islamic Greeting - As-Salamu Alaikum",
+  "description": "Allah legislated the Islamic greeting of peace: 'As-Salamu Alaikum' (Peace be upon you). This greeting is a du'a for peace and safety upon the one greeted. The response should be equal or better: 'Wa Alaikum as-Salam wa Rahmatullah' (And upon you be peace and the mercy of Allah) or adding 'wa Barakatuh' (and His blessings). Etiquette includes: initiating salam when entering homes or gatherings, responding is obligatory (fard kifayah), rider greets pedestrian, younger greets elder, smaller group greets larger group. Spreading salam increases love and brotherhood among Muslims.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "ethics",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "social_etiquette",
+    "previous_state": "No specific divinely-ordained greeting protocol",
+    "new_state": "As-Salamu Alaikum instituted as Islamic greeting with proper response etiquette"
+  },
+  "source_ids": [
+    "quran:4:86",
+    "quran:24:27",
+    "quran:24:61",
+    "hadith:bukhari:6247",
+    "hadith:muslim:2162",
+    "hadith:abudawud:5195"
+  ],
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 4:86 - 'When you are greeted with a greeting, greet in return with what is better than it, or at least return it equally.' Quran 24:27 - 'Do not enter houses other than your own until you ascertain welcome and greet their inhabitants.' Quran 24:61 - 'When you enter houses, greet one another with a greeting from Allah, blessed and good.' The Prophet ﷺ said: 'You will not enter Paradise until you believe, and you will not believe until you love one another. Shall I not guide you to something that if you do, you will love one another? Spread the salam amongst yourselves.' (Muslim 54)",
+  "ayat_ids": [
+    "4:86",
+    "24:27",
+    "24:61"
+  ]
+}

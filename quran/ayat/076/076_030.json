@@ -1,0 +1,54 @@
+{
+  "id": "76:30",
+  "surah_number": 76,
+  "ayah_number": 30,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ ۚ إِنَّ ٱللَّهَ كَانَ عَلِيمًا حَكِيمًا",
+    "arabic_simple": "وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ ۚ إِنَّ ٱللَّهَ كَانَ عَلِيمًا حَكِيمًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And you do not will except that Allāh wills. Indeed, Allāh is ever Knowing and Wise.",
+    "en_pickthall": "Yet ye will not, unless Allah willeth. Lo! Allah is Knower, Wise.",
+    "en_yusuf_ali": "But ye will not, except as Allah wills; for Allah is full of Knowledge and Wisdom."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 98,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

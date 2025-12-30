@@ -1,0 +1,54 @@
+{
+  "id": "23:80",
+  "surah_number": 23,
+  "ayah_number": 80,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَهُوَ ٱلَّذِى يُحْىِۦ وَيُمِيتُ وَلَهُ ٱخْتِلَـٰفُ ٱلَّيْلِ وَٱلنَّهَارِ ۚ أَفَلَا تَعْقِلُونَ",
+    "arabic_simple": "وَهُوَ ٱلَّذِى يُحْىِۦ وَيُمِيتُ وَلَهُ ٱخْتِلَـفُ ٱلَّيْلِ وَٱلنَّهَارِ ۚ أَفَلَا تَعْقِلُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And it is He who gives life and causes death, and His is the alternation of the night and the day. Then will you not reason?",
+    "en_pickthall": "And He it is Who giveth life and causeth death, and His is the difference of night and day. Have ye then no sense?",
+    "en_yusuf_ali": "It is He Who gives life and death, and to Him (is due) the alternation of Night and Day: will ye not then understand?"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 74,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

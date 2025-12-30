@@ -1,0 +1,54 @@
+{
+  "id": "15:94",
+  "surah_number": 15,
+  "ayah_number": 94,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَٱصْدَعْ بِمَا تُؤْمَرُ وَأَعْرِضْ عَنِ ٱلْمُشْرِكِينَ",
+    "arabic_simple": "فَٱصْدَعْ بِمَا تُؤْمَرُ وَأَعْرِضْ عَنِ ٱلْمُشْرِكِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Then declare what you are commanded and turn away from the polytheists.",
+    "en_pickthall": "So proclaim that which thou art commanded, and withdraw from the idolaters.",
+    "en_yusuf_ali": "Therefore expound openly what thou art commanded, and turn away from those who join false gods with Allah."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 54,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

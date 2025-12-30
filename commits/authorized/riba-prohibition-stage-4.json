@@ -1,0 +1,47 @@
+{
+  "id": "riba-prohibition-stage-4",
+  "parent_ids": [
+    "riba-prohibition-stage-3"
+  ],
+  "branch_id": "main",
+  "title": "Prohibition of Riba (Usury/Interest) - Stage 4 (Final)",
+  "description": "Complete and absolute prohibition of all forms of riba - Allah declares war on those who persist in riba, distinguishing it categorically from trade. All remaining riba debts must be forgiven, keeping only principal. This is the final, comprehensive prohibition covering all interest-based transactions, not just excessive amounts. Revealed as among the last verses of the Quran.",
+  "authorized": true,
+  "change_type": "abrogation",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "ayat_ids": [
+    "2:275",
+    "2:276",
+    "2:277",
+    "2:278",
+    "2:279",
+    "2:280",
+    "2:281"
+  ],
+  "affects": {
+    "topic": "riba_prohibition",
+    "previous_state": "Partial prohibition - explicitly forbidden to consume riba 'doubled and multiplied' (compound/excessive interest), with warning to fear Allah",
+    "new_state": "Complete prohibition - ALL riba forbidden absolutely; trade halal, riba haram; Allah declares war on those who persist; must forgive all existing riba debts and take only principal"
+  },
+  "abrogates": {
+    "commit_id": "riba-prohibition-stage-3",
+    "reason": "The restriction to 'doubled and multiplied' riba is removed; now ALL riba is prohibited regardless of amount or type. The comprehensive prohibition supersedes the partial one."
+  },
+  "source_ids": [
+    "quran:2:275",
+    "quran:2:276",
+    "quran:2:277",
+    "quran:2:278",
+    "quran:2:279",
+    "quran:2:280",
+    "quran:2:281"
+  ],
+  "ruling_track_id": "riba-prohibition",
+  "stage_number": 4,
+  "created_at": "2025-12-29T12:30:00Z",
+  "updated_at": "2025-12-29T12:30:00Z",
+  "status": "complete",
+  "research_notes": "These verses (2:275-281) are from Surah Al-Baqarah, and according to Ibn Abbas and others, they were among the very last revelations - some say the last verses revealed to the Prophet ﷺ. Key points: (1) 2:275 - 'Allah has permitted trade and forbidden riba' - categorical distinction; those who persist are warned of eternal Hellfire. (2) 2:276 - Allah destroys riba and blesses charity. (3) 2:278-279 - Direct command to believers to abandon all remaining riba, or face 'war from Allah and His Messenger' - the strongest warning in the Quran. (4) 2:280 - If debtor is in hardship, grant respite; better yet, forgive the debt as charity. (5) 2:281 - Fear the Day of Return to Allah. The Farewell Sermon (Hajjat al-Wada, 10 AH) confirmed this: the Prophet ﷺ said 'All riba of Jahiliyyah is abolished. The first riba I abolish is our riba, that of Abbas ibn Abdul-Muttalib [the Prophet's uncle], all of it is abolished.' Scholarly consensus (ijma) affirms that ANY predetermined increase on a loan is riba, no matter how small. Modern applications include all conventional interest-bearing loans, bonds, and banking products."
+}

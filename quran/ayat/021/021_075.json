@@ -1,0 +1,54 @@
+{
+  "id": "21:75",
+  "surah_number": 21,
+  "ayah_number": 75,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَأَدْخَلْنَـٰهُ فِى رَحْمَتِنَآ ۖ إِنَّهُۥ مِنَ ٱلصَّـٰلِحِينَ",
+    "arabic_simple": "وَأَدْخَلْنَـهُ فِى رَحْمَتِنَآ ۖ إِنَّهُ مِنَ ٱلصَّـلِحِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And We admitted him into Our mercy. Indeed, he was of the righteous.",
+    "en_pickthall": "And We brought him in unto Our mercy. Lo! he was of the righteous.",
+    "en_yusuf_ali": "And We admitted him to Our Mercy: for he was one of the Righteous."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 73,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

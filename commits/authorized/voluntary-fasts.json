@@ -1,0 +1,332 @@
+{
+  "id": "voluntary-fasts",
+  "parent_ids": ["fasting-prescribed"],
+  "type": "addition",
+  "category": "worship",
+  "subcategory": "fasting",
+  "prophet": "muhammad",
+  "branch": "main",
+  "chronology": {
+    "phase": "medinan",
+    "year_ah": 2,
+    "year_ce": 624,
+    "order": 41
+  },
+  "title": "Voluntary Fasting - Recommended Days Outside Ramadan",
+  "title_arabic": "صيام النافلة",
+  "description": "Legislation on recommended voluntary fasts throughout the year: Mondays and Thursdays (when deeds are presented to Allah), the white days (13th, 14th, 15th of each lunar month), six days of Shawwal, Day of Arafah (9th Dhul Hijjah), Day of Ashura (10th Muharram) with a day before or after, and most of Sha'ban. These voluntary fasts bring immense reward and are means of drawing closer to Allah.",
+  "legislation": {
+    "added": [
+      {
+        "law": "Fasting Mondays and Thursdays is highly recommended",
+        "law_arabic": "صيام الإثنين والخميس مستحب",
+        "details": "The Prophet would regularly fast on Mondays and Thursdays. He explained that deeds are presented to Allah on these days and he loved for his deeds to be presented while he was fasting.",
+        "scope": "universal",
+        "binding": "highly_recommended"
+      },
+      {
+        "law": "Fasting the white days (13th, 14th, 15th) of each lunar month is recommended",
+        "law_arabic": "صيام الأيام البيض من كل شهر قمري",
+        "details": "Fasting the 13th, 14th, and 15th of each lunar month (called white days due to the brightness of the full moon) is equivalent to fasting the entire year in reward.",
+        "scope": "universal",
+        "binding": "recommended"
+      },
+      {
+        "law": "Fasting six days of Shawwal after Ramadan equals perpetual fasting in reward",
+        "law_arabic": "من صام رمضان ثم أتبعه ستاً من شوال كان كصيام الدهر",
+        "details": "Whoever fasts Ramadan (30 days) and follows it with six days from Shawwal receives the reward of fasting the entire year (Ramadan = 10 months, six days = 2 months, based on hasanah multiplied by ten).",
+        "scope": "universal",
+        "binding": "highly_recommended"
+      },
+      {
+        "law": "Fasting the Day of Arafah (9th Dhul Hijjah) expiates two years of sins",
+        "law_arabic": "صيام يوم عرفة يكفر سنتين",
+        "details": "For those not performing Hajj, fasting on the Day of Arafah expiates the sins of the previous year and the coming year. Pilgrims performing Hajj should not fast on this day.",
+        "scope": "non_pilgrims",
+        "binding": "highly_recommended"
+      },
+      {
+        "law": "Fasting the Day of Ashura (10th Muharram) expiates one year of sins",
+        "law_arabic": "صيام يوم عاشوراء يكفر سنة",
+        "details": "Fasting on Ashura (10th of Muharram) expiates the sins of the previous year. It is recommended to fast either the 9th with it or the 11th to distinguish from Jewish practice.",
+        "scope": "universal",
+        "binding": "highly_recommended"
+      },
+      {
+        "law": "Fasting most of Sha'ban is recommended",
+        "law_arabic": "كان النبي يصوم شعبان إلا قليلا",
+        "details": "The Prophet used to fast most of the month of Sha'ban (the month before Ramadan). This is preparation for Ramadan and taking advantage of a blessed month.",
+        "scope": "universal",
+        "binding": "recommended"
+      },
+      {
+        "law": "Fasting the sacred months is virtuous",
+        "law_arabic": "صيام الأشهر الحرم فاضل",
+        "details": "Fasting in the four sacred months (Dhul Qa'dah, Dhul Hijjah, Muharram, Rajab) carries special merit, particularly Muharram which the Prophet called Allah's month.",
+        "scope": "universal",
+        "binding": "recommended"
+      },
+      {
+        "law": "Fasting most of Muharram is recommended, especially the 9th and 10th",
+        "law_arabic": "أفضل الصيام بعد رمضان شهر الله المحرم",
+        "details": "The Prophet said the best fasting after Ramadan is in the month of Allah, Muharram. Particular emphasis on the 9th and 10th (Ashura).",
+        "scope": "universal",
+        "binding": "highly_recommended"
+      },
+      {
+        "law": "The Prophet's pattern: fasting every other day (Dawud's fast) is the best voluntary fast",
+        "law_arabic": "أفضل الصيام صيام داود: صيام يوم وإفطار يوم",
+        "details": "The most excellent voluntary fasting is the fast of Prophet Dawud (David): fasting one day and breaking fast the next day. This is the maximum sustainable voluntary fasting.",
+        "scope": "universal",
+        "binding": "excellence_standard"
+      },
+      {
+        "law": "Fasting three days of each month is like fasting perpetually",
+        "law_arabic": "صيام ثلاثة أيام من كل شهر كصيام الدهر",
+        "details": "Fasting any three days of each month (preferably the white days) is equivalent to perpetual fasting due to the reward multiplication (one good deed = ten).",
+        "scope": "universal",
+        "binding": "recommended"
+      },
+      {
+        "law": "It is prohibited to single out Friday for fasting",
+        "law_arabic": "لا يفرد يوم الجمعة بالصوم",
+        "details": "One should not fast on Friday alone. If fasting Friday, one must fast Thursday or Saturday with it, unless it coincides with one's regular fasting pattern.",
+        "scope": "universal",
+        "binding": "prohibited_when_alone"
+      },
+      {
+        "law": "It is prohibited to single out Saturday for fasting",
+        "law_arabic": "لا تصوموا يوم السبت إلا فيما افترض عليكم",
+        "details": "According to some narrations, fasting Saturday alone is discouraged unless it is obligatory fasting or part of a regular pattern.",
+        "scope": "universal",
+        "binding": "discouraged_when_alone",
+        "note": "Scholarly difference on the strength of this prohibition"
+      },
+      {
+        "law": "Continuous fasting (wisal) is prohibited",
+        "law_arabic": "نهى النبي عن الوصال",
+        "details": "Fasting continuously for multiple days without breaking fast at sunset is prohibited. The Prophet forbade it even though he himself did it, explaining that his situation was unique.",
+        "scope": "universal",
+        "binding": "prohibited"
+      }
+    ],
+    "modified": [],
+    "abrogated": [],
+    "confirmed": [
+      {
+        "law": "Following the prophets' practices in worship",
+        "law_arabic": "الاقتداء بالأنبياء في العبادة",
+        "parent_commit": "prophetic-sunnah",
+        "note": "Dawud's fasting pattern is highlighted as the most excellent voluntary fasting"
+      }
+    ]
+  },
+  "primary_sources": [
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": 184,
+      "text_arabic": "فَمَن تَطَوَّعَ خَيْرًا فَهُوَ خَيْرٌ لَّهُ",
+      "text_english": "And whoever volunteers good - it is better for him.",
+      "relevance": "General encouragement for voluntary good deeds, including fasting",
+      "url": "https://quran.com/2/184"
+    }
+  ],
+  "secondary_sources": [
+    {
+      "type": "hadith",
+      "collection": "sunan_al-tirmidhi",
+      "book": 8,
+      "number": 745,
+      "narrator": "Abu Huraira",
+      "text_arabic": "قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: تُعْرَضُ الأَعْمَالُ يَوْمَ الاِثْنَيْنِ وَالْخَمِيسِ فَأُحِبُّ أَنْ يُعْرَضَ عَمَلِي وَأَنَا صَائِمٌ",
+      "text_english": "The Messenger of Allah (peace be upon him) said: 'Deeds are presented (to Allah) on Monday and Thursday, and I love that my deeds be presented while I am fasting.'",
+      "grade": "hasan",
+      "relevance": "Primary evidence for fasting Mondays and Thursdays",
+      "url": "https://sunnah.com/tirmidhi:745"
+    },
+    {
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "book": 13,
+      "number": 2449,
+      "narrator": "Abu Dhar",
+      "text_arabic": "أَمَرَنَا رَسُولُ اللَّهِ صلى الله عليه وسلم أَنْ نَصُومَ مِنَ الشَّهْرِ ثَلاَثَةَ أَيَّامٍ الْبِيضَ ثَلاَثَ عَشْرَةَ وَأَرْبَعَ عَشْرَةَ وَخَمْسَ عَشْرَةَ",
+      "text_english": "The Messenger of Allah (peace be upon him) commanded us to fast three days of each month: the white days, the 13th, 14th, and 15th.",
+      "grade": "sahih",
+      "relevance": "Establishes fasting the white days",
+      "url": "https://sunnah.com/abudawud:2449"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "book": 13,
+      "number": 1164,
+      "narrator": "Abu Ayyub al-Ansari",
+      "text_arabic": "قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: مَنْ صَامَ رَمَضَانَ ثُمَّ أَتْبَعَهُ سِتًّا مِنْ شَوَّالٍ كَانَ كَصِيَامِ الدَّهْرِ",
+      "text_english": "The Messenger of Allah (peace be upon him) said: 'Whoever fasts Ramadan and follows it with six days from Shawwal, it will be as if he fasted for a lifetime.'",
+      "grade": "sahih",
+      "relevance": "Primary evidence for six days of Shawwal",
+      "url": "https://sunnah.com/muslim:1164"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "book": 13,
+      "number": 1162,
+      "narrator": "Abu Qatadah",
+      "text_arabic": "سُئِلَ رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ صَوْمِ يَوْمِ عَرَفَةَ فَقَالَ: يُكَفِّرُ السَّنَةَ الْمَاضِيَةَ وَالْبَاقِيَةَ",
+      "text_english": "The Messenger of Allah (peace be upon him) was asked about fasting on the Day of Arafah. He said: 'It expiates the sins of the previous year and the coming year.'",
+      "grade": "sahih",
+      "relevance": "Establishes the virtue of fasting Day of Arafah",
+      "url": "https://sunnah.com/muslim:1162"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "book": 13,
+      "number": 1162,
+      "narrator": "Abu Qatadah",
+      "text_arabic": "وَسُئِلَ عَنْ صَوْمِ يَوْمِ عَاشُورَاءَ فَقَالَ: يُكَفِّرُ السَّنَةَ الْمَاضِيَةَ",
+      "text_english": "And he was asked about fasting the Day of Ashura. He said: 'It expiates the sins of the previous year.'",
+      "grade": "sahih",
+      "relevance": "Establishes the virtue of fasting Ashura",
+      "url": "https://sunnah.com/muslim:1162"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 31,
+      "number": 1981,
+      "narrator": "Ibn Abbas",
+      "text_arabic": "لَمَّا صَامَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَوْمَ عَاشُورَاءَ وَأَمَرَ بِصِيَامِهِ قَالُوا: يَا رَسُولَ اللَّهِ إِنَّهُ يَوْمٌ تُعَظِّمُهُ الْيَهُودُ وَالنَّصَارَى. فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: فَإِذَا كَانَ الْعَامُ الْمُقْبِلُ إِنْ شَاءَ اللَّهُ صُمْنَا الْيَوْمَ التَّاسِعَ. قَالَ: فَلَمْ يَأْتِ الْعَامُ الْمُقْبِلُ حَتَّى تُوُفِّيَ رَسُولُ اللَّهِ صلى الله عليه وسلم",
+      "text_english": "When the Messenger of Allah (peace be upon him) fasted on the day of Ashura and ordered it to be fasted, they said: 'O Messenger of Allah, it is a day that the Jews and Christians honor.' The Messenger of Allah said: 'If I live until next year, Allah willing, we will fast the ninth day too.' But the next year did not come before the Messenger of Allah passed away.",
+      "grade": "sahih",
+      "relevance": "Establishes fasting 9th with 10th of Muharram to distinguish from Jews",
+      "url": "https://sunnah.com/bukhari:1981"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 31,
+      "number": 1969,
+      "narrator": "Aisha",
+      "text_arabic": "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَصُومُ حَتَّى نَقُولَ لاَ يُفْطِرُ، وَيُفْطِرُ حَتَّى نَقُولَ لاَ يَصُومُ، فَمَا رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم اسْتَكْمَلَ صِيَامَ شَهْرٍ إِلاَّ رَمَضَانَ، وَمَا رَأَيْتُهُ أَكْثَرَ صِيَامًا مِنْهُ فِي شَعْبَانَ",
+      "text_english": "The Messenger of Allah (peace be upon him) used to fast until we would say he will never break his fast, and he would stop fasting until we would say he will never fast. I never saw the Messenger of Allah complete fasting an entire month except Ramadan, and I never saw him fast more than he did in Sha'ban.",
+      "grade": "sahih",
+      "relevance": "Establishes fasting most of Sha'ban",
+      "url": "https://sunnah.com/bukhari:1969"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "book": 13,
+      "number": 1163,
+      "narrator": "Abu Huraira",
+      "text_arabic": "قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: أَفْضَلُ الصِّيَامِ بَعْدَ رَمَضَانَ شَهْرُ اللَّهِ الْمُحَرَّمُ، وَأَفْضَلُ الصَّلاَةِ بَعْدَ الْفَرِيضَةِ صَلاَةُ اللَّيْلِ",
+      "text_english": "The Messenger of Allah (peace be upon him) said: 'The best fasting after Ramadan is in the month of Allah, Muharram, and the best prayer after the obligatory prayers is the night prayer.'",
+      "grade": "sahih",
+      "relevance": "Establishes Muharram as the best month for voluntary fasting",
+      "url": "https://sunnah.com/muslim:1163"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 31,
+      "number": 1979,
+      "narrator": "Abdullah ibn Amr",
+      "text_arabic": "قَالَ لِي رَسُولُ اللَّهِ صلى الله عليه وسلم: أَحَبُّ الصِّيَامِ إِلَى اللَّهِ صِيَامُ دَاوُدَ، كَانَ يَصُومُ يَوْمًا وَيُفْطِرُ يَوْمًا",
+      "text_english": "The Messenger of Allah (peace be upon him) said to me: 'The most beloved fasting to Allah is the fasting of Dawud. He used to fast one day and break his fast the next day.'",
+      "grade": "sahih",
+      "relevance": "Establishes Dawud's fast as the most excellent voluntary fasting",
+      "url": "https://sunnah.com/bukhari:1979"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 31,
+      "number": 1985,
+      "narrator": "Abu Huraira",
+      "text_arabic": "نَهَى رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ صَوْمِ يَوْمِ الْجُمُعَةِ إِلاَّ أَنْ يَصُومَ قَبْلَهُ أَوْ بَعْدَهُ",
+      "text_english": "The Messenger of Allah (peace be upon him) forbade fasting on Friday alone unless one fasts a day before it or a day after it.",
+      "grade": "sahih",
+      "relevance": "Prohibition of singling out Friday for fasting",
+      "url": "https://sunnah.com/bukhari:1985"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 31,
+      "number": 1961,
+      "narrator": "Abu Huraira",
+      "text_arabic": "نَهَى النَّبِيُّ صلى الله عليه وسلم عَنِ الْوِصَالِ. قَالُوا: إِنَّكَ تُوَاصِلُ. قَالَ: إِنِّي لَسْتُ مِثْلَكُمْ، إِنِّي أَبِيتُ يُطْعِمُنِي رَبِّي وَيَسْقِينِ",
+      "text_english": "The Prophet (peace be upon him) forbade continuous fasting (wisal). They said: 'But you do it.' He said: 'I am not like you. I spend the night and my Lord feeds me and gives me drink.'",
+      "grade": "sahih",
+      "relevance": "Prohibition of continuous fasting without breaking",
+      "url": "https://sunnah.com/bukhari:1961"
+    }
+  ],
+  "scholarly_notes": [
+    {
+      "scholar": "Imam Al-Nawawi",
+      "work": "Sharh Sahih Muslim",
+      "note": "The six days of Shawwal can be fasted consecutively or separately, at the beginning or throughout the month. The calculation of 'like perpetual fasting': Ramadan equals ten months (each good deed multiplied by ten), and six days equal two months. Together they equal a full year. Doing this every year equals perpetual fasting.",
+      "relevance": "Explanation of six days of Shawwal calculation"
+    },
+    {
+      "scholar": "Ibn Hajar al-Asqalani",
+      "work": "Fath al-Bari",
+      "note": "The white days (13th, 14th, 15th) are so named because the nights are bright with the full moon. Fasting three days per month equals perpetual fasting by the same multiplication principle. The white days are emphasized but any three days of the month fulfill the recommendation.",
+      "relevance": "Explanation of white days and perpetual fasting calculation"
+    },
+    {
+      "scholar": "Ibn Qudamah",
+      "work": "Al-Mughni",
+      "note": "The Day of Arafah is prohibited to fast for pilgrims because they need strength for standing at Arafah and the various rituals. For non-pilgrims, it is one of the most virtuous days to fast. The expiation of two years is a special gift from Allah's generosity.",
+      "relevance": "Why pilgrims don't fast Arafah but others should"
+    },
+    {
+      "scholar": "Sheikh Ibn Uthaymeen",
+      "work": "Sharh Riyadh al-Saliheen",
+      "note": "The Prophet's intention to add the 9th of Muharram with the 10th (Ashura) was to distinguish Muslim practice from Jewish practice. This shows the principle of avoiding complete resemblance to other religions even in permissible acts. One can fast the 9th and 10th, or the 10th and 11th, or all three days.",
+      "relevance": "How to fast Ashura correctly"
+    },
+    {
+      "scholar": "Imam Al-Shawkani",
+      "work": "Nayl al-Awtar",
+      "note": "The fast of Dawud (one day fasting, one day breaking) is the most excellent voluntary fasting for one who has the ability. However, one should not vow it or make it obligatory upon oneself, as the Prophet warned Abdullah ibn Amr not to overburden himself. The key is consistency without excess.",
+      "relevance": "Balance in voluntary fasting"
+    }
+  ],
+  "theological_significance": {
+    "summary": "Voluntary fasting demonstrates the comprehensive nature of Islamic worship - providing opportunities for drawing closer to Allah throughout the year, not just in Ramadan. The variety of recommended days serves different purposes: some commemorate historical events (Ashura), some align with cosmic/ritual events (Arafah), some follow regular patterns (Mondays/Thursdays, white days), and some prepare for obligatory worship (Sha'ban before Ramadan). The reward structure (expiating sins, multiplied rewards) demonstrates Allah's generosity in providing ample opportunities for forgiveness and spiritual growth.",
+    "principles": [
+      "Voluntary worship complements and enhances obligatory worship",
+      "Regular patterns build spiritual discipline and consistency",
+      "Specific days have cosmic or historical significance",
+      "Balance between excellence and sustainability in worship",
+      "Allah's mercy provides abundant opportunities for forgiveness"
+    ],
+    "practical_wisdoms": [
+      "Mondays/Thursdays: aligns with presentation of deeds",
+      "White days: follows lunar calendar, connects to natural world",
+      "Six of Shawwal: maintains momentum after Ramadan",
+      "Sha'ban: preparation and training for Ramadan",
+      "Ashura and Arafah: connection to prophetic and Islamic history",
+      "Dawud's pattern: sustainability and balance in voluntary worship"
+    ]
+  },
+  "related_commits": [
+    "fasting-prescribed",
+    "hajj-legislation",
+    "prophetic-sunnah",
+    "islamic-calendar"
+  ],
+  "metadata": {
+    "created": "2025-12-29",
+    "author": "COMMIT_RESEARCHER",
+    "confidence": "high",
+    "sources_count": 13,
+    "scholarly_consensus": "strong"
+  }
+}

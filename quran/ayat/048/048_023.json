@@ -1,0 +1,56 @@
+{
+  "id": "48:23",
+  "surah_number": 48,
+  "ayah_number": 23,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "سُنَّةَ ٱللَّهِ ٱلَّتِى قَدْ خَلَتْ مِن قَبْلُ ۖ وَلَن تَجِدَ لِسُنَّةِ ٱللَّهِ تَبْدِيلًا",
+    "arabic_simple": "سُنَّةَ ٱللَّهِ ٱلَّتِى قَدْ خَلَتْ مِن قَبْلُ ۖ وَلَن تَجِدَ لِسُنَّةِ ٱللَّهِ تَبْدِيلًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "[This is] the established way of Allāh which has occurred before. And never will you find in the way of Allāh any change.",
+    "en_pickthall": "It is the law of Allah which hath taken course aforetime. Thou wilt not find for the law of Allah aught of power to change.",
+    "en_yusuf_ali": "(Such has been) the practice (approved) of Allah already in the past: no change wilt thou find in the practice (approved) of Allah."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 111,
+    "asbab_al_nuzul": null,
+    "historical_context": "Entire surah Al-Fath revealed about this treaty, called a 'clear victory'.",
+    "revelation_date": "6 AH",
+    "revelation_event": "Treaty of Hudaybiyyah"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

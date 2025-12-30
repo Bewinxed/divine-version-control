@@ -1,0 +1,54 @@
+{
+  "id": "24:8",
+  "surah_number": 24,
+  "ayah_number": 8,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَيَدْرَؤُا۟ عَنْهَا ٱلْعَذَابَ أَن تَشْهَدَ أَرْبَعَ شَهَـٰدَٰتٍۭ بِٱللَّهِ ۙ إِنَّهُۥ لَمِنَ ٱلْكَـٰذِبِينَ",
+    "arabic_simple": "وَيَدْرَؤُا۟ عَنْهَا ٱلْعَذَابَ أَن تَشْهَدَ أَرْبَعَ شَهَـدَتٍۭ بِٱللَّهِ ۙ إِنَّهُ لَمِنَ ٱلْكَـذِبِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "But it will prevent punishment from her if she gives four testimonies [swearing] by Allāh that indeed, he is of the liars.",
+    "en_pickthall": "And it shall avert the punishment from her if she bear witness before Allah four times that the thing he saith is indeed false,",
+    "en_yusuf_ali": "But it would avert the punishment from the wife, if she bears witness four times (with an oath) By Allah, that (her husband) is telling a lie;"
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 102,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

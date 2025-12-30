@@ -1,0 +1,54 @@
+{
+  "id": "88:26",
+  "surah_number": 88,
+  "ayah_number": 26,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "ثُمَّ إِنَّ عَلَيْنَا حِسَابَهُم",
+    "arabic_simple": "ثُمَّ إِنَّ عَلَيْنَا حِسَابَهُم",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Then indeed, upon Us is their account.",
+    "en_pickthall": "And Ours their reckoning.",
+    "en_yusuf_ali": "Then it will be for Us to call them to account."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 68,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

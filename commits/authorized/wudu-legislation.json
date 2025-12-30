@@ -1,0 +1,37 @@
+{
+  "id": "wudu-legislation",
+  "parent_ids": [
+    "prayer-times"
+  ],
+  "branch_id": "main",
+  "title": "Wudu (Ablution) Legislation",
+  "description": "Allah prescribed wudu (ritual ablution with water) as a prerequisite for the validity of prayer. The detailed requirements are specified in Surah al-Ma'idah 5:6, revealed in Madinah, which is called 'the verse of wudu' (ayat al-wudu). The verse mandates washing the face, washing both hands/arms up to the elbows, wiping the head, and washing both feet to the ankles. The Prophet ﷺ demonstrated the practical application, including the intention (niyyah), sequence, thoroughness, and repeating each act three times as recommended. Wudu is required before every prayer for those in a state of minor impurity (hadath asghar) caused by sleep, using the bathroom, passing gas, or other nullifiers.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "wudu_ablution_taharah",
+    "previous_state": "General concept of ritual purification existed in previous revelations (Torah mentions washing for ritual purity), but specific Islamic method not detailed",
+    "new_state": "Precise method of wudu established with four obligatory acts (fard): washing face, washing arms to elbows, wiping head, washing feet to ankles. Additional sunnah acts include intention, saying Bismillah, rinsing mouth, sniffing water in nose, wiping ears, and proper sequence."
+  },
+  "source_ids": [
+    "quran:5:6",
+    "quran:4:43",
+    "hadith:bukhari:159",
+    "hadith:bukhari:160",
+    "hadith:muslim:226",
+    "hadith:abudawud:111",
+    "tafsir:ibn_kathir:5:6",
+    "tafsir:tabari:5:6"
+  ],
+  "ayat_ids": [
+    "5:6",
+    "4:43"
+  ],
+  "created_at": "2025-12-29T13:10:00Z",
+  "updated_at": "2025-12-29T13:10:00Z",
+  "status": "complete",
+  "research_notes": "Quran 5:6: 'O you who have believed, when you rise to [perform] prayer, wash your faces and your forearms to the elbows and wipe over your heads and wash your feet to the ankles.' This verse is comprehensive. Quran 4:43 also mentions not approaching prayer while in a state of janabah (major impurity) until washing, and provides concession for dry ablution. The Prophet's demonstration is in Bukhari (159, 160), Muslim (226), Abu Dawud (111). The famous hadith of Uthman ibn Affan showing how the Prophet performed wudu: he washed his hands 3x, rinsed mouth and nose 3x, washed face 3x, washed right arm then left arm 3x each to elbows, wiped his head once, washed right foot then left foot 3x each to ankles. Then said: 'Whoever performs wudu like this wudu of mine and prays two rak'ahs without thinking of worldly things, his previous sins will be forgiven.' Nullifiers of wudu include: anything exiting from front or back passages, deep sleep, loss of consciousness, touching private parts (disputed), eating camel meat (one opinion). Wudu remains valid until nullified. The Arabs before Islam knew of washing for cleanliness but not this specific ritual format tied to worship. Jewish ritual washing (netilat yadayim) and Christian baptism differ in purpose and method."
+}

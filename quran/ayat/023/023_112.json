@@ -1,0 +1,54 @@
+{
+  "id": "23:112",
+  "surah_number": 23,
+  "ayah_number": 112,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "قَـٰلَ كَمْ لَبِثْتُمْ فِى ٱلْأَرْضِ عَدَدَ سِنِينَ",
+    "arabic_simple": "قَـلَ كَمْ لَبِثْتُمْ فِى ٱلْأَرْضِ عَدَدَ سِنِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "[Allāh] will say, \"How long did you remain on earth in number of years?\"",
+    "en_pickthall": "He will say: How long tarried ye in the earth, counting by years?",
+    "en_yusuf_ali": "He will say: \"What number of years did ye stay on earth?\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 74,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "89:29",
+  "surah_number": 89,
+  "ayah_number": 29,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَٱدْخُلِى فِى عِبَـٰدِى",
+    "arabic_simple": "فَٱدْخُلِى فِى عِبَـدِى",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And enter among My [righteous] servants",
+    "en_pickthall": "Enter thou among My bondmen!",
+    "en_yusuf_ali": "\"Enter thou, then, among My devotees!"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 10,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

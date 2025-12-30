@@ -1,0 +1,54 @@
+{
+  "id": "23:47",
+  "surah_number": 23,
+  "ayah_number": 47,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَقَالُوٓا۟ أَنُؤْمِنُ لِبَشَرَيْنِ مِثْلِنَا وَقَوْمُهُمَا لَنَا عَـٰبِدُونَ",
+    "arabic_simple": "فَقَالُوٓا۟ أَنُؤْمِنُ لِبَشَرَيْنِ مِثْلِنَا وَقَوْمُهُمَا لَنَا عَـبِدُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "They said, \"Should we believe two men like ourselves while their people are for us in servitude?\"",
+    "en_pickthall": "And they said: Shall we put faith in two mortals like ourselves, and whose folk are servile unto us?",
+    "en_yusuf_ali": "They said: \"Shall we believe in two men like ourselves? And their people are subject to us!\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 74,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

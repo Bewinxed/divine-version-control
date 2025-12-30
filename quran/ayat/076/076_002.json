@@ -1,0 +1,54 @@
+{
+  "id": "76:2",
+  "surah_number": 76,
+  "ayah_number": 2,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "إِنَّا خَلَقْنَا ٱلْإِنسَـٰنَ مِن نُّطْفَةٍ أَمْشَاجٍ نَّبْتَلِيهِ فَجَعَلْنَـٰهُ سَمِيعًۢا بَصِيرًا",
+    "arabic_simple": "إِنَّا خَلَقْنَا ٱلْإِنسَـنَ مِن نُّطْفَةٍ أَمْشَاجٍ نَّبْتَلِيهِ فَجَعَلْنَـهُ سَمِيعًۢا بَصِيرًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Indeed, We created man from a sperm-drop mixture that We may try him; and We made him hearing and seeing.",
+    "en_pickthall": "Lo! We create man from a drop of thickened fluid to test him; so We make him hearing, knowing.",
+    "en_yusuf_ali": "Verily We created Man from a drop of mingled sperm, in order to try him: So We gave him (the gifts), of Hearing and Sight."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 98,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

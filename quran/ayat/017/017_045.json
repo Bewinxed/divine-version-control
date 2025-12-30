@@ -1,0 +1,54 @@
+{
+  "id": "17:45",
+  "surah_number": 17,
+  "ayah_number": 45,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَإِذَا قَرَأْتَ ٱلْقُرْءَانَ جَعَلْنَا بَيْنَكَ وَبَيْنَ ٱلَّذِينَ لَا يُؤْمِنُونَ بِٱلْـَٔاخِرَةِ حِجَابًا مَّسْتُورًا",
+    "arabic_simple": "وَإِذَا قَرَأْتَ ٱلْقُرْءَانَ جَعَلْنَا بَيْنَكَ وَبَيْنَ ٱلَّذِينَ لَا يُؤْمِنُونَ بِٱلْـَٔاخِرَةِ حِجَابًا مَّسْتُورًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And when you recite the Qur’ān, We put between you and those who do not believe in the Hereafter a concealed partition.",
+    "en_pickthall": "And when thou recitest the Qur'an we place between thee and those who believe not in the Hereafter a hidden barrier;",
+    "en_yusuf_ali": "When thou dost recite the Qur'an, We put, between thee and those who believe not in the Hereafter, a veil invisible:"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 50,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "23:63",
+  "surah_number": 23,
+  "ayah_number": 63,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "بَلْ قُلُوبُهُمْ فِى غَمْرَةٍ مِّنْ هَـٰذَا وَلَهُمْ أَعْمَـٰلٌ مِّن دُونِ ذَٰلِكَ هُمْ لَهَا عَـٰمِلُونَ",
+    "arabic_simple": "بَلْ قُلُوبُهُمْ فِى غَمْرَةٍ مِّنْ هَـذَا وَلَهُمْ أَعْمَـلٌ مِّن دُونِ ذَلِكَ هُمْ لَهَا عَـمِلُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "But their hearts are covered with confusion over this, and they have [evil] deeds besides that [i.e., disbelief] which they are doing,",
+    "en_pickthall": "Nay, but their hearts are in ignorance of this (Qur'an), and they have other works, besides, which they are doing;",
+    "en_yusuf_ali": "But their hearts are in confused ignorance of this; and there are, besides that, deeds of theirs, which they will (continue) to do,-"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 74,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "4:159",
+  "surah_number": 4,
+  "ayah_number": 159,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَإِن مِّنْ أَهْلِ ٱلْكِتَـٰبِ إِلَّا لَيُؤْمِنَنَّ بِهِۦ قَبْلَ مَوْتِهِۦ ۖ وَيَوْمَ ٱلْقِيَـٰمَةِ يَكُونُ عَلَيْهِمْ شَهِيدًا",
+    "arabic_simple": "وَإِن مِّنْ أَهْلِ ٱلْكِتَـبِ إِلَّا لَيُؤْمِنَنَّ بِهِۦ قَبْلَ مَوْتِهِۦ ۖ وَيَوْمَ ٱلْقِيَـمَةِ يَكُونُ عَلَيْهِمْ شَهِيدًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And there is none from the People of the Scripture but that he will surely believe in him [i.e., Jesus] before his death. And on the Day of Resurrection he will be against them a witness.",
+    "en_pickthall": "There is not one of the People of the Scripture but will believe in him before his death, and on the Day of Resurrection he will be a witness against them -",
+    "en_yusuf_ali": "And there is none of the People of the Book but must believe in him before his death; and on the Day of Judgment he will be a witness against them;-"
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 92,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

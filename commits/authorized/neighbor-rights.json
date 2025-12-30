@@ -1,0 +1,346 @@
+{
+  "id": "neighbor-rights",
+  "title": "Rights of Neighbors - Huquq al-Jar",
+  "category": "ethics",
+  "type": "addition",
+  "prophet": "muhammad",
+  "revelation_source": "quran_and_hadith",
+  "chronology": {
+    "quranic_mention": "Medinan (Surah al-Nisa 4:36)",
+    "extensive_hadith": "Throughout Meccan and Medinan periods",
+    "note": "Quranic verse establishes principle; hadith provides detailed application"
+  },
+  "parent_commits": ["parent-rights"],
+  "description": "Islamic legislation establishing comprehensive rights of neighbors, including rights to kindness, assistance, privacy, and protection from harm. Neighbors are categorized by proximity and relationship, with corresponding levels of obligation.",
+  "summary": "Islam gave neighbors specific rights over each other, making good treatment of neighbors an obligation and harm to neighbors a major sin. The legislation is so emphatic that the Prophet ﷺ said he thought Allah might make neighbors inherit from each other. Rights extend to all neighbors regardless of religion, with Muslim neighbors having additional rights.",
+  "legal_rulings": {
+    "categories_of_neighbors": [
+      {
+        "type": "Neighbor with three rights (al-jar dhu thalath huquq)",
+        "description": "Muslim neighbor who is also a relative",
+        "rights": [
+          "Rights of Islam (brotherhood in faith)",
+          "Rights of kinship (silat al-rahim)",
+          "Rights of neighborhood (juwar)"
+        ]
+      },
+      {
+        "type": "Neighbor with two rights (al-jar dhu haqayn)",
+        "description": "Muslim neighbor who is not a relative",
+        "rights": [
+          "Rights of Islam",
+          "Rights of neighborhood"
+        ]
+      },
+      {
+        "type": "Neighbor with one right (al-jar dhu haq wahid)",
+        "description": "Non-Muslim neighbor",
+        "rights": [
+          "Rights of neighborhood"
+        ]
+      }
+    ],
+    "definition_of_neighbor": {
+      "forty_houses_rule": "Hadith indicates 40 houses in each direction",
+      "practical_definition": "Those whose houses are adjacent or in close proximity such that you regularly see/interact with them",
+      "modern_context": "Apartment neighbors, those on same floor, same building, or immediately adjacent properties"
+    },
+    "obligatory_rights": [
+      "Do not harm your neighbor in any way",
+      "Respond to their greeting (salam)",
+      "Visit them when they are sick",
+      "Congratulate them in times of joy",
+      "Condole with them in times of grief",
+      "Help them if they ask for help",
+      "Shield them from harm if you are able",
+      "Overlook their mistakes and forgive their errors",
+      "Respect their privacy"
+    ],
+    "recommended_acts": [
+      "Give them gifts",
+      "Share your food with them",
+      "Lend them items they need",
+      "Assist them without being asked",
+      "Speak kindly to them",
+      "Lower your gaze from their private affairs",
+      "Avoid building higher than them in a way that blocks their sun/breeze (if it harms them)",
+      "Tolerate annoyances from them with patience"
+    ],
+    "prohibitions": [
+      "Harming them in any way (physical, verbal, property)",
+      "Spying on them or invading their privacy",
+      "Blocking their access or light/air deliberately",
+      "Making excessive noise that disturbs them",
+      "Sending cooking smells to annoy them (if not sharing the food)",
+      "Letting your animals harm their property",
+      "Refusing help when they are in genuine need and you are capable"
+    ],
+    "specific_examples_from_hadith": [
+      "If you cook something with strong aroma, make extra and share with neighbor",
+      "Do not prevent neighbor from inserting wooden beam into your wall (shared walls)",
+      "If neighbor asks to borrow something, lend it",
+      "If neighbor is hungry and you have food, you must share",
+      "Shield them from harm even at cost to yourself"
+    ],
+    "consequences": {
+      "for_good_treatment": [
+        "Sign of true faith (iman)",
+        "Cause of entering Paradise",
+        "Beloved to Allah",
+        "Community peace and harmony"
+      ],
+      "for_harm": [
+        "Sign of deficient faith",
+        "No one harmed by their neighbor will enter Paradise (until they resolve it)",
+        "Angels curse the one who harms neighbor",
+        "Major sin"
+      ]
+    }
+  },
+  "evidence": {
+    "quran": [
+      {
+        "surah": 4,
+        "ayah": "36",
+        "arabic": "وَاعْبُدُوا اللَّهَ وَلَا تُشْرِكُوا بِهِ شَيْئًا ۖ وَبِالْوَالِدَيْنِ إِحْسَانًا وَبِذِي الْقُرْبَىٰ وَالْيَتَامَىٰ وَالْمَسَاكِينِ وَالْجَارِ ذِي الْقُرْبَىٰ وَالْجَارِ الْجُنُبِ وَالصَّاحِبِ بِالْجَنبِ",
+        "translation": "Worship Allah and associate nothing with Him, and to parents do good, and to relatives, orphans, the needy, the near neighbor, the neighbor farther away, the companion at your side...",
+        "context": "Medinan - Surah al-Nisa, comprehensive social obligations",
+        "significance": "Neighbors explicitly mentioned in list of those who have rights over you, right after close family. Two types mentioned: near neighbor (possibly relative) and distant neighbor."
+      }
+    ],
+    "hadith": [
+      {
+        "source": "Sahih Bukhari",
+        "book": "73",
+        "number": "29",
+        "narrator": "Abu Hurairah",
+        "text": "The Prophet ﷺ said, 'By Allah, he does not believe! By Allah, he does not believe! By Allah, he does not believe!' It was said, 'Who, O Messenger of Allah?' He said, 'The one whose neighbor is not safe from his harm.'",
+        "grading": "Sahih",
+        "significance": "Harming neighbors negates faith - the strongest possible condemnation"
+      },
+      {
+        "source": "Sahih Muslim",
+        "book": "1",
+        "number": "73",
+        "narrator": "Abu Hurairah",
+        "text": "The Prophet ﷺ said, 'Whoever believes in Allah and the Last Day, let him not harm his neighbor. Whoever believes in Allah and the Last Day, let him honor his guest. Whoever believes in Allah and the Last Day, let him speak good or remain silent.'",
+        "grading": "Sahih",
+        "significance": "Links belief in Allah and Last Day directly to treatment of neighbors"
+      },
+      {
+        "source": "Sahih Bukhari",
+        "book": "73",
+        "number": "28",
+        "narrator": "Aisha",
+        "text": "The Prophet ﷺ said, 'Jibril kept advising me about the neighbor until I thought he would make him an heir.'",
+        "grading": "Sahih",
+        "significance": "Jibreel's continuous emphasis on neighbors shows divine concern for this right"
+      },
+      {
+        "source": "Sahih Muslim",
+        "book": "45",
+        "number": "6516",
+        "narrator": "Abu Dharr",
+        "text": "The Prophet ﷺ said to me, 'O Abu Dharr, when you cook a stew, add extra water and give some to your neighbors.'",
+        "grading": "Sahih",
+        "significance": "Practical instruction to share food with neighbors"
+      },
+      {
+        "source": "Sahih Bukhari",
+        "book": "46",
+        "number": "2463",
+        "narrator": "Abu Hurairah",
+        "text": "The Prophet ﷺ said, 'A woman was punished because of a cat which she had confined until it died. She entered the Fire because of it, for she neither gave it food nor water when she confined it, nor did she set it free to eat from the vermin of the earth.'",
+        "grading": "Sahih",
+        "context": "Related to treatment of creation; scholars link to neighbors by analogy - if mercy to animals is obligatory, mercy to neighbors is far more so"
+      },
+      {
+        "source": "Sahih Muslim",
+        "book": "45",
+        "number": "6517",
+        "narrator": "Abu Hurairah",
+        "text": "The Prophet ﷺ said, 'O Muslim women, let not any of you look down upon the gift of her neighbor even if it is a sheep's trotter.'",
+        "grading": "Sahih",
+        "significance": "Encourages gift-giving between neighbors regardless of value"
+      },
+      {
+        "source": "Sahih Bukhari",
+        "book": "46",
+        "number": "2331",
+        "narrator": "Abu Hurairah",
+        "text": "The Prophet ﷺ said, 'Let not one of you prevent his neighbor from fixing a wooden peg in his wall.' Then Abu Hurairah said, 'Why do I see you turning away from this? By Allah, I will narrate it to you (in any case).'",
+        "grading": "Sahih",
+        "significance": "Cannot refuse reasonable requests from neighbor; Abu Hurairah insisted on teaching this despite people's reluctance"
+      },
+      {
+        "source": "Al-Adab al-Mufrad (Bukhari)",
+        "number": "112",
+        "narrator": "Abdullah ibn Amr",
+        "text": "The Prophet ﷺ said, 'The best of companions in the sight of Allah is the best of them to his companion, and the best of neighbors in the sight of Allah is the best of them to his neighbor.'",
+        "grading": "Sahih (authenticated by al-Albani)",
+        "significance": "Excellence in faith measured by treatment of neighbors"
+      },
+      {
+        "source": "Al-Adab al-Mufrad (Bukhari)",
+        "number": "103",
+        "narrator": "Abu Hurairah",
+        "text": "A man said, 'O Messenger of Allah, so-and-so is known for her frequent prayers, fasting and charity, but she harms her neighbors with her tongue.' He said, 'She is in the Fire.' He said, 'O Messenger of Allah, so-and-so is known for her few prayers, fasts and charity, but she does not harm her neighbors and she gives pieces of cheese in charity.' He said, 'She is in Paradise.'",
+        "grading": "Sahih (authenticated by al-Albani)",
+        "significance": "Harming neighbors can negate abundant worship; good treatment of neighbors can outweigh lesser worship"
+      },
+      {
+        "source": "Sunan Abu Dawud",
+        "book": "43",
+        "number": "5152",
+        "narrator": "Abdullah ibn Abbas",
+        "text": "The Messenger of Allah ﷺ said, 'He is not a believer who eats his fill while his neighbor goes hungry.'",
+        "grading": "Sahih",
+        "significance": "Awareness of neighbor's needs and obligation to assist"
+      },
+      {
+        "source": "Al-Adab al-Mufrad (Bukhari)",
+        "number": "128",
+        "narrator": "Abu Hurairah",
+        "text": "The Prophet ﷺ was asked, 'O Messenger of Allah, a certain woman prays in the night, fasts during the day, acts, and gives charity, but she offends her neighbors with her tongue.' The Messenger of Allah ﷺ said, 'There is no good in her. She is one of the people of the Fire.'",
+        "grading": "Sahih (authenticated by al-Albani)",
+        "significance": "Verbal harm to neighbors is as serious as physical harm"
+      },
+      {
+        "source": "Musnad Ahmad",
+        "number": "8030",
+        "narrator": "Miqdam ibn Ma'dikariba",
+        "text": "The Prophet ﷺ said, 'The neighbor has most right to the neighbor's property' (when it is being sold).",
+        "grading": "Sahih",
+        "significance": "Right of pre-emption (shuf'ah) for neighbors in some transactions"
+      }
+    ],
+    "scholarly_notes": [
+      {
+        "source": "Ibn Hajar al-Asqalani",
+        "reference": "Fath al-Bari 10/445",
+        "note": "The scholars differed on the precise definition of 'neighbor.' Some said 40 houses in each direction based on hadith, others said anyone you can hear their call for help, others said anyone sharing a mosque or market. The correct position is that it varies by context - apartment neighbors have more rights than those streets away, even if all are technically 'neighbors.'"
+      },
+      {
+        "source": "Al-Nawawi",
+        "reference": "Sharh Sahih Muslim - Kitab al-Birr",
+        "note": "The Prophet's ﷺ statement about Jibreel advising about neighbors is among the strongest evidence for neighbors' rights. Some scholars said Jibreel came with this message on every single visit to the Prophet ﷺ, emphasizing it repeatedly throughout the 23 years of revelation."
+      },
+      {
+        "source": "Ibn Kathir",
+        "reference": "Tafsir Ibn Kathir 4:36",
+        "note": "The verse mentions 'al-jar dhi al-qurba' (near neighbor) and 'al-jar al-junub' (distant neighbor). The first includes the neighbor who is also a relative, or simply the closest neighbor physically. The second is the neighbor farther away. Both have rights, but the closer neighbor has greater rights."
+      },
+      {
+        "source": "Al-Qurtubi",
+        "reference": "Tafsir al-Qurtubi 4:36",
+        "note": "The neighbor's rights in Islam are so comprehensive that they include both positive obligations (to help, share, be kind) and negative obligations (to avoid harm, noise, invasion of privacy). The non-Muslim neighbor has the same rights of neighborhood, minus only the specific religious rights of Muslim brotherhood."
+      }
+    ]
+  },
+  "historical_context": {
+    "pre_islamic_arabia": {
+      "tribal_loyalty": "Strong loyalty within tribe, but neighbors from other tribes might be rivals",
+      "urban_context": "In cities like Mecca, neighborhood ties existed but not systematized",
+      "islamic_change": "Islam created universal standard regardless of tribal affiliation"
+    },
+    "prophets_example": {
+      "lived_implementation": [
+        "The Prophet ﷺ had Jewish neighbors whom he treated kindly",
+        "He visited sick neighbors regardless of religion",
+        "He instructed Companions to share food and gifts with neighbors",
+        "He prevented harm to neighbors, even restraining Bilal from raising his voice in adhan if it disturbed neighbors' sleep (though later allowed for the duty)"
+      ]
+    }
+  },
+  "fiqh_details": {
+    "rights_hierarchy": {
+      "most_rights": "Muslim relative who is neighbor (3 sets of rights)",
+      "moderate_rights": "Muslim neighbor who is not relative (2 sets of rights)",
+      "basic_rights": "Non-Muslim neighbor (1 set of rights)",
+      "note": "Even the 'one right' category includes substantial obligations"
+    },
+    "definition_boundaries": {
+      "forty_houses": "Hadith mentions 40 houses in each direction - scholars say this is maximum range",
+      "practical_application": "Immediate neighbors (shared walls, same floor) have greatest rights; those within sight/sound have moderate rights; those within 40 houses have basic rights",
+      "modern_context": "In apartment buildings, same floor definitely, same building highly probable, adjacent buildings possible"
+    },
+    "types_of_harm_prohibited": [
+      "Physical harm: noise, smoke, animals, construction debris, blocking access",
+      "Verbal harm: insulting, backbiting, harsh speech",
+      "Visual harm: invasion of privacy, overlooking private spaces",
+      "Economic harm: unfair competition, blocking business, damaging property",
+      "Social harm: slandering, causing family discord"
+    ],
+    "conflict_resolution": [
+      "Obligation to resolve disputes with neighbors peacefully",
+      "Mediation by other neighbors or community leaders encouraged",
+      "Taking neighbor to court is permissible if rights violated and other means fail",
+      "Forgiveness and pardon highly recommended"
+    ],
+    "schools_consensus": "All four madhahib agree on the obligation of good treatment of neighbors and prohibition of harm. Minor differences exist in defining boundaries and specific applications."
+  },
+  "relationship_to_previous_law": {
+    "mosaic_law": {
+      "connection": "Torah contains commandments about neighbors (Leviticus 19:18 'Love your neighbor as yourself')",
+      "islamic_perspective": "Islam confirms and provides detailed practical application"
+    },
+    "injeel_law": {
+      "connection": "Isa عليه السلام emphasized love of neighbor (parable of Good Samaritan)",
+      "islamic_perspective": "Islam provides legal framework for what previous prophets taught morally"
+    },
+    "nature": "Addition - Islam provides unprecedented detail and integration into legal system"
+  },
+  "spiritual_dimensions": {
+    "connection_to_iman": "The Prophet ﷺ explicitly linked belief in Allah and Last Day to treatment of neighbors, making it a pillar of faith in practice",
+    "test_of_character": "How one treats neighbors when no one is watching reveals true character",
+    "community_building": "Neighbor rights create cohesive, caring communities",
+    "universal_mercy": "Extends Islamic mercy beyond family and faith to all who live near you"
+  },
+  "modern_applications": {
+    "urban_settings": [
+      "Apartment living: noise control, respecting shared spaces, helping with packages",
+      "Suburbs: property line disputes, shared fences, tree trimming, snow removal",
+      "Diverse neighborhoods: maintaining rights even when neighbors are of different faiths/cultures"
+    ],
+    "digital_age": [
+      "WiFi sharing or at least not interfering",
+      "Surveillance cameras not invading neighbor's privacy",
+      "Online neighborhood platforms for mutual assistance"
+    ],
+    "practical_examples": [
+      "Notifying neighbors of construction/renovation",
+      "Checking on elderly neighbors during extreme weather",
+      "Sharing excess from garden harvest",
+      "Collecting mail/packages when neighbor is away",
+      "Helping with emergencies (fire, flood, medical)",
+      "Inviting neighbors to community iftars or celebrations"
+    ]
+  },
+  "special_cases": {
+    "difficult_neighbors": {
+      "ruling": "Must continue good treatment even if they don't reciprocate",
+      "wisdom": "Your good character may soften their heart; you fulfill your obligation regardless",
+      "limits": "If neighbor is genuinely dangerous/criminal, protecting your family takes priority, but still avoid active harm to them"
+    },
+    "non_muslim_neighbors": {
+      "rights": "All basic neighbor rights apply - no harm, respond to greeting (appropriate greeting), assistance, gifts",
+      "dawah_opportunity": "Good treatment of non-Muslim neighbors is powerful dawah",
+      "historical_example": "The Prophet ﷺ had Jewish neighbors and instructed Muslims to treat them well"
+    }
+  },
+  "related_commits": [
+    "parent-rights",
+    "kinship-ties",
+    "orphan-protection"
+  ],
+  "branch": "main",
+  "tags": ["muhammad-v1", "ethics", "social-law", "medinan"],
+  "research_notes": {
+    "confidence": "absolute",
+    "primary_sources": "Quran (4:36) and mutawatir meaning in extensive sahih hadith",
+    "scholarly_consensus": "Ijma' on obligation of good treatment and prohibition of harm to neighbors",
+    "key_insight": "The emphasis on neighbors in Islam is so strong that Jibreel's repeated exhortations made the Prophet ﷺ think neighbors might be made heirs. This shows neighbors are almost on the level of family in Islamic ethics.",
+    "practical_note": "This is one of the most visible aspects of Islamic ethics - non-Muslims can directly observe Muslims' treatment of neighbors as evidence of faith",
+    "hadith_sources": "Extensive sahih hadith in Bukhari, Muslim, and Al-Adab al-Mufrad (Bukhari's dedicated ethics compilation)"
+  }
+}

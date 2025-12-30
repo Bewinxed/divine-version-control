@@ -1,0 +1,54 @@
+{
+  "id": "69:37",
+  "surah_number": 69,
+  "ayah_number": 37,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "لَّا يَأْكُلُهُۥٓ إِلَّا ٱلْخَـٰطِـُٔونَ",
+    "arabic_simple": "لَّا يَأْكُلُهُٓ إِلَّا ٱلْخَـطِـُٔونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "None will eat it except the sinners.",
+    "en_pickthall": "Which none but sinners eat.",
+    "en_yusuf_ali": "\"Which none do eat but those in sin.\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 78,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

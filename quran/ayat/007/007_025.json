@@ -1,0 +1,54 @@
+{
+  "id": "7:25",
+  "surah_number": 7,
+  "ayah_number": 25,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "قَالَ فِيهَا تَحْيَوْنَ وَفِيهَا تَمُوتُونَ وَمِنْهَا تُخْرَجُونَ",
+    "arabic_simple": "قَالَ فِيهَا تَحْيَوْنَ وَفِيهَا تَمُوتُونَ وَمِنْهَا تُخْرَجُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "He said, \"Therein you will live, and therein you will die, and from it you will be brought forth.\"",
+    "en_pickthall": "He said: There shall ye live, and there shall ye die, and thence shall ye be brought forth.",
+    "en_yusuf_ali": "He said: \"Therein shall ye live, and therein shall ye die; but from it shall ye be taken out (at last).\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 39,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

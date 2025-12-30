@@ -1,0 +1,56 @@
+{
+  "id": "33:15",
+  "surah_number": 33,
+  "ayah_number": 15,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَلَقَدْ كَانُوا۟ عَـٰهَدُوا۟ ٱللَّهَ مِن قَبْلُ لَا يُوَلُّونَ ٱلْأَدْبَـٰرَ ۚ وَكَانَ عَهْدُ ٱللَّهِ مَسْـُٔولًا",
+    "arabic_simple": "وَلَقَدْ كَانُوا۟ عَـهَدُوا۟ ٱللَّهَ مِن قَبْلُ لَا يُوَلُّونَ ٱلْأَدْبَـرَ ۚ وَكَانَ عَهْدُ ٱللَّهِ مَسْـُٔولًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And they had already promised Allāh before not to turn their backs [i.e., flee]. And ever is the promise to Allāh [that about which one will be] questioned.",
+    "en_pickthall": "And verily they had already sworn unto Allah that they would not turn their backs (to the foe). An oath to Allah must be answered for.",
+    "en_yusuf_ali": "And yet they had already covenanted with Allah not to turn their backs, and a covenant with Allah must (surely) be answered for."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 90,
+    "asbab_al_nuzul": null,
+    "historical_context": "Regarding the siege by the confederates and treachery of Banu Qurayza.",
+    "revelation_date": "5 AH",
+    "revelation_event": "Battle of the Trench"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

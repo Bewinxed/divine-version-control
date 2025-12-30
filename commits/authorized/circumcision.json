@@ -1,31 +1,30 @@
 {
   "id": "circumcision",
-  "parent_ids": ["hanif-monotheism"],
+  "parent_ids": [
+    "hanif-monotheism"
+  ],
   "branch_id": "ibrahimic-law",
-
   "title": "Institution of Circumcision",
   "description": "Allah commanded Ibrahim to establish circumcision as the physical sign of the covenant. This became obligatory for Ibrahim's descendants and remains part of the fitrah (natural disposition) in Islam. The Prophet Muhammad ﷺ confirmed it as one of the practices of fitrah (Bukhari, Muslim).",
-
   "authorized": true,
   "change_type": "addition",
   "category": "fiqh",
-
   "prophet": "Ibrahim",
   "revelation_source": "ibrahimic_revelation",
-
   "affects": {
     "topic": "covenant_sign",
     "previous_state": "No physical covenant marker",
     "new_state": "Circumcision established as sign of Abrahamic covenant"
   },
-
   "source_ids": [
     "hadith:bukhari:5889",
     "hadith:muslim:257"
   ],
-
   "created_at": "2024-01-15T10:00:00Z",
-  "updated_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2025-12-29T09:52:00.063225",
   "status": "complete",
-  "research_notes": "Hadith in Bukhari and Muslim list circumcision among the acts of fitrah. Ibrahim was the first to be circumcised at 80 years old according to hadith."
+  "research_notes": "Hadith in Bukhari and Muslim list circumcision among the acts of fitrah. Ibrahim was the first to be circumcised at 80 years old according to hadith.",
+  "ayat_ids": [
+    "16:123"
+  ]
 }

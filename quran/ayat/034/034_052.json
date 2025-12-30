@@ -1,0 +1,54 @@
+{
+  "id": "34:52",
+  "surah_number": 34,
+  "ayah_number": 52,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَقَالُوٓا۟ ءَامَنَّا بِهِۦ وَأَنَّىٰ لَهُمُ ٱلتَّنَاوُشُ مِن مَّكَانٍۭ بَعِيدٍ",
+    "arabic_simple": "وَقَالُوٓا۟ ءَامَنَّا بِهِۦ وَأَنَّى لَهُمُ ٱلتَّنَاوُشُ مِن مَّكَانٍۭ بَعِيدٍ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And they will [then] say, \"We believe in it!\" But how for them will be the taking [of faith] from a place far away?",
+    "en_pickthall": "And say: We (now) believe therein. But how can they reach (faith) from afar off,",
+    "en_yusuf_ali": "And they will say, \"We do believe (now) in the (Truth)\"; but how could they receive (Faith) from a position (so far off,-"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 58,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

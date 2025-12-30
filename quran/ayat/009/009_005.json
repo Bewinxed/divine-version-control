@@ -1,0 +1,91 @@
+{
+  "id": "9:5",
+  "surah_number": 9,
+  "ayah_number": 5,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَإِذَا ٱنسَلَخَ ٱلْأَشْهُرُ ٱلْحُرُمُ فَٱقْتُلُوا۟ ٱلْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ وَخُذُوهُمْ وَٱحْصُرُوهُمْ وَٱقْعُدُوا۟ لَهُمْ كُلَّ مَرْصَدٍ ۚ فَإِن تَابُوا۟ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ فَخَلُّوا۟ سَبِيلَهُمْ ۚ إِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
+    "arabic_simple": "فَإِذَا ٱنسَلَخَ ٱلْأَشْهُرُ ٱلْحُرُمُ فَٱقْتُلُوا۟ ٱلْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ وَخُذُوهُمْ وَٱحْصُرُوهُمْ وَٱقْعُدُوا۟ لَهُمْ كُلَّ مَرْصَدٍ ۚ فَإِن تَابُوا۟ وَأَقَامُوا۟ ٱلصَّلَوةَ وَءَاتَوُا۟ ٱلزَّكَوةَ فَخَلُّوا۟ سَبِيلَهُمْ ۚ إِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And when the inviolable months have passed, then kill the polytheists wherever you find them and capture them and besiege them and sit in wait for them at every place of ambush. But if they should repent, establish prayer, and give zakāh, let them [go] on their way. Indeed, Allāh is Forgiving and Merciful.",
+    "en_pickthall": "Then, when the sacred months have passed, slay the idolaters wherever ye find them, and take them (captive), and besiege them, and prepare for them each ambush. But if they repent and establish worship and pay the poor-due, then leave their way free. Lo! Allah is Forgiving, Merciful.",
+    "en_yusuf_ali": "But when the forbidden months are past, then fight and slay the Pagans wherever ye find them, an seize them, beleaguer them, and lie in wait for them in every stratagem (of war); but if they repent, and establish regular prayers and practise regular charity, then open the way for them: for Allah is Oft-forgiving, Most Merciful."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 113,
+    "asbab_al_nuzul": null,
+    "historical_context": "Proclaimed by Ali RA at Hajj, giving polytheists 4 months notice.",
+    "revelation_date": "9 AH",
+    "revelation_event": "Declaration against polytheists"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "This is known as Ayat al-Sayf (the Sword Verse). After the sacred months (the four months of grace) expire, Muslims are commanded to fight the polytheists who broke their treaties. However, the verse immediately offers an exit: if they repent, establish prayer, and pay zakah - meaning if they accept Islam - then leave their way free. This shows the ultimate goal is their guidance, not their destruction. The command applies specifically to Arabian polytheists who violated treaties, not to all non-Muslims universally.",
+        "al_qurtubi": "The verse lists military actions: kill, capture, besiege, and ambush - comprehensive warfare terminology. But all of this is conditional on the sacred months passing and applies only to treaty-breakers. The verse's conclusion 'Indeed Allah is Forgiving and Merciful' emphasizes that the door of repentance remains open even for those who fought Muslims.",
+        "modern_scholarly_context": "This verse is frequently misunderstood when taken in isolation. Context is critical: (1) It comes after 4 months warning period (9:2), (2) It applies to specific polytheists who broke treaties (9:1), (3) It exempts those who honored treaties (9:4), (4) It offers repentance and conversion as resolution (9:5), (5) It provides asylum for those seeking to hear the message (9:6). Some classical scholars claimed it abrogated earlier peaceful verses, but many modern scholars reject this view, noting the verse has specific historical and legal context, not universal application to all non-Muslims forever."
+      },
+      "linguistic_notes": "Insalakha (ٱنسَلَخَ) literally means 'peeled off, passed away' - vivid imagery for time expiring. Al-ashhur al-hurum (ٱلْأَشْهُرُ ٱلْحُرُمُ) are 'the sacred months' - here referring to the 4-month grace period. Uqtulu (ٱقْتُلُوا۟) is command form 'kill/fight.' Kulla marsad (كُلَّ مَرْصَدٍ) means 'every place of ambush/observation' - comprehensive military pressure. The conditions for release: tabu (تَابُوا۟) 'they repent', aqamu al-salat (أَقَامُوا۟ ٱلصَّلَوٰةَ) 'establish prayer', ataw al-zakat (ءَاتَوُا۟ ٱلزَّكَوٰةَ) 'give zakah' - these three together mean accepting Islam.",
+      "key_terms": [
+        {"term": "al-ashhur al-hurum", "meaning": "the sacred months (4-month grace period)", "arabic": "ٱلْأَشْهُرُ ٱلْحُرُمُ"},
+        {"term": "uqtulu al-mushrikeen", "meaning": "fight the polytheists", "arabic": "ٱقْتُلُوا۟ ٱلْمُشْرِكِينَ"},
+        {"term": "haythu wajadtuмuhum", "meaning": "wherever you find them", "arabic": "حَيْثُ وَجَدتُّمُوهُمْ"},
+        {"term": "tabu wa aqamu al-salat wa ataw al-zakat", "meaning": "repent, establish prayer, give zakah (= accept Islam)", "arabic": "تَابُوا۟ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ"},
+        {"term": "khallu sabilahum", "meaning": "leave their way free, let them go", "arabic": "فَخَلُّوا۟ سَبِيلَهُمْ"}
+      ],
+      "themes": ["defensive_warfare", "treaty_violation_consequences", "mercy_in_justice", "call_to_islam"],
+      "related_ayat": ["9:1", "9:2", "9:4", "9:6", "2:191-193", "22:39-40"],
+      "scholarly_notes": "Known as Ayat al-Sayf (Sword Verse), this is one of the most debated verses in the Quran. Key scholarly points: (1) CONTEXT: Applies to specific Arabian polytheists who violated the Treaty of Hudaybiyyah and attacked Muslims, not a general command for all time and place. (2) LIMITATIONS: Verse 9:4 exempts treaty-keepers; verse 9:6 grants asylum to those seeking truth. (3) GOAL: The emphasis on repentance shows the goal is guidance, not bloodshed. (4) NASKH DEBATE: Some classical scholars (like Ibn Hazm) claimed this verse abrogated 124+ peaceful verses. Modern scholars (like Muhammad Asad, Javed Ghamidi) reject this, noting that abrogation requires explicit Quranic or sahih hadith evidence. The principle is: specific rulings don't abrogate general principles. This verse addresses a specific military-political situation in 9 AH. (5) PEOPLE OF THE BOOK: This verse specifically addresses mushrikeen (polytheists); verse 9:29 separately addresses People of the Book with different ruling (jizya option). (6) MODERN APPLICATION: The verse establishes principles for dealing with treaty violations and defensive warfare, not offensive conquest of all non-Muslims.",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "After the four-month grace period, Muslims are commanded to fight polytheists who violated treaties, but if they repent and accept Islam (establish prayer and give zakah), they must be left free, showing mercy and forgiveness.",
+      "category": "legal_military",
+      "themes": ["defensive_jihad", "treaty_enforcement", "repentance_offered", "divine_mercy"],
+      "key_message": "Even in the context of defensive warfare against treaty-breakers, the door to repentance and peace remains open. The goal is guidance to truth, not destruction."
+    },
+    "commandment": {
+      "has_hukm": true,
+      "commandments": [
+        {
+          "id": "cmd-fight-treaty-breakers-001",
+          "ayah_id": "9:5",
+          "type": "fard_kifayah",
+          "ruling_area": "military_jihad",
+          "command_arabic": "فَإِذَا ٱنسَلَخَ ٱلْأَشْهُرُ ٱلْحُرُمُ فَٱقْتُلُوا۟ ٱلْمُشْرِكِينَ",
+          "description": "Command to fight Arabian polytheists who violated treaties, after 4-month grace period expires. Applies specifically to treaty-violators in historical context of 9 AH.",
+          "still_applicable": true,
+          "conditions": "Context-specific: applies to defensive warfare against treaty-breakers. Not a general command against all non-Muslims. Limited by 9:4 (honor treaties with honorable parties) and 9:6 (grant asylum to truth-seekers).",
+          "addressed_to": "muslim_military"
+        },
+        {
+          "id": "cmd-release-upon-islam-001",
+          "ayah_id": "9:5",
+          "type": "fard",
+          "ruling_area": "military_law",
+          "command_arabic": "فَإِن تَابُوا۟ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ فَخَلُّوا۟ سَبِيلَهُمْ",
+          "description": "Obligation to release and grant freedom to enemies who accept Islam (repent, establish prayer, give zakah). Shows warfare ends with conversion.",
+          "still_applicable": true,
+          "addressed_to": "muslim_military"
+        }
+      ],
+      "addressed_to": "muslim_state"
+    }
+  },
+  "naskh": {
+    "status": "muhkam",
+    "abrogates": null,
+    "abrogated_by": null,
+    "scholarly_debate": "Classical scholars like Ibn Hazm claimed this verse abrogated 124+ peaceful verses. Modern scholarship largely rejects this view, arguing specific military commands don't abrogate general ethical principles. The verse addresses a specific historical situation (Arabian polytheists violating treaties in 9 AH) rather than establishing universal perpetual warfare."
+  },
+  "related_ayat": ["9:1", "9:2", "9:4", "9:6", "2:190-193", "22:39-40", "60:8-9"],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "enriched"
+}

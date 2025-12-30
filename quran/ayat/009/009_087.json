@@ -1,0 +1,54 @@
+{
+  "id": "9:87",
+  "surah_number": 9,
+  "ayah_number": 87,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "رَضُوا۟ بِأَن يَكُونُوا۟ مَعَ ٱلْخَوَالِفِ وَطُبِعَ عَلَىٰ قُلُوبِهِمْ فَهُمْ لَا يَفْقَهُونَ",
+    "arabic_simple": "رَضُوا۟ بِأَن يَكُونُوا۟ مَعَ ٱلْخَوَالِفِ وَطُبِعَ عَلَى قُلُوبِهِمْ فَهُمْ لَا يَفْقَهُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "They were satisfied to be with those who stay behind, and their hearts were sealed over, so they do not understand.",
+    "en_pickthall": "They are content that they should be with the useless and their hearts are sealed, so that they apprehend not.",
+    "en_yusuf_ali": "They prefer to be with (the women), who remain behind (at home): their hearts are sealed and so they understand not."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 113,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

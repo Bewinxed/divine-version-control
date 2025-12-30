@@ -1,0 +1,77 @@
+{
+  "id": "9:3",
+  "surah_number": 9,
+  "ayah_number": 3,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَأَذَٰنٌ مِّنَ ٱللَّهِ وَرَسُولِهِۦٓ إِلَى ٱلنَّاسِ يَوْمَ ٱلْحَجِّ ٱلْأَكْبَرِ أَنَّ ٱللَّهَ بَرِىٓءٌ مِّنَ ٱلْمُشْرِكِينَ ۙ وَرَسُولُهُۥ ۚ فَإِن تُبْتُمْ فَهُوَ خَيْرٌ لَّكُمْ ۖ وَإِن تَوَلَّيْتُمْ فَٱعْلَمُوٓا۟ أَنَّكُمْ غَيْرُ مُعْجِزِى ٱللَّهِ ۗ وَبَشِّرِ ٱلَّذِينَ كَفَرُوا۟ بِعَذَابٍ أَلِيمٍ",
+    "arabic_simple": "وَأَذَنٌ مِّنَ ٱللَّهِ وَرَسُولِهِۦٓ إِلَى ٱلنَّاسِ يَوْمَ ٱلْحَجِّ ٱلْأَكْبَرِ أَنَّ ٱللَّهَ بَرِىٓءٌ مِّنَ ٱلْمُشْرِكِينَ ۙ وَرَسُولُهُ ۚ فَإِن تُبْتُمْ فَهُوَ خَيْرٌ لَّكُمْ ۖ وَإِن تَوَلَّيْتُمْ فَٱعْلَمُوٓا۟ أَنَّكُمْ غَيْرُ مُعْجِزِى ٱللَّهِ ۗ وَبَشِّرِ ٱلَّذِينَ كَفَرُوا۟ بِعَذَابٍ أَلِيمٍ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And [it is] an announcement from Allāh and His Messenger to the people on the day of the greater pilgrimage that Allāh is disassociated from the disbelievers, and [so is] His Messenger. So if you repent, that is best for you; but if you turn away - then know that you will not cause failure to Allāh. And give tidings to those who disbelieve of a painful punishment.",
+    "en_pickthall": "And a proclamation from Allah and His messenger to all men on the day of the Greater Pilgrimage that Allah is free from obligation to the idolaters, and (so is) His messenger. So, if ye repent, it will be better for you; but if ye are averse, then know that ye cannot escape Allah. Give tidings (O Muhammad) of a painful doom to those who disbelieve,",
+    "en_yusuf_ali": "And an announcement from Allah and His Messenger, to the people (assembled) on the day of the Great Pilgrimage,- that Allah and His Messenger dissolve (treaty) obligations with the Pagans. If then, ye repent, it were best for you; but if ye turn away, know ye that ye cannot frustrate Allah. And proclaim a grievous penalty to those who reject Faith."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 113,
+    "asbab_al_nuzul": null,
+    "historical_context": "Proclaimed by Ali RA at Hajj, giving polytheists 4 months notice.",
+    "revelation_date": "9 AH",
+    "revelation_event": "Declaration against polytheists"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "This is the public announcement (adhan) that was proclaimed on the Day of the Greater Pilgrimage (Yawm al-Hajj al-Akbar), which is the Day of Sacrifice. Ali ibn Abi Talib announced these verses to the assembled multitudes. The verse declares that Allah and His Messenger are free from all obligations to the polytheists, but still offers them the chance to repent.",
+        "al_qurtubi": "The 'Greater Pilgrimage' refers to the Hajj of 9 AH when this announcement was made. Some say it refers to the Day of Arafah, others say the Day of Sacrifice. The announcement combines severity (warning of painful punishment) with mercy (invitation to repent).",
+        "historical_detail": "Ali carried the announcement from Madinah and caught up with Abu Bakr's caravan. On the Day of Sacrifice, Ali stood and proclaimed four key announcements: (1) No polytheist will enter Paradise, (2) No polytheist will perform Hajj after this year, (3) No one will circumambulate the Ka'bah naked (a pre-Islamic practice), (4) Whoever has a treaty, it is valid until its term - others have four months grace period."
+      },
+      "linguistic_notes": "Adhan (أَذَٰنٌ) means 'announcement, proclamation' - the same root as the call to prayer. Yawm al-Hajj al-Akbar (يَوْمَ ٱلْحَجِّ ٱلْأَكْبَرِ) means 'Day of the Greater Pilgrimage.' Bara'a (بَرِىٓءٌ) means 'free from obligation, disassociated.' The final phrase combines warning (painful punishment) with invitation (repentance is better).",
+      "key_terms": [
+        {"term": "adhan", "meaning": "public announcement, proclamation", "arabic": "أَذَٰنٌ"},
+        {"term": "yawm al-hajj al-akbar", "meaning": "Day of the Greater Pilgrimage", "arabic": "يَوْمَ ٱلْحَجِّ ٱلْأَكْبَرِ"},
+        {"term": "tubtu", "meaning": "you repent", "arabic": "تُبْتُمْ"},
+        {"term": "adhab aleem", "meaning": "painful punishment", "arabic": "عَذَابٍ أَلِيمٍ"}
+      ],
+      "themes": ["public_declaration", "divine_disassociation", "call_to_repentance", "warning_of_consequences"],
+      "related_ayat": ["9:1", "9:2", "9:5", "48:25-27"],
+      "scholarly_notes": "This verse was proclaimed at the largest gathering of people the Prophet had addressed up to that point. The timing - Day of Sacrifice during Hajj - ensured maximum witness and dissemination throughout Arabia. The announcement ended the practice of polytheists performing Hajj and ended the jahiliyyah custom of circumambulating naked. Despite the severity of dissolving treaties, the verse repeatedly offers repentance as the better option. This demonstrates that the goal was not warfare but turning people to tawheed. The phrase 'give tidings of painful punishment' uses ironic language - 'good news' (bashir) for 'bad news' (punishment) - a rhetorical device emphasizing the certainty of consequences.",
+      "source_ids": ["event:conquest_makkah"]
+    },
+    "core": {
+      "summary": "Public announcement on the Day of Greater Pilgrimage declaring Allah and His Messenger free from obligations to polytheists, while offering them the choice to repent or face painful punishment.",
+      "category": "legal_political",
+      "themes": ["public_declaration", "repentance_offered", "divine_sovereignty"],
+      "key_message": "The announcement at Hajj marks the end of polytheism's tolerance in the Arabian Peninsula. Repentance remains open even at this late stage."
+    },
+    "commandment": {
+      "has_hukm": true,
+      "commandments": [
+        {
+          "id": "cmd-hajj-proclamation-001",
+          "ayah_id": "9:3",
+          "type": "mandatory",
+          "ruling_area": "religious_political",
+          "command_arabic": "وَأَذَٰنٌ مِّنَ ٱللَّهِ وَرَسُولِهِۦٓ إِلَى ٱلنَّاسِ يَوْمَ ٱلْحَجِّ ٱلْأَكْبَرِ",
+          "description": "Public announcement at Hajj declaring the end of polytheist participation in pilgrimage and dissolution of violated treaties. Establishes Hajj as exclusively for Muslims.",
+          "still_applicable": true,
+          "conditions": "Hajj remains exclusively for Muslims; polytheists are prohibited from entering Masjid al-Haram",
+          "addressed_to": "all_people"
+        }
+      ],
+      "addressed_to": "general_public"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": ["9:1", "9:2", "9:4", "9:5", "9:28"],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "enriched"
+}

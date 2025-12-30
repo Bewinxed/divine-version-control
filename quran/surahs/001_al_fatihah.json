@@ -1,0 +1,31 @@
+{
+  "number": 1,
+  "name_arabic": "الفاتحة",
+  "name_transliteration": "Al-Fatihah",
+  "name_english": "The Opener",
+  "ayah_count": 7,
+  "revelation_period": "makki",
+  "revelation_order": 5,
+  "juz_start": 1,
+  "juz_end": 1,
+  "themes": [],
+  "summary": "This Surah is named Al-Fatihah because of its subject matter. Fatihah is that which opens a subject or a book or any other thing. In other words, Al-Fatihah is a sort of preface.",
+  "ayah_ids": [
+    "1:1",
+    "1:2",
+    "1:3",
+    "1:4",
+    "1:5",
+    "1:6",
+    "1:7"
+  ],
+  "naskh_stats": {
+    "nasikh_count": 0,
+    "mansukh_count": 0,
+    "disputed_count": 0
+  },
+  "first_commit_id": null,
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

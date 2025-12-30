@@ -1,0 +1,59 @@
+{
+  "id": "sai-legislation",
+  "parent_ids": [
+    "hajj-origins"
+  ],
+  "branch_id": "main",
+  "title": "Sa'i - Walking Between Safa and Marwa",
+  "description": "Allah legislated sa'i (walking/running between the hills of Safa and Marwa) as an essential rite of both Hajj and Umrah. This ritual commemorates Hajar's desperate search for water for her infant son Ismail after Ibrahim left them in the barren valley of Makkah by Allah's command. Hajar ran between these two hills seven times, and in her moment of complete reliance on Allah, the spring of Zamzam miraculously burst forth. Allah immortalized her action by making it a required ritual for all pilgrims, declaring 'Indeed, Safa and Marwa are among the symbols of Allah' (2:158). During sa'i, pilgrims walk seven laps between the two hills (starting from Safa and ending at Marwa), running briskly between the green markers (for men) in the middle section. The ritual teaches complete trust in Allah (tawakkul), persistence in seeking Allah's provision, and remembrance of the trials of the prophets. Some companions initially hesitated to perform sa'i due to jahiliyyah-era idols that had been placed on these hills, but Allah clarified that the rite itself was from Him and should be performed.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "hajj_umrah_sai",
+    "previous_state": "Hajar's running between Safa and Marwa was a historical event; later corrupted by idols placed on the hills during jahiliyyah",
+    "new_state": "Sa'i established as obligatory rite (rukn) of both Hajj and Umrah - seven laps from Safa to Marwa commemorating Hajar's trust in Allah"
+  },
+  "sai_details": {
+    "procedure": {
+      "starting_point": "Begin at Mount Safa. Upon approaching it, recite: 'Indeed, Safa and Marwa are among the symbols of Allah' (2:158), then say 'I begin with what Allah began with.'",
+      "at_safa": "Climb Safa until the Ka'bah is visible (if possible). Face the Ka'bah, raise hands in supplication, say 'Allahu Akbar' three times, 'La ilaha illallah' three times, then make du'a. The Prophet ﷺ said: 'There is no god but Allah alone, without partner. To Him belongs dominion, and to Him belongs praise, and He has power over all things. There is no god but Allah alone. He fulfilled His promise, helped His servant, and alone defeated the confederates.'",
+      "walk_to_marwa": "Walk down from Safa toward Marwa. When reaching the green markers/lights, men run briskly (sa'i means striving/hastening) between them, then resume normal walking. Women walk at normal pace throughout.",
+      "at_marwa": "Upon reaching Marwa, climb it, face the Ka'bah, and repeat the same dhikr and du'a made at Safa.",
+      "repeat": "Walk back to Safa (this is the second lap). Continue until completing seven laps - ending at Marwa on the seventh lap.",
+      "counting": "Safa to Marwa = 1, Marwa to Safa = 2, and so on until lap 7 ends at Marwa"
+    },
+    "laps": "Seven laps total - starting from Safa and ending at Marwa. Each one-way trip counts as one lap.",
+    "conditions": {
+      "wudu_not_required": "Ritual purity (wudu) is recommended but not required for sa'i according to majority of scholars",
+      "after_tawaf": "Sa'i should be performed after a valid tawaf (tawaf of Hajj or Umrah)",
+      "seven_complete": "All seven laps must be completed. If one loses count, assume the lower number or restart.",
+      "sequence": "Laps should be consecutive without lengthy interruption"
+    },
+    "recommended_acts": {
+      "dhikr_dua": "Engage in dhikr, du'a, Quran recitation throughout sa'i. There are no specific required du'as except at Safa and Marwa.",
+      "running_men": "Men hasten/run between the green markers in the middle valley section (where Hajar couldn't see Ismail and ran fastest)",
+      "humility": "Remember Hajar's complete dependence on Allah and make du'a with the same sincerity"
+    },
+    "historical_significance": "Commemorates Hajar's search for water - a mother's desperate efforts combined with absolute trust in Allah. When she completed her seventh lap, the angel Jibril struck the ground and Zamzam spring gushed forth. Her action became an eternal symbol of tawakkul (reliance on Allah)."
+  },
+  "ayat_ids": [
+    "2:158"
+  ],
+  "source_ids": [
+    "quran:2:158",
+    "hadith:bukhari:1643",
+    "hadith:bukhari:1644",
+    "hadith:bukhari:3364",
+    "hadith:muslim:1218",
+    "hadith:muslim:1277",
+    "hadith:abu_dawud:1901",
+    "hadith:tirmidhi:856"
+  ],
+  "created_at": "2025-12-29T15:20:00Z",
+  "updated_at": "2025-12-29T15:20:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:158: 'Indeed, Safa and Marwa are among the symbols of Allah (sha'air Allah). So whoever makes Hajj to the House or performs Umrah - there is no blame upon him for walking between them. And whoever volunteers good - then indeed, Allah is Appreciative and Knowing.' The phrase 'no blame upon him' addresses the concern of some companions who hesitated because idols (Isaf and Na'ilah) had been placed on these hills during jahiliyyah. Aisha (RA) clarified that the verse permits and actually requires sa'i (Bukhari 1643). Hadith (Bukhari 3364, Muslim 1277): Ibn Abbas narrated the story of Hajar and Ismail - how Ibrahim left them in the barren valley, how Hajar ran between Safa and Marwa seven times searching for help/water, and how Zamzam sprang forth. The Prophet ﷺ said: 'May Allah have mercy on the mother of Ismail! If she had left the water (without trying to contain it), Zamzam would have been a flowing stream.' Hadith (Muslim 1218): Jabir's description of the Prophet's Hajj includes detailed description of sa'i - beginning at Safa, reciting 2:158, climbing until seeing Ka'bah, facing it, declaring tawheed and takbeer, making du'a, then descending toward Marwa, running in the valley, then walking, and repeating the process. Hadith (Bukhari 1644): 'Whoever performs tawaf around the House seven times (going around it in circles) and prays two rak'at will receive the reward of freeing a slave.' This is followed by sa'i. The spiritual lesson: even in the midst of impossible circumstances, strive and make effort (like Hajar running), while placing complete trust in Allah. The miracle comes after the effort combined with tawakkul."
+}

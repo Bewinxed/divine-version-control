@@ -1,0 +1,129 @@
+{
+  "id": "5:72",
+  "surah_number": 5,
+  "ayah_number": 72,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "لَقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ هُوَ ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ ۖ وَقَالَ ٱلْمَسِيحُ يَـٰبَنِىٓ إِسْرَٰٓءِيلَ ٱعْبُدُوا۟ ٱللَّهَ رَبِّى وَرَبَّكُمْ ۖ إِنَّهُۥ مَن يُشْرِكْ بِٱللَّهِ فَقَدْ حَرَّمَ ٱللَّهُ عَلَيْهِ ٱلْجَنَّةَ وَمَأْوَىٰهُ ٱلنَّارُ ۖ وَمَا لِلظَّـٰلِمِينَ مِنْ أَنصَارٍ",
+    "arabic_simple": "لَقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ هُوَ ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ ۖ وَقَالَ ٱلْمَسِيحُ يَـبَنِىٓ إِسْرَٓءِيلَ ٱعْبُدُوا۟ ٱللَّهَ رَبِّى وَرَبَّكُمْ ۖ إِنَّهُ مَن يُشْرِكْ بِٱللَّهِ فَقَدْ حَرَّمَ ٱللَّهُ عَلَيْهِ ٱلْجَنَّةَ وَمَأْوَىهُ ٱلنَّارُ ۖ وَمَا لِلظَّـلِمِينَ مِنْ أَنصَارٍ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "They have certainly disbelieved who say, \"Allāh is the Messiah, the son of Mary\" while the Messiah has said, \"O Children of Israel, worship Allāh, my Lord and your Lord.\" Indeed, he who associates others with Allāh - Allāh has forbidden him Paradise, and his refuge is the Fire. And there are not for the wrongdoers any helpers.",
+    "en_pickthall": "They surely disbelieve who say: Lo! Allah is the Messiah, son of Mary. The Messiah (himself) said: O Children of Israel, worship Allah, my Lord and your Lord. Lo! whoso ascribeth partners unto Allah, for him Allah hath forbidden paradise. His abode is the Fire. For evil-doers there will be no helpers.",
+    "en_yusuf_ali": "They do blaspheme who say: \"Allah is Christ the son of Mary.\" But said Christ: \"O Children of Israel! worship Allah, my Lord and your Lord.\" Whoever joins other gods with Allah,- Allah will forbid him the garden, and the Fire will be his abode. There will for the wrong-doers be no one to help."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 112,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "Allah declares that those who say 'Allah is the Messiah, son of Mary' have committed kufr (disbelief). This refers to Christians who deify Jesus or claim he is God incarnate. The verse then presents the strongest refutation: the Messiah himself called people to worship Allah alone, saying 'O Children of Israel, worship Allah, my Lord and your Lord.' Jesus explicitly identified Allah as his Lord (Rabb) and their Lord, affirming his own servanthood and their common obligation to worship the One God. The verse concludes with the gravest warning: whoever commits shirk (associating partners with Allah), Allah has forbidden Paradise to him, and his abode is the Fire. This is the ultimate consequence of rejecting tawheed (pure monotheism).",
+        "al_qurtubi": "The belief that Jesus is God or part of God is explicitly declared as kufr in this verse. Jesus himself taught the opposite - pure monotheism (tawheed). He said 'my Lord and your Lord,' placing himself and his followers in the same category as servants of Allah. The verse emphasizes that shirk (polytheism/associating partners with Allah) is the one unforgivable sin if one dies without repenting from it. Allah has forbidden Paradise to those who die upon shirk, and their eternal abode is the Hellfire. The Christians who hold this belief have contradicted their own prophet, Jesus.",
+        "al_tabari": "This verse refutes the Christian doctrine of Jesus being God or the son of God in a divine sense. It uses Jesus's own words from the Gospel to refute the later corruption: he commanded worship of Allah alone, not worship of himself. By saying 'my Lord and your Lord,' Jesus made clear that he and his followers share the same status - they are all servants under one Lord. The severity of the punishment (eternal Hellfire with no helpers) reflects the severity of the crime - shirk is the greatest injustice (dhulm), as it attributes Allah's unique rights to created beings."
+      },
+      "linguistic_notes": "The phrase 'laqad kafara (لَقَدْ كَفَرَ)' - 'they have certainly disbelieved' - uses 'laqad' for emphasis, making the statement emphatic and definitive. 'Al-Masih ibn Maryam (الْمَسِيحُ ابْنُ مَرْيَمَ)' - 'the Messiah, son of Mary' - the emphasis on Mary as his mother highlights his human origin and birth. 'Rabbi wa-rabbukum (رَبِّي وَرَبَّكُمْ)' - 'my Lord and your Lord' - places Jesus and his followers in the same category of servanthood. 'Man yushrik billah (مَن يُشْرِكْ بِاللَّهِ)' - 'whoever associates partners with Allah' - shirk is the gravest sin. 'Al-dhalimine (الظَّالِمِينَ)' - 'the wrongdoers' - those who commit shirk are called wrongdoers because shirk is the ultimate injustice.",
+      "key_terms": [
+        {
+          "term": "al-Masih",
+          "arabic": "الْمَسِيحُ",
+          "definition": "The Messiah - Jesus, a prophet and messenger of Allah, not divine"
+        },
+        {
+          "term": "shirk",
+          "arabic": "شِرْك",
+          "definition": "Associating partners with Allah - the gravest sin in Islam, unforgivable if one dies without repenting"
+        },
+        {
+          "term": "kufr",
+          "arabic": "كُفْر",
+          "definition": "Disbelief - rejecting faith, particularly in tawheed (monotheism)"
+        },
+        {
+          "term": "tawheed",
+          "arabic": "تَوْحِيد",
+          "definition": "Pure monotheism - belief in Allah's absolute oneness without partners"
+        }
+      ],
+      "themes": [
+        "aqeedah",
+        "tawheed",
+        "shirk",
+        "jesus",
+        "christianity_critique",
+        "prophets"
+      ],
+      "related_ayat": [
+        "5:73",
+        "5:75",
+        "5:116-117",
+        "4:171",
+        "19:35"
+      ],
+      "scholarly_notes": "This verse is central to Islamic theology's critique of Christian doctrine. It addresses the belief that Jesus is God or divine, declaring it to be kufr (disbelief) and using Jesus's own words to refute it. From the Islamic perspective, this represents tahreef (corruption) of Jesus's original message. The verse makes several key points: (1) The claim that Allah IS Jesus (incarnation) is kufr, (2) Jesus himself taught pure monotheism, calling people to worship Allah alone, (3) Jesus identified Allah as 'my Lord and your Lord,' affirming his servanthood, (4) Shirk (associating partners with Allah) results in eternal Hellfire with no escape. This verse is crucial for the project's modeling of Christianity-tahreef branch - the corruption of Jesus's message of tawheed into doctrines of divinity and incarnation. Jesus's message in this verse ('worship Allah, my Lord and your Lord') represents the authorized commit on the injeel-law branch, while the deification of Jesus represents an unauthorized commit on the christianity-tahreef fork.",
+      "source_ids": [
+        "tafsir:ibn_kathir:5:72",
+        "tafsir:al_qurtubi:5:72",
+        "tafsir:al_tabari:5:72"
+      ]
+    },
+    "core": {
+      "summary": "Allah declares that those who say 'Allah is the Messiah' have disbelieved. Jesus himself refutes this, commanding: 'Worship Allah, my Lord and your Lord.' Those who commit shirk (associate partners with Allah) are forbidden Paradise and will abide in Hellfire.",
+      "category": "aqeedah",
+      "themes": [
+        "tawheed",
+        "shirk",
+        "jesus",
+        "christianity_critique"
+      ],
+      "key_message": "Jesus taught pure monotheism, not his own divinity. Deifying Jesus or any created being is the gravest sin, leading to eternal Hellfire."
+    },
+    "commandment": {
+      "has_hukm": true,
+      "commandments": [
+        {
+          "id": "cmd-shirk-forbidden-001",
+          "ayah_id": "5:72",
+          "type": "haram",
+          "ruling_area": "aqeedah",
+          "command_arabic": "إِنَّهُ مَن يُشْرِكْ بِاللَّهِ فَقَدْ حَرَّمَ اللَّهُ عَلَيْهِ الْجَنَّةَ",
+          "description": "Absolute prohibition of shirk (associating partners with Allah). This includes deifying Jesus, worshipping created beings, or attributing divine attributes to other than Allah. The consequence is eternal exclusion from Paradise and abode in Hellfire.",
+          "still_applicable": true
+        },
+        {
+          "id": "cmd-worship-allah-alone-001",
+          "ayah_id": "5:72",
+          "type": "fard",
+          "ruling_area": "aqeedah",
+          "command_arabic": "اعْبُدُوا اللَّهَ رَبِّي وَرَبَّكُمْ",
+          "description": "Command to worship Allah alone, as taught by Jesus and all prophets. This is tawheed - pure monotheism.",
+          "still_applicable": true
+        }
+      ],
+      "addressed_to": "all_humanity"
+    }
+  },
+  "naskh": {
+    "status": "muhkam",
+    "abrogates": null,
+    "abrogated_by": null
+  },
+  "related_ayat": [
+    "5:73",
+    "5:75",
+    "5:116-117",
+    "4:171",
+    "19:35"
+  ],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T09:52:00.027998",
+  "status": "enriched",
+  "commit_id": "isa-confirms-tawheed"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "47:8",
+  "surah_number": 47,
+  "ayah_number": 8,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَٱلَّذِينَ كَفَرُوا۟ فَتَعْسًا لَّهُمْ وَأَضَلَّ أَعْمَـٰلَهُمْ",
+    "arabic_simple": "وَٱلَّذِينَ كَفَرُوا۟ فَتَعْسًا لَّهُمْ وَأَضَلَّ أَعْمَـلَهُمْ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "But those who disbelieve - for them is misery, and He will waste their deeds.",
+    "en_pickthall": "And those who disbelieve, perdition is for them, and He will make their actions vain.",
+    "en_yusuf_ali": "But those who reject (Allah),- for them is destruction, and (Allah) will render their deeds astray (from their mark)."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 95,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

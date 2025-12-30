@@ -1,0 +1,43 @@
+{
+  "id": "sacrifice-instituted",
+  "parent_ids": [
+    "hanif-monotheism"
+  ],
+  "branch_id": "ibrahimic-law",
+  "title": "Animal Sacrifice Instituted",
+  "description": "Allah instituted the practice of animal sacrifice through the momentous test of Ibrahim. When Ibrahim was commanded in a dream to sacrifice his son Ismail, both father and son submitted to Allah's command in complete surrender. At the point of sacrifice, Allah ransomed Ismail with a great sacrifice (kibsh - a ram), establishing the enduring tradition of sacrificing animals to commemorate this act of ultimate submission. This became a ritual for Ibrahim's descendants, formalized in Islam as Udhiyah (sacrifice) during Eid al-Adha, and integrated into the Hajj rituals.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Ibrahim",
+  "revelation_source": "ibrahimic_revelation",
+  "affects": {
+    "topic": "animal_sacrifice",
+    "previous_state": "No formal sacrifice ritual established",
+    "new_state": "Animal sacrifice instituted as an act of worship, commemorating Ibrahim's submission and Allah's mercy"
+  },
+  "source_ids": [
+    "quran:37:102-107",
+    "quran:22:34-37",
+    "quran:108:2",
+    "hadith:bukhari:3005",
+    "hadith:muslim:1967"
+  ],
+  "ayat_ids": [
+    "37:102",
+    "37:103",
+    "37:104",
+    "37:105",
+    "37:106",
+    "37:107",
+    "22:34",
+    "22:35",
+    "22:36",
+    "22:37",
+    "108:2"
+  ],
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 37:102-107: 'And when he reached with him [the age of] exertion, he said, \"O my son, indeed I have seen in a dream that I [must] sacrifice you, so see what you think.\" He said, \"O my father, do as you are commanded. You will find me, if Allah wills, of the steadfast.\" And when they had both submitted and he put him down upon his forehead, We called to him, \"O Ibrahim, You have fulfilled the vision.\" Indeed, We thus reward the doers of good. Indeed, this was the clear trial. And We ransomed him with a great sacrifice.' Quran 22:34: 'And for every nation We have appointed a rite [of sacrifice] that they may mention the name of Allah over what He has provided for them of [sacrificial] animals.' Quran 22:37: 'Their meat will not reach Allah, nor will their blood, but what reaches Him is piety from you.' The sacrifice is about taqwa (God-consciousness) and submission, not the physical act itself. This ritual continues in Islam through the Udhiyah on Eid al-Adha."
+}

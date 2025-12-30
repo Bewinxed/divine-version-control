@@ -1,0 +1,54 @@
+{
+  "id": "47:7",
+  "surah_number": 47,
+  "ayah_number": 7,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِن تَنصُرُوا۟ ٱللَّهَ يَنصُرْكُمْ وَيُثَبِّتْ أَقْدَامَكُمْ",
+    "arabic_simple": "يَـٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِن تَنصُرُوا۟ ٱللَّهَ يَنصُرْكُمْ وَيُثَبِّتْ أَقْدَامَكُمْ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "O you who have believed, if you support Allāh, He will support you and plant firmly your feet.",
+    "en_pickthall": "O ye who believe! If ye help Allah, He will help you and will make your foothold firm.",
+    "en_yusuf_ali": "O ye who believe! If ye will aid (the cause of) Allah, He will aid you, and plant your feet firmly."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 95,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

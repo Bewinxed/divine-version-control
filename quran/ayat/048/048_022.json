@@ -1,0 +1,56 @@
+{
+  "id": "48:22",
+  "surah_number": 48,
+  "ayah_number": 22,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَلَوْ قَـٰتَلَكُمُ ٱلَّذِينَ كَفَرُوا۟ لَوَلَّوُا۟ ٱلْأَدْبَـٰرَ ثُمَّ لَا يَجِدُونَ وَلِيًّا وَلَا نَصِيرًا",
+    "arabic_simple": "وَلَوْ قَـتَلَكُمُ ٱلَّذِينَ كَفَرُوا۟ لَوَلَّوُا۟ ٱلْأَدْبَـرَ ثُمَّ لَا يَجِدُونَ وَلِيًّا وَلَا نَصِيرًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And if those [Makkans] who disbelieve had fought you, they would have turned their backs [in flight]. Then they would not find a protector or a helper.",
+    "en_pickthall": "And if those who disbelieve join battle with you they will take to flight, and afterward they will find no protecting friend nor helper.",
+    "en_yusuf_ali": "If the Unbelievers should fight you, they would certainly turn their backs; then would they find neither protector nor helper."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 111,
+    "asbab_al_nuzul": null,
+    "historical_context": "Entire surah Al-Fath revealed about this treaty, called a 'clear victory'.",
+    "revelation_date": "6 AH",
+    "revelation_event": "Treaty of Hudaybiyyah"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

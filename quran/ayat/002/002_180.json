@@ -1,0 +1,71 @@
+{
+  "id": "2:180",
+  "surah_number": 2,
+  "ayah_number": 180,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "كُتِبَ عَلَيْكُمْ إِذَا حَضَرَ أَحَدَكُمُ ٱلْمَوْتُ إِن تَرَكَ خَيْرًا ٱلْوَصِيَّةُ لِلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ بِٱلْمَعْرُوفِ ۖ حَقًّا عَلَى ٱلْمُتَّقِينَ",
+    "arabic_simple": "كُتِبَ عَلَيْكُمْ إِذَا حَضَرَ أَحَدَكُمُ ٱلْمَوْتُ إِن تَرَكَ خَيْرًا ٱلْوَصِيَّةُ لِلْوَلِدَيْنِ وَٱلْأَقْرَبِينَ بِٱلْمَعْرُوفِ ۖ حَقًّا عَلَى ٱلْمُتَّقِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Prescribed for you when death approaches [any] one of you if he leaves wealth [is that he should make] a bequest for the parents and near relatives according to what is acceptable - a duty upon the righteous.",
+    "en_pickthall": "It is prescribed for you, when death approacheth one of you, if he leave wealth, that he bequeath unto parents and near relatives in kindness. (This is) a duty for all those who ward off (evil).",
+    "en_yusuf_ali": "It is prescribed, when death approaches any of you, if he leave any goods that he make a bequest to parents and next of kin, according to reasonable usage; this is due from the Allah-fearing."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 87,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "This verse was revealed when the laws of inheritance had not yet been revealed. It commanded making a bequest (wasiyyah) for parents and near relatives when death approached. The majority of scholars (including Ibn Abbas, Qatadah, As-Suddi, Muqatil bin Hayyan, Tawus, Ibrahim An-Nakha'i, Shurayh, Ad-Dahhak and Az-Zuhri) stated that this verse was abrogated by the verses of inheritance in Surah An-Nisa (4:11, 4:12, 4:176). After Allah established fixed shares for heirs, the obligation to make a bequest for them was removed. The Prophet (ﷺ) said: 'Allah has given everyone their due right, so there is no bequest for an heir' (Abu Dawud, Tirmidhi). Voluntary bequests for non-heirs remain permissible up to 1/3 of the estate."
+      },
+      "linguistic_notes": "Kutiba 'alaykum (كُتِبَ عَلَيْكُمْ) means 'it is prescribed/ordained upon you' - indicating obligation. Al-wasiyyah (الْوَصِيَّةُ) means the bequest or will. Bil-ma'ruf (بِالْمَعْرُوفِ) means according to what is reasonable and customary. Haqqan 'ala al-muttaqin (حَقًّا عَلَى الْمُتَّقِينَ) means 'a duty upon the righteous/God-fearing.'",
+      "key_terms": ["wasiyyah", "muttaqin", "ma'ruf", "walidayn", "aqrabin"],
+      "themes": ["inheritance", "bequest", "preparation_for_death", "family_responsibility"],
+      "related_ayat": ["4:7", "4:11", "4:12", "4:176"],
+      "scholarly_notes": "Scholarly consensus (ijma') holds that the obligatory nature of this verse was abrogated by the detailed inheritance verses revealed later in Surah An-Nisa. The abrogation is both through Quran (4:11-12, 4:176) and through the mutawatir hadith 'There shall be no bequest for a legal heir' (la wasiyyata li-waris). Some scholars hold that only the obligation for heirs was abrogated, while voluntary bequests to non-inheriting relatives remain recommended. Bequests are now limited to maximum 1/3 of the estate and cannot be made to legal heirs who already receive fixed Quranic shares. This was one of the clearest examples of naskh (abrogation) in the Quran.",
+      "source_ids": ["tafsir:ibn_kathir:2:180", "hadith:abu_dawud:2870", "hadith:tirmidhi:2120"]
+    },
+    "core": {
+      "summary": "It was obligatory to make a bequest for parents and relatives when death approached. This obligation was later abrogated by the inheritance verses (4:11-12, 4:176) which established fixed shares. Bequests to legal heirs are now prohibited; voluntary bequests to non-heirs remain allowed up to 1/3.",
+      "category": "fiqh",
+      "themes": ["inheritance", "bequest", "abrogation", "family_rights"],
+      "key_message": "Originally commanded bequests for family, but abrogated by the precise inheritance system - demonstrating how Allah's legislation evolved to perfection."
+    },
+    "commandment": {
+      "has_hukm": true,
+      "commandments": [
+        {
+          "id": "cmd-bequest-obligation-001",
+          "ayah_id": "2:180",
+          "type": "fard",
+          "ruling_area": "wasiyyah",
+          "command_arabic": "كُتِبَ عَلَيْكُمْ إِذَا حَضَرَ أَحَدَكُمُ الْمَوْتُ إِنْ تَرَكَ خَيْرًا الْوَصِيَّةُ",
+          "description": "Obligatory bequest for parents and near relatives when death approaches (if leaving wealth)",
+          "still_applicable": false,
+          "abrogated_by": "4:11, 4:12, 4:176",
+          "abrogation_notes": "The obligation to make bequests for parents and relatives was abrogated when Allah revealed the fixed inheritance shares. The Prophet (ﷺ) said: 'There shall be no bequest for a legal heir.' Voluntary bequests to non-heirs remain permissible up to 1/3 of estate."
+        }
+      ],
+      "addressed_to": "believers"
+    }
+  },
+  "naskh": {
+    "status": "mansukh",
+    "abrogated_by": ["4:11", "4:12", "4:176"],
+    "notes": "This verse's obligatory bequest for parents and relatives was abrogated by the inheritance legislation in Surah An-Nisa. Scholarly consensus (ijma') affirms this abrogation. The Prophet's hadith 'There shall be no bequest for a legal heir' confirms that fixed Quranic inheritance shares replaced the open bequest system. Bequests now limited to 1/3 maximum and prohibited to legal heirs."
+  },
+  "related_ayat": ["4:7", "4:11", "4:12", "4:176", "2:240"],
+  "commit_id": "inheritance-legislation",
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z",
+  "status": "complete"
+}

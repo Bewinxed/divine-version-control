@@ -1,0 +1,47 @@
+{
+  "id": "hanif-monotheism",
+  "parent_ids": [
+    "initial-tawheed"
+  ],
+  "branch_id": "ibrahimic-law",
+  "title": "Hanif Monotheism - Ibrahim's Pure Faith",
+  "description": "Ibrahim (Abraham) established the Hanif way - pure, upright monotheism rejecting all forms of shirk (polytheism). After contemplating the creation and rejecting the worship of stars, moon, and sun, Ibrahim declared his exclusive devotion to Allah alone, the Originator of the heavens and earth. The term 'hanif' describes one who inclines away from falsehood toward truth, specifically toward pure monotheism. Ibrahim's millah (way) became the foundation for all subsequent Abrahamic law, confirmed by every prophet after him.",
+  "authorized": true,
+  "change_type": "confirmation",
+  "category": "aqeedah",
+  "prophet": "Ibrahim",
+  "revelation_source": "ibrahimic_revelation",
+  "confirms": {
+    "commit_id": "initial-tawheed",
+    "notes": "Ibrahim reaffirmed and exemplified the original tawheed given to Adam, rejecting the idolatry that had corrupted his people"
+  },
+  "affects": {
+    "topic": "monotheism_methodology",
+    "previous_state": "Tawheed established but contaminated with shirk among Ibrahim's people",
+    "new_state": "Pure hanif monotheism exemplified - turning away from all false gods to Allah alone"
+  },
+  "source_ids": [
+    "quran:2:135",
+    "quran:3:67",
+    "quran:3:95",
+    "quran:6:79",
+    "quran:16:120-123"
+  ],
+  "ayat_ids": [
+    "2:135",
+    "3:67",
+    "3:95",
+    "6:76",
+    "6:77",
+    "6:78",
+    "6:79",
+    "16:120",
+    "16:121",
+    "16:122",
+    "16:123"
+  ],
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:135 - 'They said: Be Jews or Christians, you will be guided. Say: Rather, [we follow] the religion of Ibrahim, inclining toward truth (hanifan), and he was not of the polytheists.' Quran 3:67 - 'Ibrahim was neither a Jew nor a Christian, but he was one inclining toward truth (hanifan), a Muslim, and he was not of the polytheists.' Quran 6:79 - 'Indeed, I have turned my face toward He who created the heavens and the earth, inclining toward truth (hanifan), and I am not of those who associate others with Allah.' The hanif way is the millah of Ibrahim that Muhammad ﷺ was commanded to follow (16:123)."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "25:5",
+  "surah_number": 25,
+  "ayah_number": 5,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَقَالُوٓا۟ أَسَـٰطِيرُ ٱلْأَوَّلِينَ ٱكْتَتَبَهَا فَهِىَ تُمْلَىٰ عَلَيْهِ بُكْرَةً وَأَصِيلًا",
+    "arabic_simple": "وَقَالُوٓا۟ أَسَـطِيرُ ٱلْأَوَّلِينَ ٱكْتَتَبَهَا فَهِىَ تُمْلَى عَلَيْهِ بُكْرَةً وَأَصِيلًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And they say, \"Legends of the former peoples which he has written down, and they are dictated to him morning and afternoon.\"",
+    "en_pickthall": "And they say: Fables of the men of old which he hath had written down so that they are dictated to him morn and evening.",
+    "en_yusuf_ali": "And they say: \"Tales of the ancients, which he has caused to be written: and they are dictated before him morning and evening.\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 42,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

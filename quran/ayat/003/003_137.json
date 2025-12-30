@@ -1,0 +1,56 @@
+{
+  "id": "3:137",
+  "surah_number": 3,
+  "ayah_number": 137,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "قَدْ خَلَتْ مِن قَبْلِكُمْ سُنَنٌ فَسِيرُوا۟ فِى ٱلْأَرْضِ فَٱنظُرُوا۟ كَيْفَ كَانَ عَـٰقِبَةُ ٱلْمُكَذِّبِينَ",
+    "arabic_simple": "قَدْ خَلَتْ مِن قَبْلِكُمْ سُنَنٌ فَسِيرُوا۟ فِى ٱلْأَرْضِ فَٱنظُرُوا۟ كَيْفَ كَانَ عَـقِبَةُ ٱلْمُكَذِّبِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Similar situations [as yours] have passed on before you, so proceed throughout the earth and observe how was the end of those who denied.",
+    "en_pickthall": "Systems have passed away before you. Do but travel in the land and see the nature of the consequence for those who did deny (the messengers).",
+    "en_yusuf_ali": "Many were the Ways of Life that have passed away before you: travel through the earth, and see what was the end of those who rejected Truth."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 89,
+    "asbab_al_nuzul": null,
+    "historical_context": "60 verses about the battle, its lessons, and the martyrs.",
+    "revelation_date": "3 AH",
+    "revelation_event": "Battle of Uhud"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

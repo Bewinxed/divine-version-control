@@ -1,0 +1,54 @@
+{
+  "id": "50:23",
+  "surah_number": 50,
+  "ayah_number": 23,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَقَالَ قَرِينُهُۥ هَـٰذَا مَا لَدَىَّ عَتِيدٌ",
+    "arabic_simple": "وَقَالَ قَرِينُهُ هَـذَا مَا لَدَىَّ عَتِيدٌ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And his companion, [the angel], will say, \"This [record] is what is with me, prepared.\"",
+    "en_pickthall": "And (unto the evil-doer) his comrade saith: This is that which I have ready (as testimony).",
+    "en_yusuf_ali": "And his Companion will say: \"Here is (his Record) ready with me!\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 34,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,175 @@
+{
+  "id": "rev-abu-bakr-verses",
+  "title": "Revelation Events Related to Abu Bakr as-Siddiq",
+  "description": "Quranic verses and revelation events that reference or were revealed about Abu Bakr ibn Abi Quhafah (RA), the closest companion of Prophet Muhammad (PBUH) and the first Caliph of Islam.",
+
+  "companion": {
+    "name": "Abu Bakr as-Siddiq",
+    "name_arabic": "أبو بكر الصديق",
+    "full_name": "Abdullah ibn Abi Quhafah",
+    "titles": ["As-Siddiq (The Truthful)", "Second of the Two", "Companion of the Cave"],
+    "significance": "First adult male to accept Islam, closest companion of the Prophet, first Caliph"
+  },
+
+  "revelation_events": [
+    {
+      "event_id": "cave-of-thawr",
+      "ayah_ids": ["9:40"],
+
+      "event": "The Cave of Thawr during Hijra",
+      "event_arabic": "غار ثور في الهجرة",
+
+      "date": {
+        "hijri": "1 AH (Year of Hijra)",
+        "gregorian": "622 CE, September",
+        "precision": "month_known"
+      },
+
+      "location": "Cave of Thawr (Jabal Thawr), 5 miles south of Makkah",
+
+      "context": "During the migration (Hijra) from Makkah to Madinah, the Prophet Muhammad (PBUH) and Abu Bakr hid in the Cave of Thawr for three days while the Quraysh searched for them. Abu Bakr was the only companion chosen by the Prophet to accompany him on this dangerous journey. The verse refers to Abu Bakr as 'the second of the two' (thaniya ithnayn), an honor unique to him in the Quran.",
+
+      "ayah_text": {
+        "arabic": "إِلَّا تَنصُرُوهُ فَقَدْ نَصَرَهُ ٱللَّهُ إِذْ أَخْرَجَهُ ٱلَّذِينَ كَفَرُوا۟ ثَانِىَ ٱثْنَيْنِ إِذْ هُمَا فِى ٱلْغَارِ إِذْ يَقُولُ لِصَـٰحِبِهِۦ لَا تَحْزَنْ إِنَّ ٱللَّهَ مَعَنَا ۖ فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيْهِ وَأَيَّدَهُۥ بِجُنُودٍۢ لَّمْ تَرَوْهَا وَجَعَلَ كَلِمَةَ ٱلَّذِينَ كَفَرُوا۟ ٱلسُّفْلَىٰ ۗ وَكَلِمَةُ ٱللَّهِ هِىَ ٱلْعُلْيَا ۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
+        "transliteration": "Illa tansuroohu faqad nasarahu Allahu ith akhrajahu allatheena kafaroo thaniya ithnayni ith huma fee alghars ith yaqoolu lisahibihi la tahzan inna Allaha maAAana faanzala Allahu sakinatahu AAalayhi waayyadahu bijunoodin lam tarawha wajaAAala kalimata allatheena kafaroo alssufla wakalimatu Allahi hiya alAAulya waAllahu AAazeezun hakeemun",
+        "translation_sahih": "If you do not aid the Prophet - Allah has already aided him when those who disbelieved had driven him out [of Makkah] as one of two, when they were in the cave and he said to his companion, 'Do not grieve; indeed Allah is with us.' And Allah sent down his tranquility upon him and supported him with angels you did not see and made the word of those who disbelieved the lowest, while the word of Allah - that is the highest. And Allah is Exalted in Might and Wise."
+      },
+
+      "key_figures": ["Prophet Muhammad ﷺ", "Abu Bakr as-Siddiq", "Quraysh pursuers"],
+
+      "triggered_by": "The migration to Madinah and the three days spent hiding in the cave",
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Sahih al-Bukhari 4663",
+          "collection": "Sahih al-Bukhari",
+          "book": "Tafsir of the Quran",
+          "text": "Narrated by Anas that Abu Bakr said: 'I said to the Prophet when we were in the cave, If any of them looks down at his feet, he will see us.' He said, 'O Abu Bakr! What do you think about two with Allah as their third?'",
+          "grading": "sahih",
+          "url": "https://sunnah.com/bukhari:4663"
+        },
+        {
+          "type": "hadith",
+          "reference": "Sahih Muslim, Book 44, Hadith 98",
+          "collection": "Sahih Muslim",
+          "text": "This incident is also recorded in Sahih Muslim with similar wording",
+          "grading": "sahih"
+        },
+        {
+          "type": "tafsir",
+          "reference": "Tafsir Ibn Kathir - Surah At-Tawbah 9:40",
+          "mufassir": "Ibn Kathir",
+          "text": "Imam Ahmad recorded from Anas that Abu Bakr said: 'I said to the Prophet when we were in the cave...' This is recorded in the Two Sahihs (Bukhari and Muslim).",
+          "url": "https://quran.com/en/9:40/tafsirs/en-tafisr-ibn-kathir"
+        }
+      ],
+
+      "significance": "This is the only verse in the Quran that explicitly references Abu Bakr, though not by name. The title 'Second of the Two' (thaniya ithnayn) is unique to Abu Bakr and demonstrates his special position as the Prophet's closest companion. Allah sent down tranquility (sakinah) upon him and supported him with unseen forces.",
+
+      "scholarly_notes": "According to classical commentators, Abu Bakr is the only companion explicitly honored in the Quran with the description of being in the cave with the Prophet. This verse was revealed in Surah At-Tawbah, which is among the last surahs revealed. The fact that Allah chose to immortalize this specific moment demonstrates the elevated status of Abu Bakr. Some scholars note that Abu Bakr wept when this chapter was recited, saying 'I am the one mentioned here.'"
+    },
+
+    {
+      "event_id": "abu-bakr-surah-al-layl",
+      "ayah_ids": ["92:17-21"],
+
+      "event": "The Most Pious One Who Gives Wealth",
+      "event_arabic": "الأتقى الذي يؤتي ماله يتزكى",
+
+      "date": {
+        "hijri": "Early Makki period",
+        "precision": "period_known"
+      },
+
+      "context": "These verses describe the most pious one (al-atqa) who spends his wealth to purify himself, not seeking any favor in return but only the Face of his Lord. Classical commentators including Ibn Kathir state these verses were revealed about Abu Bakr, who spent his entire wealth supporting Islam and freeing enslaved Muslims like Bilal ibn Rabah.",
+
+      "ayah_text": {
+        "arabic": "وَسَيُجَنَّبُهَا ٱلْأَتْقَى ٱلَّذِى يُؤْتِى مَالَهُۥ يَتَزَكَّىٰ وَمَا لِأَحَدٍ عِندَهُۥ مِن نِّعْمَةٍۢ تُجْزَىٰٓ إِلَّا ٱبْتِغَآءَ وَجْهِ رَبِّهِ ٱلْأَعْلَىٰ وَلَسَوْفَ يَرْضَىٰ",
+        "transliteration": "Wasayujannabuha al-atqa, Allathee yu/tee malahu yatazakka, Wama li-ahadin AAindahu min niAAmatin tujza, Illa ibtighaa wajhi rabbihi al-aAAla, Walasawfa yarda",
+        "translation_sahih": "But the righteous one will avoid it - [He] who gives [from] his wealth to purify himself. And not [giving] for anyone who has [done him] a favor to be rewarded. But only seeking the countenance of his Lord, Most High. And he is going to be satisfied."
+      },
+
+      "key_figures": ["Abu Bakr as-Siddiq"],
+
+      "triggered_by": "Abu Bakr's extensive charity, particularly freeing enslaved Muslims who were being tortured for their faith",
+
+      "sources": [
+        {
+          "type": "tafsir",
+          "reference": "Tafsir Ibn Kathir - Surah Al-Layl",
+          "mufassir": "Ibn Kathir",
+          "text": "Abu Bakr is noted as one who used his entire fortune to support the Prophet and the importance of missionary (da'wah) endeavor. These verses describe Abu Bakr who freed slaves including Bilal.",
+          "url": "https://quran.com/92/tafsirs"
+        },
+        {
+          "type": "scholarly",
+          "reference": "Classical Tafsir Literature",
+          "text": "Multiple classical scholars including Ibn Abi Hatim explain these verses came in reference to Abu Bakr as-Siddiq, particularly his freeing of seven enslaved Muslims including Bilal, Amir ibn Fuhayrah, and Umm Ubays."
+        }
+      ],
+
+      "significance": "Abu Bakr spent his wealth purely for the sake of Allah, freeing enslaved Muslims who were being tortured, without expecting any worldly reward. He is described as 'al-atqa' (the most pious/righteous one).",
+
+      "scholarly_notes": "According to tradition, Abu Bakr used much of his wealth to purchase and free enslaved Muslims who were being tortured by the Quraysh for accepting Islam. This included Bilal ibn Rabah, who was being tortured by Umayyah ibn Khalaf. When questioned by his father about spending wealth on 'weak' slaves, Abu Bakr responded that he was seeking the Face of his Lord."
+    },
+
+    {
+      "event_id": "abu-bakr-ar-rahman",
+      "ayah_ids": ["55:46"],
+
+      "event": "Two Gardens for the Fearful",
+      "event_arabic": "جنتان لمن خاف مقام ربه",
+
+      "date": {
+        "precision": "disputed"
+      },
+
+      "context": "According to some classical commentators including Ibn Abi Hatim, verse 55:46 of Surah Ar-Rahman came as a description of Abu Bakr as-Siddiq. Ibn Abbas is reported to have said that these verses honor and elevate Abu Bakr's state among all the companions.",
+
+      "ayah_text": {
+        "arabic": "وَلِمَنْ خَافَ مَقَامَ رَبِّهِۦ جَنَّتَانِ",
+        "transliteration": "Waliman khafa maqama rabbihi jannatan",
+        "translation_sahih": "But for he who has feared the position of his Lord are two gardens"
+      },
+
+      "sources": [
+        {
+          "type": "tafsir",
+          "reference": "Ibn Abi Hatim's Tafsir",
+          "text": "Ibn Abi Hatim explained that ayat 46 of Surah Ar-Rahman came in reference to Abu Bakr as-Siddiq. Ibn Abbas says that these ayats came as a description of Abu Bakr as-Siddiq, Allah honoring and elevating his state among all the Companions of the Prophet."
+        }
+      ],
+
+      "significance": "This interpretation, while not universally accepted, shows the high regard classical scholars had for Abu Bakr, associating him with the highest rewards promised in the Quran.",
+
+      "scholarly_notes": "This tafsir opinion is not as widely known or accepted as the other verses, but is mentioned in classical sources. The verse generally applies to all believers who fear standing before their Lord, but some scholars saw particular application to Abu Bakr given his exceptional piety."
+    }
+  ],
+
+  "additional_context": {
+    "general_praise": "While Abu Bakr is explicitly mentioned only in 9:40, he is implicitly included in all verses praising the Muhajirun, the early believers, the companions of Badr, the people of Hudaybiyyah (Bay'at ar-Ridwan), and the foremost believers (as-sabiqun al-awwalun). The Quran's general praise of the companions applies to him with particular force given his status as the first adult male convert and closest companion.",
+
+    "verses_including_abu_bakr": [
+      "9:100 - The foremost Muhajirun and Ansar",
+      "48:18 - Those who pledged at Hudaybiyyah (Bay'at ar-Ridwan)",
+      "8:72-74 - Those who believed, emigrated and fought",
+      "59:8-9 - The poor emigrants who were driven from their homes",
+      "57:10 - Those who spent and fought before the conquest"
+    ],
+
+    "historical_significance": "Abu Bakr accompanied the Prophet on the Hijra, was present at every major battle including Badr and Uhud, pledged at Hudaybiyyah, and was the first Caliph after the Prophet's death. His title 'As-Siddiq' (The Truthful) was given because he immediately believed in the Night Journey (Isra and Mi'raj) when others doubted."
+  },
+
+  "scholarly_sources": [
+    "Tafsir Ibn Kathir - Commentary on Surah At-Tawbah and Al-Layl",
+    "Asbab al-Nuzul by al-Wahidi",
+    "Al-Itqan fi Ulum al-Quran by al-Suyuti",
+    "Sahih al-Bukhari - Book of Tafsir",
+    "Sahih Muslim"
+  ],
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "status": "complete",
+  "verified": true
+}

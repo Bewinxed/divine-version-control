@@ -1,0 +1,54 @@
+{
+  "id": "23:69",
+  "surah_number": 23,
+  "ayah_number": 69,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "أَمْ لَمْ يَعْرِفُوا۟ رَسُولَهُمْ فَهُمْ لَهُۥ مُنكِرُونَ",
+    "arabic_simple": "أَمْ لَمْ يَعْرِفُوا۟ رَسُولَهُمْ فَهُمْ لَهُ مُنكِرُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Or did they not know their Messenger, so they are toward him disacknowledging?",
+    "en_pickthall": "Or know they not their messenger, and so reject him?",
+    "en_yusuf_ali": "Or do they not recognise their Messenger, that they deny him?"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 74,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

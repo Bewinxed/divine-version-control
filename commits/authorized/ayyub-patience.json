@@ -1,0 +1,41 @@
+{
+  "id": "ayyub-patience",
+  "parent_ids": [
+    "yusuf-wisdom"
+  ],
+  "branch_id": "main",
+  "title": "Prophet Ayyub - Ultimate Patience in Affliction",
+  "description": "Allah tested His prophet Ayyub (Job) with severe trials - loss of wealth, children, and health - yet Ayyub remained steadfast in patience (sabr) and never complained against Allah. When he called upon his Lord, Allah responded and restored him, giving him back his family and doubling his blessings as a mercy and reminder for those who worship. Ayyub's story demonstrates that trials are not punishment but tests, and that patience with Allah brings relief and reward. He is mentioned among the excellent servants who constantly turned to Allah.",
+  "authorized": true,
+  "change_type": "confirmation",
+  "category": "narrative",
+  "prophet": "Ayyub",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "patience_in_affliction",
+    "previous_state": "Patience demonstrated through Yusuf's trials",
+    "new_state": "Exemplary patience in extreme physical and material suffering - Ayyub as ultimate model of sabr"
+  },
+  "confirms": {
+    "commit_id": "initial-tawheed",
+    "notes": "Ayyub remained firm in worshipping Allah alone despite extreme trials, demonstrating unwavering tawheed"
+  },
+  "source_ids": [
+    "quran:21:83-84",
+    "quran:38:41-44",
+    "quran:4:163"
+  ],
+  "created_at": "2025-12-29T10:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 21:83-84: 'And [mention] Ayyub, when he called to his Lord, \"Indeed, adversity has touched me, and you are the Most Merciful of the merciful.\" So We responded to him and removed what afflicted him of adversity. And We gave him [back] his family and the like thereof with them as mercy from Us and a reminder for the worshippers.' Quran 38:41-44 provides more detail about his trial and restoration. Listed among prophets We revealed to (4:163). Classical tafsir describes loss of health, wealth, family - but never complained, only supplicated. Allah restored double. Model of sabr and reliance on Allah.",
+  "ayat_ids": [
+    "21:83",
+    "21:84",
+    "38:41",
+    "38:42",
+    "38:43",
+    "38:44",
+    "4:163"
+  ]
+}

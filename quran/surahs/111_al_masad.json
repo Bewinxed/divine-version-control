@@ -1,0 +1,29 @@
+{
+  "number": 111,
+  "name_arabic": "المسد",
+  "name_transliteration": "Al-Masad",
+  "name_english": "The Palm Fiber",
+  "ayah_count": 5,
+  "revelation_period": "makki",
+  "revelation_order": 6,
+  "juz_start": 31,
+  "juz_end": 31,
+  "themes": [],
+  "summary": "The Surah takes its name from the word Lahab in the first verse.",
+  "ayah_ids": [
+    "111:1",
+    "111:2",
+    "111:3",
+    "111:4",
+    "111:5"
+  ],
+  "naskh_stats": {
+    "nasikh_count": 0,
+    "mansukh_count": 0,
+    "disputed_count": 0
+  },
+  "first_commit_id": null,
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

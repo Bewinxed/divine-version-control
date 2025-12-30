@@ -1,0 +1,54 @@
+{
+  "id": "84:16",
+  "surah_number": 84,
+  "ayah_number": 16,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَلَآ أُقْسِمُ بِٱلشَّفَقِ",
+    "arabic_simple": "فَلَآ أُقْسِمُ بِٱلشَّفَقِ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "So I swear by the twilight glow",
+    "en_pickthall": "Oh, I swear by the afterglow of sunset,",
+    "en_yusuf_ali": "So I do call to witness the ruddy glow of Sunset;"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 83,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

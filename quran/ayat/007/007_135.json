@@ -1,0 +1,54 @@
+{
+  "id": "7:135",
+  "surah_number": 7,
+  "ayah_number": 135,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَلَمَّا كَشَفْنَا عَنْهُمُ ٱلرِّجْزَ إِلَىٰٓ أَجَلٍ هُم بَـٰلِغُوهُ إِذَا هُمْ يَنكُثُونَ",
+    "arabic_simple": "فَلَمَّا كَشَفْنَا عَنْهُمُ ٱلرِّجْزَ إِلَىٓ أَجَلٍ هُم بَـلِغُوهُ إِذَا هُمْ يَنكُثُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "But when We removed the punishment from them until a term which they were to reach, then at once they broke their word.",
+    "en_pickthall": "But when We did remove from them the terror for a term which they must reach, behold! they broke their covenant.",
+    "en_yusuf_ali": "But every time We removed the penalty from them according to a fixed term which they had to fulfil,- Behold! they broke their word!"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 39,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

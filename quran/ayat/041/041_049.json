@@ -1,0 +1,54 @@
+{
+  "id": "41:49",
+  "surah_number": 41,
+  "ayah_number": 49,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "لَّا يَسْـَٔمُ ٱلْإِنسَـٰنُ مِن دُعَآءِ ٱلْخَيْرِ وَإِن مَّسَّهُ ٱلشَّرُّ فَيَـُٔوسٌ قَنُوطٌ",
+    "arabic_simple": "لَّا يَسْـَٔمُ ٱلْإِنسَـنُ مِن دُعَآءِ ٱلْخَيْرِ وَإِن مَّسَّهُ ٱلشَّرُّ فَيَـُٔوسٌ قَنُوطٌ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Man is not weary of supplication for good [things], but if evil touches him, he is hopeless and despairing.",
+    "en_pickthall": "Man tireth not of praying for good, and if ill toucheth him, then he is disheartened, desperate.",
+    "en_yusuf_ali": "Man does not weary of asking for good (things), but if ill touches him, he gives up all hope (and) is lost in despair."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 61,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

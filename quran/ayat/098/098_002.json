@@ -1,0 +1,54 @@
+{
+  "id": "98:2",
+  "surah_number": 98,
+  "ayah_number": 2,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "رَسُولٌ مِّنَ ٱللَّهِ يَتْلُوا۟ صُحُفًا مُّطَهَّرَةً",
+    "arabic_simple": "رَسُولٌ مِّنَ ٱللَّهِ يَتْلُوا۟ صُحُفًا مُّطَهَّرَةً",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "A Messenger from Allāh, reciting purified scriptures",
+    "en_pickthall": "A messenger from Allah, reading purified pages",
+    "en_yusuf_ali": "An messenger from Allah, rehearsing scriptures kept pure and holy:"
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 100,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

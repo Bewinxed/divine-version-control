@@ -1,0 +1,54 @@
+{
+  "id": "54:28",
+  "surah_number": 54,
+  "ayah_number": 28,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَنَبِّئْهُمْ أَنَّ ٱلْمَآءَ قِسْمَةٌۢ بَيْنَهُمْ ۖ كُلُّ شِرْبٍ مُّحْتَضَرٌ",
+    "arabic_simple": "وَنَبِّئْهُمْ أَنَّ ٱلْمَآءَ قِسْمَةٌۢ بَيْنَهُمْ ۖ كُلُّ شِرْبٍ مُّحْتَضَرٌ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And inform them that the water is shared between them, each [day of] drink attended [by turn].",
+    "en_pickthall": "And inform them that the water is to be shared between (her and) them. Every drinking will be witnessed.",
+    "en_yusuf_ali": "And tell them that the water is to be divided between them: Each one's right to drink being brought forward (by suitable turns)."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 37,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

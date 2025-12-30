@@ -1,0 +1,54 @@
+{
+  "id": "81:20",
+  "surah_number": 81,
+  "ayah_number": 20,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "ذِى قُوَّةٍ عِندَ ذِى ٱلْعَرْشِ مَكِينٍ",
+    "arabic_simple": "ذِى قُوَّةٍ عِندَ ذِى ٱلْعَرْشِ مَكِينٍ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "[Who is] possessed of power and with the Owner of the Throne, secure [in position],",
+    "en_pickthall": "Mighty, established in the presence of the Lord of the Throne,",
+    "en_yusuf_ali": "Endued with Power, with rank before the Lord of the Throne,"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 7,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

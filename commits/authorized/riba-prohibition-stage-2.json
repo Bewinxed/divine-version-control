@@ -1,0 +1,33 @@
+{
+  "id": "riba-prohibition-stage-2",
+  "parent_ids": [
+    "riba-prohibition-stage-1"
+  ],
+  "branch_id": "main",
+  "title": "Prohibition of Riba (Usury/Interest) - Stage 2",
+  "description": "Historical warning through example of Jews - Allah mentions that Jews were forbidden riba, yet they consumed it anyway and devoured people's wealth unlawfully, and were punished for it. This serves as a warning to the Muslim community by showing the severe consequences for previous nations who engaged in riba.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "ayat_ids": [
+    "4:160",
+    "4:161"
+  ],
+  "affects": {
+    "topic": "riba_prohibition",
+    "previous_state": "Moral discouragement - riba declared spiritually worthless and does not increase with Allah, unlike charity",
+    "new_state": "Historical warning - Jews were forbidden riba yet consumed it, and were severely punished by Allah for this transgression"
+  },
+  "source_ids": [
+    "quran:4:160",
+    "quran:4:161"
+  ],
+  "ruling_track_id": "riba-prohibition",
+  "stage_number": 2,
+  "created_at": "2025-12-29T12:30:00Z",
+  "updated_at": "2025-12-29T12:30:00Z",
+  "status": "complete",
+  "research_notes": "Surah An-Nisa (4) is Madani. Verses 160-161 are part of the larger discussion about People of the Book. The verse states: 'And for their taking riba when they had been forbidden from it, and their devouring of people's wealth unjustly. And We have prepared for the disbelievers among them a painful punishment.' This introduces riba prohibition indirectly by showing Allah's punishment of those who practiced it, creating anticipation that Muslims too must avoid it. Al-Qurtubi notes this is the second stage of riba prohibition - teaching by historical example."
+}

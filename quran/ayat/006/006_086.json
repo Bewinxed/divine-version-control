@@ -1,0 +1,54 @@
+{
+  "id": "6:86",
+  "surah_number": 6,
+  "ayah_number": 86,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَإِسْمَـٰعِيلَ وَٱلْيَسَعَ وَيُونُسَ وَلُوطًا ۚ وَكُلًّا فَضَّلْنَا عَلَى ٱلْعَـٰلَمِينَ",
+    "arabic_simple": "وَإِسْمَـعِيلَ وَٱلْيَسَعَ وَيُونُسَ وَلُوطًا ۚ وَكُلًّا فَضَّلْنَا عَلَى ٱلْعَـلَمِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And Ishmael and Elisha and Jonah and Lot - and all [of them] We preferred over the worlds.",
+    "en_pickthall": "And Ishmael and Elisha and Jonah and Lot. Each one (of them) did We prefer above (Our) creatures,",
+    "en_yusuf_ali": "And Isma'il and Elisha, and Jonas, and Lot: and to all We gave favour above the nations:"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 55,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "19:19",
+  "surah_number": 19,
+  "ayah_number": 19,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "قَالَ إِنَّمَآ أَنَا۠ رَسُولُ رَبِّكِ لِأَهَبَ لَكِ غُلَـٰمًا زَكِيًّا",
+    "arabic_simple": "قَالَ إِنَّمَآ أَنَا۠ رَسُولُ رَبِّكِ لِأَهَبَ لَكِ غُلَـمًا زَكِيًّا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "He said, \"I am only the messenger of your Lord to give you [news of] a pure boy [i.e., son].\"",
+    "en_pickthall": "He said: I am only a messenger of thy Lord, that I may bestow on thee a faultless son.",
+    "en_yusuf_ali": "He said: \"Nay, I am only a messenger from thy Lord, (to announce) to thee the gift of a holy son."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 44,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

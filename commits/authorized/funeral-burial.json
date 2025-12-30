@@ -1,0 +1,35 @@
+{
+  "id": "funeral-burial",
+  "parent_ids": [
+    "greeting-salam"
+  ],
+  "branch_id": "main",
+  "title": "Funeral Rites and Burial Legislation",
+  "description": "Allah legislated the complete Islamic funeral process. When a Muslim dies: (1) Ghusl - The body must be washed (wajib) by righteous Muslims of the same gender, with water and sidr (lote tree leaves), washing three times or more if needed, ending on an odd number. (2) Kafan - The body is shrouded in simple white cloth (3 pieces for men, 5 for women). (3) Salat al-Janazah - Funeral prayer performed in congregation, standing, with four takbeerat and no ruku or sujud. (4) Burial - Body placed in grave on its right side facing qibla, grave should be simple with no elaborate structures. Du'as made for deceased. Mourning period: 3 days for general loss, 4 months 10 days (iddah) for widow. Excessive wailing and tearing clothes forbidden. The crow teaching burial to the son of Adam is mentioned as the first human burial.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "death_rites",
+    "previous_state": "Basic burial practiced, detailed rites not standardized",
+    "new_state": "Complete Islamic funeral protocol: ghusl, kafan, salat al-janazah, burial facing qibla"
+  },
+  "source_ids": [
+    "quran:5:31",
+    "quran:102:1-2",
+    "hadith:bukhari:1253",
+    "hadith:muslim:945",
+    "hadith:abudawud:3148",
+    "hadith:nasai:1888"
+  ],
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 5:31 - 'Then Allah sent a crow who scratched the ground to show him how to hide the disgrace of his brother. He said: Woe to me! Am I not even able to be as this crow and hide my brother's body?' This refers to Habil and Qabil (Abel and Cain), the first human burial. The Prophet ﷺ said: 'Hasten with the funeral, for if it is righteous, you are advancing it to good, and if it is otherwise, then it is an evil that you are removing from your necks.' (Bukhari 1315) The Prophet ﷺ washed his daughter Zainab and his wife Khadijah. Detailed procedures narrated in multiple authentic hadith.",
+  "ayat_ids": [
+    "5:31",
+    "102:1-2"
+  ]
+}

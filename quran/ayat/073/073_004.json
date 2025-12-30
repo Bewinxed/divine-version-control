@@ -1,0 +1,54 @@
+{
+  "id": "73:4",
+  "surah_number": 73,
+  "ayah_number": 4,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "أَوْ زِدْ عَلَيْهِ وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا",
+    "arabic_simple": "أَوْ زِدْ عَلَيْهِ وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Or add to it, and recite the Qur’ān with measured recitation.",
+    "en_pickthall": "Or add (a little) thereto - and chant the Qur'an in measure,",
+    "en_yusuf_ali": "Or a little more; and recite the Qur'an in slow, measured rhythmic tones."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 3,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

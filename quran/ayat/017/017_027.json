@@ -1,0 +1,54 @@
+{
+  "id": "17:27",
+  "surah_number": 17,
+  "ayah_number": 27,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "إِنَّ ٱلْمُبَذِّرِينَ كَانُوٓا۟ إِخْوَٰنَ ٱلشَّيَـٰطِينِ ۖ وَكَانَ ٱلشَّيْطَـٰنُ لِرَبِّهِۦ كَفُورًا",
+    "arabic_simple": "إِنَّ ٱلْمُبَذِّرِينَ كَانُوٓا۟ إِخْوَنَ ٱلشَّيَـطِينِ ۖ وَكَانَ ٱلشَّيْطَـنُ لِرَبِّهِۦ كَفُورًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Indeed, the wasteful are brothers of the devils, and ever has Satan been to his Lord ungrateful.",
+    "en_pickthall": "Lo! the squanderers were ever brothers of the devils, and the devil was ever an ingrate to his Lord.",
+    "en_yusuf_ali": "Verily spendthrifts are brothers of the Evil Ones; and the Evil One is to his Lord (himself) ungrateful."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 50,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

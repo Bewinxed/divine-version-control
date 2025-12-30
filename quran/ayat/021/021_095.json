@@ -1,0 +1,54 @@
+{
+  "id": "21:95",
+  "surah_number": 21,
+  "ayah_number": 95,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَحَرَٰمٌ عَلَىٰ قَرْيَةٍ أَهْلَكْنَـٰهَآ أَنَّهُمْ لَا يَرْجِعُونَ",
+    "arabic_simple": "وَحَرَمٌ عَلَى قَرْيَةٍ أَهْلَكْنَـهَآ أَنَّهُمْ لَا يَرْجِعُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And it is prohibited to [the people of] a city which We have destroyed that they will [ever] return",
+    "en_pickthall": "And there is a ban upon any community which We have destroyed: that they shall not return.",
+    "en_yusuf_ali": "But there is a ban on any population which We have destroyed: that they shall not return,"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 73,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

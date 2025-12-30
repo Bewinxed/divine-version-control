@@ -1,0 +1,74 @@
+{
+  "id": "9:128",
+  "surah_number": 9,
+  "ayah_number": 128,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "لَقَدْ جَآءَكُمْ رَسُولٌ مِّنْ أَنفُسِكُمْ عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ حَرِيصٌ عَلَيْكُم بِٱلْمُؤْمِنِينَ رَءُوفٌ رَّحِيمٌ",
+    "arabic_simple": "لَقَدْ جَآءَكُمْ رَسُولٌ مِّنْ أَنفُسِكُمْ عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ حَرِيصٌ عَلَيْكُم بِٱلْمُؤْمِنِينَ رَءُوفٌ رَّحِيمٌ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "There has certainly come to you a Messenger from among yourselves. Grievous to him is what you suffer; [he is] concerned over you [i.e., your guidance] and to the believers is kind and merciful.",
+    "en_pickthall": "There hath come unto you a messenger, (one) of yourselves, unto whom aught that ye are overburdened is grievous, full of concern for you, for the believers full of pity, merciful.",
+    "en_yusuf_ali": "Now hath come unto you a Messenger from amongst yourselves: it grieves him that ye should perish: ardently anxious is he over you: to the Believers is he most kind and merciful."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 113,
+    "asbab_al_nuzul": "Found by Khuzaymah ibn Thabit during Quranic compilation under Abu Bakr. Ubayy ibn Ka'b confirmed the Prophet taught him these verses. Some dispute but accepted by consensus.",
+    "historical_context": "During Quranic compilation under Abu Bakr (overseen by Zayd ibn Thabit), these verses were found with Khuzaymah ibn Thabit. Zayd stated: 'I found the last Ayah in Surah Bara'ah with Khuzaymah.' Ubayy ibn Ka'b confirmed the Prophet taught these verses. Umar suggested making them a separate surah if they were three verses. Despite compilation questions, accepted as authentic by consensus of Companions and all subsequent scholars. Beautiful description of the Prophet's character and concern for believers.",
+    "asbab_source_ids": [
+      "bukhari:zayd-khuzaymah",
+      "hakim:3254"
+    ],
+    "revelation_date": "9 AH (found during compilation 11-12 AH)",
+    "revelation_event": "disputed-9:128-129"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "This beautiful verse describes the Prophet Muhammad's noble character and concern for his Ummah. 'From yourselves' means from among the Arabs, from your people - not a foreign messenger. 'Grievous to him is what you suffer' - it pains him when you face hardship or sin. 'Concerned over you' - deeply worried about your guidance and salvation. 'To the believers kind and merciful' - he treats believers with gentleness and mercy. This verse was found with Khuzaymah ibn Thabit during the compilation under Abu Bakr. Though questions arose about its discovery, it is authentic Quran by consensus of all Muslims.",
+        "al_qurtubi": "The verse lists five characteristics of the Prophet: (1) He is from among you - one of you, speaks your language, knows your customs, (2) Your suffering grieves him deeply, (3) He is keenly concerned for your welfare, (4) He is kind (ra'uf) to believers, (5) He is merciful (rahim) to them. These are the highest qualities of a messenger to his people.",
+        "compilation_history": "During Quranic compilation under Caliph Abu Bakr (overseen by Zayd ibn Thabit), Zayd said: 'I found the last Ayah in Surah Bara'ah with Khuzaymah bin Thabit.' Some polemicists question this, claiming only Khuzaymah knew it. Traditional scholars clarify: Zayd didn't find written copies made in Prophet's presence, but the verses were known through oral transmission by multiple companions (Ubayy ibn Ka'b, Ibn Abbas, Anas). Ubayy confirmed: 'The messenger taught me two verses after this' (after 9:127). The verses are authentic by ijma' (consensus) of the Ummah."
+      },
+      "linguistic_notes": "La-qad ja'akum (لَقَدْ جَآءَكُمْ) 'certainly has come to you' - emphatic. Rasul min anfusikum (رَسُولٌ مِّنْ أَنفُسِكُمْ) 'a messenger from among yourselves.' Azeezun alayhi ma anittum (عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ) 'grievous/painful to him is what you suffer' - your hardship pains him. Hareesun alaykum (حَرِيصٌ عَلَيْكُم) 'keenly concerned over you' - deeply worried for your guidance. Bi-al-mu'mineen ra'ufun raheem (بِٱلْمُؤْمِنِينَ رَءُوفٌ رَّحِيمٌ) 'to the believers kind and merciful' - two divine attributes applied to Prophet.",
+      "key_terms": [
+        {"term": "rasul min anfusikum", "meaning": "messenger from among yourselves - Arab prophet", "arabic": "رَسُولٌ مِّنْ أَنفُسِكُمْ"},
+        {"term": "azeez alayhi ma anittum", "meaning": "grievous to him is your suffering", "arabic": "عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ"},
+        {"term": "harees alaykum", "meaning": "concerned/anxious over you", "arabic": "حَرِيصٌ عَلَيْكُم"},
+        {"term": "ra'uf rahim", "meaning": "kind and merciful - divine attributes", "arabic": "رَءُوفٌ رَّحِيمٌ"}
+      ],
+      "themes": ["prophetic_character", "divine_mercy", "concern_for_ummah", "compilation_of_quran"],
+      "related_ayat": ["3:159", "21:107", "33:6", "9:129"],
+      "scholarly_notes": "This is one of the most beautiful descriptions of Prophet Muhammad's character. Key points: (1) FIVE NOBLE CHARACTERISTICS: From among you, your suffering grieves him, concerned for your guidance, kind to believers, merciful to them. (2) COMPILATION HISTORY: Found with Khuzaymah ibn Thabit during Abu Bakr's compilation. Zayd ibn Thabit said: 'I found the last ayah of Bara'ah with Khuzaymah.' This raised questions but traditional scholarship addresses them. (3) ORAL + WRITTEN TRANSMISSION: What Zayd meant: didn't find written copies made in Prophet's presence. But multiple companions knew these verses orally - Ubayy ibn Ka'b, Ibn Abbas, Anas. Ubayy explicitly said Prophet taught him two verses after 9:127. (4) NOT UNIQUE TO KHUZAYMAH: Modern critics claim only Khuzaymah knew these verses. False - multiple companions knew them through oral transmission (mutawatir). Zayd was looking for written testimony to match oral knowledge. (5) CONSENSUS (IJMA'): All scholars from time of Companions until now accept these as authentic Quran. Consensus of Ummah is proof. (6) RA'UF RAHIM: These are divine attributes (Allah is Ar-Ra'uf Ar-Rahim). Applying them to Prophet shows his exalted character - he embodies divine mercy to creation. (7) CONCERN FOR UMMAH: Prophet's constant concern for believers' guidance is mentioned in hadith - he would weep for his Ummah, pray for them, intercede for them. This verse confirms his compassionate nature. (8) MODERN POLEMICS: Some question these verses' authenticity based on compilation hadith. Traditional Islamic scholarship has addressed this for centuries - the verses are mutawatir (mass-transmitted) and accepted by ijma'.",
+      "source_ids": ["event:last_revelations"]
+    },
+    "core": {
+      "summary": "A messenger has come to you from among yourselves - your suffering grieves him, he is deeply concerned for your guidance, and to believers he is exceptionally kind and merciful.",
+      "category": "prophetic_description",
+      "themes": ["prophetic_mercy", "concern_for_believers", "prophetic_character"],
+      "key_message": "The Prophet Muhammad embodies divine mercy and compassion - deeply concerned for his Ummah's guidance and pained by their suffering."
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "believers",
+      "implicit_lessons": [
+        "Recognize the Prophet's concern and mercy toward believers",
+        "Value the blessing of having a prophet from among your own people",
+        "Emulate the Prophet's kindness and mercy in your own character"
+      ]
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": ["3:159", "21:107", "9:129"],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "enriched"
+}

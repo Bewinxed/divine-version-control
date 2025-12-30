@@ -1,0 +1,282 @@
+{
+  "id": "itikaf-legislation",
+  "parent_ids": ["fasting-prescribed"],
+  "type": "addition",
+  "category": "worship",
+  "subcategory": "fasting",
+  "prophet": "muhammad",
+  "branch": "main",
+  "chronology": {
+    "phase": "medinan",
+    "year_ah": 2,
+    "year_ce": 624,
+    "order": 40
+  },
+  "title": "Itikaf - Spiritual Retreat in the Mosque",
+  "title_arabic": "الاعتكاف",
+  "description": "Legislation regarding spiritual seclusion (itikaf) in the mosque, especially during the last ten days of Ramadan. Establishes the conditions, nullifiers, permissible activities, and virtues of this practice. The Prophet's consistent practice of itikaf in seeking Laylat al-Qadr established it as a confirmed sunnah.",
+  "legislation": {
+    "added": [
+      {
+        "law": "Itikaf (spiritual seclusion) in the mosque is recommended, especially last 10 days of Ramadan",
+        "law_arabic": "الاعتكاف في المسجد مستحب خصوصاً في العشر الأواخر من رمضان",
+        "details": "Secluding oneself in the mosque for worship, detaching from worldly affairs to focus on remembrance of Allah, Quran recitation, and prayer. The Prophet practiced this every Ramadan.",
+        "scope": "universal",
+        "binding": "strongly_recommended"
+      },
+      {
+        "law": "Itikaf must be performed in a mosque",
+        "law_arabic": "لا اعتكاف إلا في المساجد الثلاثة",
+        "details": "According to the stricter view, itikaf is only valid in the three mosques (Makkah, Madinah, Al-Aqsa). According to the majority, it is valid in any mosque where congregational prayers are held. Women may perform itikaf in a designated area of the mosque.",
+        "scope": "universal",
+        "binding": "condition_for_validity",
+        "note": "Majority view: any mosque with congregation. Hanbali view: the three holy mosques only."
+      },
+      {
+        "law": "Fasting is required for itikaf",
+        "law_arabic": "لا اعتكاف إلا بصوم",
+        "details": "According to majority of scholars, fasting is a condition for the validity of itikaf. One cannot perform itikaf without fasting.",
+        "scope": "universal",
+        "binding": "condition_for_validity",
+        "note": "This is the position of Shafi'i, Maliki, and Hanbali schools. Hanafis consider it recommended but not required."
+      },
+      {
+        "law": "The mutakif should not leave the mosque except for necessity",
+        "law_arabic": "لا يخرج المعتكف من المسجد إلا لحاجة",
+        "details": "The person in itikaf should remain in the mosque continuously except for essential needs (bathroom, required ghusl, essential food if not available in mosque, etc.)",
+        "scope": "universal",
+        "binding": "condition_for_validity"
+      },
+      {
+        "law": "Sexual relations and their preliminaries invalidate itikaf",
+        "law_arabic": "لا تباشروهن وأنتم عاكفون في المساجد",
+        "details": "Sexual intercourse, its preliminaries (kissing, touching with desire), and anything that leads to it are prohibited during itikaf and nullify it.",
+        "scope": "universal",
+        "binding": "prohibited_nullifier"
+      },
+      {
+        "law": "The Prophet's practice was 10 days in last third of Ramadan",
+        "law_arabic": "كان النبي يعتكف العشر الأواخر من رمضان",
+        "details": "The established sunnah is to perform itikaf for the last ten days of Ramadan, entering before sunset on the 20th night and remaining until Eid",
+        "scope": "universal",
+        "binding": "prophetic_practice"
+      },
+      {
+        "law": "Minimum duration for itikaf varies by school",
+        "law_arabic": "أقل الاعتكاف",
+        "details": "According to Shafi'i and Hanbali schools, any duration is valid. According to Hanafi and Maliki schools, minimum is one day (sunset to sunset with fasting).",
+        "scope": "universal",
+        "binding": "scholarly_difference"
+      },
+      {
+        "law": "Intention (niyyah) is required for itikaf",
+        "law_arabic": "لا اعتكاف إلا بنية",
+        "details": "One must intend specifically to perform itikaf for it to be valid, as with all acts of worship",
+        "scope": "universal",
+        "binding": "condition_for_validity"
+      },
+      {
+        "law": "Permissible activities during itikaf",
+        "law_arabic": "ما يجوز للمعتكف",
+        "details": "Permissible: Quran recitation, prayer, dhikr, studying religious knowledge, necessary eating/drinking/sleeping, talking for need or benefit, teaching/learning in mosque. Should avoid: Worldly business, excessive talking, marketplace activities.",
+        "scope": "universal",
+        "binding": "guidance"
+      },
+      {
+        "law": "Women may perform itikaf with proper conditions",
+        "law_arabic": "يجوز للمرأة الاعتكاف بشروطه",
+        "details": "Women may perform itikaf in a mosque with appropriate modesty and safety measures. The Prophet's wives performed itikaf with him.",
+        "scope": "women",
+        "binding": "permissible_with_conditions"
+      },
+      {
+        "law": "Vowed itikaf becomes obligatory",
+        "law_arabic": "من نذر اعتكافاً فعليه الوفاء به",
+        "details": "If someone vows to perform itikaf, it becomes obligatory upon them to fulfill it",
+        "scope": "universal",
+        "binding": "obligatory_when_vowed"
+      }
+    ],
+    "modified": [],
+    "abrogated": [],
+    "confirmed": [
+      {
+        "law": "Fasting as means of spiritual purification",
+        "law_arabic": "الصيام تقرب إلى الله",
+        "parent_commit": "fasting-prescribed",
+        "note": "Itikaf combines and intensifies fasting with seclusion and focused worship"
+      }
+    ]
+  },
+  "primary_sources": [
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": 187,
+      "text_arabic": "وَلَا تُبَاشِرُوهُنَّ وَأَنتُمْ عَاكِفُونَ فِي الْمَسَاجِدِ ۗ تِلْكَ حُدُودُ اللَّهِ فَلَا تَقْرَبُوهَا ۗ كَذَٰلِكَ يُبَيِّنُ اللَّهُ آيَاتِهِ لِلنَّاسِ لَعَلَّهُمْ يَتَّقُونَ",
+      "text_english": "And do not have relations with them as long as you are staying for worship in the mosques. These are the limits [set by] Allah, so do not approach them. Thus does Allah make clear His ordinances to the people that they may become righteous.",
+      "relevance": "Primary Quranic verse establishing itikaf and its prohibition of sexual relations",
+      "url": "https://quran.com/2/187"
+    }
+  ],
+  "secondary_sources": [
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 33,
+      "number": 2026,
+      "narrator": "Aisha",
+      "text_arabic": "كَانَ النَّبِيُّ صلى الله عليه وسلم يَعْتَكِفُ الْعَشْرَ الأَوَاخِرَ مِنْ رَمَضَانَ حَتَّى تَوَفَّاهُ اللَّهُ، ثُمَّ اعْتَكَفَ أَزْوَاجُهُ مِنْ بَعْدِهِ",
+      "text_english": "The Prophet (peace be upon him) used to perform itikaf in the last ten days of Ramadan until Allah took him (in death), then his wives performed itikaf after him.",
+      "grade": "sahih",
+      "relevance": "Establishes the prophetic practice of itikaf in last 10 days of Ramadan",
+      "url": "https://sunnah.com/bukhari:2026"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 33,
+      "number": 2027,
+      "narrator": "Aisha",
+      "text_arabic": "كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا أَرَادَ أَنْ يَعْتَكِفَ صَلَّى الْفَجْرَ ثُمَّ دَخَلَ مُعْتَكَفَهُ",
+      "text_english": "When the Prophet (peace be upon him) intended to perform itikaf, he would pray Fajr and then enter his place of itikaf.",
+      "grade": "sahih",
+      "relevance": "Specifies the time when itikaf begins",
+      "url": "https://sunnah.com/bukhari:2027"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 33,
+      "number": 2028,
+      "narrator": "Abu Huraira",
+      "text_arabic": "كَانَ النَّبِيُّ صلى الله عليه وسلم يَعْتَكِفُ فِي كُلِّ رَمَضَانَ عَشْرَةَ أَيَّامٍ، فَلَمَّا كَانَ الْعَامُ الَّذِي قُبِضَ فِيهِ اعْتَكَفَ عِشْرِينَ يَوْمًا",
+      "text_english": "The Prophet (peace be upon him) used to perform itikaf for ten days every Ramadan, but in the year in which he passed away, he performed itikaf for twenty days.",
+      "grade": "sahih",
+      "relevance": "Shows the Prophet's consistent practice and his increased itikaf in his final year",
+      "url": "https://sunnah.com/bukhari:2028"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 33,
+      "number": 2033,
+      "narrator": "Aisha",
+      "text_arabic": "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِذَا اعْتَكَفَ يُدْنِي إِلَىَّ رَأْسَهُ فَأُرَجِّلُهُ، وَكَانَ لاَ يَدْخُلُ الْبَيْتَ إِلاَّ لِحَاجَةِ الإِنْسَانِ",
+      "text_english": "When the Messenger of Allah (peace be upon him) performed itikaf, he would bring his head near to me and I would comb his hair, while he would not enter the house except for a human need.",
+      "grade": "sahih",
+      "relevance": "Shows permissible activities and that leaving mosque is only for necessity",
+      "url": "https://sunnah.com/bukhari:2033"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 33,
+      "number": 2034,
+      "narrator": "Ali ibn al-Husayn",
+      "text_arabic": "عَنْ صَفِيَّةَ زَوْجِ النَّبِيِّ صلى الله عليه وسلم أَنَّهَا جَاءَتْ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم تَزُورُهُ فِي اعْتِكَافِهِ فِي الْمَسْجِدِ... فَقَامَ مَعَهَا يَقْلِبُهَا",
+      "text_english": "Safiyyah, the wife of the Prophet (peace be upon him), came to visit him during his itikaf in the mosque... and he stood with her to escort her back.",
+      "grade": "sahih",
+      "relevance": "Shows that receiving visitors and brief necessary leaving is permissible during itikaf",
+      "url": "https://sunnah.com/bukhari:2034"
+    },
+    {
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "book": 13,
+      "number": 2473,
+      "narrator": "Aisha",
+      "text_arabic": "السُّنَّةُ عَلَى الْمُعْتَكِفِ أَنْ لاَ يَعُودَ مَرِيضًا، وَلاَ يَشْهَدَ جَنَازَةً، وَلاَ يَمَسَّ امْرَأَةً وَلاَ يُبَاشِرَهَا، وَلاَ يَخْرُجَ لِحَاجَةٍ إِلاَّ لِمَا لاَ بُدَّ مِنْهُ",
+      "text_english": "The Sunnah for the one in itikaf is that he should not visit the sick, attend a funeral, touch a woman or have relations with her, or go out for anything except what is absolutely necessary.",
+      "grade": "sahih",
+      "relevance": "Comprehensive statement on restrictions during itikaf",
+      "url": "https://sunnah.com/abudawud:2473"
+    },
+    {
+      "type": "hadith",
+      "collection": "sunan_ibn_majah",
+      "book": 7,
+      "number": 1774,
+      "narrator": "Abdullah ibn Abbas",
+      "text_arabic": "قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم فِي الْمُعْتَكِفِ: هُوَ يَعْكُفُ الذُّنُوبَ وَيُجْرَى لَهُ مِنَ الْحَسَنَاتِ كَعَامِلِ الْحَسَنَاتِ كُلِّهَا",
+      "text_english": "The Messenger of Allah (peace be upon him) said about the one performing itikaf: 'He is restraining sins, and good deeds are recorded for him as if he were performing all good deeds.'",
+      "grade": "weak (but meaning supported by other evidences)",
+      "relevance": "Explains the spiritual reward of itikaf",
+      "url": "https://sunnah.com/ibnmajah:1774"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "book": 13,
+      "number": 1172,
+      "narrator": "Aisha",
+      "text_arabic": "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَعْتَكِفُ الْعَشْرَ الأَوَاخِرَ مِنْ رَمَضَانَ حَتَّى تَوَفَّاهُ اللَّهُ عَزَّ وَجَلَّ ثُمَّ اعْتَكَفَ أَزْوَاجُهُ مِنْ بَعْدِهِ",
+      "text_english": "The Messenger of Allah (peace be upon him) would perform itikaf during the last ten days of Ramadan until Allah took him in death, then his wives performed itikaf after him.",
+      "grade": "sahih",
+      "relevance": "Confirms continuous practice and that women can perform itikaf",
+      "url": "https://sunnah.com/muslim:1172"
+    }
+  ],
+  "scholarly_notes": [
+    {
+      "scholar": "Imam Al-Nawawi",
+      "work": "Al-Majmu'",
+      "note": "Itikaf is a confirmed sunnah (sunnah mu'akkadah) especially in the last ten days of Ramadan. The wisdom of itikaf is to detach from worldly distractions and devote oneself entirely to worship and remembrance of Allah. It is particularly emphasized for seeking Laylat al-Qadr.",
+      "relevance": "Legal status and wisdom of itikaf"
+    },
+    {
+      "scholar": "Ibn Qudamah",
+      "work": "Al-Mughni",
+      "note": "The conditions for valid itikaf are: (1) Being in a mosque, (2) Intention, (3) Being Muslim, (4) Being in a state of purity from major impurity. Fasting is also a condition according to the majority. The mutakif should spend time in prayer, Quran recitation, dhikr, and studying religious knowledge.",
+      "relevance": "Comprehensive conditions for itikaf validity"
+    },
+    {
+      "scholar": "Ibn Taymiyyah",
+      "work": "Majmu' al-Fatawa",
+      "note": "The purpose of itikaf is to gather the heart and focus it on Allah, freeing oneself from the distractions of daily life. It is a spiritual retreat where the servant dedicates all his time to his Lord. The mosque is specified because it is the house of Allah and the place most conducive to worship.",
+      "relevance": "Spiritual purpose and wisdom of itikaf"
+    },
+    {
+      "scholar": "Sheikh Ibn Baz",
+      "work": "Fatawa on Fasting and Itikaf",
+      "note": "For women performing itikaf, they should have a designated space in the mosque with proper screening for privacy. They must have permission from their husband or guardian, and all conditions of modesty and safety must be met. The Prophet's wives performed itikaf, establishing this as permissible for women.",
+      "relevance": "Modern guidelines for women's itikaf"
+    },
+    {
+      "scholar": "Imam Al-Shafi'i",
+      "work": "Al-Umm",
+      "note": "Any duration of itikaf is valid even if brief, as long as one has the intention. However, the most complete form is to perform it for the entire last ten days of Ramadan following the Prophet's practice. Fasting is required for itikaf to be valid.",
+      "relevance": "Shafi'i position on duration and fasting requirement"
+    }
+  ],
+  "theological_significance": {
+    "summary": "Itikaf represents the pinnacle of spiritual retreat and focused worship in Islam. By secluding oneself in Allah's house, cutting off worldly distractions, and devoting time entirely to prayer, Quran, and remembrance, the believer achieves a state of intense spiritual connection. The Prophet's consistent practice of itikaf in the last ten days of Ramadan connects it directly to seeking Laylat al-Qadr, making it both a personal spiritual retreat and a communal practice during the most blessed nights of the year.",
+    "principles": [
+      "Detachment from worldly distractions for spiritual focus",
+      "The mosque as sanctuary for worship and divine proximity",
+      "Intensification of worship during blessed times (last 10 days)",
+      "Combining multiple acts of worship (fasting, prayer, Quran, dhikr)",
+      "Following prophetic practice in seeking Laylat al-Qadr"
+    ],
+    "spiritual_benefits": [
+      "Complete focus on Allah without worldly interruptions",
+      "Intensive Quran recitation and reflection",
+      "Multiplied reward for continuous worship in mosque",
+      "Restraining from sins by removing oneself from temptations",
+      "Increased chance of catching Laylat al-Qadr"
+    ]
+  },
+  "related_commits": [
+    "fasting-prescribed",
+    "laylat-al-qadr",
+    "prayer-times",
+    "mosque-legislation"
+  ],
+  "metadata": {
+    "created": "2025-12-29",
+    "author": "COMMIT_RESEARCHER",
+    "confidence": "high",
+    "sources_count": 9,
+    "scholarly_consensus": "strong"
+  }
+}

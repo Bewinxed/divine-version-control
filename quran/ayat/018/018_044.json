@@ -1,0 +1,54 @@
+{
+  "id": "18:44",
+  "surah_number": 18,
+  "ayah_number": 44,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "هُنَالِكَ ٱلْوَلَـٰيَةُ لِلَّهِ ٱلْحَقِّ ۚ هُوَ خَيْرٌ ثَوَابًا وَخَيْرٌ عُقْبًا",
+    "arabic_simple": "هُنَالِكَ ٱلْوَلَـيَةُ لِلَّهِ ٱلْحَقِّ ۚ هُوَ خَيْرٌ ثَوَابًا وَخَيْرٌ عُقْبًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "There the authority is [completely] for Allāh, the Truth. He is best in reward and best in outcome.",
+    "en_pickthall": "In this case is protection only from Allah, the True, He is Best for reward, and best for consequence.",
+    "en_yusuf_ali": "There, the (only) protection comes from Allah, the True One. He is the Best to reward, and the Best to give success."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 69,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "78:6",
+  "surah_number": 78,
+  "ayah_number": 6,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "أَلَمْ نَجْعَلِ ٱلْأَرْضَ مِهَـٰدًا",
+    "arabic_simple": "أَلَمْ نَجْعَلِ ٱلْأَرْضَ مِهَـدًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Have We not made the earth a resting place?",
+    "en_pickthall": "Have We not made the earth an expanse,",
+    "en_yusuf_ali": "Have We not made the earth as a wide expanse,"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 80,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,35 @@
+{
+  "number": 100,
+  "name_arabic": "العاديات",
+  "name_transliteration": "Al-'Adiyat",
+  "name_english": "The Courser",
+  "ayah_count": 11,
+  "revelation_period": "makki",
+  "revelation_order": 14,
+  "juz_start": 30,
+  "juz_end": 31,
+  "themes": [],
+  "summary": "The Surah has been titled so after the word al 'adiyat with which it opens.",
+  "ayah_ids": [
+    "100:1",
+    "100:2",
+    "100:3",
+    "100:4",
+    "100:5",
+    "100:6",
+    "100:7",
+    "100:8",
+    "100:9",
+    "100:10",
+    "100:11"
+  ],
+  "naskh_stats": {
+    "nasikh_count": 0,
+    "mansukh_count": 0,
+    "disputed_count": 0
+  },
+  "first_commit_id": null,
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

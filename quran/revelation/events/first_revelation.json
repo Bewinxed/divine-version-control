@@ -1,0 +1,72 @@
+{
+  "id": "rev-first-iqra",
+  "ayah_ids": ["96:1", "96:2", "96:3", "96:4", "96:5"],
+
+  "event": "First Revelation",
+  "event_arabic": "بدء الوحي",
+
+  "date": {
+    "hijri": "Ramadan, Year of Prophethood (before Hijra)",
+    "gregorian": "610 CE (likely August, some sources say 21st of Ramadan)",
+    "precision": "month_known",
+    "notes": "The exact night is unknown but believed to be during the last 10 nights of Ramadan, possibly Laylat al-Qadr. One biography (Ar Rahiqul Makhtum) suggests 21st Ramadan/10 August 610 CE. The 27th of Ramadan is most commonly commemorated among Sunni Muslims."
+  },
+
+  "location": "Cave of Hira (غار حراء), Mount Nur (Jabal an-Nur), Makkah",
+
+  "context": "Prophet Muhammad ﷺ, at age 40, had been engaging in spiritual retreat (tahannuth) in the Cave of Hira. The commencement of divine revelation began with true dreams that came like bright daylight. The angel Jibreel appeared and commanded 'Iqra!' (Read/Recite). The Prophet responded 'I cannot read.' The angel embraced him forcibly and pressed him hard three times, each time commanding him to read, until finally revealing the first five verses of Surah Al-Alaq (96:1-5): 'Read in the name of your Lord who created - Created man from a clinging substance. Read, and your Lord is the most Generous - Who taught by the pen - Taught man that which he knew not.' Trembling with fear, the Prophet returned to his wife Khadijah saying 'Cover me! Cover me!' (Zammilooni). Khadijah reassured him, noting his noble character, and took him to her cousin Waraqah ibn Nawfal, a learned Christian scholar who recognized this as the angel Gabriel (Namus) who had come to Moses, confirming Muhammad's prophethood.",
+
+  "triggered_by": "Divine appointment of the final Prophet and Messenger to humanity",
+
+  "key_figures": [
+    "Prophet Muhammad ﷺ (age 40)",
+    "Jibreel (Angel Gabriel)",
+    "Khadijah bint Khuwaylid (the Prophet's wife)",
+    "Waraqah ibn Nawfal (Khadijah's cousin, Christian scholar)"
+  ],
+
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih Bukhari 3",
+      "collection": "Sahih al-Bukhari",
+      "book": "Book 1: Revelation",
+      "url": "https://sunnah.com/bukhari:3",
+      "narrator_chain": "Aisha → Urwah ibn al-Zubayr → Ibn Shihab → Uqail → al-Layth → Yahya ibn Bukair",
+      "grading": "sahih",
+      "summary": "Narrated by Aisha (Mother of the Faithful), describes the beginning of revelation with true dreams, the Prophet's seclusion in Cave Hira, the angel's command to read, the revelation of 96:1-3, and the visit to Waraqah ibn Nawfal."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Bukhari 4953",
+      "collection": "Sahih al-Bukhari",
+      "book": "Prophetic Commentary on the Quran (Tafseer)",
+      "url": "https://sunnah.com/bukhari:4953",
+      "narrator_chain": "Aisha → Urwah ibn al-Zubayr → Ibn Shihab",
+      "grading": "sahih",
+      "summary": "Details the Prophet's spiritual practices, the angel pressing him forcibly three times, the revelation of 96:1-5, his return to Khadijah trembling, her reassurance based on his character, and Waraqah's confirmation of prophethood."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 160",
+      "collection": "Sahih Muslim",
+      "url": "https://sunnah.com/muslim:160",
+      "grading": "sahih",
+      "summary": "Parallel narration of the first revelation, focusing on true dreams, Cave Hira seclusion, and the angel's command."
+    }
+  ],
+
+  "scholarly_notes": "This event marks the beginning of the 23-year period of Quranic revelation and the commencement of Muhammad's prophetic mission. The Muslim Ummah almost unanimously agrees that these five verses (96:1-5) were the very first revelation of the Quran. The Prophet was 40 years and 6 months old at the time. Waraqah ibn Nawfal recognized the angel as the same Namus (Gabriel) who came to Moses, and predicted that Muhammad would be rejected by his people but expressed his wish to support him. Waraqah died shortly after this event, and revelation temporarily ceased (the period known as fatrat al-wahy or pause of revelation). The night of this revelation is commemorated as Laylat al-Qadr (Night of Power), though its exact date remains unknown by divine wisdom. Most Sunni Muslims commemorate it on the 27th of Ramadan.",
+
+  "significance": [
+    "Beginning of the final revelation to humanity",
+    "Commencement of Muhammad's prophetic mission",
+    "First contact between Prophet Muhammad ﷺ and Angel Jibreel",
+    "Confirmation of prophethood by Waraqah ibn Nawfal",
+    "Establishes the importance of knowledge and reading in Islam"
+  ],
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete"
+}

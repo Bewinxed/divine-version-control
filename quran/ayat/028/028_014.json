@@ -1,0 +1,54 @@
+{
+  "id": "28:14",
+  "surah_number": 28,
+  "ayah_number": 14,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَلَمَّا بَلَغَ أَشُدَّهُۥ وَٱسْتَوَىٰٓ ءَاتَيْنَـٰهُ حُكْمًا وَعِلْمًا ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+    "arabic_simple": "وَلَمَّا بَلَغَ أَشُدَّهُ وَٱسْتَوَىٓ ءَاتَيْنَـهُ حُكْمًا وَعِلْمًا ۚ وَكَذَلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And when he attained his full strength and was [mentally] mature, We bestowed upon him judgement and knowledge. And thus do We reward the doers of good.",
+    "en_pickthall": "And when he reached his full strength and was ripe, We gave him wisdom and knowledge. Thus do We reward the good.",
+    "en_yusuf_ali": "When he reached full age, and was firmly established (in life), We bestowed on him wisdom and knowledge: for thus do We reward those who do good."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 49,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

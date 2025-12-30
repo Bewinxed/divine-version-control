@@ -1,0 +1,39 @@
+{
+  "id": "passover-institution",
+  "parent_ids": [
+    "ten-commandments"
+  ],
+  "branch_id": "mosaic-law",
+  "title": "Institution of Passover",
+  "description": "Allah commanded Bani Israel through Musa to commemorate their deliverance from Pharaoh's tyranny. The Quran extensively details the story of the Exodus - the plagues, the parting of the sea, the drowning of Pharaoh - as one of the greatest signs of Allah's power. While the specific ritual of Passover is not detailed in Quran, the commemoration of this deliverance was instituted as a reminder of Allah's favor upon them. The Islamic parallel is the emphasis on gratitude for divine deliverance (najah) and the establishment of days of remembrance.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Musa",
+  "revelation_source": "torah_original",
+  "affects": {
+    "topic": "commemorative_worship",
+    "previous_state": "No specific commemoration of exodus",
+    "new_state": "Annual commemoration of deliverance from Pharaoh"
+  },
+  "source_ids": [
+    "quran:2:49-50",
+    "quran:7:141",
+    "quran:20:80",
+    "quran:44:30-33"
+  ],
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:49 - 'We delivered you from the people of Pharaoh, who afflicted you with the worst torment, slaughtering your sons and keeping your females alive.' Quran 2:50 - 'And when We parted the sea for you and saved you and drowned the people of Pharaoh while you were looking on.' Quran 7:141 and other verses emphasize this as a great favor (ni'mah) upon Bani Israel that required gratitude and remembrance. The Passover was the divinely ordained commemoration of this event.",
+  "ayat_ids": [
+    "2:49",
+    "2:50",
+    "7:141",
+    "20:80",
+    "44:30",
+    "44:31",
+    "44:32",
+    "44:33"
+  ]
+}

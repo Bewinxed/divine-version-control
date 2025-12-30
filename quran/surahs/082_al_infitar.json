@@ -1,0 +1,43 @@
+{
+  "number": 82,
+  "name_arabic": "الإنفطار",
+  "name_transliteration": "Al-Infitar",
+  "name_english": "The Cleaving",
+  "ayah_count": 19,
+  "revelation_period": "makki",
+  "revelation_order": 82,
+  "juz_start": 30,
+  "juz_end": 30,
+  "themes": [],
+  "summary": "It is derived from the word infatarat in the first verse. Infitar is an infinitive which means to cleave or split asunder, thereby implying that it is the Surah in which the splitting asunder of the sky has been mentioned.",
+  "ayah_ids": [
+    "82:1",
+    "82:2",
+    "82:3",
+    "82:4",
+    "82:5",
+    "82:6",
+    "82:7",
+    "82:8",
+    "82:9",
+    "82:10",
+    "82:11",
+    "82:12",
+    "82:13",
+    "82:14",
+    "82:15",
+    "82:16",
+    "82:17",
+    "82:18",
+    "82:19"
+  ],
+  "naskh_stats": {
+    "nasikh_count": 0,
+    "mansukh_count": 0,
+    "disputed_count": 0
+  },
+  "first_commit_id": null,
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

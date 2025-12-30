@@ -1,0 +1,85 @@
+{
+  "id": "2:183",
+  "surah_number": 2,
+  "ayah_number": 183,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+    "arabic_simple": "يَـٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "O you who have believed, decreed upon you is fasting as it was decreed upon those before you that you may become righteous -",
+    "en_pickthall": "O ye who believe! Fasting is prescribed for you, even as it was prescribed for those before you, that ye may ward off (evil);",
+    "en_yusuf_ali": "O ye who believe! Fasting is prescribed to you as it was prescribed to those before you, that ye may (learn) self-restraint,-"
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 87,
+    "asbab_al_nuzul": null,
+    "historical_context": "Fasting in Ramadan made obligatory.",
+    "revelation_date": "2 AH, Sha'ban",
+    "revelation_event": "Fasting prescribed"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "This verse was revealed in 2 A.H., making fasting obligatory upon the believers. Like most other injunctions of Islam, those relating to fasting were revealed gradually. In the beginning, the Prophet (peace be on him) had instructed Muslims to fast three days in every month, though this was not obligatory. When this verse was revealed, a degree of relaxation was initially introduced: it was stipulated that those who did not fast despite their capacity to endure it were obliged to feed one poor person as an expiation. Al-Bukhari and Muslim recorded that 'A'ishah said: '(The day of) 'Ashura' was a day of fasting. When the obligation to fast Ramadan was revealed, those who wished fasted, and those who wished did not.' This remained the practice until Allah revealed in verse 185: 'Therefore, let him who is present in this month, fast the month.' This made it obligatory on every healthy person. Ibn 'Abbas said this verse was not entirely abrogated - it remains for the old man and old woman who are able to fast with difficulty, but choose instead to feed a poor person for every day. The same ruling applies for pregnant and breast-feeding women if they fear for themselves or their children."
+      },
+      "linguistic_notes": "Kutiba (كتب) literally means 'written/prescribed' - indicates a firm divine obligation. As-Siyam (الصيام) means fasting - abstaining from food, drink, and other things from dawn to sunset. La'allakum tattaqun (لعلكم تتقون) means 'that you may become righteous/develop taqwa' - this reveals the spiritual purpose of fasting.",
+      "key_terms": [
+        {
+          "arabic": "الصيام",
+          "transliteration": "As-Siyam",
+          "meaning": "Fasting - abstaining from food, drink, and marital relations from dawn to sunset with the intention of worship"
+        },
+        {
+          "arabic": "كتب",
+          "transliteration": "Kutiba",
+          "meaning": "Written/prescribed/decreed - indicating a firm divine obligation"
+        },
+        {
+          "arabic": "تتقون",
+          "transliteration": "Tattaqun",
+          "meaning": "You may become righteous, develop God-consciousness (taqwa)"
+        }
+      ],
+      "themes": ["fasting", "ramadan", "taqwa", "spiritual_purification", "divine_obligation", "continuity_with_past_nations"],
+      "related_ayat": ["2:184", "2:185", "2:186", "2:187"],
+      "scholarly_notes": "This verse establishes the obligation of fasting for Muslims. The phrase 'as it was decreed upon those before you' indicates that fasting was practiced by previous religious communities (Jews, Christians, etc.), establishing continuity. The ultimate purpose stated is 'la'allakum tattaqun' - to develop taqwa (God-consciousness/righteousness). In Sahihayn, the Prophet said: 'O young people! Whoever amongst you can afford marriage, let him marry. Whoever cannot afford it, let him fast, for it will be a shield for him.' This shows fasting's role in controlling desires and developing self-discipline.",
+      "source_ids": ["hadith:bukhari:aisha_fasting", "hadith:muslim:aisha_fasting", "tafsir:ibn_kathir:2:183"]
+    },
+    "core": {
+      "summary": "Fasting is prescribed as an obligation upon believers, just as it was prescribed upon previous nations, with the purpose of developing taqwa (righteousness and God-consciousness).",
+      "category": "fiqh",
+      "themes": ["fasting", "ramadan", "taqwa", "obligation"],
+      "key_message": "Allah has made fasting obligatory for believers to develop taqwa - spiritual consciousness and self-discipline that leads to righteousness."
+    },
+    "commandment": {
+      "has_hukm": true,
+      "commandments": [
+        {
+          "id": "cmd-fasting-001",
+          "ayah_id": "2:183",
+          "type": "fard",
+          "ruling_area": "ibadat",
+          "command_arabic": "كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ",
+          "description": "Obligation of fasting during the month of Ramadan for all able adult Muslims",
+          "still_applicable": true
+        }
+      ],
+      "addressed_to": "believers"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": ["2:184", "2:185", "2:186", "2:187"],
+  "commit_id": "fasting-prescribed",
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete"
+}

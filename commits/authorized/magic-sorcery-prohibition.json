@@ -1,0 +1,77 @@
+{
+  "id": "magic-sorcery-prohibition",
+  "parent_ids": [
+    "initial-tawheed"
+  ],
+  "branch_id": "main",
+  "title": "Prohibition of Magic and Sorcery (Sihr)",
+  "description": "Allah prohibited magic and sorcery (sihr) as a form of kufr (disbelief) that contradicts pure tawheed. The Quran exposes magic as deception and falsehood, clarifies that the angels Harut and Marut were sent as a trial (not to teach magic for evil use), and establishes that practitioners of magic harm themselves spiritually even if they appear to cause worldly effects. Learning and practicing magic is haram, as it involves seeking help from shayatin (devils) and claiming knowledge or power that belongs to Allah alone. This legislation distinguishes prophetic miracles (mu'jizat) - which are from Allah's power and permission - from satanic deception (sihr). The Quran recounts how Musa's staff defeated Pharaoh's magicians, who then recognized the truth and submitted to Allah. Protection from magic is sought through the last two surahs (Al-Falaq and An-Nas), which serve as refuge from the evil of sorcerers and envious ones.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "aqeedah",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "magic_sorcery_sihr",
+    "previous_state": "No specific divine legislation criminalizing magic, though pure tawheed inherently excludes reliance on other than Allah",
+    "new_state": "Magic and sorcery explicitly prohibited as kufr; learning and practicing it is haram; distinction made between prophetic miracles and satanic deception; protection sought through revealed verses"
+  },
+  "ayat_ids": [
+    "2:102",
+    "7:113",
+    "7:114",
+    "7:115",
+    "7:116",
+    "7:117",
+    "7:118",
+    "7:119",
+    "7:120",
+    "10:79",
+    "10:80",
+    "10:81",
+    "20:66",
+    "20:67",
+    "20:68",
+    "20:69",
+    "113:1",
+    "113:2",
+    "113:3",
+    "113:4",
+    "113:5",
+    "114:1",
+    "114:2",
+    "114:3",
+    "114:4",
+    "114:5",
+    "114:6"
+  ],
+  "source_ids": [
+    "quran:2:102",
+    "quran:7:113-120",
+    "quran:10:79-81",
+    "quran:20:66-69",
+    "quran:113:1-5",
+    "quran:114:1-6"
+  ],
+  "key_points": {
+    "harut_marut_story": "2:102 - Angels Harut and Marut in Babylon taught magic as a trial/test, warning people not to disbelieve. People learned from them how to cause separation between spouses, but they could not harm anyone except by Allah's permission. Those who purchased this knowledge had no share in the Hereafter.",
+    "pharaohs_magicians": "7:113-120, 10:79-81, 20:66-69 - Story of Musa confronting Pharaoh's magicians. Their ropes and staffs appeared to move by magic. Musa's staff, by Allah's command, swallowed their illusions. The magicians recognized the truth and fell prostrate, declaring faith in 'the Lord of Musa and Harun' despite Pharaoh's threats.",
+    "protection_from_magic": "113:4 specifically mentions seeking refuge 'from the evil of the blowers in knots' (witches/sorcerers who blow on knots in spells). The Mu'awwidhatayn (Surahs 113 and 114) are recited for protection from sihr, envy, jinn, and evil whispers.",
+    "distinction_from_miracles": "Prophetic miracles (mu'jizat) are from Allah's power given to prophets as proof (like Musa's staff). Magic (sihr) involves seeking help from devils and is deception that appears real but has no true power except by Allah's permission as a test."
+  },
+  "scholarly_notes": "Classical scholars unanimously agree that learning magic for the purpose of practice is kufr akbar (major disbelief) if it involves shirk (like invoking jinn or devils). Learning it for the purpose of recognizing and refuting it without practice may be permitted for qualified scholars. The punishment for a Muslim who practices magic is execution according to majority opinion (Malik, Ahmad, and others), as they have left Islam. Magic may have apparent effects by Allah's permission as a test, but it has no intrinsic power. The Prophet ﷺ himself was affected by magic temporarily (Sahih Bukhari 5765) but was cured through revelation of the Mu'awwidhatayn. This shows that even prophets may be affected in their bodies but not in their message or revelation.",
+  "related_hadith": [
+    "Sahih Bukhari 5766 - The Prophet ﷺ was bewitched by a Jewish man named Labid ibn al-A'sam who put a spell on a comb and hair in a well. The Prophet felt ill but Allah revealed to him what happened, and he sent companions to retrieve it. The Mu'awwidhatayn were revealed as cure and protection.",
+    "Musnad Ahmad 3/294 - 'Whoever goes to a fortune-teller or soothsayer and believes what he says has disbelieved in what was revealed to Muhammad.'",
+    "Sunan Ibn Majah 3530 - 'The punishment of the magician is a strike with the sword (execution).' - Attributed to Umar, Uthman, Ibn Umar, and others among the Sahabah."
+  ],
+  "revelation_context": {
+    "surah_2_context": "Verse 2:102 was revealed in Madinah, exposing false Jewish claims about Prophet Sulayman practicing magic. Allah clarifies that Sulayman did not disbelieve, but the devils taught people magic, misattributing it to his reign.",
+    "surah_7_10_20_context": "The story of Musa and the magicians is recounted in these Makki surahs to draw parallels between the rejection of Musa by Pharaoh and the rejection of Muhammad ﷺ by the Quraysh. It demonstrates that truth ultimately triumphs over deception.",
+    "surah_113_114_context": "Al-Mu'awwidhatayn (the two seeking-refuge surahs) were among the last revelations. They provide comprehensive protection formulas from all forms of evil including magic, envy, jinn, and satanic whispers."
+  },
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "This prohibition is foundational to Islamic aqeedah as it protects tawheed from being contaminated by seeking supernatural effects through means other than Allah. The Quranic narratives serve both as historical accounts and as warnings. Modern manifestations include all forms of sorcery, black magic, spells, charms, and occult practices. Ruqyah (Quranic healing) is permitted as it involves only Quranic verses and prophetic supplications without shirk."
+}

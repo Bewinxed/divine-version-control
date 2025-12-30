@@ -1,0 +1,54 @@
+{
+  "id": "23:110",
+  "surah_number": 23,
+  "ayah_number": 110,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَٱتَّخَذْتُمُوهُمْ سِخْرِيًّا حَتَّىٰٓ أَنسَوْكُمْ ذِكْرِى وَكُنتُم مِّنْهُمْ تَضْحَكُونَ",
+    "arabic_simple": "فَٱتَّخَذْتُمُوهُمْ سِخْرِيًّا حَتَّىٓ أَنسَوْكُمْ ذِكْرِى وَكُنتُم مِّنْهُمْ تَضْحَكُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "But you took them in mockery to the point that they made you forget My remembrance, and you used to laugh at them.",
+    "en_pickthall": "But ye chose them for a laughing-stock until they caused you to forget remembrance of Me, while ye laughed at them.",
+    "en_yusuf_ali": "\"But ye treated them with ridicule, so much so that (ridicule of) them made you forget My Message while ye were laughing at them!"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 74,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

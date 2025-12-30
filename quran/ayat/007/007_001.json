@@ -1,0 +1,54 @@
+{
+  "id": "7:1",
+  "surah_number": 7,
+  "ayah_number": 1,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": " الٓمٓصٓ",
+    "arabic_simple": " الٓمٓصٓ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Alif, Lām, Meem, Ṣād.",
+    "en_pickthall": "Alif. Lam. Mim. Sad.",
+    "en_yusuf_ali": "Alif, Lam, Mim, Sad."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 39,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

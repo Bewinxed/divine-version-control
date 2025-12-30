@@ -1,0 +1,54 @@
+{
+  "id": "56:53",
+  "surah_number": 56,
+  "ayah_number": 53,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَمَالِـُٔونَ مِنْهَا ٱلْبُطُونَ",
+    "arabic_simple": "فَمَالِـُٔونَ مِنْهَا ٱلْبُطُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And filling with it your bellies",
+    "en_pickthall": "And will fill your bellies therewith;",
+    "en_yusuf_ali": "\"Then will ye fill your insides therewith,"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 46,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

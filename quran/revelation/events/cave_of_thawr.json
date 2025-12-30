@@ -1,0 +1,170 @@
+{
+  "id": "rev-cave-thawr",
+  "ayah_ids": ["9:40"],
+
+  "event": "The Cave of Thawr During Hijra",
+  "event_arabic": "غار ثور أثناء الهجرة",
+
+  "date": {
+    "hijri": "1 AH (exact date marking the beginning of Islamic calendar)",
+    "gregorian": "September 622 CE",
+    "precision": "month_known"
+  },
+
+  "location": "Cave of Thawr, Mount Thawr, south of Makkah (opposite direction from Madinah)",
+
+  "context": "In 622 CE, the Quraysh leaders plotted to assassinate Prophet Muhammad by gathering young men from each clan to strike him simultaneously, dispersing the blood guilt among all tribes. Allah informed the Prophet of this plot and commanded him to migrate to Madinah. On the night of the planned assassination, the Prophet left Makkah with his closest companion Abu Bakr. To evade their pursuers, they headed south toward Mount Thawr (opposite the direction to Madinah) and hid in a cave. The Quraysh, discovering the Prophet had escaped, sent search parties with expert trackers and offered a huge reward (100 camels) for his capture. The Prophet and Abu Bakr spent three nights in the cave while the Quraysh searched frantically. During this time, miraculous protection occurred - a spider spun a web at the cave entrance and a pigeon laid eggs nearby, making it appear that no one had entered recently. When the searchers arrived at the cave entrance, Abu Bakr feared discovery, but the Prophet reassured him with the famous words: 'Do not grieve; indeed Allah is with us.' This incident was immortalized in the Quran in Surah At-Tawbah.",
+
+  "triggered_by": "The Hijra (migration) from Makkah to Madinah and the Quraysh pursuit of the Prophet",
+
+  "key_figures": [
+    "Prophet Muhammad (peace be upon him)",
+    "Abu Bakr as-Siddiq (RA) - 'the second of two' in the cave",
+    "Asma bint Abi Bakr (RA) - Abu Bakr's daughter, brought provisions to the cave",
+    "Abdullah ibn Abi Bakr (RA) - Abu Bakr's son, brought intelligence about Quraysh movements",
+    "Amir ibn Fuhayrah (RA) - Abu Bakr's shepherd, covered their tracks with his flock",
+    "Abdullah ibn Urayqit - hired guide who led them to Madinah",
+    "Ali ibn Abi Talib (RA) - slept in the Prophet's bed as a decoy",
+    "Quraysh pursuers led by expert trackers"
+  ],
+
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 3905",
+      "collection": "The Migration (Hijrah) of the Prophet and his Companions to Madinah",
+      "narrator": "Aisha (RA)",
+      "text": "Lengthy detailed narration of the entire Hijra including the stay in the cave of Thawr for three nights."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 4663",
+      "collection": "Prophetic Commentary on the Quran (Tafseer)",
+      "url": "https://sunnah.com/bukhari:4663",
+      "text": "Tafsir of verse 9:40 - 'The second of two, when they were in the cave, and he said to his companion: Be not sad (or afraid), surely Allah is with us.'"
+    },
+    {
+      "type": "historical",
+      "reference": "Sirah Ibn Hisham and other classical biographies",
+      "text": "Detailed accounts of the plot, escape, time in cave, and journey to Madinah."
+    },
+    {
+      "type": "quran",
+      "reference": "9:40",
+      "text": "The only Quranic verse directly referencing this event."
+    }
+  ],
+
+  "quranic_verse": {
+    "9:40": "If you do not aid him - Allah has already aided him when those who disbelieved had driven him out [of Makkah] as one of two, when they were in the cave and he said to his companion, 'Do not grieve; indeed Allah is with us.' And Allah sent down His tranquility upon him and supported him with soldiers [angels] you did not see and made the word of those who disbelieved the lowest, while the word of Allah - that is the highest. And Allah is Exalted in Might and Wise."
+  },
+
+  "detailed_timeline": {
+    "before_hijra": "Quraysh leaders held a council at Dar al-Nadwah and plotted assassination",
+    "night_of_escape": "Prophet left his house while Ali slept in his bed as a decoy. Joined Abu Bakr who had prepared two camels.",
+    "heading_south": "Strategic decision to go south toward Yemen (opposite direction from Madinah) to confuse pursuers",
+    "entering_cave": "Reached Cave Thawr on Mount Thawr, approximately 5 miles south of Makkah",
+    "three_nights": "Stayed hidden in the cave for three nights (some narrations say three days and nights)",
+    "provisions": "Asma bint Abi Bakr brought food at night, earning her title 'Dhat an-Nitaqayn' (the one with two belts - she tore her waist belt to tie the food container)",
+    "intelligence": "Abdullah ibn Abi Bakr, a young intelligent man, would come at night with news of Quraysh plans",
+    "track_covering": "Amir ibn Fuhayrah, Abu Bakr's shepherd, would bring his flock over their trail in the morning, obliterating footprints",
+    "departure": "After three nights, they left the cave and headed north to Madinah with their hired guide"
+  },
+
+  "the_moment_of_discovery": {
+    "pursuers_arrive": "Quraysh trackers followed the trail to Mount Thawr and reached the cave entrance",
+    "abu_bakr_fear": "Abu Bakr (RA) looked up and saw the feet of the searchers at the cave opening. He whispered: 'O Messenger of Allah, if one of them looks down at his feet, he will see us!'",
+    "prophet_reassurance": "The Prophet said: 'What do you think of two when Allah is their third? Do not grieve, indeed Allah is with us.' (Ma dhannuka bi-thnayni Allahu thalithuhuma? La tahzan inna Allaha ma'ana)",
+    "divine_protection": "Allah caused the searchers to turn away without looking into the cave",
+    "tranquility_descended": "Allah sent down His Sakinah (tranquility) upon the Prophet and Abu Bakr"
+  },
+
+  "miraculous_protection": {
+    "spider_web": "A spider spun a complete web across the cave entrance",
+    "pigeon_eggs": "A pigeon nested at the entrance and laid eggs",
+    "pursuers_logic": "When the Quraysh arrived and saw the undisturbed web and eggs, they reasoned: 'If anyone had entered here, the web would be broken and the eggs disturbed.'",
+    "discussion": "One tracker said: 'The trail ends here.' Another replied: 'No one has entered; look at the spider web - it was here before Muhammad was even born!' (hyperbole meaning it looked very old)",
+    "divine_intervention": "This was Allah's protection - making the cave appear completely undisturbed",
+    "scholarly_note": "Some scholars debate whether the spider/pigeon incident is from authentic hadith or later tradition; the miraculous protection is confirmed by Quran, though the specific means may be interpreted differently."
+  },
+
+  "prophetic_reassurance_significance": {
+    "famous_words": "'La tahzan inna Allaha ma'ana' - Do not grieve, indeed Allah is with us",
+    "theological_principle": "Establishes complete trust (tawakkul) in Allah's protection",
+    "ma'iyya_of_allah": "The 'withness' of Allah - His special assistance to believers",
+    "two_but_three": "Though they were two humans, Allah was their third - His presence making them invincible",
+    "calm_in_crisis": "The Prophet's complete serenity in the face of mortal danger",
+    "teacher_moment": "Teaching Abu Bakr (and all Muslims) the meaning of trust in Allah"
+  },
+
+  "abu_bakr_status": {
+    "second_of_two": "The Quran's designation 'thaani ithnayni' (second of two) is Abu Bakr's eternal title of honor",
+    "chosen_companion": "Of all companions, the Prophet chose Abu Bakr for this critical journey",
+    "sacrifice": "Abu Bakr offered all his wealth for the hijra",
+    "devotion": "His fear was not for himself but for the Prophet's safety",
+    "reward": "This verse became one of Abu Bakr's greatest virtues - mentioned by name in function if not explicitly"
+  },
+
+  "cave_details": {
+    "location": "Mount Thawr (Jabal Thawr), approximately 5 miles south of Makkah",
+    "direction_strategy": "South toward Yemen, opposite from Madinah (north), to deceive pursuers",
+    "cave_features": "A cave high up on the rocky mountain, difficult to access",
+    "modern_status": "The cave still exists today and is visited by pilgrims, though not part of official Hajj rituals",
+    "height": "Mount Thawr is 759 meters (approximately 2,490 feet) high",
+    "climb": "Reaching the cave requires a steep, challenging climb"
+  },
+
+  "after_the_cave": {
+    "departure_time": "After three nights, when Quraysh intensity decreased",
+    "guide": "Abdullah ibn Urayqit, a pagan hired for his expertise (showing Islam's pragmatism and trust in professional skill)",
+    "route": "Took the coastal route to avoid detection",
+    "journey_duration": "Several days journey to reach Quba near Madinah",
+    "arrival": "Arrived at Quba on 12th Rabi al-Awwal (some say 8th), marking beginning of Islamic calendar"
+  },
+
+  "legal_rulings_established": [
+    "Permissibility of taking means and precautions while trusting in Allah",
+    "Legitimacy of strategic deception in matters of life and death",
+    "Permissibility of hiring non-Muslims for specialized skills when trustworthy",
+    "Migration for the sake of Allah is a form of jihad",
+    "Protecting the Prophet's life took precedence over remaining in Makkah"
+  ],
+
+  "significance": [
+    "Marked the beginning of the Islamic calendar (Hijri calendar)",
+    "Demonstrated complete trust in Allah despite taking material precautions",
+    "Established Abu Bakr's special status as the Prophet's closest companion",
+    "Showed divine protection of the Prophet and his mission",
+    "Illustrated the concept of sabr (patience) in times of extreme difficulty",
+    "Proved that Allah's help comes in ways beyond human planning",
+    "The Hijra transformed Islam from a persecuted faith to an established state",
+    "Taught that material weakness means nothing when Allah's support is present"
+  ],
+
+  "scholarly_notes": "This incident is one of the most famous in the Prophet's biography and is authenticated in the most reliable sources. The verse 9:40 was revealed in Madinah, years after the event, showing that Allah commemorated this critical moment for all time. Scholars note several lessons: (1) Taking precautions (going to the cave, hiring a guide, covering tracks) while trusting Allah - not contradictory but complementary, (2) Abu Bakr's status - being mentioned in Quran without explicit name, (3) The miraculous protection showing divine intervention in human affairs, (4) The Prophet's unshakeable certainty in Allah's promise, and (5) How this moment of vulnerability became the turning point for Islam's triumph. Some scholarly debate exists about the spider/pigeon being in authentic hadith versus historical tradition, but the divine protection is unquestioned.",
+
+  "lessons": [
+    "Trust in Allah while taking appropriate worldly precautions (tawakkul + preparation)",
+    "Divine help comes to those who strive in Allah's path",
+    "Friendship and loyalty in the path of Allah",
+    "Maintaining composure and faith in extreme danger",
+    "Allah's protection is beyond material means",
+    "Strategic planning is part of Islamic teaching, not contrary to trust in Allah",
+    "The lowest moment can be the precursor to the greatest victory",
+    "Quality of companionship matters - choose friends who share your values"
+  ],
+
+  "theological_principles": {
+    "tawakkul": "Complete trust in Allah while taking means",
+    "maiyya_khassa": "Special 'withness' of Allah - His support and protection",
+    "divine_protection": "Allah protects His prophets and mission",
+    "sabr": "Patience and composure in calamity",
+    "certainty": "Yaqeen - absolute certainty in Allah's promise"
+  },
+
+  "historical_impact": "The Hijra from Makkah to Madinah, of which the Cave of Thawr incident was the most dangerous moment, marks the turning point in Islamic history. It transformed Islam from a persecuted religious movement into an established state and community. The Islamic calendar dates from this event, showing its centrality to Islamic consciousness. The cave incident specifically demonstrates that Allah's protection of His message is guaranteed, regardless of apparent weakness or danger. Abu Bakr's designation as 'the second of two' became one of his primary titles throughout Islamic history.",
+
+  "modern_relevance": "The cave incident teaches Muslims that apparent weakness or danger should not lead to despair when one is on the path of truth. The combination of careful planning (strategic retreat, cover operations, hired expertise) with complete trust in Allah provides a model for how to approach difficulties. The Prophet's words 'Indeed Allah is with us' remain a source of comfort and strength for Muslims facing adversity.",
+
+  "created_at": "2025-12-29T00:00:00Z"
+}

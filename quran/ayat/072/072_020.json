@@ -1,0 +1,54 @@
+{
+  "id": "72:20",
+  "surah_number": 72,
+  "ayah_number": 20,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "قُلْ إِنَّمَآ أَدْعُوا۟ رَبِّى وَلَآ أُشْرِكُ بِهِۦٓ أَحَدًا",
+    "arabic_simple": "قُلْ إِنَّمَآ أَدْعُوا۟ رَبِّى وَلَآ أُشْرِكُ بِهِۦٓ أَحَدًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Say, [O Muḥammad], \"I only invoke my Lord and do not associate with Him anyone.\"",
+    "en_pickthall": "Say (unto them, O Muhammad): I pray unto Allah only, and ascribe unto Him no partner.",
+    "en_yusuf_ali": "Say: \"I do no more than invoke my Lord, and I join not with Him any (false god).\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 40,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

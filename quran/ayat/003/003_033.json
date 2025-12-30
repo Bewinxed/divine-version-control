@@ -1,0 +1,54 @@
+{
+  "id": "3:33",
+  "surah_number": 3,
+  "ayah_number": 33,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "۞ إِنَّ ٱللَّهَ ٱصْطَفَىٰٓ ءَادَمَ وَنُوحًا وَءَالَ إِبْرَٰهِيمَ وَءَالَ عِمْرَٰنَ عَلَى ٱلْعَـٰلَمِينَ",
+    "arabic_simple": "۞ إِنَّ ٱللَّهَ ٱصْطَفَىٓ ءَادَمَ وَنُوحًا وَءَالَ إِبْرَهِيمَ وَءَالَ عِمْرَنَ عَلَى ٱلْعَـلَمِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Indeed, Allāh chose Adam and Noah and the family of Abraham and the family of ʿImrān over the worlds -",
+    "en_pickthall": "Lo! Allah preferred Adam and Noah and the Family of Abraham and the Family of 'Imran above (all His) creatures.",
+    "en_yusuf_ali": "Allah did choose Adam and Noah, the family of Abraham, and the family of 'Imran above all people,-"
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 89,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

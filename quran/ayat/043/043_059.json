@@ -1,0 +1,54 @@
+{
+  "id": "43:59",
+  "surah_number": 43,
+  "ayah_number": 59,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "إِنْ هُوَ إِلَّا عَبْدٌ أَنْعَمْنَا عَلَيْهِ وَجَعَلْنَـٰهُ مَثَلًا لِّبَنِىٓ إِسْرَٰٓءِيلَ",
+    "arabic_simple": "إِنْ هُوَ إِلَّا عَبْدٌ أَنْعَمْنَا عَلَيْهِ وَجَعَلْنَـهُ مَثَلًا لِّبَنِىٓ إِسْرَٓءِيلَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "He [i.e., Jesus] was not but a servant upon whom We bestowed favor, and We made him an example for the Children of Israel.",
+    "en_pickthall": "He is nothing but a slave on whom We bestowed favour, and We made him a pattern for the Children of Israel.",
+    "en_yusuf_ali": "He was no more than a servant: We granted Our favour to him, and We made him an example to the Children of Israel."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 63,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

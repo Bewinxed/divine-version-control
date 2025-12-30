@@ -1,0 +1,54 @@
+{
+  "id": "19:40",
+  "surah_number": 19,
+  "ayah_number": 40,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "إِنَّا نَحْنُ نَرِثُ ٱلْأَرْضَ وَمَنْ عَلَيْهَا وَإِلَيْنَا يُرْجَعُونَ",
+    "arabic_simple": "إِنَّا نَحْنُ نَرِثُ ٱلْأَرْضَ وَمَنْ عَلَيْهَا وَإِلَيْنَا يُرْجَعُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned.",
+    "en_pickthall": "Lo! We, only We, inherit the earth and all who are thereon, and unto Us they are returned.",
+    "en_yusuf_ali": "It is We Who will inherit the earth, and all beings thereon: to Us will they all be returned."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 44,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

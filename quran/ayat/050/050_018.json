@@ -1,0 +1,54 @@
+{
+  "id": "50:18",
+  "surah_number": 50,
+  "ayah_number": 18,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "مَّا يَلْفِظُ مِن قَوْلٍ إِلَّا لَدَيْهِ رَقِيبٌ عَتِيدٌ",
+    "arabic_simple": "مَّا يَلْفِظُ مِن قَوْلٍ إِلَّا لَدَيْهِ رَقِيبٌ عَتِيدٌ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "He [i.e., man] utters no word except that with him is an observer prepared [to record].",
+    "en_pickthall": "He uttereth no word but there is with him an observer ready.",
+    "en_yusuf_ali": "Not a word does he utter but there is a sentinel by him, ready (to note it)."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 34,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

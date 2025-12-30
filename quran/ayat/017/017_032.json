@@ -1,0 +1,54 @@
+{
+  "id": "17:32",
+  "surah_number": 17,
+  "ayah_number": 32,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَلَا تَقْرَبُوا۟ ٱلزِّنَىٰٓ ۖ إِنَّهُۥ كَانَ فَـٰحِشَةً وَسَآءَ سَبِيلًا",
+    "arabic_simple": "وَلَا تَقْرَبُوا۟ ٱلزِّنَىٓ ۖ إِنَّهُ كَانَ فَـحِشَةً وَسَآءَ سَبِيلًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And do not approach unlawful sexual intercourse. Indeed, it is ever an immorality and is evil as a way.",
+    "en_pickthall": "And come not near unto adultery. Lo! it is an abomination and an evil way.",
+    "en_yusuf_ali": "Nor come nigh to adultery: for it is a shameful (deed) and an evil, opening the road (to other evils)."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 50,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "37:51",
+  "surah_number": 37,
+  "ayah_number": 51,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "قَالَ قَآئِلٌ مِّنْهُمْ إِنِّى كَانَ لِى قَرِينٌ",
+    "arabic_simple": "قَالَ قَآئِلٌ مِّنْهُمْ إِنِّى كَانَ لِى قَرِينٌ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "A speaker among them will say, \"Indeed, I had a companion [on earth].",
+    "en_pickthall": "A speaker of them saith: Lo! I had a comrade",
+    "en_yusuf_ali": "One of them will start the talk and say: \"I had an intimate companion (on the earth),"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 56,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "riba-prohibition-stage-3",
+  "parent_ids": [
+    "riba-prohibition-stage-2"
+  ],
+  "branch_id": "main",
+  "title": "Prohibition of Riba (Usury/Interest) - Stage 3",
+  "description": "Partial prohibition targeting excessive riba - Muslims commanded not to consume riba 'doubled and multiplied' (adʿāfan muḍāʿafah). This explicitly prohibits the practice of compound interest and exploitative usury while not yet addressing simple interest. Believers urged to fear Allah and seek success.",
+  "authorized": true,
+  "change_type": "abrogation",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "ayat_ids": [
+    "3:130"
+  ],
+  "affects": {
+    "topic": "riba_prohibition",
+    "previous_state": "Historical warning - Jews were forbidden riba yet consumed it, and were severely punished by Allah for this transgression",
+    "new_state": "Partial prohibition - explicitly forbidden to consume riba 'doubled and multiplied' (compound/excessive interest), with warning to fear Allah"
+  },
+  "source_ids": [
+    "quran:3:130"
+  ],
+  "ruling_track_id": "riba-prohibition",
+  "stage_number": 3,
+  "created_at": "2025-12-29T12:30:00Z",
+  "updated_at": "2025-12-29T12:30:00Z",
+  "status": "complete",
+  "research_notes": "Surah Al-Imran (3) is Madani, revealed after Uhud. Verse 3:130: 'O you who have believed, do not consume riba, doubled and multiplied, and fear Allah that you may be successful.' The phrase 'doubled and multiplied' (adʿāfan muḍāʿafah) refers to the pre-Islamic Arabian practice where if a debtor couldn't pay, the debt would be doubled, then doubled again - compound interest that enslaved debtors. Ibn Kathir: 'This was their practice in Jahiliyyah: when a debt was due, the creditor would say: Either pay now or increase the debt.' This stage prohibited the worst forms of riba, preparing for complete prohibition. Some scholars debated whether this allowed simple interest, but the majority view is that 3:130 was later clarified and completed by 2:275-279."
+}

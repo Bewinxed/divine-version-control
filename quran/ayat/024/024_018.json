@@ -1,0 +1,56 @@
+{
+  "id": "24:18",
+  "surah_number": 24,
+  "ayah_number": 18,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَيُبَيِّنُ ٱللَّهُ لَكُمُ ٱلْـَٔايَـٰتِ ۚ وَٱللَّهُ عَلِيمٌ حَكِيمٌ",
+    "arabic_simple": "وَيُبَيِّنُ ٱللَّهُ لَكُمُ ٱلْـَٔايَـتِ ۚ وَٱللَّهُ عَلِيمٌ حَكِيمٌ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And Allāh makes clear to you the verses [i.e., His rulings], and Allāh is Knowing and Wise.",
+    "en_pickthall": "And He expoundeth unto you the revelations. Allah is Knower, Wise.",
+    "en_yusuf_ali": "And Allah makes the Signs plain to you: for Allah is full of knowledge and wisdom."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 102,
+    "asbab_al_nuzul": null,
+    "historical_context": "Revealed after the incident of Ifk (slander against Aisha RA).",
+    "revelation_date": "5-6 AH",
+    "revelation_event": "Exoneration of Aisha"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

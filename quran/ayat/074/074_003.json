@@ -1,0 +1,61 @@
+{
+  "id": "74:3",
+  "surah_number": 74,
+  "ayah_number": 3,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَرَبَّكَ فَكَبِّرْ",
+    "arabic_simple": "وَرَبَّكَ فَكَبِّرْ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And your Lord glorify.",
+    "en_pickthall": "Thy Lord magnify,",
+    "en_yusuf_ali": "And thy Lord do thou magnify!"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 4,
+    "asbab_al_nuzul": "Part of the resumption verses, commanding glorification of Allah.",
+    "historical_context": "Command to glorify and magnify the Lord - essential for the Prophet's mission.",
+    "revelation_event": "rev-fatra-resumption",
+    "asbab_source_ids": [
+      "bukhari:4926",
+      "bukhari:3238",
+      "muslim:161"
+    ],
+    "revelation_date": "610-611 CE (several months to 3 years after first revelation)"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

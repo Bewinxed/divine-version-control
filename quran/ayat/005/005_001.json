@@ -1,0 +1,104 @@
+{
+  "id": "5:1",
+  "surah_number": 5,
+  "ayah_number": 1,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": " يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَوْفُوا۟ بِٱلْعُقُودِ ۚ أُحِلَّتْ لَكُم بَهِيمَةُ ٱلْأَنْعَـٰمِ إِلَّا مَا يُتْلَىٰ عَلَيْكُمْ غَيْرَ مُحِلِّى ٱلصَّيْدِ وَأَنتُمْ حُرُمٌ ۗ إِنَّ ٱللَّهَ يَحْكُمُ مَا يُرِيدُ",
+    "arabic_simple": " يَـٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَوْفُوا۟ بِٱلْعُقُودِ ۚ أُحِلَّتْ لَكُم بَهِيمَةُ ٱلْأَنْعَـمِ إِلَّا مَا يُتْلَى عَلَيْكُمْ غَيْرَ مُحِلِّى ٱلصَّيْدِ وَأَنتُمْ حُرُمٌ ۗ إِنَّ ٱللَّهَ يَحْكُمُ مَا يُرِيدُ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "O you who have believed, fulfill [all] contracts. Lawful for you are the animals of grazing livestock except for that which is recited to you [in this Qur’ān] - hunting not being permitted while you are in the state of iḥrām. Indeed, Allāh ordains what He intends.",
+    "en_pickthall": "O ye who believe! Fulfil your indentures. The beast of cattle is made lawful unto you (for food) except that which is announced unto you (herein), game being unlawful when ye are on the pilgrimage. Lo! Allah ordaineth that which pleaseth Him.",
+    "en_yusuf_ali": "O ye who believe! fulfil (all) obligations. Lawful unto you (for food) are all four-footed animals, with the exceptions named: But animals of the chase are forbidden while ye are in the sacred precincts or in pilgrim garb: for Allah doth command according to His will and plan."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 112,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "This is the opening verse of Surah Al-Ma'idah, commanding believers to fulfill all contracts and covenants. Ibn Abbas said: 'It means fulfill the obligations which Allah has made binding upon you.' The contracts include covenants with Allah (acts of worship), covenants with people (transactions, marriages, trusts), and all pledges and agreements. The verse then permits the meat of grazing animals (cattle, sheep, goats, camels) except what is forbidden elsewhere in the Quran, and prohibits hunting while in the state of ihram (pilgrimage sanctity).",
+        "al_qurtubi": "The word 'uqud (contracts) is comprehensive, covering all types of covenants: between the servant and his Lord, such as the covenant of tawheed and worship; and between people, such as marriage, business transactions, and trusts. Allah begins this surah with this command because the surah contains many rulings about permitted and forbidden foods, contracts, and legal matters.",
+        "al_tabari": "This verse was revealed as the opening of Surah Al-Ma'idah, which is one of the last surahs revealed and contains final legal rulings. The command to fulfill contracts is foundational to Islamic law, as all of fiqh is based on upholding agreements and obligations."
+      },
+      "linguistic_notes": "The word 'uqud (عُقُود) is the plural of aqd (عَقْد), literally meaning 'a knot' or 'tie', metaphorically referring to binding agreements and obligations. The verb awfu (أَوْفُوا) is in the imperative form, making it an obligatory command. 'Bahimat al-an'am' (بَهِيمَةُ الْأَنْعَامِ) refers specifically to domesticated grazing livestock: camels, cattle, sheep, and goats.",
+      "key_terms": [
+        {
+          "term": "al-uqud",
+          "arabic": "العُقُود",
+          "definition": "Contracts, covenants, binding agreements - includes both religious obligations and worldly contracts"
+        },
+        {
+          "term": "bahimat al-an'am",
+          "arabic": "بَهِيمَةُ الْأَنْعَامِ",
+          "definition": "Grazing livestock animals (camels, cattle, sheep, goats)"
+        },
+        {
+          "term": "hurum",
+          "arabic": "حُرُم",
+          "definition": "State of ihram (ritual consecration during Hajj or Umrah)"
+        }
+      ],
+      "themes": ["fiqh", "contracts", "halal_haram", "pilgrimage"],
+      "related_ayat": ["2:27", "3:76", "16:91", "17:34", "23:8"],
+      "scholarly_notes": "This verse is the opening of Surah Al-Ma'idah, one of the last surahs revealed, containing many final legislative rulings. The command to fulfill contracts is fundamental to Islamic law. Scholars derive from this verse the principle that all contracts are valid unless explicitly prohibited. The verse also establishes the permissibility of eating livestock while prohibiting hunting during ihram.",
+      "source_ids": ["tafsir:ibn_kathir:5:1", "tafsir:al_qurtubi:5:1", "tafsir:al_tabari:5:1"]
+    },
+    "core": {
+      "summary": "Allah commands believers to fulfill all contracts and obligations, permits eating livestock animals, and prohibits hunting while in the state of ihram (pilgrimage consecration).",
+      "category": "fiqh",
+      "themes": ["contracts", "halal_haram", "pilgrimage", "obligations"],
+      "key_message": "Fulfilling contracts and covenants is a fundamental obligation in Islam, covering both religious duties and worldly agreements."
+    },
+    "commandment": {
+      "has_hukm": true,
+      "commandments": [
+        {
+          "id": "cmd-contracts-001",
+          "ayah_id": "5:1",
+          "type": "fard",
+          "ruling_area": "muamalat",
+          "command_arabic": "أَوْفُوا بِالْعُقُودِ",
+          "description": "Obligation to fulfill all contracts, covenants, and agreements - both with Allah (worship obligations) and with people (business, marriage, trusts)",
+          "still_applicable": true
+        },
+        {
+          "id": "cmd-livestock-halal-001",
+          "ayah_id": "5:1",
+          "type": "halal",
+          "ruling_area": "food",
+          "command_arabic": "أُحِلَّتْ لَكُم بَهِيمَةُ الْأَنْعَامِ",
+          "description": "Permission to eat grazing livestock (cattle, sheep, goats, camels) except what is explicitly forbidden",
+          "still_applicable": true
+        },
+        {
+          "id": "cmd-hunting-ihram-001",
+          "ayah_id": "5:1",
+          "type": "haram",
+          "ruling_area": "pilgrimage",
+          "command_arabic": "غَيْرَ مُحِلِّي الصَّيْدِ وَأَنتُمْ حُرُمٌ",
+          "description": "Prohibition of hunting while in the state of ihram (pilgrimage consecration)",
+          "still_applicable": true
+        }
+      ],
+      "addressed_to": "believers"
+    }
+  },
+  "naskh": {
+    "status": "muhkam",
+    "abrogates": null,
+    "abrogated_by": null
+  },
+  "related_ayat": ["2:27", "3:76", "16:91", "17:34", "23:8"],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "enriched"
+}

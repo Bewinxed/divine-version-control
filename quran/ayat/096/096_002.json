@@ -1,0 +1,117 @@
+{
+  "id": "96:2",
+  "surah_number": 96,
+  "ayah_number": 2,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "خَلَقَ ٱلْإِنسَـٰنَ مِنْ عَلَقٍ",
+    "arabic_simple": "خَلَقَ ٱلْإِنسَـنَ مِنْ عَلَقٍ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Created man from a clinging substance.",
+    "en_pickthall": "Createth man from a clot.",
+    "en_yusuf_ali": "Created man, out of a (mere) clot of congealed blood:"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 1,
+    "asbab_al_nuzul": "Part of the first revelation in Cave Hira. Revealed immediately after 96:1 as part of the initial divine message.",
+    "asbab_source_ids": ["bukhari:3", "bukhari:4953", "muslim:160"],
+    "historical_context": "Second verse of the first revelation. Emphasizes Allah's creative power, specifically the creation of humanity from a clinging substance (alaq), demonstrating divine knowledge and power over creation.",
+    "revelation_date": "Ramadan, 610 CE (likely last 10 nights, possibly 21st or 27th)",
+    "revelation_event": "rev-first-iqra"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "After commanding the reading in the name of the Lord, Allah reminds mankind of their origin and humble beginnings - that He created humanity from 'alaq (a clinging substance, a clot). This word 'alaq refers to the stage of embryonic development where the fertilized ovum clings to the uterine wall. This mention serves multiple purposes: (1) to humble man by reminding him of his lowly origin, (2) to demonstrate Allah's creative power in transforming such a simple substance into a complete human being with faculties of reason and speech, (3) to establish that the Creator who gave life has the right to command how that life should be lived. The choice of this particular stage of development, rather than clay or earth, emphasizes the more immediate and wondrous transformation visible in pregnancy.",
+        "al_tabari": "The scholars differed regarding what is meant by 'alaq. Some said it refers to congealed blood, as the Arabs called clotted blood 'alaqah. Others said it is that which clings or adheres, from the root meaning 'to cling' or 'to attach,' referring to how the embryo attaches to the womb. Both meanings are correct and complementary. Allah created mankind from this humble substance, then developed them through various stages until they became full human beings capable of knowledge, worship, and obedience. This demonstrates Allah's perfect power and wisdom in creation, progressing from such a simple beginning to such a complex and honored creation.",
+        "al_qurtubi": "The mention of creation from 'alaq immediately after the command to read teaches that knowledge is intrinsic to human nature - Allah created humans with the capacity to learn and know. The progression from 'created' (general) in verse 1 to 'created man from alaq' (specific) in verse 2 moves from the universal creative power of Allah to His specific favor upon humanity. Among all creation, humans are distinguished by their capacity for knowledge, speech, and moral responsibility. The humbling reminder of our origin from a clinging clot serves as an antidote to human arrogance - the one who began as a despised drop has no reason for pride except in serving the Creator."
+      },
+      "linguistic_notes": "'Alaq (عَلَق) is the plural of 'alaqah, from the root '-l-q (ع-ل-ق) meaning 'to cling, hang, or attach.' Linguistically, it has several related meanings: (1) a leech (which clings to surfaces), (2) congealed/clotted blood (which is thick and sticky), (3) anything that clings or adheres, (4) the embryonic stage where the fertilized ovum attaches to the uterine wall (approximately days 7-24 of gestation). Modern embryology has confirmed the accuracy of this description - the early embryo literally clings to the wall of the uterus for implantation and nourishment. The use of the definite article 'al-insan' (the human being) indicates the entire human species collectively, not just an individual. This grammatical choice emphasizes that all of humanity, regardless of status or achievement, shares this humble origin.",
+      "key_terms": [
+        {
+          "arabic": "عَلَق",
+          "transliteration": "Alaq",
+          "meaning": "Clinging substance, clot, leech-like, embryo",
+          "significance": "Describes a specific stage of human embryonic development when the embryo clings to the uterine wall. This scientifically accurate description in the Quran, revealed 1400 years ago, is considered one of the signs of divine knowledge. It humbles humanity by reminding them of their humble biological origin."
+        },
+        {
+          "arabic": "الإنسان",
+          "transliteration": "Al-Insan",
+          "meaning": "The human being, mankind",
+          "significance": "Refers to the entire human species. Derived from root meaning 'to forget' (nisyan) or 'to be visible/sociable' (uns), highlighting both human forgetfulness of their Creator and their social nature."
+        },
+        {
+          "arabic": "خَلَقَ",
+          "transliteration": "Khalaqa",
+          "meaning": "Created, fashioned",
+          "significance": "Repeated from verse 1, emphasizing Allah's creative power. The progression from general creation to specific creation of humanity demonstrates the particular honor and attention Allah gave to creating humans."
+        }
+      ],
+      "themes": [
+        "human_origin",
+        "embryology",
+        "divine_creative_power",
+        "humility",
+        "stages_of_creation",
+        "tawheed_ar_rububiyyah",
+        "scientific_miracle"
+      ],
+      "related_ayat": [
+        "22:5",
+        "23:12-14",
+        "40:67",
+        "75:37-38",
+        "80:18-19",
+        "86:5-7",
+        "35:11"
+      ],
+      "scholarly_notes": "This verse is remarkable for its embryological accuracy, describing a stage of development unknown to 7th century Arabia. The fertilized egg (blastocyst) implants into the uterine wall around day 7-9 after fertilization, literally 'clinging' to it - the exact meaning of 'alaq. This clinging stage lasts approximately 2-3 weeks before progressing to the next developmental phase. The Quran elsewhere (23:12-14) describes the complete sequence: nutfah (sperm-drop), 'alaqah (clinging clot), mudghah (chewed lump), bones, flesh, then 'another creation' (ensoulment). Modern embryologists have confirmed the precision of these descriptions. Sheikh Abdul Majeed al-Zindani's presentations on Quranic embryology led Canadian embryologist Keith Moore to state that 'the Quran describes not only the development of external form but emphasizes also the internal stages.' The reminder of humanity's origin from 'alaq serves theological purposes: combating human arrogance, establishing Allah's creative mastery, proving His detailed knowledge of His creation, and preparing the mind to accept that the Creator who originated life from such humble beginnings has the wisdom and right to guide that life through revelation.",
+      "source_ids": [
+        "bukhari:3",
+        "bukhari:4953",
+        "muslim:160",
+        "tafsir:ibn_kathir:96:2",
+        "tafsir:al_tabari:96:2",
+        "tafsir:al_qurtubi:96:2"
+      ]
+    },
+    "core": {
+      "summary": "Allah created humanity from a clinging substance ('alaq), reminding us of our humble biological origin and demonstrating His creative power in transforming simple material into complex human beings.",
+      "category": "aqeedah",
+      "themes": [
+        "human_creation",
+        "embryology",
+        "divine_power",
+        "humility"
+      ],
+      "key_message": "Humanity's humble origin from a clinging embryo demonstrates Allah's creative mastery and should inspire gratitude and humility."
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam",
+    "abrogates": null,
+    "abrogated_by": null,
+    "notes": null
+  },
+  "related_ayat": [
+    "22:5",
+    "23:12-14",
+    "40:67",
+    "75:37-38",
+    "80:18-19"
+  ],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete"
+}

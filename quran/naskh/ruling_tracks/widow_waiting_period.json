@@ -1,0 +1,202 @@
+{
+  "id": "widow-waiting-period",
+  "topic": "Widow's Waiting Period (Iddah)",
+  "topic_arabic": "عدة المتوفى عنها زوجها",
+
+  "description": "The evolution of the waiting period (iddah) required for widows before they can remarry. This changed from one year with residence provision to four months and ten days, demonstrating divine mercy and practical reform of women's rights in early Islamic society.",
+
+  "stages": [
+    {
+      "stage": 1,
+      "ayah_id": "2:240",
+      "ruling_state": "Widow must wait one year (haul) before remarrying; provision for residence during this period",
+      "date_context": "Early Madinah period",
+      "legal_basis": "Explicit Quranic command - revealed first chronologically",
+      "notes": "The initial ruling commanded that widows wait for one full year before remarrying. The verse specifically mentioned 'mataa' (provision/residence) for the year, indicating the family/estate should provide for the widow during this extended period. This was actually an improvement over some pre-Islamic practices but was still burdensome."
+    },
+
+    {
+      "stage": 2,
+      "ayah_id": "2:234",
+      "ruling_state": "FINAL: Widow must wait four months and ten days (4 months and 10 nights)",
+      "date_context": "Later in Madinah period (revealed after 2:240 though appearing earlier in the surah)",
+      "legal_basis": "Explicit Quranic command - abrogating the one year",
+      "notes": "Allah reduced the waiting period to four months and ten days, a significant reduction from one year. This shortened iddah made it easier for widows to remarry and move on with their lives while still preserving the purposes of iddah: ensuring no pregnancy, allowing time for mourning, and protecting lineage."
+    }
+  ],
+
+  "final_ruling": "A widow must observe an iddah of four months and ten days (approximately 130 days) before she can remarry. If pregnant, her iddah extends until she gives birth, whichever is longer.",
+  "final_ayah_id": "2:234",
+
+  "ruling_area": "marriage",
+
+  "key_verses_detailed": {
+    "2:234": {
+      "text": "And those who are taken in death among you and leave wives behind - they, [the wives], shall wait four months and ten [days]. And when they have fulfilled their term, then there is no blame upon you for what they do with themselves in an acceptable manner. And Allah is [fully] Acquainted with what you do.",
+      "role": "NASIKH - The abrogating verse that establishes the final ruling of 4 months and 10 days",
+      "position_in_quran": "Verse 234 (appears before 2:240 in the written Quran)",
+      "chronological_note": "Revealed AFTER 2:240 chronologically, even though it appears earlier in Surah al-Baqarah. This is a key point in understanding the abrogation."
+    },
+
+    "2:240": {
+      "text": "And those who are taken in death among you and leave wives behind - for their wives is a bequest: maintenance for one year without turning [them] out. But if they leave [of their own accord], there is no blame upon you for what they do with themselves in an acceptable way. And Allah is Exalted in Might and Wise.",
+      "role": "MANSUKH - The abrogated verse that originally commanded one year waiting period",
+      "position_in_quran": "Verse 240 (appears after 2:234 in the written Quran)",
+      "chronological_note": "Revealed FIRST chronologically but appears later in the surah. Classical scholars note this is one of the clearest proofs that Quranic order is not revelation order."
+    },
+
+    "65:4": {
+      "text": "And those who no longer expect menstruation among your women - if you doubt, then their period is three months, and [also for] those who have not menstruated. And for those who are pregnant, their term is until they give birth. And whoever fears Allah - He will make for him of his matter ease.",
+      "role": "Clarification for special cases - elderly and pregnant women's iddah rules",
+      "note": "Confirms that pregnant widow's iddah extends to childbirth if that is longer than 4 months 10 days"
+    }
+  },
+
+  "hadith_evidence": [
+    {
+      "collection": "Sahih Bukhari",
+      "number": "4531, 4532",
+      "narrator": "Ibn Abbas",
+      "summary": "Ibn Abbas explicitly stated that 2:234 (four months and ten days) abrogated 2:240 (one year). He confirmed the chronological order of revelation.",
+      "significance": "Direct companion testimony about the naskh relationship",
+      "grade": "Sahih (authentic)"
+    },
+    {
+      "collection": "Sunan Abu Dawud",
+      "number": "2300",
+      "narrator": "Umm Salamah",
+      "summary": "Umm Salamah reported that a woman came to the Prophet ﷺ asking when she could use kohl (for beautification) after her husband's death. He said after the iddah period of four months and ten days.",
+      "significance": "Confirms the ruling of 4 months 10 days from prophetic practice",
+      "grade": "Sahih (authentic)"
+    },
+    {
+      "collection": "Sahih Muslim",
+      "number": "1485",
+      "narrator": "Various",
+      "summary": "Multiple narrations establish that widows should not beautify themselves during iddah and should observe mourning for the 4 months and 10 days.",
+      "significance": "Establishes the mourning aspect and restrictions during iddah",
+      "grade": "Sahih (authentic)"
+    },
+    {
+      "collection": "Sahih Bukhari",
+      "number": "5334",
+      "narrator": "Subay'ah al-Aslamiyyah",
+      "summary": "Subay'ah's husband died while she was pregnant. She gave birth shortly after his death. The Prophet ﷺ allowed her to remarry immediately after childbirth, not waiting 4 months.",
+      "significance": "Clarifies that for pregnant widows, iddah ends at childbirth even if less than 4 months 10 days",
+      "grade": "Sahih (authentic)"
+    }
+  ],
+
+  "scholarly_consensus": {
+    "on_abrogation": "Unanimous consensus (ijma) that 2:234 abrogates 2:240 regarding the duration of iddah. No significant dissent in classical or modern scholarship.",
+
+    "on_duration": "All four madhahib (schools of jurisprudence) agree on 4 months and 10 days for non-pregnant widows.",
+
+    "on_pregnant_widows": "Consensus that pregnant widow's iddah ends at childbirth based on 65:4 and hadith of Subay'ah. Whichever is longer applies: 4 months 10 days OR childbirth.",
+
+    "on_residence_provision": {
+      "view_1_majority": "The residence/maintenance provision in 2:240 is also abrogated. Widow has right to stay in marital home during iddah but not obligatory maintenance from estate.",
+      "view_2_minority": "Only the duration was abrogated; the residence/maintenance recommendation remains.",
+      "practical_note": "Most scholars say widow may stay in marital home during iddah if she wishes, and it's recommended for family to support her, but it's not obligatory on the estate."
+    }
+  },
+
+  "purposes_of_iddah": [
+    "Ensure no pregnancy: Protect lineage and determine paternity if pregnancy exists",
+    "Mourning period: Allow time to grieve the deceased husband",
+    "Prevent hasty decisions: Give widow time to make sound judgment about remarriage",
+    "Social propriety: Demonstrate respect for the deceased and the marriage that was",
+    "Practical arrangements: Time to settle estate matters, custody issues, etc.",
+    "Spiritual reflection: Period for prayer, reflection, and adjustment to new status"
+  ],
+
+  "wisdom_of_reduction": [
+    "Divine mercy: One year was burdensome, especially for young widows who might wish to remarry",
+    "Practical benefit: 4 months 10 days is sufficient to determine pregnancy in most cases",
+    "Women's rights: Allows widows to move forward with their lives more quickly",
+    "Balanced approach: Long enough for mourning and clarity, short enough not to be oppressive",
+    "Economic freedom: Shortening period reduces financial burden on estate/family",
+    "Demographic wisdom: In a society with many martyrs (battles), allowing widows to remarry sooner helped social stability"
+  ],
+
+  "historical_context": {
+    "early_madinah": "After the Battle of Uhud (3 AH) and other battles, many women were widowed. The initial one-year iddah created hardship.",
+
+    "social_situation": "Young widows with children faced economic and social challenges. Extended iddah prolonged their vulnerable state.",
+
+    "revelation_timing": "The reduction from one year to 4 months 10 days came as a mercy when the community most needed it.",
+
+    "prophetic_sensitivity": "Multiple hadith show the Prophet ﷺ was approached by widows with questions about when they could remarry, showing the practical impact of this ruling."
+  },
+
+  "comparison_to_divorced_women": {
+    "divorced_non_pregnant": "Three menstrual cycles (approximately 3 months) - Quran 2:228",
+    "widow_non_pregnant": "Four months and ten days (approximately 130 days)",
+    "difference_rationale": "Widow's iddah is longer to include mourning period and account for possibility of pregnancy. Divorced woman's iddah is purely to determine pregnancy and is measured by cycles (biological marker) rather than time.",
+    "pregnant_both_cases": "Iddah ends at childbirth for both divorced and widowed pregnant women"
+  },
+
+  "rules_during_iddah": {
+    "residence": "Widow should remain in the marital home if possible (from 2:240's remaining guidance)",
+    "mourning_restrictions": "No beautification (perfume, kohl, jewelry, attractive clothing), no marriage proposals accepted, no entering into new marriage contract",
+    "social_interaction": "May go out for necessary needs (shopping, work if needed), not obligated to stay in house constantly",
+    "worship": "Should engage in extra worship, Quran recitation, and seeking forgiveness for deceased",
+    "after_iddah": "All restrictions lifted, may remarry freely and beautify herself normally"
+  },
+
+  "modern_application": {
+    "calculation": "Four lunar months (approximately 118 days) plus 10 additional days = total approximately 130 days from date of husband's death",
+
+    "contemporary_issues": {
+      "working_widows": "Widow may continue working during iddah if financially necessary; not required to quit job",
+      "family_support": "While maintenance from estate is debated, family members should help widow as an act of kindness and maintaining family ties",
+      "missing_husband": "If husband's death is uncertain (missing, etc.), different rules apply based on madhab",
+      "different_calendar": "Must calculate using Islamic lunar calendar, not solar calendar"
+    },
+
+    "pregnancy_modern_tech": "Even though modern pregnancy tests can detect pregnancy early, the 4 months 10 days remains obligatory. The ruling is worship-based, not purely practical.",
+
+    "converts_to_islam": "Woman who converts to Islam while already widowed should observe iddah if she remarries a Muslim, based on scholarly guidance."
+  },
+
+  "special_cases": {
+    "pregnant_widow": "Iddah ends at childbirth, even if childbirth occurs before 4 months 10 days (hadith of Subay'ah)",
+
+    "elderly_widow": "Still observes 4 months 10 days even if pregnancy is impossible due to age. The ruling serves purposes beyond pregnancy determination.",
+
+    "young_girl": "Even if marriage was not consummated, widow observes full iddah as respect for the marriage contract",
+
+    "marriage_proposal_during_iddah": "Explicit proposal is forbidden, but subtle indication of interest (not proposal) is permitted per 2:235"
+  },
+
+  "scholarly_notes": "This is one of the clearest and most well-documented cases of naskh in the Quran. Ibn Abbas's explicit statement, the obvious reduction from one year to 4 months 10 days, and the unanimous scholarly consensus make this a textbook example of abrogation. The case is also pedagogically valuable because the mansukh verse (2:240) appears AFTER the nasikh verse (2:234) in the written Quran, proving that Quranic arrangement is not chronological revelation order. The wisdom of the reduction is evident: Allah's mercy in easing the burden while maintaining the purposes of iddah. This demonstrates the principle that Islamic law evolves toward greater mercy and practicality when compatible with its purposes.",
+
+  "technical_classification": {
+    "naskh_type": "naskh_al_hukm (ruling abrogated, text remains)",
+    "mansukh": "2:240 (one year waiting period)",
+    "nasikh": "2:234 (four months and ten days)",
+    "certainty": "Definite - ijma (consensus)",
+    "companion_testimony": "Ibn Abbas explicitly confirmed the abrogation",
+    "chronological_proof": "Mansukh verse appears AFTER nasikh in Quran text but was revealed FIRST - proves non-chronological arrangement"
+  },
+
+  "linguistic_notes": {
+    "four_months_and_ten": "Arabic: 'arba'ata ashhurin wa 'ashran' - four months and ten (nights understood)",
+    "haul": "Arabic term for one year in 2:240",
+    "iddah": "Derived from 'adad (number/counting) - the counted period",
+    "mataa": "Provision/maintenance/benefit mentioned in 2:240"
+  },
+
+  "related_concepts": [
+    "Iddah for divorced women (2:228) - three cycles vs. widow's 4 months 10 days",
+    "Pregnancy iddah (65:4) - until childbirth",
+    "Mourning restrictions - specific to widow's iddah, not divorce iddah",
+    "Islamic calendar - lunar months used for calculation",
+    "Women's rights in Islam - shortening of burden, freedom to remarry"
+  ],
+
+  "contemporary_scholarly_consensus": "All major contemporary scholars and Islamic jurisprudence councils affirm the 4 months 10 days ruling for non-pregnant widows, with iddah extending to childbirth for pregnant widows. The abrogation of the one-year period is undisputed. Modern discussions focus on practical details (working widows, residence, support) rather than the core ruling.",
+
+  "created_at": "2025-12-29T11:30:00Z",
+  "updated_at": "2025-12-29T11:30:00Z"
+}

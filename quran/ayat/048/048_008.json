@@ -1,0 +1,56 @@
+{
+  "id": "48:8",
+  "surah_number": 48,
+  "ayah_number": 8,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "إِنَّآ أَرْسَلْنَـٰكَ شَـٰهِدًا وَمُبَشِّرًا وَنَذِيرًا",
+    "arabic_simple": "إِنَّآ أَرْسَلْنَـكَ شَـهِدًا وَمُبَشِّرًا وَنَذِيرًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Indeed, We have sent you as a witness and a bringer of good tidings and a warner",
+    "en_pickthall": "Lo! We have sent thee (O Muhammad) as a witness and a bearer of good tidings and a warner,",
+    "en_yusuf_ali": "We have truly sent thee as a witness, as a bringer of Glad Tidings, and as a Warner:"
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 111,
+    "asbab_al_nuzul": null,
+    "historical_context": "Entire surah Al-Fath revealed about this treaty, called a 'clear victory'.",
+    "revelation_date": "6 AH",
+    "revelation_event": "Treaty of Hudaybiyyah"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

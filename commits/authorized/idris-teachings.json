@@ -1,0 +1,37 @@
+{
+  "id": "idris-teachings",
+  "parent_ids": [
+    "nuh-covenant"
+  ],
+  "branch_id": "main",
+  "title": "Prophet Idris - Truthful Prophet Raised to High Station",
+  "description": "Allah mentions Idris (Enoch) in the Quran as a truthful prophet (siddiq) who was raised to a high station. He is praised for his patience and truthfulness. Though the Quran provides limited details about his specific teachings, it confirms he was among the prophets chosen by Allah and that he was raised to an exalted position. Classical Islamic tradition holds that Idris was granted special knowledge, including of writing, astronomy, and mathematics, and that he called his people to monotheism and righteous deeds. The mention of Idris confirms the continuous chain of prophetic guidance between Nuh and Ibrahim.",
+  "authorized": true,
+  "change_type": "confirmation",
+  "category": "aqeedah",
+  "prophet": "Idris",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "prophethood_confirmation",
+    "previous_state": "Nuh's covenant established for descendants",
+    "new_state": "Idris confirmed as truthful prophet, raised to high station, continuing prophetic mission"
+  },
+  "confirms": {
+    "commit_id": "initial-tawheed",
+    "notes": "Idris called his people to worship Allah alone and to righteous conduct, continuing the message of tawheed"
+  },
+  "source_ids": [
+    "quran:19:56-57",
+    "quran:21:85-86"
+  ],
+  "created_at": "2025-12-29T15:00:00Z",
+  "updated_at": "2025-12-29T15:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 19:56-57 - 'And mention in the Book, Idris. Indeed, he was a man of truth and a prophet. And We raised him to a high station.' The term 'siddiq' (man of truth/truthful one) is a high rank, used elsewhere for Abu Bakr and Maryam. The 'high station' (makanan aliyya) is understood by scholars as either physical ascension (like Isa) or spiritual elevation in rank. Quran 21:85-86 lists Idris with Ismail, Dhul-Kifl, and Yunus among the patient ones: 'And [mention] Ismail and Idris and Dhul-Kifl; all were of the patient. And We admitted them into Our mercy. Indeed, they were of the righteous.' Ibn Kathir and other mufassirin note that Idris lived between Adam and Nuh, and was among the first to be granted prophethood after Sheeth (Seth). He is identified with the biblical Enoch who 'walked with God' (Genesis 5:24).",
+  "ayat_ids": [
+    "19:56",
+    "19:57",
+    "21:85",
+    "21:86"
+  ]
+}

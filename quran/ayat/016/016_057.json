@@ -1,0 +1,54 @@
+{
+  "id": "16:57",
+  "surah_number": 16,
+  "ayah_number": 57,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَيَجْعَلُونَ لِلَّهِ ٱلْبَنَـٰتِ سُبْحَـٰنَهُۥ ۙ وَلَهُم مَّا يَشْتَهُونَ",
+    "arabic_simple": "وَيَجْعَلُونَ لِلَّهِ ٱلْبَنَـتِ سُبْحَـنَهُ ۙ وَلَهُم مَّا يَشْتَهُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And they attribute to Allāh daughters - exalted is He - and for them is what they desire [i.e., sons].",
+    "en_pickthall": "And they assign unto Allah daughters - Be He Glorified! - and unto themselves what they desire;",
+    "en_yusuf_ali": "And they assign daughters for Allah! - Glory be to Him! - and for themselves (sons,- the issue) they desire!"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 70,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,293 @@
+{
+  "title": "Revelation Order Index",
+  "description": "Documents the chronological order of Quranic revelation. Surah-level ordering is well-established; ayah-level timing is documented where historically known.",
+  "last_updated": "2025-12-29T00:00:00Z",
+
+  "surah_revelation_order": {
+    "description": "Order in which the 114 surahs were revealed (1 = first revealed)",
+    "source": "Classical Islamic scholarship consensus",
+    "notes": "This ordering is based on the traditional account. Some scholars have minor variations.",
+
+    "order": [
+      { "revelation_order": 1, "surah": 96, "name": "Al-Alaq", "period": "makki", "notes": "First 5 ayat revealed in Cave Hira" },
+      { "revelation_order": 2, "surah": 68, "name": "Al-Qalam", "period": "makki" },
+      { "revelation_order": 3, "surah": 73, "name": "Al-Muzzammil", "period": "makki" },
+      { "revelation_order": 4, "surah": 74, "name": "Al-Muddaththir", "period": "makki" },
+      { "revelation_order": 5, "surah": 1, "name": "Al-Fatiha", "period": "makki", "notes": "Some say Madani; majority say early Makki" },
+      { "revelation_order": 6, "surah": 111, "name": "Al-Masad", "period": "makki" },
+      { "revelation_order": 7, "surah": 81, "name": "At-Takwir", "period": "makki" },
+      { "revelation_order": 8, "surah": 87, "name": "Al-A'la", "period": "makki" },
+      { "revelation_order": 9, "surah": 92, "name": "Al-Layl", "period": "makki" },
+      { "revelation_order": 10, "surah": 89, "name": "Al-Fajr", "period": "makki" },
+      { "revelation_order": 11, "surah": 93, "name": "Ad-Duhaa", "period": "makki" },
+      { "revelation_order": 12, "surah": 94, "name": "Ash-Sharh", "period": "makki" },
+      { "revelation_order": 13, "surah": 103, "name": "Al-Asr", "period": "makki" },
+      { "revelation_order": 14, "surah": 100, "name": "Al-Adiyat", "period": "makki" },
+      { "revelation_order": 15, "surah": 108, "name": "Al-Kawthar", "period": "makki" },
+      { "revelation_order": 16, "surah": 102, "name": "At-Takathur", "period": "makki" },
+      { "revelation_order": 17, "surah": 107, "name": "Al-Ma'un", "period": "makki" },
+      { "revelation_order": 18, "surah": 109, "name": "Al-Kafirun", "period": "makki" },
+      { "revelation_order": 19, "surah": 105, "name": "Al-Fil", "period": "makki" },
+      { "revelation_order": 20, "surah": 113, "name": "Al-Falaq", "period": "makki" },
+      { "revelation_order": 21, "surah": 114, "name": "An-Nas", "period": "makki" },
+      { "revelation_order": 22, "surah": 112, "name": "Al-Ikhlas", "period": "makki" },
+      { "revelation_order": 23, "surah": 53, "name": "An-Najm", "period": "makki" },
+      { "revelation_order": 24, "surah": 80, "name": "Abasa", "period": "makki" },
+      { "revelation_order": 25, "surah": 97, "name": "Al-Qadr", "period": "makki" },
+      { "revelation_order": 26, "surah": 91, "name": "Ash-Shams", "period": "makki" },
+      { "revelation_order": 27, "surah": 85, "name": "Al-Buruj", "period": "makki" },
+      { "revelation_order": 28, "surah": 95, "name": "At-Tin", "period": "makki" },
+      { "revelation_order": 29, "surah": 106, "name": "Quraysh", "period": "makki" },
+      { "revelation_order": 30, "surah": 101, "name": "Al-Qari'ah", "period": "makki" },
+      { "revelation_order": 31, "surah": 75, "name": "Al-Qiyamah", "period": "makki" },
+      { "revelation_order": 32, "surah": 104, "name": "Al-Humazah", "period": "makki" },
+      { "revelation_order": 33, "surah": 77, "name": "Al-Mursalat", "period": "makki" },
+      { "revelation_order": 34, "surah": 50, "name": "Qaf", "period": "makki" },
+      { "revelation_order": 35, "surah": 90, "name": "Al-Balad", "period": "makki" },
+      { "revelation_order": 36, "surah": 86, "name": "At-Tariq", "period": "makki" },
+      { "revelation_order": 37, "surah": 54, "name": "Al-Qamar", "period": "makki" },
+      { "revelation_order": 38, "surah": 38, "name": "Sad", "period": "makki" },
+      { "revelation_order": 39, "surah": 7, "name": "Al-A'raf", "period": "makki" },
+      { "revelation_order": 40, "surah": 72, "name": "Al-Jinn", "period": "makki" },
+      { "revelation_order": 41, "surah": 36, "name": "Ya-Sin", "period": "makki" },
+      { "revelation_order": 42, "surah": 25, "name": "Al-Furqan", "period": "makki" },
+      { "revelation_order": 43, "surah": 35, "name": "Fatir", "period": "makki" },
+      { "revelation_order": 44, "surah": 19, "name": "Maryam", "period": "makki" },
+      { "revelation_order": 45, "surah": 20, "name": "Ta-Ha", "period": "makki" },
+      { "revelation_order": 46, "surah": 56, "name": "Al-Waqi'ah", "period": "makki" },
+      { "revelation_order": 47, "surah": 26, "name": "Ash-Shu'ara", "period": "makki" },
+      { "revelation_order": 48, "surah": 27, "name": "An-Naml", "period": "makki" },
+      { "revelation_order": 49, "surah": 28, "name": "Al-Qasas", "period": "makki" },
+      { "revelation_order": 50, "surah": 17, "name": "Al-Isra", "period": "makki" },
+      { "revelation_order": 51, "surah": 10, "name": "Yunus", "period": "makki" },
+      { "revelation_order": 52, "surah": 11, "name": "Hud", "period": "makki" },
+      { "revelation_order": 53, "surah": 12, "name": "Yusuf", "period": "makki" },
+      { "revelation_order": 54, "surah": 15, "name": "Al-Hijr", "period": "makki" },
+      { "revelation_order": 55, "surah": 6, "name": "Al-An'am", "period": "makki" },
+      { "revelation_order": 56, "surah": 37, "name": "As-Saffat", "period": "makki" },
+      { "revelation_order": 57, "surah": 31, "name": "Luqman", "period": "makki" },
+      { "revelation_order": 58, "surah": 34, "name": "Saba", "period": "makki" },
+      { "revelation_order": 59, "surah": 39, "name": "Az-Zumar", "period": "makki" },
+      { "revelation_order": 60, "surah": 40, "name": "Ghafir", "period": "makki" },
+      { "revelation_order": 61, "surah": 41, "name": "Fussilat", "period": "makki" },
+      { "revelation_order": 62, "surah": 42, "name": "Ash-Shura", "period": "makki" },
+      { "revelation_order": 63, "surah": 43, "name": "Az-Zukhruf", "period": "makki" },
+      { "revelation_order": 64, "surah": 44, "name": "Ad-Dukhan", "period": "makki" },
+      { "revelation_order": 65, "surah": 45, "name": "Al-Jathiyah", "period": "makki" },
+      { "revelation_order": 66, "surah": 46, "name": "Al-Ahqaf", "period": "makki" },
+      { "revelation_order": 67, "surah": 51, "name": "Adh-Dhariyat", "period": "makki" },
+      { "revelation_order": 68, "surah": 88, "name": "Al-Ghashiyah", "period": "makki" },
+      { "revelation_order": 69, "surah": 18, "name": "Al-Kahf", "period": "makki" },
+      { "revelation_order": 70, "surah": 16, "name": "An-Nahl", "period": "makki" },
+      { "revelation_order": 71, "surah": 71, "name": "Nuh", "period": "makki" },
+      { "revelation_order": 72, "surah": 14, "name": "Ibrahim", "period": "makki" },
+      { "revelation_order": 73, "surah": 21, "name": "Al-Anbiya", "period": "makki" },
+      { "revelation_order": 74, "surah": 23, "name": "Al-Mu'minun", "period": "makki" },
+      { "revelation_order": 75, "surah": 32, "name": "As-Sajdah", "period": "makki" },
+      { "revelation_order": 76, "surah": 52, "name": "At-Tur", "period": "makki" },
+      { "revelation_order": 77, "surah": 67, "name": "Al-Mulk", "period": "makki" },
+      { "revelation_order": 78, "surah": 69, "name": "Al-Haqqah", "period": "makki" },
+      { "revelation_order": 79, "surah": 70, "name": "Al-Ma'arij", "period": "makki" },
+      { "revelation_order": 80, "surah": 78, "name": "An-Naba", "period": "makki" },
+      { "revelation_order": 81, "surah": 79, "name": "An-Nazi'at", "period": "makki" },
+      { "revelation_order": 82, "surah": 82, "name": "Al-Infitar", "period": "makki" },
+      { "revelation_order": 83, "surah": 84, "name": "Al-Inshiqaq", "period": "makki" },
+      { "revelation_order": 84, "surah": 30, "name": "Ar-Rum", "period": "makki" },
+      { "revelation_order": 85, "surah": 29, "name": "Al-Ankabut", "period": "makki" },
+      { "revelation_order": 86, "surah": 83, "name": "Al-Mutaffifin", "period": "makki" },
+      { "revelation_order": 87, "surah": 2, "name": "Al-Baqarah", "period": "madani", "notes": "First surah revealed in Madinah, revealed over ~10 years" },
+      { "revelation_order": 88, "surah": 8, "name": "Al-Anfal", "period": "madani", "notes": "After Battle of Badr, 2 AH" },
+      { "revelation_order": 89, "surah": 3, "name": "Al-Imran", "period": "madani", "notes": "After Battle of Uhud, 3 AH" },
+      { "revelation_order": 90, "surah": 33, "name": "Al-Ahzab", "period": "madani", "notes": "Battle of the Trench, 5 AH" },
+      { "revelation_order": 91, "surah": 60, "name": "Al-Mumtahanah", "period": "madani" },
+      { "revelation_order": 92, "surah": 4, "name": "An-Nisa", "period": "madani" },
+      { "revelation_order": 93, "surah": 99, "name": "Az-Zalzalah", "period": "madani" },
+      { "revelation_order": 94, "surah": 57, "name": "Al-Hadid", "period": "madani" },
+      { "revelation_order": 95, "surah": 47, "name": "Muhammad", "period": "madani" },
+      { "revelation_order": 96, "surah": 13, "name": "Ar-Ra'd", "period": "madani" },
+      { "revelation_order": 97, "surah": 55, "name": "Ar-Rahman", "period": "madani" },
+      { "revelation_order": 98, "surah": 76, "name": "Al-Insan", "period": "madani" },
+      { "revelation_order": 99, "surah": 65, "name": "At-Talaq", "period": "madani" },
+      { "revelation_order": 100, "surah": 98, "name": "Al-Bayyinah", "period": "madani" },
+      { "revelation_order": 101, "surah": 59, "name": "Al-Hashr", "period": "madani", "notes": "Expulsion of Banu Nadir, 4 AH" },
+      { "revelation_order": 102, "surah": 24, "name": "An-Nur", "period": "madani", "notes": "Contains modesty laws, after incident of Ifk" },
+      { "revelation_order": 103, "surah": 22, "name": "Al-Hajj", "period": "madani" },
+      { "revelation_order": 104, "surah": 63, "name": "Al-Munafiqun", "period": "madani" },
+      { "revelation_order": 105, "surah": 58, "name": "Al-Mujadila", "period": "madani" },
+      { "revelation_order": 106, "surah": 49, "name": "Al-Hujurat", "period": "madani", "notes": "9 AH, etiquette with Prophet ﷺ" },
+      { "revelation_order": 107, "surah": 66, "name": "At-Tahrim", "period": "madani" },
+      { "revelation_order": 108, "surah": 64, "name": "At-Taghabun", "period": "madani" },
+      { "revelation_order": 109, "surah": 61, "name": "As-Saf", "period": "madani" },
+      { "revelation_order": 110, "surah": 62, "name": "Al-Jumu'ah", "period": "madani" },
+      { "revelation_order": 111, "surah": 48, "name": "Al-Fath", "period": "madani", "notes": "Treaty of Hudaybiyyah, 6 AH" },
+      { "revelation_order": 112, "surah": 5, "name": "Al-Ma'idah", "period": "madani", "notes": "Among last revealed, contains 'Today I have perfected your religion'" },
+      { "revelation_order": 113, "surah": 9, "name": "At-Tawbah", "period": "madani", "notes": "Last major surah, no Bismillah, 9 AH" },
+      { "revelation_order": 114, "surah": 110, "name": "An-Nasr", "period": "madani", "notes": "Last complete surah revealed, shortly before Prophet's death" }
+    ]
+  },
+
+  "known_ayah_revelations": {
+    "description": "Specific ayat with documented revelation timing/context (asbab al-nuzul)",
+    "notes": "This is not exhaustive. Many more ayat have documented asbab al-nuzul.",
+
+    "first_revelations": [
+      {
+        "ayah_id": "96:1-5",
+        "event": "First revelation",
+        "date": "610 CE, Ramadan",
+        "location": "Cave Hira",
+        "context": "Angel Jibreel appeared to Prophet Muhammad ﷺ with the command 'Iqra' (Read/Recite). These were the first verses of the Quran revealed."
+      },
+      {
+        "ayah_id": "74:1-7",
+        "event": "First revelation after pause (fatra)",
+        "context": "After a pause in revelation, these verses commanded the Prophet ﷺ to arise and warn."
+      }
+    ],
+
+    "last_revelations": [
+      {
+        "ayah_id": "5:3",
+        "event": "Perfection of religion",
+        "date": "10 AH, Day of Arafah (Farewell Hajj)",
+        "context": "Contains 'This day I have perfected for you your religion and completed My favor upon you'. Umar wept knowing it signaled the end."
+      },
+      {
+        "ayah_id": "2:281",
+        "event": "Last verse revealed (one view)",
+        "date": "Shortly before Prophet's death",
+        "context": "Some scholars say this was the very last verse, warning of the Day of Return."
+      },
+      {
+        "ayah_id": "4:176",
+        "event": "Last verse revealed (another view)",
+        "context": "The kalalah (inheritance) verse. Some scholars hold this was last revealed."
+      },
+      {
+        "ayah_id": "2:278-279",
+        "event": "Last verses on riba",
+        "context": "Final prohibition of usury, some scholars say among last revealed."
+      },
+      {
+        "ayah_id": "110:1-3",
+        "event": "Last complete surah",
+        "date": "Shortly before Prophet's death",
+        "context": "Surah An-Nasr, signaling the completion of the mission."
+      }
+    ],
+
+    "major_events": [
+      {
+        "ayah_id": "2:144",
+        "event": "Change of Qibla",
+        "date": "2 AH, ~16-17 months after Hijra",
+        "location": "Masjid al-Qiblatayn, Madinah",
+        "context": "Direction of prayer changed from Jerusalem to Makkah while Prophet ﷺ was leading Dhuhr prayer."
+      },
+      {
+        "ayah_id": "2:183-187",
+        "event": "Fasting prescribed",
+        "date": "2 AH, Sha'ban",
+        "context": "Fasting in Ramadan made obligatory."
+      },
+      {
+        "ayah_id": "5:90-91",
+        "event": "Final wine prohibition",
+        "date": "~5-7 AH",
+        "context": "Complete prohibition of intoxicants. Wine flowed in streets of Madinah as people poured it out."
+      },
+      {
+        "ayah_id": "33:53",
+        "event": "Verse of Hijab",
+        "date": "5 AH",
+        "context": "Revealed regarding Prophet's wives after his marriage to Zaynab."
+      },
+      {
+        "ayah_id": "24:11-20",
+        "event": "Exoneration of Aisha",
+        "date": "5-6 AH",
+        "context": "Revealed after the incident of Ifk (slander against Aisha RA)."
+      },
+      {
+        "ayah_id": "9:40",
+        "event": "Cave of Thawr",
+        "date": "1 AH (Hijra)",
+        "context": "References the Prophet ﷺ and Abu Bakr hiding in the cave during migration."
+      },
+      {
+        "ayah_id": "8:1-19",
+        "event": "Battle of Badr",
+        "date": "2 AH, 17th Ramadan",
+        "context": "Revealed about the first major battle and distribution of spoils."
+      },
+      {
+        "ayah_id": "3:121-180",
+        "event": "Battle of Uhud",
+        "date": "3 AH",
+        "context": "60 verses about the battle, its lessons, and the martyrs."
+      },
+      {
+        "ayah_id": "33:9-27",
+        "event": "Battle of the Trench",
+        "date": "5 AH",
+        "context": "Regarding the siege by the confederates and treachery of Banu Qurayza."
+      },
+      {
+        "ayah_id": "48:1-29",
+        "event": "Treaty of Hudaybiyyah",
+        "date": "6 AH",
+        "context": "Entire surah Al-Fath revealed about this treaty, called a 'clear victory'."
+      },
+      {
+        "ayah_id": "48:27",
+        "event": "Promise of entering Makkah",
+        "date": "6 AH",
+        "context": "Fulfilled 2 years later during the Conquest of Makkah."
+      },
+      {
+        "ayah_id": "9:1-37",
+        "event": "Declaration against polytheists",
+        "date": "9 AH",
+        "context": "Proclaimed by Ali RA at Hajj, giving polytheists 4 months notice."
+      }
+    ]
+  },
+
+  "revelation_periods": {
+    "makki": {
+      "duration": "~13 years (610-622 CE)",
+      "location": "Makkah",
+      "surah_count": 86,
+      "characteristics": [
+        "Emphasis on tawheed (monotheism)",
+        "Stories of previous prophets",
+        "Day of Judgment descriptions",
+        "Short, powerful verses",
+        "Address: 'O mankind'",
+        "Building faith foundation"
+      ]
+    },
+    "madani": {
+      "duration": "~10 years (622-632 CE)",
+      "location": "Madinah",
+      "surah_count": 28,
+      "characteristics": [
+        "Legal rulings (ahkam)",
+        "Social legislation",
+        "Longer verses",
+        "Address: 'O you who believe'",
+        "Relations with People of the Book",
+        "Establishing Islamic state",
+        "Jihad legislation"
+      ]
+    }
+  },
+
+  "scholarly_sources": [
+    "Al-Itqan fi Ulum al-Quran by al-Suyuti",
+    "Asbab al-Nuzul by al-Wahidi",
+    "Tafsir Ibn Kathir",
+    "Tafsir al-Tabari",
+    "Al-Burhan fi Ulum al-Quran by al-Zarkashi"
+  ]
+}

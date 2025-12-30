@@ -1,0 +1,54 @@
+{
+  "id": "53:53",
+  "surah_number": 53,
+  "ayah_number": 53,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَٱلْمُؤْتَفِكَةَ أَهْوَىٰ",
+    "arabic_simple": "وَٱلْمُؤْتَفِكَةَ أَهْوَى",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And the overturned towns He hurled down.",
+    "en_pickthall": "And Al-Mu'tafikah He destroyed",
+    "en_yusuf_ali": "And He destroyed the Overthrown Cities (of Sodom and Gomorrah)."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 23,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

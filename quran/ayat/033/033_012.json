@@ -1,0 +1,56 @@
+{
+  "id": "33:12",
+  "surah_number": 33,
+  "ayah_number": 12,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَإِذْ يَقُولُ ٱلْمُنَـٰفِقُونَ وَٱلَّذِينَ فِى قُلُوبِهِم مَّرَضٌ مَّا وَعَدَنَا ٱللَّهُ وَرَسُولُهُۥٓ إِلَّا غُرُورًا",
+    "arabic_simple": "وَإِذْ يَقُولُ ٱلْمُنَـفِقُونَ وَٱلَّذِينَ فِى قُلُوبِهِم مَّرَضٌ مَّا وَعَدَنَا ٱللَّهُ وَرَسُولُهُٓ إِلَّا غُرُورًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And [remember] when the hypocrites and those in whose hearts is disease said, \"Allāh and His Messenger did not promise us except delusion,\"",
+    "en_pickthall": "And when the hypocrites, and those in whose hearts is a disease, were saying: Allah and His messenger promised us naught but delusion.",
+    "en_yusuf_ali": "And behold! The Hypocrites and those in whose hearts is a disease (even) say: \"Allah and His Messenger promised us nothing but delusion!\""
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 90,
+    "asbab_al_nuzul": null,
+    "historical_context": "Regarding the siege by the confederates and treachery of Banu Qurayza.",
+    "revelation_date": "5 AH",
+    "revelation_event": "Battle of the Trench"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

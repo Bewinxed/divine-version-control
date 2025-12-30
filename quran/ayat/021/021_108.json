@@ -1,0 +1,54 @@
+{
+  "id": "21:108",
+  "surah_number": 21,
+  "ayah_number": 108,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "قُلْ إِنَّمَا يُوحَىٰٓ إِلَىَّ أَنَّمَآ إِلَـٰهُكُمْ إِلَـٰهٌ وَٰحِدٌ ۖ فَهَلْ أَنتُم مُّسْلِمُونَ",
+    "arabic_simple": "قُلْ إِنَّمَا يُوحَىٓ إِلَىَّ أَنَّمَآ إِلَـهُكُمْ إِلَـهٌ وَحِدٌ ۖ فَهَلْ أَنتُم مُّسْلِمُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Say, \"It is only revealed to me that your god is but one God; so will you be Muslims [in submission to Him]?\"",
+    "en_pickthall": "Say: It is only inspired in me that your Allah is One Allah. Will ye then surrender (unto Him)?",
+    "en_yusuf_ali": "Say: \"What has come to me by inspiration is that your Allah is One Allah: will ye therefore bow to His Will (in Islam)?\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 73,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,131 @@
+{
+  "id": "rev-honey-incident",
+  "ayah_ids": ["66:1", "66:2", "66:3", "66:4", "66:5"],
+
+  "event": "The Honey Incident",
+  "event_arabic": "حادثة العسل",
+
+  "date": {
+    "hijri": "7-9 AH (Madinan period)",
+    "gregorian": "628-630 CE",
+    "precision": "period_estimate"
+  },
+
+  "location": "Madinah (homes of the Prophet's wives)",
+
+  "context": "The Prophet Muhammad used to visit his wives in rotation. He particularly enjoyed drinking a honey drink that Zaynab bint Jahsh would serve him, which caused him to stay longer with her. Aisha and Hafsa, feeling neglected, secretly agreed to a plan. They decided that when the Prophet entered upon either of them, she would pretend to smell an unpleasant odor (maghafir - a bad-smelling plant resin) on him and ask if he had eaten it. When the Prophet heard this from both of them, he was concerned about offending them and vowed to stop drinking the honey. Allah then revealed verses of Surah At-Tahrim admonishing him for prohibiting what Allah had made lawful to please his wives, and advising his wives to repent.",
+
+  "triggered_by": "The Prophet's self-prohibition of honey to please his wives Aisha and Hafsa",
+
+  "key_figures": [
+    "Prophet Muhammad (peace be upon him)",
+    "Aisha bint Abi Bakr (RA) - participant in the plan",
+    "Hafsa bint Umar (RA) - participant in the plan",
+    "Zaynab bint Jahsh (RA) - served honey drink to the Prophet",
+    "Sawdah bint Zam'ah (RA) - mentioned in some narrations as also participating"
+  ],
+
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 6691",
+      "collection": "Oaths and Vows",
+      "url": "https://sunnah.com/bukhari:6691",
+      "narrator": "Aisha (RA)",
+      "text": "Narrated by Aisha: Allah's Messenger used to drink honey in the house of Zaynab bint Jahsh and would stay there with her. Hafsa and I agreed secretly that when the Prophet entered upon either of us, she would say, 'I smell in you the bad smell of Maghafir. Have you eaten Maghafir?' When he entered upon one of them, she said that to him. He replied, 'No, but I have drunk honey in the house of Zaynab bint Jahsh, and I will never drink it again.'"
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 6972",
+      "collection": "Tricks (Hiyal)",
+      "url": "https://sunnah.com/bukhari:6972",
+      "text": "Contains the same narration with additional details about the wives' plan."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim",
+      "collection": "Divorce",
+      "text": "Parallel authentic narration of the honey incident."
+    },
+    {
+      "type": "quran",
+      "reference": "66:1-5",
+      "text": "The revelation admonishing the Prophet and warning his wives."
+    },
+    {
+      "type": "scholarly",
+      "reference": "Ahkam al-Quran by Ibn al-Arabi",
+      "text": "Indeed, the only authentic narration is that it was about honey, that the Prophet drank it with Zaynab, and Aisha and Hafsa pretended to be offended by it."
+    }
+  ],
+
+  "quranic_verses": {
+    "66:1": "O Prophet, why do you prohibit [yourself from] what Allah has made lawful for you, seeking the approval of your wives? And Allah is Forgiving and Merciful.",
+    "66:2": "Allah has already ordained for you [Muslims] the dissolution of your oaths. And Allah is your protector, and He is the Knowing, the Wise.",
+    "66:3": "And [remember] when the Prophet confided to one of his wives a statement; and when she informed [another] of it and Allah showed it to him, he made known part of it and ignored a part. And when he informed her about it, she said, 'Who told you this?' He said, 'I was informed by the Knowing, the Acquainted.'",
+    "66:4": "If you two [wives] repent to Allah, [it is best], for your hearts have deviated. But if you cooperate against him - then indeed Allah is his protector, and Gabriel and the righteous of the believers and the angels, moreover, are [his] assistants.",
+    "66:5": "Perhaps his Lord, if he divorced you [all], would substitute for him wives better than you - submitting [to Allah], believing, devoutly obedient, repentant, worshipping, and traveling - [ones] previously married and virgins."
+  },
+
+  "revelation_circumstances": {
+    "prophet_action": "Out of consideration for his wives' feelings, the Prophet vowed not to drink the honey anymore",
+    "divine_response": "Allah revealed verses addressing this, teaching that he should not prohibit what Allah has made lawful",
+    "wives_warned": "The two wives (Aisha and Hafsa) were called to repentance for their conspiracy",
+    "secret_revealed": "The Quran mentioned that the Prophet confided something to one wife, she told another, and Allah informed him of this"
+  },
+
+  "alternative_weaker_narration": {
+    "description": "Some tafsir works mention an alternative explanation involving the Prophet's concubine Mariyah al-Qibtiyyah (Maria the Copt), where Hafsa found the Prophet with Mariyah in her house and on her day, and he vowed not to approach Mariyah to please Hafsa.",
+    "narrator": "Zayd ibn Aslam (Tabi'i - third generation, not a companion)",
+    "authenticity": "Mursal (broken chain) and Da'if (weak)",
+    "scholarly_assessment": "Most hadith scholars reject this narration due to weak chain. Ibn al-Arabi and others state the honey narration is the only authentic account.",
+    "why_some_accept_it": "Some tafsir scholars like those of Tafsir al-Jalalayn and Tafsir al-Tabari preferred this explanation, though it lacks authentic support."
+  },
+
+  "authentic_narration_emphasis": {
+    "primary_source": "The honey incident is narrated by Aisha herself in Sahih al-Bukhari and Sahih Muslim - the two most authentic hadith collections",
+    "chain_strength": "Direct testimony from a witness (Aisha) with authentic chain",
+    "scholarly_consensus": "The vast majority of hadith scholars accept the honey narration as the authentic context",
+    "in_quran_tafsir": "Al-Bukhari included this narration in his tafsir section, indicating it is the proper explanation of Surah At-Tahrim"
+  },
+
+  "legal_rulings_established": [
+    "It is impermissible to prohibit what Allah has made lawful",
+    "Seeking to please people (even spouses) should not lead to contradicting Allah's law",
+    "Oaths can be dissolved through kaffarah (expiation)",
+    "Wives should not conspire against their husbands in matters that displease Allah"
+  ],
+
+  "significance": [
+    "Shows the humanity of the Prophet - he had natural human concerns about pleasing his wives",
+    "Demonstrates that even the Prophet received divine correction when needed",
+    "Establishes that what Allah has made halal cannot be made haram by human choice",
+    "Warns against excessive jealousy and plotting, even in domestic matters",
+    "Shows Allah's protection and support of His Prophet",
+    "Reveals the importance of maintaining proper priorities - pleasing Allah over pleasing creation",
+    "Demonstrates Quranic intervention in domestic affairs when there are lessons for the ummah"
+  ],
+
+  "scholarly_notes": "This incident is mentioned in both Sahih al-Bukhari and Sahih Muslim with authentic chains from Aisha (RA) herself. The alternative narration about Mariyah is weak and rejected by hadith scholars like Ibn al-Arabi. The incident shows the natural dynamics in the Prophet's household - his wives were human and experienced normal emotions like jealousy. The Quran's intervention taught important lessons about not prohibiting what is lawful and the proper conduct expected from the wives of the Prophet. The warning in verse 66:4-5 is strong, showing the seriousness of conspiring against the Prophet even in domestic matters.",
+
+  "lessons": [
+    "Balance between being kind to family and maintaining divine principles",
+    "Natural human emotions (jealousy) must be kept within Islamic bounds",
+    "Small domestic issues can have wider implications for the ummah",
+    "Wives of leaders have special responsibilities to support, not undermine",
+    "Conspiracy and secret plotting are disapproved, even between spouses",
+    "Allah is aware of all secrets and will expose what is hidden if necessary",
+    "The Prophet's household served as a practical example for Muslim families"
+  ],
+
+  "wives_status": {
+    "special_position": "As mothers of the believers, the Prophet's wives had elevated status",
+    "higher_responsibility": "With their status came greater responsibility and stricter standards",
+    "human_nature": "Despite their piety, they experienced normal human emotions",
+    "divine_warning": "The warning about potential divorce (66:5) was serious, showing the gravity of opposing the Prophet"
+  },
+
+  "maghafir_explanation": "Maghafir is a sweet resin from a tree that has a somewhat unpleasant smell. The wives pretended to smell this on the Prophet to discourage him from drinking the honey at Zaynab's house.",
+
+  "created_at": "2025-12-29T00:00:00Z"
+}

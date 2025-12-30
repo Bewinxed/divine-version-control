@@ -1,0 +1,54 @@
+{
+  "id": "111:1",
+  "surah_number": 111,
+  "ayah_number": 1,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": " تَبَّتْ يَدَآ أَبِى لَهَبٍ وَتَبَّ",
+    "arabic_simple": " تَبَّتْ يَدَآ أَبِى لَهَبٍ وَتَبَّ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "May the hands of Abū Lahab be ruined, and ruined is he.",
+    "en_pickthall": "The power of Abu Lahab will perish, and he will perish.",
+    "en_yusuf_ali": "Perish the hands of the Father of Flame! Perish he!"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 6,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

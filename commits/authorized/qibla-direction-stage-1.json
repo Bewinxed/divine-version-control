@@ -1,0 +1,30 @@
+{
+  "id": "qibla-direction-stage-1",
+  "parent_ids": [
+    "muhammad-v1-merge"
+  ],
+  "branch_id": "main",
+  "title": "Direction of Prayer (Qibla) - Stage 1",
+  "description": "Face Jerusalem (Bayt al-Maqdis) - INITIAL COMMAND. When the Prophet Muhammad ﷺ arrived in Madinah after the Hijrah, he was commanded to face Bayt al-Maqdis (Jerusalem) in prayer. This continued for approximately 16-17 months. The Prophet ﷺ desired for the qibla to be changed to the Ka'bah, frequently looking up to the sky hoping for revelation. This stage was temporary by divine wisdom - it served as a bridge from the previous prophets' connection to Jerusalem, and would later serve as a test of faith when the qibla was changed.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran_and_sunnah",
+  "affects": {
+    "topic": "qibla_direction",
+    "previous_state": "In Makkah, the Prophet prayed toward the Ka'bah (or between the Ka'bah and Jerusalem according to some reports)",
+    "new_state": "Face Jerusalem (Bayt al-Maqdis) in prayer"
+  },
+  "source_ids": [
+    "hadith:bukhari:40",
+    "hadith:bukhari:4486",
+    "hadith:muslim:525"
+  ],
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "ruling_track_id": "qibla-direction",
+  "stage_number": 1,
+  "research_notes": "Bukhari 4486: Al-Bara' bin 'Azib said: 'The Prophet prayed toward Bayt al-Maqdis for sixteen or seventeen months, but he loved to face the Ka'bah. Allah then revealed: Indeed, We see your face turning toward the heaven (2:144).' This was a test that would later distinguish true believers from hypocrites when the qibla changed (2:143). The choice of Jerusalem initially showed continuity with previous prophets (Musa, Isa) who had connection to that blessed land. The subsequent change would establish the distinct identity of the Muslim ummah and restore the Ibrahimic qibla."
+}

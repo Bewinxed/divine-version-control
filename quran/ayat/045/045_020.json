@@ -1,0 +1,54 @@
+{
+  "id": "45:20",
+  "surah_number": 45,
+  "ayah_number": 20,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "هَـٰذَا بَصَـٰٓئِرُ لِلنَّاسِ وَهُدًى وَرَحْمَةٌ لِّقَوْمٍ يُوقِنُونَ",
+    "arabic_simple": "هَـذَا بَصَـٓئِرُ لِلنَّاسِ وَهُدًى وَرَحْمَةٌ لِّقَوْمٍ يُوقِنُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "This [Qur’ān] is enlightenment for mankind and guidance and mercy for a people who are certain [in faith].",
+    "en_pickthall": "This is clear indication for mankind, and a guidance and a mercy for a folk whose faith is sure.",
+    "en_yusuf_ali": "These are clear evidences to men and a Guidance and Mercy to those of assured Faith."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 65,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

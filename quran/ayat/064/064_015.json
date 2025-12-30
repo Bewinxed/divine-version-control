@@ -1,0 +1,54 @@
+{
+  "id": "64:15",
+  "surah_number": 64,
+  "ayah_number": 15,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "إِنَّمَآ أَمْوَٰلُكُمْ وَأَوْلَـٰدُكُمْ فِتْنَةٌ ۚ وَٱللَّهُ عِندَهُۥٓ أَجْرٌ عَظِيمٌ",
+    "arabic_simple": "إِنَّمَآ أَمْوَلُكُمْ وَأَوْلَـدُكُمْ فِتْنَةٌ ۚ وَٱللَّهُ عِندَهُٓ أَجْرٌ عَظِيمٌ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Your wealth and your children are but a trial, and Allāh has with Him a great reward.",
+    "en_pickthall": "Your wealth and your children are only a temptation, whereas Allah! with Him is an immense reward.",
+    "en_yusuf_ali": "Your riches and your children may be but a trial: but in the Presence of Allah, is the highest, Reward."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 108,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

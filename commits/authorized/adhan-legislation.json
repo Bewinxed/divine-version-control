@@ -1,0 +1,35 @@
+{
+  "id": "adhan-legislation",
+  "parent_ids": [
+    "prayer-times"
+  ],
+  "branch_id": "main",
+  "title": "Institution of the Adhan (Call to Prayer)",
+  "description": "Allah legislated the Adhan (call to prayer) as the distinctive Islamic method of announcing prayer times. The Adhan was instituted in 1 AH in Madinah after the Hijrah. The Quran refers to the call to prayer in Surah al-Jumu'ah (62:9) and Surah al-Ma'idah (5:58). The specific wording and manner were revealed through a vision shown to Abdullah ibn Zayd al-Ansari, which he reported to the Prophet ﷺ, who confirmed it as a true vision and instructed Bilal ibn Rabah (may Allah be pleased with him) to make the first public Adhan. The Adhan consists of specific phrases declaring Allah's greatness, the testimony of faith, and calling people to prayer and success.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "adhan_call_to_prayer",
+    "previous_state": "Muslims needed a way to announce prayer times. Some companions suggested using a bell (like Christians) or a horn (like Jews), but the Prophet ﷺ disliked these methods.",
+    "new_state": "The Adhan instituted as the unique Islamic call to prayer, with specific Arabic phrases, called out loudly from an elevated position to announce each of the five daily prayers."
+  },
+  "source_ids": [
+    "quran:62:9",
+    "quran:5:58",
+    "hadith:abudawud:499",
+    "hadith:tirmidhi:189",
+    "hadith:ibnu_majah:706",
+    "tafsir:ibn_kathir:62:9"
+  ],
+  "ayat_ids": [
+    "62:9",
+    "5:58"
+  ],
+  "created_at": "2025-12-29T13:00:00Z",
+  "updated_at": "2025-12-29T13:00:00Z",
+  "status": "complete",
+  "research_notes": "The Adhan was instituted in the first year after Hijrah. Quran 62:9 states: 'O you who have believed, when the prayer is called (نُودِيَ) for the day of Jumu'ah...'. Quran 5:58 refers to those who mock 'when you call to prayer' (نَادَيْتُمْ إِلَى الصَّلَاةِ). The detailed story is in Abu Dawud (499), Tirmidhi (189), Ibn Majah (706): Abdullah ibn Zayd saw a man in a dream teaching him the Adhan. He told the Prophet ﷺ who said 'This is a true vision (رُؤْيَا حَقٌّ), insha'Allah. Go with Bilal and teach him what you saw, for he has a more resonant voice than you.' The Adhan words: Allahu Akbar (4x), Ashhadu an la ilaha illa Allah (2x), Ashhadu anna Muhammadan rasul Allah (2x), Hayya 'ala as-salah (2x), Hayya 'ala al-falah (2x), Allahu Akbar (2x), La ilaha illa Allah (1x). For Fajr, 'As-salatu khayrun min an-nawm' (Prayer is better than sleep) is added after Hayya 'ala al-falah. The Iqamah (second call when prayer is about to begin) is similar but faster with 'Qad qamati as-salah' (Prayer has begun) added. Umar ibn al-Khattab also saw the same vision and came to tell the Prophet, who informed him Abdullah preceded him. This dual confirmation strengthened its authenticity."
+}

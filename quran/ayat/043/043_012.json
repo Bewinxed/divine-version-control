@@ -1,0 +1,54 @@
+{
+  "id": "43:12",
+  "surah_number": 43,
+  "ayah_number": 12,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَٱلَّذِى خَلَقَ ٱلْأَزْوَٰجَ كُلَّهَا وَجَعَلَ لَكُم مِّنَ ٱلْفُلْكِ وَٱلْأَنْعَـٰمِ مَا تَرْكَبُونَ",
+    "arabic_simple": "وَٱلَّذِى خَلَقَ ٱلْأَزْوَجَ كُلَّهَا وَجَعَلَ لَكُم مِّنَ ٱلْفُلْكِ وَٱلْأَنْعَـمِ مَا تَرْكَبُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And who created the species, all of them, and has made for you of ships and animals those which you mount",
+    "en_pickthall": "He Who created all the pairs, and appointed for you ships and cattle whereupon ye ride.",
+    "en_yusuf_ali": "That has created pairs in all things, and has made for you ships and cattle on which ye ride,"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 63,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "76:12",
+  "surah_number": 76,
+  "ayah_number": 12,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَجَزَىٰهُم بِمَا صَبَرُوا۟ جَنَّةً وَحَرِيرًا",
+    "arabic_simple": "وَجَزَىهُم بِمَا صَبَرُوا۟ جَنَّةً وَحَرِيرًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And will reward them for what they patiently endured [with] a garden [in Paradise] and silk [garments].",
+    "en_pickthall": "And hath awarded them for all that they endured, a Garden and silk attire;",
+    "en_yusuf_ali": "And because they were patient and constant, He will reward them with a Garden and (garments of) silk."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 98,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "yunus-repentance",
+  "parent_ids": [
+    "dhul-kifl-righteousness"
+  ],
+  "branch_id": "main",
+  "title": "Prophet Yunus - Repentance in the Depths",
+  "description": "Allah sent Yunus (Jonah) to a people, but when he departed in anger before receiving permission, he was swallowed by a whale. In the depths of darkness - the darkness of the whale's belly, the darkness of the sea, the darkness of night - Yunus called out in repentance: 'There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.' Allah responded to his supplication, saved him, and returned him to his mission. His people, uniquely among all communities, believed as a whole and were saved from punishment. Yunus's story demonstrates Allah's mercy to those who repent, the power of sincere supplication in hardship, and the importance of patience in da'wah.",
+  "authorized": true,
+  "change_type": "confirmation",
+  "category": "narrative",
+  "prophet": "Yunus",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "repentance_and_divine_mercy",
+    "previous_state": "Prophets demonstrated patience and covenant fulfillment",
+    "new_state": "Demonstration of repentance after error, acceptance of tawbah, and unique success - entire community believed"
+  },
+  "confirms": {
+    "commit_id": "initial-tawheed",
+    "notes": "Yunus's declaration in the whale: 'There is no deity except You' - pure tawheed in darkest moment (21:87)"
+  },
+  "source_ids": [
+    "quran:10:98",
+    "quran:21:87-88",
+    "quran:37:139-148",
+    "quran:68:48-50"
+  ],
+  "created_at": "2025-12-29T10:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 21:87-88: 'And [mention] the man of the fish [Yunus], when he went off in anger and thought that We would not decree [anything] upon him. And he called out within the darknesses, \"There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.\" So We responded to him and saved him from the distress. And thus do We save the believers.' Quran 37:139-148 provides detailed narrative: left his people in anger, boarded ship, cast lots, thrown overboard, swallowed by whale, called out in darkness, cast onto shore, gourd plant grew over him for shade. Quran 10:98 notes his people uniquely believed: 'Why was there not a single city that believed so its faith benefited it except the people of Yunus?' His supplication in 21:87 became famous dua of distress. Shows: (1) prophets are human and can err, (2) repentance is always accepted, (3) patience in da'wah brings results.",
+  "ayat_ids": [
+    "10:98",
+    "21:87",
+    "21:88",
+    "37:139",
+    "37:140",
+    "37:141",
+    "37:142",
+    "37:143",
+    "37:144",
+    "37:145",
+    "37:146",
+    "37:147",
+    "37:148",
+    "68:48",
+    "68:49",
+    "68:50"
+  ]
+}

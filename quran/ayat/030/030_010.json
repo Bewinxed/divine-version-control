@@ -1,0 +1,54 @@
+{
+  "id": "30:10",
+  "surah_number": 30,
+  "ayah_number": 10,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "ثُمَّ كَانَ عَـٰقِبَةَ ٱلَّذِينَ أَسَـٰٓـُٔوا۟ ٱلسُّوٓأَىٰٓ أَن كَذَّبُوا۟ بِـَٔايَـٰتِ ٱللَّهِ وَكَانُوا۟ بِهَا يَسْتَهْزِءُونَ",
+    "arabic_simple": "ثُمَّ كَانَ عَـقِبَةَ ٱلَّذِينَ أَسَـٓـُٔوا۟ ٱلسُّوٓأَىٓ أَن كَذَّبُوا۟ بِـَٔايَـتِ ٱللَّهِ وَكَانُوا۟ بِهَا يَسْتَهْزِءُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Then the end of those who did evil was the worst [consequence] because they denied the signs of Allāh and used to ridicule them.",
+    "en_pickthall": "Then evil was the consequence to those who dealt in evil, because they denied the revelations of Allah and made a mock of them.",
+    "en_yusuf_ali": "In the long run evil in the extreme will be the End of those who do evil; for that they rejected the Signs of Allah, and held them up to ridicule."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 84,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

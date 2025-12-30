@@ -1,0 +1,54 @@
+{
+  "id": "40:17",
+  "surah_number": 40,
+  "ayah_number": 17,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "ٱلْيَوْمَ تُجْزَىٰ كُلُّ نَفْسٍۭ بِمَا كَسَبَتْ ۚ لَا ظُلْمَ ٱلْيَوْمَ ۚ إِنَّ ٱللَّهَ سَرِيعُ ٱلْحِسَابِ",
+    "arabic_simple": "ٱلْيَوْمَ تُجْزَى كُلُّ نَفْسٍۭ بِمَا كَسَبَتْ ۚ لَا ظُلْمَ ٱلْيَوْمَ ۚ إِنَّ ٱللَّهَ سَرِيعُ ٱلْحِسَابِ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "This Day every soul will be recompensed for what it earned. No injustice today! Indeed, Allāh is swift in account.",
+    "en_pickthall": "This day is each soul requited that which it hath earned; no wrong (is done) this day. Lo! Allah is swift at reckoning.",
+    "en_yusuf_ali": "That Day will every soul be requited for what it earned; no injustice will there be that Day, for Allah is Swift in taking account."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 60,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

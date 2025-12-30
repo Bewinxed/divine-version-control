@@ -1,0 +1,54 @@
+{
+  "id": "17:108",
+  "surah_number": 17,
+  "ayah_number": 108,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَيَقُولُونَ سُبْحَـٰنَ رَبِّنَآ إِن كَانَ وَعْدُ رَبِّنَا لَمَفْعُولًا",
+    "arabic_simple": "وَيَقُولُونَ سُبْحَـنَ رَبِّنَآ إِن كَانَ وَعْدُ رَبِّنَا لَمَفْعُولًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And they say, \"Exalted is our Lord! Indeed, the promise of our Lord has been fulfilled.\"",
+    "en_pickthall": "Saying: Glory to our Lord! Verily the promise of our Lord must be fulfilled.",
+    "en_yusuf_ali": "\"And they say: 'Glory to our Lord! Truly has the promise of our Lord been fulfilled!'\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 50,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

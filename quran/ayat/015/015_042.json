@@ -1,0 +1,54 @@
+{
+  "id": "15:42",
+  "surah_number": 15,
+  "ayah_number": 42,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "إِنَّ عِبَادِى لَيْسَ لَكَ عَلَيْهِمْ سُلْطَـٰنٌ إِلَّا مَنِ ٱتَّبَعَكَ مِنَ ٱلْغَاوِينَ",
+    "arabic_simple": "إِنَّ عِبَادِى لَيْسَ لَكَ عَلَيْهِمْ سُلْطَـنٌ إِلَّا مَنِ ٱتَّبَعَكَ مِنَ ٱلْغَاوِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Indeed, My servants - no authority will you have over them, except those who follow you of the deviators.",
+    "en_pickthall": "Lo! as for My slaves, thou hast no power over any of them save such of the froward as follow thee,",
+    "en_yusuf_ali": "\"For over My servants no authority shalt thou have, except such as put themselves in the wrong and follow thee.\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 54,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

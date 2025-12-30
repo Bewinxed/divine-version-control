@@ -1,0 +1,32 @@
+{
+  "number": 102,
+  "name_arabic": "التكاثر",
+  "name_transliteration": "At-Takathur",
+  "name_english": "The Rivalry in world increase",
+  "ayah_count": 8,
+  "revelation_period": "makki",
+  "revelation_order": 16,
+  "juz_start": 31,
+  "juz_end": 31,
+  "themes": [],
+  "summary": "The Surah takes its name from the word at takathur in the first verse.",
+  "ayah_ids": [
+    "102:1",
+    "102:2",
+    "102:3",
+    "102:4",
+    "102:5",
+    "102:6",
+    "102:7",
+    "102:8"
+  ],
+  "naskh_stats": {
+    "nasikh_count": 0,
+    "mansukh_count": 0,
+    "disputed_count": 0
+  },
+  "first_commit_id": null,
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

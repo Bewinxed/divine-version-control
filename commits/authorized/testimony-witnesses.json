@@ -1,0 +1,445 @@
+{
+  "id": "testimony-witnesses",
+  "title": "Rules of Testimony and Witnesses - Ahkam al-Shahadah",
+  "category": "fiqh/legal",
+  "type": "addition",
+  "prophet": "muhammad",
+  "revelation_source": "quran_and_hadith",
+  "chronology": {
+    "primary_period": "medinan",
+    "note": "Detailed legal framework revealed in Medina for establishing justice system"
+  },
+  "parent_commits": ["qisas-legislation"],
+  "description": "Comprehensive Islamic legislation on testimony, witnesses, and evidence in legal matters. Establishes requirements for witness credibility, number of witnesses needed for different cases, rules for documentation, and the obligation to testify truthfully and justly even against oneself or close relatives.",
+  "summary": "Islam established detailed evidentiary rules to ensure justice and prevent false accusations. The legislation varies witness requirements by case type (financial vs. criminal vs. family), mandates written documentation for debts, requires witness credibility and competence, and makes truthful testimony a religious obligation while making false testimony one of the gravest sins.",
+  "legal_rulings": {
+    "general_principles": [
+      "Testimony is a trust (amanah) from Allah",
+      "Must testify truthfully even if against yourself, parents, or relatives",
+      "Justice takes precedence over kinship",
+      "Concealing testimony is a major sin",
+      "False testimony is one of the greatest sins",
+      "Witnesses must be credible, just, and competent",
+      "Memory and soundness of mind required",
+      "Must distinguish between what was witnessed directly vs. heard"
+    ],
+    "witness_requirements_by_case": {
+      "financial_transactions": {
+        "standard": "Two men, or one man and two women",
+        "rationale_for_women": "If one forgets, the other can remind her (Quran 2:282)",
+        "documentation": "Written contract required in addition to witnesses",
+        "exceptions": "Commercial transactions where documentation may be impractical, but still encouraged"
+      },
+      "criminal_cases": {
+        "murder_and_qisas": "Two just male witnesses",
+        "hudud_crimes_general": "Generally two just male witnesses",
+        "zina_adultery": "Four just male witnesses who saw the act explicitly (extremely high bar)",
+        "theft": "Two just witnesses or confession",
+        "drinking_alcohol": "Two just witnesses"
+      },
+      "family_matters": {
+        "marriage": "Two witnesses required for validity (preferred male, some schools allow female)",
+        "divorce": "Witnesses recommended but not required for validity",
+        "khul_separation": "Witnesses not required but recommended",
+        "lian_mutual_cursing": "Special oath procedure, replaces witnesses when spouse accuses other of adultery"
+      },
+      "commercial_cases": {
+        "debts": "Two men or one man and two women, plus written documentation",
+        "business_disputes": "According to contract terms, generally two witnesses",
+        "property": "Two witnesses for transfer of ownership"
+      }
+    },
+    "qualifications_of_witnesses": {
+      "essential_requirements": [
+        "Islam (for Muslim litigants)",
+        "Adulthood (puberty and mental maturity)",
+        "Sound mind",
+        "Adalah (justice/uprightness) - not known for major sins or persistence in minor sins",
+        "Zabt (accuracy) - reliable memory, attention to detail",
+        "Free from bias in the case"
+      ],
+      "disqualifications": [
+        "Known liar",
+        "Known for major sins (fasiq)",
+        "Financial interest in the outcome",
+        "Close relationship that creates bias (parent testifying for child in contentious matter)",
+        "Enemy of litigant (in some cases)",
+        "Insanity or severe mental impairment",
+        "Child (except in specific cases like injuries among children)"
+      ],
+      "scholarly_differences": [
+        "Whether minor sins disqualify if not persistent",
+        "Whether a single woman's testimony is accepted in matters of female expertise (childbirth, nursing, etc.)",
+        "Whether People of Book (Jews/Christians) can testify in Muslim court (some allow in specific circumstances)"
+      ]
+    },
+    "documentation_requirements": {
+      "debt_contracts": {
+        "obligation": "Write it down (Quran 2:282)",
+        "scribe_requirements": "Just scribe, must write exactly what is dictated, fear Allah",
+        "debtor_dictates": "The one who owes dictates the terms to prevent disputes",
+        "witnesses": "Two men or one man and two women must witness after writing",
+        "collateral": "If traveling and cannot write, collateral in lieu of documentation",
+        "small_transactions": "Not a sin to omit documentation for minor immediate transactions"
+      },
+      "commercial_dealings": {
+        "ongoing_trade": "Record sales even if not on credit (recommended)",
+        "business_partnerships": "Document terms and witness",
+        "Property_transactions": "Documentation and testimony required"
+      }
+    },
+    "testimony_procedure": {
+      "before_testifying": [
+        "Ensure certainty of what you witnessed",
+        "Refresh memory if needed",
+        "Understand the weight of testimony",
+        "Make intention to fulfill amanah"
+      ],
+      "during_testimony": [
+        "Speak truth without addition or omission",
+        "Do not conceal any relevant information",
+        "Distinguish between direct observation and inference",
+        "Admit if memory is uncertain",
+        "Do not be influenced by status of litigants"
+      ],
+      "special_oath": "Testimony may be strengthened by oath (swearing by Allah)",
+      "retraction": "If witness realizes they testified falsely, must retract and make tawbah"
+    },
+    "special_cases": {
+      "testimony_on_testimony": {
+        "shahada_ala_shahada": "Witness testifying that they heard another person testify before dying",
+        "conditions": "Original witness unavailable, testimony was clear and documented",
+        "acceptance": "Accepted in some madhahib for certain cases"
+      },
+      "womens_exclusive_testimony": {
+        "childbirth": "Woman's testimony accepted alone regarding childbirth, nursing",
+        "female_physical_examination": "Women testify regarding matters men cannot observe",
+        "rationale": "Necessity and women's exclusive knowledge"
+      },
+      "expert_testimony": {
+        "medical_experts": "Doctors testify on cause of injury/death",
+        "appraisers": "Experts value property",
+        "authentication": "Experts verify handwriting, seals"
+      },
+      "lian_procedure": {
+        "definition": "Mutual cursing when husband accuses wife of adultery without 4 witnesses",
+        "procedure": "Both spouses swear oaths invoking Allah's curse if lying",
+        "outcome": "Marriage dissolved, no hadd punishment, child lineage determined by mother's oath",
+        "significance": "Prevents false accusations while allowing accusation in genuine cases"
+      }
+    },
+    "obligations": {
+      "to_testify": [
+        "If summoned by judge, must attend (if capable)",
+        "Cannot refuse to testify when justice requires it",
+        "Especially obligatory if no other witnesses available",
+        "Exception: if testimony would cause greater harm (scholars differ on scope)"
+      ],
+      "to_be_just": [
+        "Testify even if against yourself",
+        "Testify even if against parents or close relatives",
+        "Do not let wealth or status influence testimony",
+        "Stand firm for justice even if unpopular"
+      ]
+    },
+    "prohibitions": [
+      "False testimony (shahada al-zur)",
+      "Concealing testimony when summoned",
+      "Testifying without certainty",
+      "Adding to or omitting from what was witnessed",
+      "Taking payment/bribe to alter testimony",
+      "Testifying based on assumption or hearsay (unless explicitly stated as such)"
+    ],
+    "consequences": {
+      "truthful_testimony": [
+        "Fulfillment of amanah",
+        "Establishment of justice",
+        "Reward from Allah",
+        "Social trust and harmony"
+      ],
+      "false_testimony": [
+        "One of the greatest sins (kabair)",
+        "Ranked with shirk in hadith",
+        "Curse of Allah",
+        "Punishment in akhira",
+        "Possible ta'zir (discretionary punishment) in dunya",
+        "If causes wrongful execution, blood money may be due"
+      ],
+      "concealing_testimony": [
+        "Heart becomes sinful (Quran 2:283)",
+        "Obstruction of justice",
+        "Betrayal of amanah",
+        "Sin upon the concealer"
+      ]
+    }
+  },
+  "evidence": {
+    "quran": [
+      {
+        "surah": 2,
+        "ayah": "282",
+        "arabic": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰ أَجَلٍ مُّسَمًّى فَاكْتُبُوهُ ۚ وَلْيَكْتُب بَّيْنَكُمْ كَاتِبٌ بِالْعَدْلِ... وَاسْتَشْهِدُوا شَهِيدَيْنِ مِن رِّجَالِكُمْ ۖ فَإِن لَّمْ يَكُونَا رَجُلَيْنِ فَرَجُلٌ وَامْرَأَتَانِ مِمَّن تَرْضَوْنَ مِنَ الشُّهَدَاءِ أَن تَضِلَّ إِحْدَاهُمَا فَتُذَكِّرَ إِحْدَاهُمَا الْأُخْرَىٰ",
+        "translation": "O you who have believed, when you contract a debt for a specified term, write it down. And let a scribe write [it] between you in justice... And bring to witness two witnesses from among your men. And if there are not two men [available], then a man and two women from those whom you accept as witnesses - so that if one of the women errs, then the other can remind her.",
+        "context": "Medinan - longest single verse in Quran (ayat al-dayn)",
+        "significance": "Comprehensive legislation on financial documentation and testimony; establishes two men or one man and two women for financial matters"
+      },
+      {
+        "surah": 2,
+        "ayah": "283",
+        "arabic": "وَلَا تَكْتُمُوا الشَّهَادَةَ ۚ وَمَن يَكْتُمْهَا فَإِنَّهُ آثِمٌ قَلْبُهُ",
+        "translation": "And do not conceal testimony, for whoever conceals it - his heart is indeed sinful.",
+        "context": "Continuation of debt verse",
+        "significance": "Concealing testimony makes the heart sinful - serious warning"
+      },
+      {
+        "surah": 4,
+        "ayah": "135",
+        "arabic": "يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ وَلَوْ عَلَىٰ أَنفُسِكُمْ أَوِ الْوَالِدَيْنِ وَالْأَقْرَبِينَ ۚ إِن يَكُنْ غَنِيًّا أَوْ فَقِيرًا فَاللَّهُ أَوْلَىٰ بِهِمَا ۖ فَلَا تَتَّبِعُوا الْهَوَىٰ أَن تَعْدِلُوا",
+        "translation": "O you who have believed, be persistently standing firm in justice, witnesses for Allah, even if it be against yourselves or parents and relatives. Whether one is rich or poor, Allah is more worthy of both. So follow not [personal] inclination, lest you not be just.",
+        "context": "Medinan - command for absolute justice",
+        "significance": "Must testify truthfully even against yourself or close family; wealth/status irrelevant"
+      },
+      {
+        "surah": 5,
+        "ayah": "8",
+        "arabic": "يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ لِلَّهِ شُهَدَاءَ بِالْقِسْطِ ۖ وَلَا يَجْرِمَنَّكُمْ شَنَآنُ قَوْمٍ عَلَىٰ أَلَّا تَعْدِلُوا ۚ اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَىٰ",
+        "translation": "O you who have believed, be persistently standing firm for Allah, witnesses in justice, and do not let the hatred of a people prevent you from being just. Be just; that is nearer to righteousness.",
+        "context": "Medinan - justice even for enemies",
+        "significance": "Cannot let enmity or hatred prevent just testimony; must be fair to all"
+      },
+      {
+        "surah": 24,
+        "ayah": "4",
+        "arabic": "وَالَّذِينَ يَرْمُونَ الْمُحْصَنَاتِ ثُمَّ لَمْ يَأْتُوا بِأَرْبَعَةِ شُهَدَاءَ فَاجْلِدُوهُمْ ثَمَانِينَ جَلْدَةً وَلَا تَقْبَلُوا لَهُمْ شَهَادَةً أَبَدًا ۚ وَأُولَٰئِكَ هُمُ الْفَاسِقُونَ",
+        "translation": "And those who accuse chaste women and then do not produce four witnesses - lash them with eighty lashes and do not accept from them testimony ever after. And those are the defiantly disobedient.",
+        "context": "Medinan - Surah al-Nur, slander protection",
+        "significance": "Four witnesses required for adultery accusation; false accusers receive hadd and testimony permanently rejected"
+      },
+      {
+        "surah": 65,
+        "ayah": "2",
+        "arabic": "فَإِذَا بَلَغْنَ أَجَلَهُنَّ فَأَمْسِكُوهُنَّ بِمَعْرُوفٍ أَوْ فَارِقُوهُنَّ بِمَعْرُوفٍ وَأَشْهِدُوا ذَوَيْ عَدْلٍ مِّنكُمْ وَأَقِيمُوا الشَّهَادَةَ لِلَّهِ",
+        "translation": "And when they have reached their term, either retain them in good manner or part with them in good manner. And bring to witness two just men from among you and establish the testimony for [the sake of] Allah.",
+        "context": "Medinan - divorce procedures",
+        "significance": "Witnesses for divorce must be just; testimony is for Allah's sake, not personal benefit"
+      },
+      {
+        "surah": 5,
+        "ayah": "106-107",
+        "arabic": "يَا أَيُّهَا الَّذِينَ آمَنُوا شَهَادَةُ بَيْنِكُمْ إِذَا حَضَرَ أَحَدَكُمُ الْمَوْتُ حِينَ الْوَصِيَّةِ اثْنَانِ ذَوَا عَدْلٍ مِّنكُمْ أَوْ آخَرَانِ مِنْ غَيْرِكُمْ",
+        "translation": "O you who have believed, testimony [should be taken] among you when death approaches one of you at the time of bequest - [that of] two just men from among you or two others from outside...",
+        "context": "Medinan - testimony for wills, special case of non-Muslim witnesses when traveling",
+        "significance": "Shows flexibility in extreme circumstances while maintaining justice standards"
+      }
+    ],
+    "hadith": [
+      {
+        "source": "Sahih Bukhari",
+        "book": "48",
+        "number": "2654",
+        "narrator": "Abu Bakrah",
+        "text": "The Prophet ﷺ said, 'Should I not inform you of the greatest of the major sins?' (He repeated it three times.) We said, 'Yes, O Messenger of Allah.' He said, 'Associating partners with Allah, disobedience to parents.' He was reclining, then he sat up and said, 'And false testimony! And false testimony!' He kept repeating it until we thought he would not stop.",
+        "grading": "Sahih",
+        "significance": "False testimony ranked with shirk and disobedience to parents as greatest sins; Prophet's emphasis shown by repetition"
+      },
+      {
+        "source": "Sahih Muslim",
+        "book": "19",
+        "number": "4420",
+        "narrator": "Abdullah ibn Umar",
+        "text": "The Prophet ﷺ said, 'The testimony of a false witness is like associating partners with Allah.' Then he recited: 'So avoid the uncleanliness of idols and avoid false statement' [22:30].",
+        "grading": "Sahih",
+        "significance": "False testimony equated with shirk in gravity"
+      },
+      {
+        "source": "Sahih Bukhari",
+        "book": "52",
+        "number": "2780",
+        "narrator": "Ali",
+        "text": "The Prophet ﷺ said, 'Whoever testifies falsely to help someone unjustly acquire the property of a Muslim, he will meet Allah while He is angry with him.'",
+        "grading": "Sahih",
+        "significance": "Divine anger for false testimony that results in injustice"
+      },
+      {
+        "source": "Sahih Muslim",
+        "book": "18",
+        "number": "4253",
+        "narrator": "Umm Salamah",
+        "text": "The Prophet ﷺ said, 'I am only a human being, and you bring your disputes to me. Perhaps one of you is more eloquent than the other, and I judge in his favor according to what I hear. So if I judge for someone and give him the right of his Muslim brother, it is a piece of Fire - let him take it or leave it.'",
+        "grading": "Sahih",
+        "significance": "Judge's ruling based on false evidence doesn't make haram halal; responsibility remains on false witness/claimant"
+      },
+      {
+        "source": "Sunan Abu Dawud",
+        "book": "27",
+        "number": "3595",
+        "narrator": "Ash'ath ibn Qays",
+        "text": "A man disputed with me over a well. We went to the Prophet ﷺ who said to me, 'Your evidence or his oath.' I said, 'He will swear, O Messenger of Allah, and will not care!' The Prophet ﷺ said, 'Whoever takes the property of a Muslim by an oath, Allah will make the Fire obligatory for him and Paradise forbidden.' A man asked, 'Even if it is something insignificant, O Messenger of Allah?' He said, 'Even if it is a twig from an arak tree.'",
+        "grading": "Sahih",
+        "significance": "False oath to acquire property results in Hellfire, even for trivial amounts"
+      },
+      {
+        "source": "Sahih Bukhari",
+        "book": "67",
+        "number": "5133",
+        "narrator": "Aisha",
+        "text": "The Prophet ﷺ said, 'If the people were given according to their claims, some men would claim the blood and property of others. But the proof is upon the claimant, and the oath is upon the one who denies.'",
+        "grading": "Sahih",
+        "significance": "Fundamental principle of evidence: burden of proof on claimant"
+      },
+      {
+        "source": "Sunan al-Tirmidhi",
+        "number": "2298",
+        "narrator": "Abdullah ibn Abbas",
+        "text": "The Prophet ﷺ judged based on an oath along with a single witness.",
+        "grading": "Hasan",
+        "significance": "One witness plus claimant's oath can suffice in some cases (especially financial)"
+      },
+      {
+        "source": "Sahih Bukhari",
+        "book": "52",
+        "number": "2648",
+        "narrator": "Abu Hurairah",
+        "text": "A man from the Ansar and a Jew came to the Prophet ﷺ with a dispute. The Prophet ﷺ said to them, 'Choose two arbitrators, one from the Jews and one from the Muslims.' Then he decided the case.",
+        "grading": "Sahih",
+        "context": "Shows the process of obtaining credible arbitration/testimony"
+      }
+    ],
+    "scholarly_notes": [
+      {
+        "source": "Ibn Kathir",
+        "reference": "Tafsir Ibn Kathir 2:282",
+        "note": "This verse (ayat al-dayn) is the longest in the Quran, demonstrating the importance Allah places on documenting financial transactions and having proper witnesses. The requirement for two women instead of one is not due to deficiency in intellect or reliability in general, but specifically because in the 7th century context, women were generally less involved in commercial transactions and thus more likely to forget details. The verse itself explains: 'so that if one forgets, the other can remind her.' This is about practical memory in commercial contexts, not a statement on women's general capacity."
+      },
+      {
+        "source": "Al-Qurtubi",
+        "reference": "Tafsir al-Qurtubi 5:96",
+        "note": "The scholars differed on whether women can testify in criminal cases. Imam Malik and most Malikis allow women's testimony in everything except hudud punishments. The Hanafis restrict it to financial and civil matters. The Shafi'is have a middle position. In matters where only women have knowledge (childbirth, female medical issues), all agree a woman's testimony is accepted even alone."
+      },
+      {
+        "source": "Ibn Taymiyyah",
+        "reference": "Majmu' al-Fatawa 35/428",
+        "note": "Adalah (justice/uprightness) in a witness means they are not known for major sins and do not persist in minor sins. This is both an external standard (reputation) and internal reality. A witness known among people as trustworthy and pious is presumed to be adil unless proven otherwise. The testimony of a fasiq (flagrantly sinful person) is rejected because their disregard for Allah's commands in their own life suggests they may disregard truth in testimony."
+      },
+      {
+        "source": "Al-Nawawi",
+        "reference": "Sharh Sahih Muslim - Kitab al-Aqdiya",
+        "note": "False testimony is called 'shahada al-zur' and is one of the seven destructive sins. The Prophet ﷺ ranked it with shirk because just as shirk attributes Allah's qualities to others, false testimony attributes truthfulness to falsehood. Both corrupt fundamental truth. The repetition of 'false testimony' in the hadith while the Prophet ﷺ was agitated shows his extreme concern."
+      },
+      {
+        "source": "Ibn Hajar al-Asqalani",
+        "reference": "Fath al-Bari 5/292",
+        "note": "The principle 'al-bayyina ala al-mudda'i wal-yamin ala man ankara' (proof is upon the claimant, oath upon the denier) is fundamental to Islamic judiciary. The claimant must provide evidence - witnesses, documents, or clear proof. If they cannot, the defendant takes an oath of denial. This prevents unjust claims and protects the accused."
+      },
+      {
+        "source": "Al-Shawkani",
+        "reference": "Nayl al-Awtar 8/234",
+        "note": "The requirement of four witnesses for adultery (zina) is uniquely stringent to protect honor and prevent false accusations. It requires four witnesses who all saw the act of penetration explicitly - practically impossible unless the act is done publicly and shamelessly. This high bar means most accusations will fail, which is the point: protect people's honor and privacy. The hadd for false accusation (qadhf) - 80 lashes - further deters slander."
+      }
+    ]
+  },
+  "historical_context": {
+    "pre_islamic_arabia": {
+      "witness_rules": "Informal, based on tribal standing and oath-taking",
+      "documentation": "Rare, mostly oral agreements and witnesses",
+      "justice": "Often determined by power and tribal affiliation rather than evidence",
+      "islamic_innovation": "Systematic evidentiary rules, documentation requirements, credibility standards"
+    },
+    "prophets_implementation": {
+      "examples": [
+        "Prophet ﷺ established role of qadi (judge) in Medina",
+        "Appointed judges to various regions with instructions on evidence",
+        "Emphasized burden of proof on claimant",
+        "Required oaths when evidence lacking",
+        "Personally heard disputes and applied witness rules"
+      ]
+    }
+  },
+  "fiqh_details": {
+    "witness_hierarchy": {
+      "strongest": "Two just male witnesses with direct observation",
+      "strong": "One man and two women (in financial matters)",
+      "conditional": "One witness plus oath of claimant",
+      "specialized": "Women's exclusive testimony in female matters",
+      "weakest_accepted": "Expert testimony or circumstantial evidence in specific cases"
+    },
+    "schools_positions": {
+      "hanafi": {
+        "financial": "Two men or one man and two women",
+        "hudud": "Two just male witnesses; women's testimony not accepted",
+        "qisas": "Two just male witnesses",
+        "other_civil": "Flexible, may accept women's testimony"
+      },
+      "maliki": {
+        "general": "Two men or one man and two women for most matters",
+        "hudud": "Two men, except women can testify in matters only they witness",
+        "flexibility": "Most flexible in accepting women's testimony broadly"
+      },
+      "shafi'i": {
+        "financial": "Two men or one man and two women",
+        "hudud": "Two men only",
+        "specialized": "Women alone in matters of female exclusive knowledge"
+      },
+      "hanbali": {
+        "similar_to_shafii": "Generally two men; women in financial and specialized matters",
+        "strict_in_hudud": "Two men only for criminal hadd cases"
+      }
+    },
+    "modern_applications": {
+      "documentation": "Written contracts remain standard, now electronic signatures accepted by many scholars",
+      "expert_witnesses": "Expanded to include many fields - forensics, medicine, engineering, digital evidence",
+      "women_testimony": "Contemporary context where women are equally involved in commerce; some scholars argue 2:282 rationale no longer applies to all situations",
+      "digital_evidence": "Scholars discuss admissibility of video, audio, electronic records",
+      "international_law": "Islamic courts may accept foreign court judgments with proper authentication"
+    }
+  },
+  "relationship_to_previous_law": {
+    "mosaic_law": {
+      "connection": "Torah requires witnesses (Deuteronomy 19:15 - two or three witnesses)",
+      "similarities": "Both require multiple witnesses, prohibit false testimony (Ninth Commandment)",
+      "differences": "Islam provided more detailed procedural rules and documentation requirements"
+    },
+    "universal_principle": "All divine laws prohibited false testimony and required justice in judgment"
+  },
+  "theological_significance": {
+    "testimony_as_amanah": "Testimony is a trust from Allah - witness carries responsibility for truth",
+    "connection_to_justice": "Entire Islamic legal system depends on truthful testimony",
+    "day_of_judgment": "On Yawm al-Qiyamah, witnesses will be called to account for their testimony",
+    "spiritual_weight": "Prophet's ﷺ agitation when mentioning false testimony shows its grave spiritual danger"
+  },
+  "special_topics": {
+    "womens_testimony_clarification": {
+      "quranic_verse": "2:282 specifies two women for one man in financial transactions with rationale given",
+      "context": "7th century Arabia, women generally not involved in commerce",
+      "rationale_stated": "So that if one forgets, the other can remind her - about practical memory in unfamiliar domain",
+      "not_general_deficiency": "Not a statement on women's general intelligence or reliability",
+      "exclusive_matters": "Women's sole testimony accepted in matters only they can witness",
+      "scholarly_discussions": "Contemporary scholars discuss whether 2:282 rationale applies when women are equally involved in commerce",
+      "respect_for_wisdom": "Traditional interpretation should be respected while acknowledging scholars' ongoing ijtihad for contemporary contexts"
+    },
+    "four_witnesses_for_zina": {
+      "extremely_high_bar": "Four witnesses who saw explicit act of penetration",
+      "purpose": "Protect honor, privacy, prevent false accusations",
+      "practical_effect": "Nearly impossible to prove unless done publicly and shamelessly",
+      "alternative": "Confession (which can be retracted) or lian procedure for spouses",
+      "wisdom": "Islam prefers concealing sins (even if known privately) over public prosecution except in flagrant cases"
+    }
+  },
+  "related_commits": [
+    "qisas-retaliation-law",
+    "hudud-punishments",
+    "inheritance-legislation",
+    "marriage-legislation"
+  ],
+  "branch": "main",
+  "tags": ["muhammad-v1", "fiqh", "legal-procedure", "medinan"],
+  "research_notes": {
+    "confidence": "absolute",
+    "primary_sources": "Explicit Quranic legislation (especially 2:282, longest verse) and mutawatir hadith",
+    "scholarly_consensus": "Ijma' on fundamental principles; differences in application details",
+    "key_insight": "The stringent witness requirements, especially four for adultery, show Islam prioritizes protecting honor and preventing false accusations over ease of prosecution. The emphasis on documentation (2:282) was revolutionary for preventing disputes.",
+    "sensitive_topic": "Women's testimony verse (2:282) requires careful explanation of context and rationale to avoid misunderstanding",
+    "practical_importance": "These rules form the foundation of Islamic judicial system - no legal case can proceed without proper understanding of evidentiary rules",
+    "modern_relevance": "Contemporary Islamic courts still apply these principles while adapting to modern evidence types (digital, forensic, etc.)"
+  }
+}

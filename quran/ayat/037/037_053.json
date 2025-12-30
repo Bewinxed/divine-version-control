@@ -1,0 +1,54 @@
+{
+  "id": "37:53",
+  "surah_number": 37,
+  "ayah_number": 53,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "أَءِذَا مِتْنَا وَكُنَّا تُرَابًا وَعِظَـٰمًا أَءِنَّا لَمَدِينُونَ",
+    "arabic_simple": "أَءِذَا مِتْنَا وَكُنَّا تُرَابًا وَعِظَـمًا أَءِنَّا لَمَدِينُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "That when we have died and become dust and bones, we will indeed be recompensed?'\"",
+    "en_pickthall": "Can we, when we are dead and have become mere dust and bones - can we (then) verily be brought to book?",
+    "en_yusuf_ali": "\"'When we die and become dust and bones, shall we indeed receive rewards and punishments?'\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 56,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

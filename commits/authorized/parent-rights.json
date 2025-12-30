@@ -1,0 +1,233 @@
+{
+  "id": "parent-rights",
+  "title": "Rights of Parents - Birr al-Walidayn",
+  "category": "ethics/fiqh",
+  "type": "confirmation",
+  "prophet": "muhammad",
+  "revelation_source": "quran",
+  "chronology": {
+    "meccan_and_medinan": true,
+    "note": "Emphasized throughout both Meccan and Medinan periods"
+  },
+  "parent_commits": ["seal-of-prophethood"],
+  "description": "Obligation to honor, respect, obey (in lawful matters), and care for parents, especially in old age. This is a confirmation and strong emphasis of a principle present in all previous scriptures, elevated to the highest rank after worship of Allah alone.",
+  "summary": "Islamic law confirms and emphasizes the rights of parents over children, making kindness to parents obligatory and disobedience a major sin. The command to honor parents is consistently mentioned immediately after the command to worship Allah alone, indicating its supreme importance in the moral hierarchy.",
+  "legal_rulings": {
+    "primary_obligations": [
+      "Show kindness and respect to both parents equally",
+      "Speak gently to them, especially in old age",
+      "Never say 'uff' (expression of annoyance) or rebuke them",
+      "Make du'a for them, especially after their death",
+      "Provide for their needs if they are in need",
+      "Obey them in lawful matters",
+      "Maintain their honor after death by honoring their friends"
+    ],
+    "prohibitions": [
+      "Speaking harshly to parents",
+      "Disobeying them in permissible matters",
+      "Abandoning them in old age",
+      "Causing them distress"
+    ],
+    "special_cases": [
+      "Mother's rights are emphasized three times over father's in hadith",
+      "Obedience to parents is NOT required if they command shirk or sin",
+      "Kindness to parents remains obligatory even if they are non-Muslim",
+      "Rights extend to parents-in-law in some matters"
+    ],
+    "legal_consequences": [
+      "Disobedience to parents (uquq al-walidayn) is a major sin (kabira)",
+      "Righteousness to parents is among the best deeds",
+      "Paradise is gained through their pleasure; Hell through their anger"
+    ]
+  },
+  "evidence": {
+    "quran": [
+      {
+        "surah": 17,
+        "ayah": "23-24",
+        "arabic": "وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا ۚ إِمَّا يَبْلُغَنَّ عِندَكَ الْكِبَرَ أَحَدُهُمَا أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَا أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا * وَاخْفِضْ لَهُمَا جَنَاحَ الذُّلِّ مِنَ الرَّحْمَةِ وَقُل رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+        "translation": "And your Lord has decreed that you not worship except Him, and to parents, good treatment. Whether one or both of them reach old age [while] with you, say not to them [so much as], 'uff,' and do not repel them but speak to them a noble word. And lower to them the wing of humility out of mercy and say, 'My Lord, have mercy upon them as they brought me up [when I was] small.'",
+        "context": "Meccan surah - fundamental moral directive",
+        "significance": "Parents' rights mentioned immediately after tawheed, showing their rank"
+      },
+      {
+        "surah": 31,
+        "ayah": "14-15",
+        "arabic": "وَوَصَّيْنَا الْإِنسَانَ بِوَالِدَيْهِ حَمَلَتْهُ أُمُّهُ وَهْنًا عَلَىٰ وَهْنٍ وَفِصَالُهُ فِي عَامَيْنِ أَنِ اشْكُرْ لِي وَلِوَالِدَيْكَ إِلَيَّ الْمَصِيرُ * وَإِن جَاهَدَاكَ عَلَىٰ أَن تُشْرِكَ بِي مَا لَيْسَ لَكَ بِهِ عِلْمٌ فَلَا تُطِعْهُمَا ۖ وَصَاحِبْهُمَا فِي الدُّنْيَا مَعْرُوفًا",
+        "translation": "And We have enjoined upon man [care] for his parents. His mother carried him, [increasing her] in weakness upon weakness, and his weaning is in two years. Be grateful to Me and to your parents; to Me is the [final] destination. But if they endeavor to make you associate with Me that of which you have no knowledge, do not obey them but accompany them in [this] world with appropriate kindness.",
+        "context": "Meccan - Luqman's wisdom",
+        "significance": "Shows limit of obedience (not in shirk) but kindness remains obligatory"
+      },
+      {
+        "surah": 46,
+        "ayah": "15",
+        "arabic": "وَوَصَّيْنَا الْإِنسَانَ بِوَالِدَيْهِ إِحْسَانًا ۖ حَمَلَتْهُ أُمُّهُ كُرْهًا وَوَضَعَتْهُ كُرْهًا",
+        "translation": "And We have enjoined upon man, to his parents, good treatment. His mother carried him with hardship and gave birth to him with hardship.",
+        "context": "Meccan - emphasis on mother's sacrifice",
+        "significance": "Highlights mother's unique suffering and thus special rights"
+      },
+      {
+        "surah": 2,
+        "ayah": "83",
+        "arabic": "وَإِذْ أَخَذْنَا مِيثَاقَ بَنِي إِسْرَائِيلَ لَا تَعْبُدُونَ إِلَّا اللَّهَ وَبِالْوَالِدَيْنِ إِحْسَانًا",
+        "translation": "And [recall] when We took the covenant from the Children of Israel, [enjoining upon them], 'Do not worship except Allah; and to parents do good...'",
+        "context": "Medinan - showing this was in previous scriptures",
+        "significance": "Confirms this obligation existed in Torah/previous revelations"
+      },
+      {
+        "surah": 4,
+        "ayah": "36",
+        "arabic": "وَاعْبُدُوا اللَّهَ وَلَا تُشْرِكُوا بِهِ شَيْئًا ۖ وَبِالْوَالِدَيْنِ إِحْسَانًا",
+        "translation": "Worship Allah and associate nothing with Him, and to parents do good...",
+        "context": "Medinan - comprehensive social obligations",
+        "significance": "Again paired with tawheed as second most important obligation"
+      }
+    ],
+    "hadith": [
+      {
+        "source": "Sahih Bukhari",
+        "book": "78",
+        "number": "2",
+        "narrator": "Abdullah ibn Mas'ud",
+        "text": "I asked the Prophet ﷺ, 'Which deed is most beloved to Allah?' He said, 'Prayer at its proper time.' I asked, 'Then what?' He said, 'Kindness to parents.' I asked, 'Then what?' He said, 'Jihad in the way of Allah.'",
+        "grading": "Sahih",
+        "significance": "Birr al-walidayn ranks second only to salah, above even jihad"
+      },
+      {
+        "source": "Sahih Muslim",
+        "book": "32",
+        "number": "6180",
+        "narrator": "Abu Hurairah",
+        "text": "A man came to the Prophet ﷺ and said, 'O Messenger of Allah, who is most deserving of my good companionship?' He said, 'Your mother.' The man asked, 'Then who?' He said, 'Your mother.' The man asked again, 'Then who?' He said, 'Your mother.' The man asked again, 'Then who?' He said, 'Your father.'",
+        "grading": "Sahih",
+        "significance": "Mother's rights are three times that of father due to her unique hardships"
+      },
+      {
+        "source": "Sahih Bukhari",
+        "book": "78",
+        "number": "3",
+        "narrator": "Abu Bakrah",
+        "text": "The Prophet ﷺ said, 'Should I not inform you of the greatest of sins?' (repeated three times). We said, 'Yes, O Messenger of Allah.' He said, 'Associating partners with Allah, and disobedience to parents.'",
+        "grading": "Sahih",
+        "significance": "Uquq al-walidayn listed as major sin alongside shirk"
+      },
+      {
+        "source": "Sahih Muslim",
+        "book": "45",
+        "number": "6500",
+        "narrator": "Abu Hurairah",
+        "text": "The Prophet ﷺ said, 'May he be humiliated! May he be humiliated! May he be humiliated!' It was said, 'Who, O Messenger of Allah?' He said, 'The one who sees his parents, one or both of them, reach old age, and does not enter Paradise [by serving them].'",
+        "grading": "Sahih",
+        "significance": "Service to aging parents is a guaranteed path to Paradise"
+      },
+      {
+        "source": "Sunan Ibn Majah",
+        "number": "3662",
+        "narrator": "Asma bint Abu Bakr",
+        "text": "Asma said, 'My mother, who was a polytheist, came to me during the time of the Prophet ﷺ. I asked the Prophet ﷺ, 'My mother has come to me and she desires to visit. Shall I maintain relations with her?' He said, 'Yes, maintain relations with your mother.'",
+        "grading": "Sahih (authenticated by al-Albani)",
+        "significance": "Kindness to parents obligatory even if they are non-Muslim"
+      }
+    ],
+    "scholarly_notes": [
+      {
+        "source": "Ibn Kathir",
+        "reference": "Tafsir Ibn Kathir 17:23-24",
+        "note": "The scholars are unanimous that kindness to parents is among the greatest obligations after belief in Allah. Allah paired it with His own right (worship) in over ten places in the Quran, indicating that after the right of Allah, nothing is greater than the right of parents."
+      },
+      {
+        "source": "Al-Nawawi",
+        "reference": "Sharh Sahih Muslim - Book of Birr",
+        "note": "The mother's right is greater because of the hardships she uniquely endures: carrying the child, giving birth, nursing, and nurturing in early childhood. The father's right is great due to his striving to provide and protect, but the mother's physical and emotional sacrifice is unmatched."
+      },
+      {
+        "source": "Ibn Hajar al-Asqalani",
+        "reference": "Fath al-Bari 10/402",
+        "note": "The prohibition of saying 'uff' extends by analogy to anything greater than it - any harsh word, any raising of voice, any action of disrespect. The scholars say if 'uff' is prohibited, then hitting them is prohibited by greater reason."
+      }
+    ]
+  },
+  "relationship_to_previous_law": {
+    "mosaic_law": {
+      "connection": "Ten Commandments include 'Honor your father and mother' (Exodus 20:12)",
+      "quranic_reference": "2:83 - mentions this was in the covenant with Bani Israel",
+      "nature": "confirmation",
+      "islamic_enhancement": "Islam added specific details about care in old age, prohibition of even minor expressions of annoyance, and emphasis on mother's greater right"
+    },
+    "injeel_law": {
+      "connection": "Isa عليه السلام affirmed this commandment (Mark 7:10-13, Matthew 15:4-6)",
+      "islamic_perspective": "Islam confirms what Isa taught and condemns those who found ways to avoid caring for parents (as mentioned in the Gospel critique of Corban practice)"
+    },
+    "universal_principle": "This is among the laws that have never been abrogated from the time of Adam - it is part of fitrah (natural disposition) and has been emphasized by every prophet"
+  },
+  "practical_application": {
+    "during_parents_life": [
+      "Speak gently and respectfully at all times",
+      "Provide financial support if they are in need",
+      "Spend time with them, especially if elderly",
+      "Seek their counsel and approval in major decisions (marriage, etc.)",
+      "Never raise your voice or show annoyance",
+      "Prioritize their needs over your own comfort",
+      "Make du'a for them regularly"
+    ],
+    "after_parents_death": [
+      "Continue making du'a for their forgiveness and mercy",
+      "Give charity on their behalf",
+      "Fulfill any vows they made",
+      "Maintain ties with their friends and loved ones",
+      "Honor their memory",
+      "Visit their graves and pray for them"
+    ],
+    "conflict_resolution": [
+      "If parents command something forbidden: respectfully decline but remain kind",
+      "If parents oppose a sunnah: try to please them without abandoning sunnah if possible",
+      "If parents are unjust to you: be patient and do not sever ties",
+      "If conflict between wife and mother: seek balance, be just, maintain kindness to both"
+    ]
+  },
+  "fiqh_details": {
+    "schools_consensus": "All four madhahib agree on the obligation of kindness to parents and the prohibition of disobedience",
+    "areas_of_difference": [
+      "Extent of financial obligation upon children (when parents are capable vs. in need)",
+      "Whether obedience extends to choice of spouse (if both are suitable)",
+      "Details of travel permission when parents object without valid reason"
+    ],
+    "priority_questions": [
+      "Prayer vs. serving parents: Prayer is obligatory, but caring for their immediate needs can take precedence over voluntary worship",
+      "Jihad vs. parents: If parents forbid you from voluntary jihad, their right takes precedence (established in sahih hadith)",
+      "Hajj vs. parents: If parents are in genuine need of care, their right may delay hajj"
+    ]
+  },
+  "theological_significance": {
+    "why_emphasized": [
+      "Parents are the cause of your existence after Allah",
+      "They are the means by which Allah's mercy reached you in childhood",
+      "Gratitude to Allah requires gratitude to the means He used",
+      "The family unit is the foundation of righteous society",
+      "Honoring the chain of generations honors the chain of revelation"
+    ],
+    "connection_to_tawheed": "The pairing of parents' rights with Allah's right teaches that ultimate authority belongs to Allah, but He has delegated limited authority to parents. We obey parents because Allah commanded it, not because they are divine - hence limits on obedience when they command sin."
+  },
+  "modern_applications": [
+    "Care for aging parents in era of nursing homes - Islamic preference is to keep them in the home",
+    "Supporting parents financially even if they have savings but you are wealthy",
+    "Digital era: calling/visiting parents regularly, not just texting",
+    "Immigration: maintaining ties even when living abroad",
+    "Career decisions: considering parents' reasonable input",
+    "Mental health of elderly parents: addressing their loneliness and depression"
+  ],
+  "related_commits": [
+    "ten-commandments",
+    "neighbor-rights",
+    "kinship-ties"
+  ],
+  "branch": "main",
+  "tags": ["muhammad-v1", "ethics", "family-law", "meccan", "medinan"],
+  "research_notes": {
+    "confidence": "absolute",
+    "primary_sources": "Quran (multiple surahs), Mutawatir meaning in hadith",
+    "scholarly_consensus": "Ijma' on obligation",
+    "chronological_note": "This teaching appears throughout the Meccan and Medinan periods, showing its fundamental importance",
+    "key_insight": "The progression from 'worship Allah alone' to 'be kind to parents' in multiple ayat shows this is the second pillar of Islamic ethics after tawheed itself"
+  }
+}

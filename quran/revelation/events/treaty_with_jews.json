@@ -1,0 +1,239 @@
+{
+  "id": "rev-constitution-madinah",
+  "ayah_ids": [
+    "2:40", "2:41", "2:47", "2:83", "2:84", "2:85",
+    "3:64",
+    "5:1", "5:12", "5:13",
+    "8:56", "8:58",
+    "9:4", "9:7",
+    "16:91", "16:92",
+    "49:13"
+  ],
+
+  "event": "Constitution of Madinah - The First Islamic Social Contract",
+  "event_arabic": "صحيفة المدينة - الوثيقة الدستورية الأولى",
+
+  "date": {
+    "hijri": "1 AH (shortly after Hijrah)",
+    "gregorian": "622 CE",
+    "precision": "year_known"
+  },
+
+  "location": "Madinah al-Munawwarah (formerly Yathrib)",
+
+  "context": "When Prophet Muhammad migrated from Makkah to Madinah in 622 CE, he found a city divided by tribal conflicts, particularly between the two main Arab tribes (Aws and Khazraj) who had been engaged in cycles of warfare for generations. Additionally, three major Jewish tribes (Banu Qaynuqa, Banu Nadir, and Banu Qurayza) lived in and around Madinah, along with smaller Jewish clans. Various pagan Arab families also resided there. Rather than imposing rule by force, the Prophet established the Constitution of Madinah (Sahifat al-Madinah or Dustur al-Madinah) - arguably the world's first written constitution - which created a pluralistic city-state based on mutual rights, obligations, and religious freedom. This document represented a revolutionary approach to governance, establishing the concept of citizenship based on residence and agreement rather than tribal or religious identity alone.",
+
+  "triggered_by": "The need to establish peace, security, and a functional political system in the diverse and previously conflict-ridden city of Madinah",
+
+  "key_figures": [
+    "Prophet Muhammad ﷺ - author and guarantor of the Constitution",
+    "The Muhajirun (emigrants from Makkah) - party to the agreement",
+    "The Aws tribe of Madinah - party to the agreement",
+    "The Khazraj tribe of Madinah - party to the agreement",
+    "Banu Qaynuqa (Jewish tribe) - party to the agreement",
+    "Banu Nadir (Jewish tribe) - party to the agreement",
+    "Banu Qurayza (Jewish tribe) - party to the agreement",
+    "Various smaller Jewish clans - parties to the agreement",
+    "Pagan Arab families still residing in Madinah"
+  ],
+
+  "document_details": {
+    "alternative_names": [
+      "Sahifat al-Madinah (صحيفة المدينة) - The Document of Madinah",
+      "Dustur al-Madinah (دستور المدينة) - The Constitution of Madinah",
+      "Wathiqat al-Madinah (وثيقة المدينة) - The Charter of Madinah",
+      "Mithaq al-Madinah (ميثاق المدينة) - The Covenant of Madinah"
+    ],
+
+    "historical_significance": "The twentieth-century Islamic scholar Dr. Muhammad Hamidullah described it as the world's first written constitution. It is widely considered to be one of the first written constitutions of mankind, predating the Magna Carta (1215 CE) by nearly 600 years.",
+
+    "sources_of_text": "The text was recorded by Ibn Ishaq (d. 151 AH/768 CE) in his famous Sirah (biography of the Prophet) and also by Abu Ubayd al-Qasim ibn Sallam (d. 224 AH/838 CE). The document has been preserved through these classical Islamic sources.",
+
+    "structure": "The Constitution consists of 47 clauses (in some arrangements, 52 clauses) covering various aspects of governance, law, and inter-communal relations.",
+
+    "population_covered": "It applied to approximately 10,000+ citizens living in Madinah at that time. The demographic breakdown was roughly: 45-55% pagan Arabs, 30-40% Jews, and only about 15% Muslims at the start of this treaty."
+  },
+
+  "key_provisions": {
+    "category_1_ummah_concept": {
+      "revolutionary_idea": "The Constitution established a new political entity called the 'Ummah' - a political community based on covenant rather than blood kinship.",
+      "inclusive_definition": "One of the Constitution's most interesting aspects was the inclusion of the Jewish tribes in the Ummah. Although the Jewish tribes were 'one community with the believers' (ummah wahidah ma'a al-mu'minin), they also 'have their religion and the Muslims have theirs.'",
+      "citizenship_principle": "This created a form of citizenship that transcended tribal and religious boundaries while respecting distinct religious identities - a remarkably modern concept for the 7th century.",
+      "clause_example": "'The Jews of Banu 'Awf are one community (ummah) with the believers. The Jews have their religion (din) and the Muslims have their religion.'"
+    },
+
+    "category_2_religious_freedom": {
+      "guaranteed_rights": "Among the rights guaranteed were freedom of religion and worship, freedom of speech, and freedom for each community to make its own laws and be subject to them.",
+      "explicit_protection": "Several clauses deal with the relationship between the Muslim community and the Jewish tribes, stating that each group has a right to practice its religion freely without interference.",
+      "no_forced_conversion": "The document did not require religious conformity. Jews, Christians, and Muslims all maintained their distinct religious identities and practices.",
+      "historical_context": "The Covenant of Medina was the first political document in history to establish religious freedom and pluralism as a fundamental constitutional right.",
+      "quranic_basis": "This aligns with Quranic verses like 2:256 'There is no compulsion in religion' and 49:13 'O mankind, We have created you from male and female and made you peoples and tribes that you may know one another.'"
+    },
+
+    "category_3_mutual_defense": {
+      "collective_security": "The Constitution established mutual defense obligations: 'It is for the Jews to bear their expenses and for the Muslims to bear their expenses. They shall help one another against whoever wars against the people of this document.'",
+      "external_threats": "All parties agreed to defend Madinah collectively against external aggression, particularly from the Quraysh of Makkah who were hostile to the Muslims.",
+      "internal_peace": "The agreement also prohibited fighting between signatory groups: 'The believers shall not leave anyone destitute among them by not paying his redemption money or blood money in kindness.'",
+      "asylum_provision": "The Constitution provided for protection of those seeking refuge in Madinah, with responsibilities clearly delineated."
+    },
+
+    "category_4_legal_framework": {
+      "dispute_resolution": "The Constitution established Prophet Muhammad as the final arbiter of disputes: 'Whenever you differ about a matter it must be referred to Allah and to Muhammad.'",
+      "communal_autonomy": "Each community could apply its own religious law internally while submitting to the Prophet's arbitration for inter-communal disputes.",
+      "justice_system": "The document established principles of justice, prohibiting oppression and murder, and requiring payment of blood money (diya) for accidental killings.",
+      "collective_responsibility": "Tribes were collectively responsible for the actions of their members, particularly regarding blood money and security."
+    },
+
+    "category_5_economic_provisions": {
+      "expense_sharing": "The document specified: 'The Jews shall bear the burden of their expenses and the Muslims theirs.'",
+      "war_expenditure": "Financial obligations for defensive wars were specified, with each community responsible for equipping and supporting its fighters.",
+      "property_rights": "The Constitution protected property rights and established rules for commerce and trade between communities.",
+      "ransom_of_captives": "Provisions were made for the ransoming of captives, with communities responsible for freeing their own members."
+    },
+
+    "category_6_treaty_obligations": {
+      "no_separate_peace": "'The Jews must pay [their share of expenses] along with the believers so long as they are at war. The peace of the believers is indivisible. No separate peace shall be made when believers are fighting in the way of Allah.'",
+      "prohibition_of_treachery": "The Constitution prohibited making separate treaties with enemies of the Ummah or harboring criminals and fugitives.",
+      "quraysh_exclusion": "A key provision was that no signatory could grant asylum to Quraysh of Makkah (the primary enemies of Muslims) or their allies without permission.",
+      "oath_binding": "The document emphasized that oaths and pledges were sacred and binding before Allah."
+    },
+
+    "category_7_social_order": {
+      "prohibition_of_violence": "Murder and violence within Madinah were strictly prohibited: 'A believer shall not kill a believer for the sake of an unbeliever, nor shall he help an unbeliever against a believer.'",
+      "blood_feuds_ended": "The Constitution aimed to end the cycles of tribal blood feuds that had plagued Madinah (Yathrib) for generations.",
+      "protection_of_weak": "Special provisions protected orphans, women, and the economically vulnerable.",
+      "neighborhood_rights": "The document established rights and responsibilities of neighbors toward each other, regardless of religious affiliation."
+    }
+  },
+
+  "treaty_violations_and_consequences": {
+    "pattern_of_violations": "Despite the comprehensive and fair nature of the Constitution, all three major Jewish tribes eventually violated its terms through different means:",
+
+    "banu_qaynuqa_violation": {
+      "date": "2 AH / 624 CE",
+      "violation": "Sexual harassment of a Muslim woman in their marketplace, followed by murder of a Muslim man, breaking the peace and security provisions of the Constitution.",
+      "consequence": "Expulsion from Madinah after siege and surrender.",
+      "constitutional_basis": "Violated clauses regarding maintaining internal peace and security."
+    },
+
+    "banu_nadir_violation": {
+      "date": "4 AH / 625 CE",
+      "violation": "Assassination plot against Prophet Muhammad - attempting to drop a rock on him during his visit to request blood-money assistance.",
+      "consequence": "Expulsion from Madinah after siege.",
+      "constitutional_basis": "Violated mutual non-aggression and the Prophet's role as leader and arbiter."
+    },
+
+    "banu_qurayza_violation": {
+      "date": "5 AH / 627 CE",
+      "violation": "High treason during the Battle of Khandaq (Trench) - secretly allying with the Quraysh-led coalition attacking Madinah, planning to attack Muslims from within during the siege.",
+      "consequence": "Execution of adult male fighters (approximately 600-900), enslavement of women and children, according to judgment of Sa'd ibn Mu'adh applying Jewish law (Torah).",
+      "constitutional_basis": "Violated the mutual defense clause and prohibition against aiding enemies - the most serious possible violation during wartime."
+    },
+
+    "scholarly_debate": "Some modern scholars, including Goto, argue that the main Jewish tribes (Nadir, Qurayza, and Qaynuqa) may not have been direct parties to the initial Constitution, but rather had separate bilateral agreements with the Prophet. However, the mainstream position holds that they were included in the broader constitutional framework."
+  },
+
+  "quranic_foundations": {
+    "treaty_sanctity": {
+      "verse_5_1": "'O you who have believed, fulfill [all] contracts.' - Establishing the fundamental Islamic principle that agreements must be honored.",
+      "verse_16_91": "'And fulfill the covenant of Allah when you have taken it, [O believers], and do not break oaths after their confirmation while you have made Allah a witness over you.' - Emphasizing the sacred nature of oaths and treaties.",
+      "verse_9_4": "'Excepted are those with whom you made a treaty among the polytheists and then they have not been deficient toward you in anything or supported anyone against you; so complete for them their treaty until their term.' - Requiring fulfillment of treaties as long as the other party upholds them."
+    },
+
+    "interfaith_relations": {
+      "verse_3_64": "'Say, O People of the Scripture, come to a word that is equitable between us and you - that we will not worship except Allah and not associate anything with Him and not take one another as lords instead of Allah.' - Calling to common ground with Jews and Christians.",
+      "verse_2_83": "Covenant with Children of Israel: 'Worship none but Allah, and be good to parents, and to kindred, and to orphans, and to the needy, and speak kindly to mankind; and establish worship and pay the poor-due.' - Shared ethical principles."
+    },
+
+    "justice_and_rights": {
+      "verse_5_8": "'O you who have believed, be persistently standing firm for Allah, witnesses in justice, and do not let the hatred of a people prevent you from being just. Be just; that is nearer to righteousness.' - Justice even toward enemies.",
+      "verse_4_58": "'Indeed, Allah commands you to render trusts to whom they are due and when you judge between people to judge with justice.' - Establishing judicial principles."
+    },
+
+    "community_unity": {
+      "verse_49_13": "'O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allah is the most righteous of you.' - Basis for multi-ethnic, multi-tribal community.",
+      "verse_8_58": "'If you fear from a people betrayal, throw [their treaty] back to them, [putting you] on equal terms. Indeed, Allah does not like traitors.' - Permission to end treaties when betrayal is evident."
+    }
+  },
+
+  "sources": [
+    {
+      "type": "historical",
+      "reference": "Constitution of Medina - Wikipedia",
+      "text": "Comprehensive overview of the Constitution, its contents, and historical significance.",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_Medina"
+    },
+    {
+      "type": "scholarly",
+      "reference": "Britannica - Constitution of Medina",
+      "text": "Encyclopedia entry on the treaty as foundational Islamic legal document.",
+      "url": "https://www.britannica.com/topic/Constitution-of-Medina"
+    },
+    {
+      "type": "scholarly",
+      "reference": "Yaqeen Institute - The Constitution of Medina: Translation, Commentary, and Meaning Today",
+      "text": "Detailed scholarly analysis with full translation and contemporary relevance.",
+      "url": "https://yaqeeninstitute.org/read/paper/the-constitution-of-medina-translation-commentary-and-meaning-today"
+    },
+    {
+      "type": "scholarly",
+      "reference": "RSIS - Religious Pluralism and Peace: Lessons from the Medina Charter",
+      "text": "Analysis of the Constitution's approach to religious pluralism and peaceful coexistence.",
+      "url": "https://rsis.edu.sg/rsis-publication/srp/co16035-religious-pluralism-and-peace-lessons-from-the-medina-charter/"
+    },
+    {
+      "type": "historical",
+      "reference": "Brown University - Constitution of Medina",
+      "text": "Academic translation and historical context from Joukowsky Institute.",
+      "url": "https://www.brown.edu/Departments/Joukowsky_Institute/courses/islamiccivilizations/7967.html"
+    },
+    {
+      "type": "scholarly",
+      "reference": "SoundVision - The Constitution of Madinah",
+      "text": "Islamic educational resource on the Constitution's principles and implementation.",
+      "url": "https://www.soundvision.com/article/the-constitution-of-madinah"
+    },
+    {
+      "type": "scholarly",
+      "reference": "História Islâmica - The Constitution of Medina: Islam's First Legislative Treaty",
+      "text": "Historical analysis of the Constitution as a legislative document.",
+      "url": "https://historiaislamica.com/en/the-constitution-of-medina-islams-first-legislative-treaty/"
+    },
+    {
+      "type": "scholarly",
+      "reference": "Oxford Bibliographies - The Constitution of Medina",
+      "text": "Scholarly bibliography and overview of academic research on the Constitution.",
+      "url": "https://www.oxfordbibliographies.com/display/document/obo-9780195390155/obo-9780195390155-0209.xml"
+    },
+    {
+      "type": "classical",
+      "reference": "Ibn Ishaq - Sirat Rasul Allah",
+      "text": "The earliest and most comprehensive biography of the Prophet, which preserves the text of the Constitution.",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_Medina"
+    },
+    {
+      "type": "classical",
+      "reference": "Abu Ubayd al-Qasim ibn Sallam - Kitab al-Amwal",
+      "text": "Classical Islamic work that also preserves the text of the Constitution.",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_Medina"
+    }
+  ],
+
+  "scholarly_notes": "The Constitution of Madinah represents a watershed moment in political philosophy and practice. Dr. Muhammad Hamidullah's designation of it as 'the world's first written constitution' is accepted by many scholars. The document's revolutionary aspects include: (1) Citizenship based on covenant rather than kinship, (2) Explicit religious freedom as a constitutional right, (3) Pluralistic governance accommodating different legal systems, (4) Collective security arrangements, (5) Written codification of rights and obligations, (6) Judicial arbitration system. The fact that it was established in 622 CE makes it nearly 600 years older than the Magna Carta and represents sophisticated political thinking often associated with much later periods. However, the term 'constitution' can be somewhat anachronistic, as the document primarily deals with tribal matters, warfare, blood-wit, ransoming, and war expenditure rather than governmental structure in the modern sense. Nonetheless, its comprehensive approach to creating a functional, pluralistic political community is remarkable.",
+
+  "theological_significance": "From an Islamic theological perspective, the Constitution demonstrates several key principles: (1) Treaties and covenants are sacred obligations before Allah, (2) Justice must be established for all, regardless of religion, (3) Religious freedom is a fundamental right, not a concession, (4) The Muslim community (Ummah) can include non-Muslims in a political sense while maintaining distinct religious identities, (5) The Prophet's role as both spiritual leader and political arbiter, (6) Islam's compatibility with pluralism and diversity. The subsequent violations by the Jewish tribes, each through different means and receiving proportional responses, demonstrate that Islam judges actions and behaviors, not religious identities. The fact that each tribe independently violated the treaty through serious breaches (harassment/murder, assassination attempt, wartime treason) shows these were not religious persecutions but responses to specific violations.",
+
+  "legal_implications": "The Constitution established precedents that would influence Islamic law for centuries: (1) The concept of dhimma (protected minority status) for People of the Book, (2) Mutual defense obligations between Muslims and non-Muslim citizens, (3) Financial responsibilities (jizya) in exchange for protection and exemption from military service, (4) Each community maintaining its own religious law for internal matters, (5) Central arbitration for inter-communal disputes, (6) Collective tribal responsibility for individual actions, (7) Sanctity of treaties and severe consequences for violations. These principles would later be codified in Islamic jurisprudence as the Muslim community expanded beyond Arabia.",
+
+  "historical_impact": "The Constitution's immediate impact was transforming Madinah from a city torn by tribal warfare into a functional, peaceful polity. It ended the generations-long conflict between Aws and Khazraj, established the Muhajirun as equal members of the community, and created a framework for coexistence among Muslims, Jews, and pagans. Its longer-term impact includes: (1) Model for Islamic governance in diverse societies, (2) Precedent for treaty-making and international relations in Islam, (3) Evidence of Islam's capacity for pluralism and tolerance, (4) Framework for minority rights in Muslim-majority states. The eventual breakdown of relations with the Jewish tribes - through their own violations - does not negate the Constitution's vision but rather demonstrates the consequences of treaty-breaking in a context where survival depended on unity against external threats (Quraysh).",
+
+  "modern_relevance": "Contemporary Muslim scholars and politicians frequently reference the Constitution of Madinah when discussing: (1) Islamic approaches to religious pluralism, (2) Rights of minorities in Muslim-majority countries, (3) Islamic political philosophy and governance, (4) Interfaith dialogue and cooperation, (5) Citizenship in Islamic states. The document provides historical precedent for Muslims living peacefully in multi-religious societies and for accommodating religious diversity within Islamic legal frameworks. However, debates continue about the applicability of 7th-century tribal agreements to modern nation-states.",
+
+  "interfaith_significance": "For interfaith relations, the Constitution demonstrates: (1) The Prophet Muhammad's willingness to create inclusive political structures, (2) Early Islam's accommodation of religious diversity, (3) The possibility of Muslims and Jews living together under a common political framework while maintaining distinct religious identities, (4) The importance of honoring agreements even with those of different faiths. The subsequent conflicts arose from specific treaty violations, not from the mere fact of religious difference. This historical reality complicates simplistic narratives of either inevitable Muslim-Jewish conflict or idealized perfect harmony.",
+
+  "critique_and_debates": "Modern scholars debate several aspects: (1) Whether the Constitution is a single document or a compilation of multiple agreements over time, (2) The extent to which the three main Jewish tribes were parties to it versus having separate bilateral treaties, (3) How much the document reflects 7th-century Arabian tribal customs versus distinctly Islamic innovations, (4) The degree to which it can be called a 'constitution' in the modern sense versus a treaty or charter, (5) Its applicability to modern contexts. Despite these debates, there is broad consensus on its historical authenticity and significance as a foundational document of early Islam.",
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete"
+}

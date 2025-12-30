@@ -1,0 +1,54 @@
+{
+  "id": "78:29",
+  "surah_number": 78,
+  "ayah_number": 29,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَكُلَّ شَىْءٍ أَحْصَيْنَـٰهُ كِتَـٰبًا",
+    "arabic_simple": "وَكُلَّ شَىْءٍ أَحْصَيْنَـهُ كِتَـبًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "But all things We have enumerated in writing.",
+    "en_pickthall": "Everything have We recorded in a Book.",
+    "en_yusuf_ali": "And all things have We preserved on record."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 80,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

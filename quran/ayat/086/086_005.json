@@ -1,0 +1,54 @@
+{
+  "id": "86:5",
+  "surah_number": 86,
+  "ayah_number": 5,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَلْيَنظُرِ ٱلْإِنسَـٰنُ مِمَّ خُلِقَ",
+    "arabic_simple": "فَلْيَنظُرِ ٱلْإِنسَـنُ مِمَّ خُلِقَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "So let man observe from what he was created.",
+    "en_pickthall": "So let man consider from what he is created.",
+    "en_yusuf_ali": "Now let man but think from what he is created!"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 36,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

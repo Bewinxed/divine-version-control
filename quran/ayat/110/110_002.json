@@ -1,0 +1,62 @@
+{
+  "id": "110:2",
+  "surah_number": 110,
+  "ayah_number": 2,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًا",
+    "arabic_simple": "وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And you see the people entering into the religion of Allāh in multitudes,",
+    "en_pickthall": "And thou seest mankind entering the religion of Allah in troops,",
+    "en_yusuf_ali": "And thou dost see the people enter Allah's Religion in crowds,"
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 114,
+    "asbab_al_nuzul": "Part of the last complete surah. Describes people entering Islam in multitudes after the Conquest of Makkah.",
+    "historical_context": "Second verse describing the victory of Allah and people entering Islam in large numbers - reflecting the situation after the Conquest of Makkah (8 AH) when Arabian tribes embraced Islam en masse.",
+    "revelation_date": "10 AH, Farewell Pilgrimage, middle of Tashriq Days at Mina (March 632 CE)",
+    "revelation_event": "last-complete-surah",
+    "asbab_source_ids": [
+      "muslim:3024",
+      "ahmad",
+      "nasai",
+      "tirmidhi"
+    ]
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

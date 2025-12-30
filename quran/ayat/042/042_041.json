@@ -1,0 +1,54 @@
+{
+  "id": "42:41",
+  "surah_number": 42,
+  "ayah_number": 41,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَلَمَنِ ٱنتَصَرَ بَعْدَ ظُلْمِهِۦ فَأُو۟لَـٰٓئِكَ مَا عَلَيْهِم مِّن سَبِيلٍ",
+    "arabic_simple": "وَلَمَنِ ٱنتَصَرَ بَعْدَ ظُلْمِهِۦ فَأُو۟لَـٓئِكَ مَا عَلَيْهِم مِّن سَبِيلٍ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And whoever retaliates after having been wronged - those have not upon them any cause [for blame].",
+    "en_pickthall": "And whoso defendeth himself after he hath suffered wrong - for such, there is no way (of blame) against them.",
+    "en_yusuf_ali": "But indeed if any do help and defend themselves after a wrong (done) to them, against such there is no cause of blame."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 62,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

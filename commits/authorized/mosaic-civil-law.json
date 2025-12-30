@@ -1,0 +1,31 @@
+{
+  "id": "mosaic-civil-law",
+  "parent_ids": [
+    "ten-commandments"
+  ],
+  "branch_id": "mosaic-law",
+  "title": "Mosaic Civil Legislation",
+  "description": "Allah revealed comprehensive civil law to Musa covering property rights, contracts, torts, restitution, judicial procedures, and dispute resolution. The Quran confirms that the Torah contained 'guidance and light' (hudan wa nur) and that the Prophets judged by it. While specific civil rulings are not enumerated in Quran, the principle is established that Musa received detailed legislation for governing society. This parallels the later Islamic civil law (mu'amalat) revealed in the Quran and Sunnah.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Musa",
+  "revelation_source": "torah_original",
+  "affects": {
+    "topic": "civil_law",
+    "previous_state": "Tribal customs and patriarchal authority",
+    "new_state": "Codified civil law with divine authority"
+  },
+  "source_ids": [
+    "quran:5:44",
+    "quran:5:45"
+  ],
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 5:44 - 'Indeed, We sent down the Torah, in which was guidance and light. The Prophets who submitted judged by it for the Jews, as did the rabbis and scholars.' Quran 5:45 mentions the principle of qisas (retribution) being in the Torah - 'life for life, eye for eye, nose for nose, ear for ear, tooth for tooth, and for wounds is legal retribution.' This indicates detailed civil and criminal legislation was part of the original Torah given to Musa.",
+  "ayat_ids": [
+    "5:44",
+    "5:45"
+  ]
+}

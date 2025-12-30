@@ -1,0 +1,173 @@
+{
+  "id": "rev-martyrs-uhud",
+  "title": "Revelation About the Martyrs of Uhud",
+  "description": "Quranic verses revealed about the martyrs of the Battle of Uhud, including Hamza ibn Abd al-Muttalib and the 70 companions who were martyred. These verses affirm that the martyrs are alive with their Lord, receiving provision.",
+
+  "event": "Battle of Uhud and Its Martyrs",
+  "event_arabic": "شهداء أحد",
+
+  "date": {
+    "hijri": "7 Shawwal, 3 AH",
+    "gregorian": "March 625 CE",
+    "precision": "exact_date"
+  },
+
+  "location": "Mount Uhud, near Madinah",
+
+  "context": "The Battle of Uhud was the second major battle between the Muslims and the Quraysh. Although the Muslims had initial success, disobedience of the archers led to a reversal. Seventy companions were martyred, including Hamza ibn Abd al-Muttalib (the Prophet's uncle), Mus'ab ibn Umayr, Abdullah ibn Jahsh, and others. The Quran revealed extensive verses about the battle, its lessons, and the status of the martyrs.",
+
+  "key_martyrs": [
+    {
+      "name": "Hamza ibn Abd al-Muttalib",
+      "name_arabic": "حمزة بن عبد المطلب",
+      "title": "Sayyid al-Shuhada (Master of Martyrs)",
+      "relation": "Uncle of the Prophet",
+      "significance": "One of the bravest and strongest companions, killed by Wahshi ibn Harb on Hind bint Utbah's orders. The Prophet was deeply grieved and called him the master of martyrs.",
+      "notes": "The Prophet would visit his grave annually"
+    },
+    {
+      "name": "Mus'ab ibn Umayr",
+      "name_arabic": "مصعب بن عمير",
+      "significance": "Former standard bearer, one of the first to accept Islam from Makkah's elite",
+      "notes": "The Prophet would also visit his grave annually alongside Hamza"
+    },
+    {
+      "name": "Abdullah ibn Jahsh",
+      "name_arabic": "عبد الله بن جحش",
+      "significance": "Companion who made du'a before battle asking for martyrdom"
+    },
+    {
+      "name": "Hanzala ibn Abi Amir",
+      "name_arabic": "حنظلة بن أبي عامر",
+      "title": "Ghaseel al-Mala'ikah (The One Washed by Angels)",
+      "significance": "Married the night before battle, rushed to fight, was martyred, and the angels washed his body"
+    },
+    {
+      "name": "Sa'd ibn al-Rabi'",
+      "name_arabic": "سعد بن الربيع",
+      "significance": "Ansar leader who told the Prophet to convey salam to his people before dying"
+    }
+  ],
+
+  "total_martyrs": 70,
+
+  "revelation_events": [
+    {
+      "event_id": "martyrs-are-alive",
+      "ayah_ids": ["3:169-171"],
+
+      "event": "The Martyrs Are Alive",
+      "event_arabic": "الشهداء أحياء عند ربهم",
+
+      "ayah_text": {
+        "arabic": "وَلَا تَحْسَبَنَّ ٱلَّذِينَ قُتِلُوا۟ فِى سَبِيلِ ٱللَّهِ أَمْوَٰتًۢا ۚ بَلْ أَحْيَآءٌ عِندَ رَبِّهِمْ يُرْزَقُونَ ۝ فَرِحِينَ بِمَآ ءَاتَىٰهُمُ ٱللَّهُ مِن فَضْلِهِۦ وَيَسْتَبْشِرُونَ بِٱلَّذِينَ لَمْ يَلْحَقُوا۟ بِهِم مِّنْ خَلْفِهِمْ أَلَّا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ ۝ يَسْتَبْشِرُونَ بِنِعْمَةٍۢ مِّنَ ٱللَّهِ وَفَضْلٍۢ وَأَنَّ ٱللَّهَ لَا يُضِيعُ أَجْرَ ٱلْمُؤْمِنِينَ",
+        "transliteration": "Wala tahsabanna allatheena qutiloo fee sabeeli Allahi amwatan bal ahyaon AAinda rabbihim yurzaqoona. Fariheena bima atahumu Allahu min fadlihi wayastabshiroona biallatheena lam yalhaqoo bihim min khalfihim alla khawfun AAalayhim wala hum yahzanoona. Yastabshiroona biniAAmatin mina Allahi wafadlin waanna Allaha la yudeeAAu ajra almu/mineena",
+        "translation_sahih": "And never think of those who have been killed in the cause of Allah as dead. Rather, they are alive with their Lord, receiving provision, Rejoicing in what Allah has bestowed upon them of His bounty, and they receive good tidings about those [to be martyred] after them who have not yet joined them - that there will be no fear concerning them, nor will they grieve. They receive good tidings of favor from Allah and bounty and [of the fact] that Allah does not allow the reward of believers to be lost."
+      },
+
+      "triggered_by": "The martyrdom of the 70 companions at Uhud",
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Narrated from various companions",
+          "text": "Qatadah, Ar-Rabi' and Ad-Dahhak said that these Ayat were revealed about the martyrs of Uhud.",
+          "grading": "sahih meaning (mutawatir)"
+        },
+        {
+          "type": "hadith",
+          "reference": "Sunan Abu Dawud",
+          "text": "The Prophet (ﷺ) said: When your brethren were smitten at the battle of Uhud, Allah put their spirits in the crops of green birds which go down to the rivers of Paradise, eat its fruit and nestle in lamps of gold in the shade of the Throne. Then when they experienced the sweetness of their food, drink and rest, they asked: Who will tell our brethren about us that we are alive in Paradise provided with provision, in order that they might not be disinterested in jihad and recoil in war? Allah Most High said: I shall tell them about you; so Allah sent down these verses.",
+          "grading": "sahih"
+        }
+      ],
+
+      "significance": "This is one of the most famous and consoling verses in the Quran, establishing that martyrs are not dead but alive with Allah, receiving provision in Paradise. It completely changed the Islamic understanding of martyrdom.",
+
+      "scholarly_notes": "Ibn Kathir notes that this verse establishes the special status of martyrs. Their souls are in green birds that roam Paradise freely, unlike other believers whose souls remain in a barzakh state until resurrection."
+    },
+
+    {
+      "event_id": "jabirs-father",
+      "ayah_ids": ["3:169-170"],
+
+      "event": "The Father of Jabir ibn Abdullah",
+      "event_arabic": "والد جابر بن عبد الله",
+
+      "context": "Abdullah ibn Amr ibn Haram, the father of Jabir ibn Abdullah, was martyred at Uhud. Jabir later said his father was martyred leaving family and debt behind.",
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Sunan Tirmidhi and Sunan Ibn Majah",
+          "text": "Jabir said: 'My father was martyred (on the Day of Uhud) leaving my family and debt behind.' The Prophet told him: 'Shall I give you news of what your father met Allah with? Allah does not speak to anyone except from behind a veil, but He brought your father to speak to Him directly.' When asked what he wished, the martyr said: 'O Lord! Give me life so that I may fight for You a second time.' So the Lord said: 'It has been decreed by Me that they shall not return' - and then verse 3:169 was revealed.",
+          "grading": "hasan/sahih"
+        }
+      ],
+
+      "significance": "This hadith shows that martyrs wish to return to worldly life only to experience martyrdom again, such is their joy at the honor and reward they receive.",
+
+      "scholarly_notes": "Jabir ibn Abdullah later became one of the most prominent companions and hadith narrators. His father's martyrdom and this revelation about him had a profound impact on his life."
+    },
+
+    {
+      "event_id": "lessons-from-uhud",
+      "ayah_ids": ["3:121-180"],
+
+      "event": "The Comprehensive Uhud Verses",
+      "event_arabic": "آيات أحد",
+
+      "context": "Approximately 60 verses in Surah Al-Imran (from 3:121 onwards) deal with the Battle of Uhud - its preparation, the battle itself, the martyrs, lessons learned, and guidance for the believers.",
+
+      "key_themes": [
+        "The initial victory and subsequent setback as a test from Allah",
+        "The status of the martyrs being alive with Allah",
+        "Lessons about obedience and trust in Allah",
+        "Consolation for the believers who lost loved ones",
+        "Warnings against the hypocrites who showed their true colors",
+        "The wisdom behind Allah allowing the Muslims to face difficulty"
+      ],
+
+      "ayah_text_samples": {
+        "verse_3_152": "And Allah had certainly fulfilled His promise to you when you were killing them [i.e., the enemy] by His permission until [the time] when you lost courage and fell to disputing about the order [given by the Prophet] and disobeyed after He had shown you that which you love. Among you are some who desire this world, and among you are some who desire the Hereafter. Then He turned you back from them [defeated] that He might test you. And He has already forgiven you, and Allah is the possessor of bounty for the believers.",
+
+        "verse_3_154": "Then after distress, He sent down upon you security [in the form of] drowsiness, overcoming a faction of you, while another faction worried about themselves, thinking of Allah other than the truth - the thought of ignorance, saying, 'Is there anything for us [to have done] in this matter?' Say, 'Indeed, the matter belongs completely to Allah.' They conceal within themselves what they will not reveal to you. They say, 'If there had been anything for us in the matter, we would not have been killed right here.' Say, 'Even if you had been inside your houses, those decreed to be killed would have come out to their death beds.' [It was] so that Allah might test what is in your breasts and purify what is in your hearts. And Allah is Knowing of that within the breasts.",
+
+        "verse_3_165": "Why [is it that] when a [single] disaster struck you [on the day of Uhud], although you had struck [the enemy in the battle of Badr] with one twice as great, you said, 'From where is this?' Say, 'It is from yourselves [i.e., due to your sin].' Indeed, Allah is over all things competent."
+      },
+
+      "sources": [
+        {
+          "type": "tafsir",
+          "reference": "Tafsir Ibn Kathir - Surah Al-Imran",
+          "text": "These verses were revealed about the Battle of Uhud, its events, and the lessons to be drawn from it.",
+          "url": "https://quran.com/3/tafsirs"
+        }
+      ],
+
+      "significance": "The Uhud verses form one of the most detailed historical narratives in the Quran, providing both a record of events and eternal guidance on how to deal with setbacks, loss, and the testing of faith."
+    }
+  ],
+
+  "prophet_grief_for_hamza": {
+    "title": "The Prophet's Grief",
+    "description": "The Prophet (PBUH) was deeply grieved by Hamza's martyrdom. He called him 'Sayyid al-Shuhada' (Master of the Martyrs).",
+    "annual_visitation": "Every year the Prophet (ﷺ) would visit the graves of the martyrs of Uhud, especially in the ziyarah to Hamza ibn Abdul Mutallib and Mus'ab ibn Umayr.",
+    "prophetic_statement": "The Prophet said about Hamza: 'The master of martyrs is Hamza ibn Abd al-Muttalib.'"
+  },
+
+  "scholarly_sources": [
+    "Sahih al-Bukhari - Book of Maghazi (Military Expeditions)",
+    "Sahih Muslim",
+    "Sunan Abu Dawud",
+    "Sunan al-Tirmidhi",
+    "Tafsir Ibn Kathir - Surah Al-Imran",
+    "Tafsir al-Tabari - Surah Al-Imran",
+    "Sirah Ibn Hisham - Battle of Uhud",
+    "Al-Wahidi's Asbab al-Nuzul"
+  ],
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "status": "complete",
+  "verified": true
+}

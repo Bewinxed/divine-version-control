@@ -1,0 +1,191 @@
+{
+  "id": "rev-battle-badr",
+  "ayah_ids": [
+    "8:1", "8:2", "8:3", "8:4", "8:5", "8:6", "8:7", "8:8", "8:9", "8:10",
+    "8:11", "8:12", "8:13", "8:14", "8:15", "8:16", "8:17", "8:18", "8:19",
+    "8:41", "8:42", "8:43", "8:44",
+    "3:13", "3:123", "3:124", "3:125", "3:126", "3:127"
+  ],
+
+  "event": "Battle of Badr",
+  "event_arabic": "غزوة بدر",
+  "alternate_names": ["Yawm al-Furqan (Day of the Criterion)", "Yawm al-Badr"],
+
+  "date": {
+    "hijri": "17 Ramadan, 2 AH",
+    "gregorian": "13 March 624 CE",
+    "day_of_week": "Friday",
+    "precision": "exact_date"
+  },
+
+  "location": "Badr, between Makkah and Madinah (present-day Al Madinah Province, Saudi Arabia)",
+  "location_arabic": "بدر",
+  "location_details": "Named after the well dug by Badr bin An-Narayn. The area includes Masjid al-Areesh where the Prophet (ﷺ) prayed during the battle under palm branches.",
+
+  "context": "The first major battle between Muslims and the Quraysh of Makkah. Despite being vastly outnumbered (313 Muslims vs ~1000 well-equipped Quraysh), the Muslims achieved a decisive victory through divine assistance. The battle is called 'Yawm al-Furqan' (The Day of the Criterion) because Allah distinguished truth from falsehood through this miraculous victory. Most of Surah Al-Anfal (Chapter 8) was revealed about this battle, addressing the distribution of war spoils, divine assistance through angels, and lessons from the victory.",
+
+  "triggered_by": "Multiple occasions: (1) Initial verses (8:1) revealed after dispute among Muslims over distribution of war spoils; (2) Verses about angelic help (8:9-12) revealed during and after the battle; (3) Surah 3:13, 123-127 revealed as reminder of Allah's favor at Badr",
+
+  "forces": {
+    "muslims": {
+      "total": 313,
+      "composition": "82 Muhajirun, 61 from Aws tribe, 170 from Khazraj tribe",
+      "equipment": "2 horses (belonging to Zubayr ibn al-Awwam and al-Miqdad ibn Amr), 70 camels (shared among soldiers), mostly foot soldiers with limited supplies",
+      "commander": "Prophet Muhammad ﷺ"
+    },
+    "quraysh": {
+      "total": "950-1000",
+      "equipment": "100 horses, full armor and shields, ample supplies and battle equipment",
+      "commanders": "Abu Jahl and other Quraysh leaders"
+    }
+  },
+
+  "key_figures": [
+    "Prophet Muhammad ﷺ (Commander)",
+    "Abu Bakr al-Siddiq",
+    "Umar ibn al-Khattab",
+    "Ali ibn Abi Talib (killed al-Walid in opening duel)",
+    "Hamza ibn Abdul Muttalib (killed Shaybah in opening duel)",
+    "Ubaydah ibn al-Harith (wounded in opening duel)",
+    "Zubayr ibn al-Awwam",
+    "Sa'd ibn Mu'adh",
+    "Mus'ab ibn Umair",
+    "Ammar ibn Yasir",
+    "Abu Dharr al-Ghifari",
+    "Sa'd ibn Abi Waqqas",
+    "Miqdad ibn Amr",
+    "Bilal ibn Rabah"
+  ],
+
+  "outcome": {
+    "victor": "Muslims",
+    "muslim_casualties": 14,
+    "quraysh_casualties": "70 killed, 70 captured",
+    "spoils": "War equipment, weapons, armor from defeated Quraysh army",
+    "significance": "Decisive victory that established Islam as a power to be reckoned with; death of major Quraysh leaders who opposed Islam"
+  },
+
+  "divine_intervention": {
+    "angels": {
+      "sent": true,
+      "numbers": "Started with 1,000, increased to 3,000, then 5,000 angels",
+      "description": "Angels distinguished by wearing white wool, with special markings on their horses",
+      "evidence_ayat": ["8:9", "8:12", "3:124", "3:125"],
+      "eyewitness_accounts": "Companions reported seeing white-clothed warriors on horseback; one witnessed an enemy struck down by invisible force with whip marks"
+    },
+    "rain": {
+      "sent": true,
+      "purpose": "To provide water for Muslims and firm the sandy ground",
+      "ayah": "8:11"
+    },
+    "prophet_supplication": "O Allah, accomplish for me what Thou hast promised to me. O Allah, if this small band of Muslims is destroyed, Thou will not be worshipped on this earth."
+  },
+
+  "opening_duels": {
+    "description": "As per Arabian tradition, battle began with three-on-three duel",
+    "muslim_champions": ["Ali ibn Abi Talib", "Hamza ibn Abdul Muttalib", "Ubaydah ibn al-Harith"],
+    "quraysh_champions": ["al-Walid", "Shaybah", "Utbah"],
+    "results": "Ali killed al-Walid; Hamza killed Shaybah; Ubaydah was seriously wounded but Ali and Hamza helped kill his opponent"
+  },
+
+  "prisoners_of_war": {
+    "total_captured": 70,
+    "prominent_captives": ["Abbas ibn Abdul-Muttalib (Prophet's uncle)", "Aqil ibn Abi Talib", "Nawfal ibn al-Harith"],
+    "ransom_policy": "Abu Bakr suggested ransom; Umar suggested execution. Prophet chose ransom.",
+    "literacy_exchange": "Some prisoners released in exchange for teaching literacy to Muslim children",
+    "relevant_ayat": ["8:70"]
+  },
+
+  "rulings_and_lessons": [
+    {
+      "topic": "War Spoils Distribution",
+      "ayat": ["8:1"],
+      "ruling": "Spoils belong to Allah and His Messenger, to be distributed according to divine wisdom, not claimed by individuals",
+      "context": "Revealed after Muslims disputed over who deserved captured equipment"
+    },
+    {
+      "topic": "Trust in Allah Over Numbers",
+      "ayat": ["3:13", "3:123-127"],
+      "lesson": "Victory is from Allah alone, not from large armies or superior equipment"
+    },
+    {
+      "topic": "Divine Assistance",
+      "ayat": ["8:9-12", "3:124-125"],
+      "lesson": "Allah sends angels to aid believers when they remain steadfast and patient"
+    },
+    {
+      "topic": "It Was Allah Who Threw",
+      "ayat": ["8:17"],
+      "lesson": "When Prophet threw dust at enemy, it was Allah who made it effective - humans are instruments of divine will"
+    },
+    {
+      "topic": "Obedience in Battle",
+      "ayat": ["8:15-16"],
+      "ruling": "Do not turn backs in battle unless strategic retreat; fleeing is prohibited"
+    },
+    {
+      "topic": "Treatment of Prisoners",
+      "ayat": ["8:67-71"],
+      "guidance": "Balance between mercy and strength; can accept ransom but should not be primary motivation for fighting"
+    }
+  ],
+
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 1763",
+      "text": "When it was the day on which the Battle of Badr was fought, the Messenger of Allah cast a glance at the infidels, and they were one thousand while his own Companions were three hundred and nineteen. The Holy Prophet turned towards the Qibla, stretched his hands and began his supplication...",
+      "url": "https://sunnah.com/muslim:1763"
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari",
+      "narrator": "Ibn Abbas",
+      "text": "I said to Ibn Abbas, 'Surat Al-Anfal.' He said, 'It was revealed concerning (the battle of) Badr.'",
+      "topic": "Surah Al-Anfal revealed about Badr"
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 1748a",
+      "narrator": "Mus'ab bin Sa'd",
+      "text": "My father took a sword from Khums and brought it to the Holy Prophet and said: Grant it to me. He refused. At this Allah revealed: 'They ask thee concerning the spoils of war. Say: The spoils of war are for Allah and the Apostle' (8:1).",
+      "topic": "Revelation occasion of 8:1"
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim",
+      "narrator": "Ibn Abbas",
+      "text": "While on that day a Muslim was chasing a disbeliever, he heard the swishing of the whip and the voice of the rider saying: 'Go ahead, Haizum!' He glanced at the polytheist who had fallen down. There was a scar on his nose and his face was torn as if lashed with a whip. The Prophet said: 'You have told the truth. This was the help from the third heaven.'",
+      "topic": "Eyewitness account of angels"
+    },
+    {
+      "type": "tafsir",
+      "reference": "Tafsir Ibn Kathir on Surah 3:13",
+      "text": "The idolators thought that the believers were twice as many as they were, so that they would feel fear. When the two camps stood in lines, Allah made each camp look smaller in the eyes of the other, so that they would be encouraged to fight.",
+      "url": "https://surahquran.com/tafsir-english-aya-13-sora-3.html"
+    },
+    {
+      "type": "tafsir",
+      "reference": "Tafsir Ibn Kathir on Surah 3:123-127",
+      "text": "The day of Badr is known as Yawm Al-Furqan (the Day of the Clarification), by which Allah gave victory and dominance to Islam and its people and disgraced and destroyed Shirk.",
+      "url": "https://surahquran.com/tafsir-english-aya-123-sora-3.html"
+    },
+    {
+      "type": "classical",
+      "reference": "Asbab al-Nuzul by al-Wahidi",
+      "text": "Primary source for occasions of revelation for Surah Al-Anfal verses"
+    },
+    {
+      "type": "historical",
+      "reference": "Sirah Ibn Hisham",
+      "text": "Detailed historical account of the Battle of Badr"
+    }
+  ],
+
+  "scholarly_notes": "The Battle of Badr is unique in Islamic history as the first major military victory and the most extensively documented in the Quran. Entire Surah Al-Anfal focuses on it. The battle demonstrated several principles: (1) Divine assistance through angels - authenticated in multiple sahih hadith; (2) Small numbers of sincere believers can overcome larger forces; (3) The importance of unity and obedience to leadership; (4) Proper distribution of wealth according to divine law rather than tribal custom. Classical scholars note that participants in Badr ('Badri Sahaba') held special status. The angelic assistance is well-attested in authentic sources, with specific descriptions of their appearance and actions. The Quran's immediate revelation addressing the spoils dispute shows the practical legislative nature of Quranic revelation - addressing real-time community issues.",
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete",
+  "verified": true
+}

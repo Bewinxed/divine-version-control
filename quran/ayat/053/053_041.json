@@ -1,0 +1,54 @@
+{
+  "id": "53:41",
+  "surah_number": 53,
+  "ayah_number": 41,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "ثُمَّ يُجْزَىٰهُ ٱلْجَزَآءَ ٱلْأَوْفَىٰ",
+    "arabic_simple": "ثُمَّ يُجْزَىهُ ٱلْجَزَآءَ ٱلْأَوْفَى",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Then he will be recompensed for it with the fullest recompense -",
+    "en_pickthall": "And afterward he will be repaid for it with fullest payment;",
+    "en_yusuf_ali": "Then will he be rewarded with a reward complete;"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 23,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

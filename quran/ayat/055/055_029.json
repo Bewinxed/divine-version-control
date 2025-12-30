@@ -1,0 +1,54 @@
+{
+  "id": "55:29",
+  "surah_number": 55,
+  "ayah_number": 29,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "يَسْـَٔلُهُۥ مَن فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ كُلَّ يَوْمٍ هُوَ فِى شَأْنٍ",
+    "arabic_simple": "يَسْـَٔلُهُ مَن فِى ٱلسَّمَـوَتِ وَٱلْأَرْضِ ۚ كُلَّ يَوْمٍ هُوَ فِى شَأْنٍ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Whoever is within the heavens and earth asks Him; every day He is in [i.e., bringing about] a matter.",
+    "en_pickthall": "All that are in the heavens and the earth entreat Him. Every day He exerciseth (universal) power.",
+    "en_yusuf_ali": "Of Him seeks (its need) every creature in the heavens and on earth: every day in (new) Splendour doth He (shine)!"
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 97,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

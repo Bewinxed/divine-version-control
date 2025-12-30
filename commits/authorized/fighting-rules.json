@@ -1,0 +1,36 @@
+{
+  "id": "fighting-rules",
+  "parent_ids": ["fighting-permission-stage-3"],
+  "branch_id": "main",
+
+  "title": "Rules of Engagement in Warfare - Legislative Framework",
+  "description": "Allah established comprehensive rules of engagement (adab al-qital) that govern how Muslims fight. Key rulings: (1) Fight only those who fight you - no attacking non-combatants. (2) Do not transgress limits - Allah does not love transgressors. (3) Expel aggressors from where they expelled you. (4) Fitnah (persecution, forcing people from their religion) is worse than killing in legitimate defense. (5) Do not initiate fighting at the Sacred Mosque, but if attacked there, defend yourselves. (6) If enemies cease hostilities, Muslims must stop fighting - Allah is Forgiving and Merciful. (7) Fight until there is no more religious persecution and worship is for Allah alone. (8) Sacred months are reciprocal - if enemy violates them, reciprocal action is permitted. (9) Principle of proportionality - respond in like measure to aggression. These rules established ethical warfare centuries before modern Geneva Conventions, emphasizing protection of non-combatants, proportional response, and immediate cessation when enemy stops.",
+
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+
+  "affects": {
+    "topic": "rules_of_warfare_engagement",
+    "previous_state": "Permission to fight granted; general command to fight aggressors",
+    "new_state": "Comprehensive legal framework governing conduct in warfare: no transgression, no attacking non-combatants, cessation when enemy stops, proportional response, protection of Sacred Mosque, ending fitnah as objective"
+  },
+
+  "ayat_ids": ["2:190", "2:191", "2:192", "2:193", "2:194"],
+
+  "source_ids": [
+    "quran:2:190",
+    "quran:2:191",
+    "quran:2:192",
+    "quran:2:193",
+    "quran:2:194"
+  ],
+
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "These verses (2:190-194) establish the foundational legal framework (fiqh) for Islamic rules of war. While fighting-permission-stage-3 tracks the EVOLUTION of permission to fight, this commit documents the LEGISLATIVE CONTENT - the actual rules. Key principles: (1) DEFENSIVE NATURE: 'those who fight you' - targeting combatants only. (2) NO TRANSGRESSION: 'wa la ta'tadu' - prohibits killing non-combatants (women, children, elderly, monks), prohibits mutilation, prohibits destroying crops/animals unnecessarily. Classical jurists derived detailed rules from this. (3) CONDITIONAL FIGHTING: Immediate cessation when enemy stops. (4) PROTECTION OF SACRED PLACES: Do not initiate fighting at Masjid al-Haram. (5) PROPORTIONALITY: Reciprocal response, not excessive. (6) OBJECTIVE: End fitnah (religious persecution), not territorial gain or forced conversion. These rules were revolutionary in 7th century Arabia where warfare had no such constraints. The Prophet implemented these through specific hadith prohibiting killing of women, children, elderly, and destroying property unnecessarily."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "22:33",
+  "surah_number": 22,
+  "ayah_number": 33,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "لَكُمْ فِيهَا مَنَـٰفِعُ إِلَىٰٓ أَجَلٍ مُّسَمًّى ثُمَّ مَحِلُّهَآ إِلَى ٱلْبَيْتِ ٱلْعَتِيقِ",
+    "arabic_simple": "لَكُمْ فِيهَا مَنَـفِعُ إِلَىٓ أَجَلٍ مُّسَمًّى ثُمَّ مَحِلُّهَآ إِلَى ٱلْبَيْتِ ٱلْعَتِيقِ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "For you therein [i.e., the animals marked for sacrifice] are benefits for a specified term; then their place of sacrifice is at the ancient House.",
+    "en_pickthall": "Therein are benefits for you for an appointed term; and afterward they are brought for sacrifice unto the ancient House.",
+    "en_yusuf_ali": "In them ye have benefits for a term appointed: in the end their place of sacrifice is near the Ancient House."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 103,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

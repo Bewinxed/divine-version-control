@@ -1,0 +1,54 @@
+{
+  "id": "2:99",
+  "surah_number": 2,
+  "ayah_number": 99,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَلَقَدْ أَنزَلْنَآ إِلَيْكَ ءَايَـٰتٍۭ بَيِّنَـٰتٍ ۖ وَمَا يَكْفُرُ بِهَآ إِلَّا ٱلْفَـٰسِقُونَ",
+    "arabic_simple": "وَلَقَدْ أَنزَلْنَآ إِلَيْكَ ءَايَـتٍۭ بَيِّنَـتٍ ۖ وَمَا يَكْفُرُ بِهَآ إِلَّا ٱلْفَـسِقُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And We have certainly revealed to you verses [which are] clear proofs, and no one would deny them except the defiantly disobedient.",
+    "en_pickthall": "Verily We have revealed unto thee clear tokens, and only miscreants will disbelieve in them.",
+    "en_yusuf_ali": "We have sent down to thee Manifest Signs (ayat); and none reject them but those who are perverse."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 87,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

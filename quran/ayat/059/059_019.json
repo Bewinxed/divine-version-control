@@ -1,0 +1,54 @@
+{
+  "id": "59:19",
+  "surah_number": 59,
+  "ayah_number": 19,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَلَا تَكُونُوا۟ كَٱلَّذِينَ نَسُوا۟ ٱللَّهَ فَأَنسَىٰهُمْ أَنفُسَهُمْ ۚ أُو۟لَـٰٓئِكَ هُمُ ٱلْفَـٰسِقُونَ",
+    "arabic_simple": "وَلَا تَكُونُوا۟ كَٱلَّذِينَ نَسُوا۟ ٱللَّهَ فَأَنسَىهُمْ أَنفُسَهُمْ ۚ أُو۟لَـٓئِكَ هُمُ ٱلْفَـسِقُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And be not like those who forgot Allāh, so He made them forget themselves. Those are the defiantly disobedient.",
+    "en_pickthall": "And be not ye as those who forgot Allah, therefor He caused them to forget their souls. Such are the evil-doers.",
+    "en_yusuf_ali": "And be ye not like those who forgot Allah; and He made them forget their own souls! Such are the rebellious transgressors!"
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 101,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "67:21",
+  "surah_number": 67,
+  "ayah_number": 21,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "أَمَّنْ هَـٰذَا ٱلَّذِى يَرْزُقُكُمْ إِنْ أَمْسَكَ رِزْقَهُۥ ۚ بَل لَّجُّوا۟ فِى عُتُوٍّ وَنُفُورٍ",
+    "arabic_simple": "أَمَّنْ هَـذَا ٱلَّذِى يَرْزُقُكُمْ إِنْ أَمْسَكَ رِزْقَهُ ۚ بَل لَّجُّوا۟ فِى عُتُوٍّ وَنُفُورٍ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Or who is it that could provide for you if He withheld His provision? But they have persisted in insolence and aversion.",
+    "en_pickthall": "Or who is he that will provide for you if He should withhold His providence? Nay, but they are set in pride and frowardness.",
+    "en_yusuf_ali": "Or who is there that can provide you with Sustenance if He were to withhold His provision? Nay, they obstinately persist in insolent impiety and flight (from the Truth)."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 77,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

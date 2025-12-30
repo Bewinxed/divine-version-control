@@ -1,0 +1,54 @@
+{
+  "id": "13:39",
+  "surah_number": 13,
+  "ayah_number": 39,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "يَمْحُوا۟ ٱللَّهُ مَا يَشَآءُ وَيُثْبِتُ ۖ وَعِندَهُۥٓ أُمُّ ٱلْكِتَـٰبِ",
+    "arabic_simple": "يَمْحُوا۟ ٱللَّهُ مَا يَشَآءُ وَيُثْبِتُ ۖ وَعِندَهُٓ أُمُّ ٱلْكِتَـبِ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Allāh eliminates what He wills or confirms, and with Him is the Mother of the Book.",
+    "en_pickthall": "Allah effaceth what He will, and establisheth (what He will), and with Him is the source of ordinance.",
+    "en_yusuf_ali": "Allah doth blot out or confirm what He pleaseth: with Him is the Mother of the Book."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 96,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

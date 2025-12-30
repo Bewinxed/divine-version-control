@@ -1,0 +1,56 @@
+{
+  "id": "8:6",
+  "surah_number": 8,
+  "ayah_number": 6,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "يُجَـٰدِلُونَكَ فِى ٱلْحَقِّ بَعْدَ مَا تَبَيَّنَ كَأَنَّمَا يُسَاقُونَ إِلَى ٱلْمَوْتِ وَهُمْ يَنظُرُونَ",
+    "arabic_simple": "يُجَـدِلُونَكَ فِى ٱلْحَقِّ بَعْدَ مَا تَبَيَّنَ كَأَنَّمَا يُسَاقُونَ إِلَى ٱلْمَوْتِ وَهُمْ يَنظُرُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Arguing with you concerning the truth after it had become clear, as if they were being driven toward death while they were looking on.",
+    "en_pickthall": "Disputing with thee of the Truth after it had been made manifest, as if they were being driven to death visible.",
+    "en_yusuf_ali": "Disputing with thee concerning the truth after it was made manifest, as if they were being driven to death and they (actually) saw it."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 88,
+    "asbab_al_nuzul": null,
+    "historical_context": "Revealed about the first major battle and distribution of spoils.",
+    "revelation_date": "2 AH, 17th Ramadan",
+    "revelation_event": "Battle of Badr"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

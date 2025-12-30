@@ -1,0 +1,117 @@
+{
+  "id": "rev-battle-hunayn",
+  "ayah_ids": ["9:25", "9:26", "9:27"],
+
+  "event": "Battle of Hunayn",
+  "event_arabic": "غزوة حنين",
+  "alternate_names": ["Ghazwat Hunayn"],
+
+  "date": {
+    "hijri": "6-10 Shawwal, 8 AH",
+    "gregorian": "January-February 630 CE",
+    "timing": "Approximately 2 weeks after Conquest of Makkah",
+    "precision": "month_known"
+  },
+
+  "location": "Hunayn valley, between Makkah and Ta'if",
+  "location_arabic": "حنين",
+  "location_details": "Narrow valley with hills on both sides - ideal for ambush. Located on route to Ta'if.",
+
+  "context": "The last battle personally led by Prophet Muhammad ﷺ. After the conquest of Makkah, the Hawazin and Thaqif tribes feared Muslim expansion and assembled a large force to preemptively attack. The Prophet led 12,000 Muslims (including 2,000 recent Makkan converts) to Hunayn valley. Hawazin set a devastating ambush with archers hidden on hills. When Muslims entered the narrow valley at dawn, they were showered with arrows. The large number of Muslims (which had pleased some) became a liability in confined space. Panic ensued and most fled. Only Prophet and small group of steadfast companions remained. Allah sent down tranquility (sakinah) and unseen angels. Muslims regrouped and achieved decisive victory. Massive spoils captured including 6,000 prisoners and 24,000 camels. Surah At-Tawbah 9:25-27 was revealed, teaching humility - numbers don't guarantee victory; only Allah's help matters. This corrected any pride from Makkah conquest.",
+
+  "triggered_by": "Surah At-Tawbah 9:25-27 revealed about this battle: (1) Verse 25 criticizing reliance on numbers rather than Allah; (2) Verse 26 describing divine tranquility and unseen angels; (3) Verse 27 promising forgiveness and acceptance of repentance",
+
+  "forces": {
+    "muslims": {
+      "total": 12000,
+      "composition": "10,000 from Makkah conquest + 2,000 recent Makkan converts",
+      "pride": "Some pleased by their large numbers",
+      "commander": "Prophet Muhammad ﷺ"
+    },
+    "hawazin_thaqif": {
+      "total": "Approximately 20,000-30,000",
+      "leader": "Malik ibn Awf al-Nasri",
+      "strategy": "Ambush from hilltops in narrow valley",
+      "families": "Brought families and flocks (later captured as spoils)",
+      "allies": "Hawazin, Thaqif, and allied tribes"
+    }
+  },
+
+  "key_figures": [
+    "Prophet Muhammad ﷺ (remained steadfast during flight)",
+    "Abbas ibn Abdul-Muttalib (Prophet's uncle, called fleeing Muslims back with loud voice)",
+    "Ali ibn Abi Talib (among those who stood firm)",
+    "Abu Bakr al-Siddiq (stood firm)",
+    "Umar ibn al-Khattab (stood firm)",
+    "Malik ibn Awf (Hawazin commander)"
+  ],
+
+  "battle_sequence": {
+    "ambush": {
+      "description": "Muslims entered narrow valley at dawn. Hidden Hawazin archers unleashed arrow barrage from hills.",
+      "chaos": "Confined terrain, densely packed inexperienced troops (recent Makkan converts) panicked",
+      "flight": "Most Muslims fled in disorder",
+      "prophet_position": "Remained with small group of steadfast companions"
+    },
+    "divine_intervention": {
+      "sakinah": "Allah sent tranquility upon Prophet and believers",
+      "angels": "Unseen soldiers (angels) sent to help",
+      "quranic_reference": "9:26",
+      "regrouping": "Abbas called Muslims back with loud voice; they rallied"
+    },
+    "victory": {
+      "counterattack": "Regrouped Muslims defeated Hawazin decisively",
+      "enemy_flight": "Hawazin split - some to Battle of Autas, most fled to Ta'if",
+      "spoils": "6,000 prisoners, 24,000 camels captured"
+    }
+  },
+
+  "outcome": {
+    "victor": "Muslims",
+    "spoils": "Massive - 6,000 prisoners, 24,000 camels, huge wealth",
+    "distribution": "Prophet gave generously to recent Makkan converts to soften their hearts",
+    "ansar_complaint": "Ansar felt slighted by distribution; Prophet reassured them of their special status",
+    "malik_conversion": "Malik ibn Awf later embraced Islam and was given back his family and property"
+  },
+
+  "rulings_and_lessons": [
+    {
+      "topic": "Numbers Don't Guarantee Victory",
+      "ayat": ["9:25"],
+      "teaching": "Large numbers pleased you but did not benefit; earth felt confining despite its vastness",
+      "lesson": "Victory is from Allah alone, not superior numbers or weapons"
+    },
+    {
+      "topic": "Divine Tranquility in Crisis",
+      "ayat": ["9:26"],
+      "teaching": "Allah sent sakinah upon Prophet and believers, sent unseen angels",
+      "lesson": "In moments of panic, divine tranquility descends on those who remain faithful"
+    },
+    {
+      "topic": "Humility After Success",
+      "context": "Just conquered Makkah; some became proud of large army",
+      "correction": "Hunayn taught that success requires constant humility and reliance on Allah",
+      "application": "Never attribute victory to your own strength"
+    }
+  ],
+
+  "sources": [
+    {
+      "type": "quran",
+      "reference": "Surah At-Tawbah 9:25-27",
+      "text": "Allah has given you victory in many regions and on day of Hunayn when your great number pleased you but did not avail you; earth was confining despite its vastness; you turned back fleeing. Then Allah sent His tranquility upon His Messenger and believers and sent soldiers you did not see...",
+      "url": "https://quran.com/9/25-27"
+    },
+    {
+      "type": "classical",
+      "reference": "Sirah Ibn Hisham",
+      "text": "Detailed account of ambush, flight, and victory"
+    }
+  ],
+
+  "scholarly_notes": "Battle of Hunayn is one of few battles mentioned by name in Quran. It taught crucial lesson: large numbers (12,000) don't guarantee victory without Allah's help. The panic and flight despite superior numbers humbled Muslims who may have become proud after Makkah conquest. The divine intervention (sakinah and angels) at critical moment demonstrates Allah's support for those who remain steadfast. This battle is Prophet's last personal military command, occurring in same month as Makkah conquest.",
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "status": "complete",
+  "verified": true
+}

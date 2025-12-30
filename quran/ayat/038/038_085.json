@@ -1,0 +1,54 @@
+{
+  "id": "38:85",
+  "surah_number": 38,
+  "ayah_number": 85,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "لَأَمْلَأَنَّ جَهَنَّمَ مِنكَ وَمِمَّن تَبِعَكَ مِنْهُمْ أَجْمَعِينَ",
+    "arabic_simple": "لَأَمْلَأَنَّ جَهَنَّمَ مِنكَ وَمِمَّن تَبِعَكَ مِنْهُمْ أَجْمَعِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "[That] I will surely fill Hell with you and those of them that follow you all together.\"",
+    "en_pickthall": "That I shall fill hell with thee and with such of them as follow thee, together.",
+    "en_yusuf_ali": "\"That I will certainly fill Hell with thee and those that follow thee,- every one.\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 38,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

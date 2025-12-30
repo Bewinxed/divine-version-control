@@ -1,0 +1,54 @@
+{
+  "id": "38:70",
+  "surah_number": 38,
+  "ayah_number": 70,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "إِن يُوحَىٰٓ إِلَىَّ إِلَّآ أَنَّمَآ أَنَا۠ نَذِيرٌ مُّبِينٌ",
+    "arabic_simple": "إِن يُوحَىٓ إِلَىَّ إِلَّآ أَنَّمَآ أَنَا۠ نَذِيرٌ مُّبِينٌ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "It has not been revealed to me except that I am a clear warner.\"",
+    "en_pickthall": "It is revealed unto me only that I may be a plain warner.",
+    "en_yusuf_ali": "'Only this has been revealed to me: that I am to give warning plainly and publicly.\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 38,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

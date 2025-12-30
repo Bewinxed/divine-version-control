@@ -1,0 +1,47 @@
+{
+  "id": "zakariyyah-prayer",
+  "parent_ids": [
+    "alyasa-succession"
+  ],
+  "branch_id": "injeel-law",
+  "title": "Prophet Zakariyyah's Prayer Answered with Yahya",
+  "description": "Allah blessed Prophet Zakariyyah (Zechariah) with the care of Maryam bint Imran in the sanctuary. Witnessing miraculous provision for her, he was inspired to call upon Allah for righteous offspring despite his old age and his wife's barrenness. In sincere supplication, he prayed for an heir who would inherit the prophethood and be pleasing to Allah. Allah answered his prayer and gave glad tidings of Yahya - a noble prophet who would confirm the Word from Allah (Isa), be a master, abstinent, and a prophet from among the righteous. Zakariyyah was struck speechless for three days as a sign. This story emphasizes the power of dua, Allah's response to sincere servants, and the preparation for Isa's coming.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "narrative",
+  "prophet": "Zakariyyah",
+  "revelation_source": "injeel_original",
+  "affects": {
+    "topic": "prophetic_lineage_preparation",
+    "previous_state": "Prophetic chain among Bani Israel through various prophets",
+    "new_state": "Zakariyyah granted Yahya miraculously; preparation for Isa's arrival; Maryam cared for in sanctuary"
+  },
+  "source_ids": [
+    "quran:3:37-41",
+    "quran:19:2-11",
+    "quran:21:89-90"
+  ],
+  "created_at": "2025-12-29T16:45:00Z",
+  "updated_at": "2025-12-29T16:45:00Z",
+  "status": "complete",
+  "research_notes": "Quran 3:37-41 - 'So her Lord accepted her with good acceptance and caused her to grow in a good manner and put her in the care of Zakariyyah. Every time Zakariyyah entered upon her in the prayer chamber, he found with her provision. He said, \"O Maryam, from where is this [coming] to you?\" She said, \"It is from Allah. Indeed, Allah provides for whom He wills without account.\" At that, Zakariyyah called upon his Lord, saying, \"My Lord, grant me from Yourself a good offspring. Indeed, You are the Hearer of supplication.\" So the angels called him while he was standing in prayer in the chamber, \"Indeed, Allah gives you good tidings of Yahya, confirming a word from Allah and [who will be] honorable, abstaining [from women], and a prophet from among the righteous.\" He said, \"My Lord, how will I have a boy when I have reached old age and my wife is barren?\" The angel said, \"Such is Allah; He does what He wills.\" He said, \"My Lord, make for me a sign.\" He Said, \"Your sign is that you will not [be able to] speak to the people for three days except by gesture...\"'\n\nQuran 19:2-11 - More detailed version: 'This is a mention of the mercy of your Lord to His servant Zakariyyah - When he called to his Lord a private call. He said, \"My Lord, indeed my bones have weakened, and my head has filled with white, and never have I been in my supplication to You, my Lord, unhappy. And indeed, I fear the successors after me, and my wife has been barren, so give me from Yourself an heir who will inherit me and inherit from the family of Yaqub. And make him, my Lord, pleasing [to You].\" [He was told], \"O Zakariyyah, indeed We give you good tidings of a boy whose name will be Yahya. We have not assigned to any before [this] name.\" He said, \"My Lord, how will I have a boy when my wife has been barren and I have reached extreme old age?\" [An angel] said, \"Thus [it will be]; your Lord says, 'It is easy for Me, for I created you before, while you were nothing.'\" [Zakariyyah] said, \"My Lord, make for me a sign.\" He said, \"Your sign is that you will not speak to the people for three nights, [being] sound.\" So he came out to his people from the prayer chamber and signaled to them to exalt [Allah] in the morning and afternoon.'\n\nQuran 21:89-90 - 'And [mention] Zakariyyah, when he called to his Lord, \"My Lord, do not leave me alone [with no heir], while you are the best of inheritors.\" So We responded to him, and We gave to him Yahya, and amended for him his wife. Indeed, they used to hasten to good deeds and supplicate Us in hope and fear, and they were to Us humbly submissive.'\n\nKey themes: 1) The power of sincere dua to Allah, 2) Allah's ability to do all things (granting a child to elderly barren couple), 3) Zakariyyah's care for Maryam foreshadows her son Isa, 4) Yahya being born to confirm/validate Isa, 5) The righteous competing in good deeds.\n\nIslamic perspective: Zakariyyah is honored as a prophet who showed humility, persistence in worship, and trust in Allah. His prayer is a model dua. The miraculous birth of Yahya parallels and prepares people for the miraculous birth of Isa.",
+  "ayat_ids": [
+    "3:37",
+    "3:38",
+    "3:39",
+    "3:40",
+    "3:41",
+    "19:2",
+    "19:3",
+    "19:4",
+    "19:5",
+    "19:6",
+    "19:7",
+    "19:8",
+    "19:9",
+    "19:10",
+    "19:11",
+    "21:89",
+    "21:90"
+  ]
+}

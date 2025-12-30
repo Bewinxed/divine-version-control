@@ -1,0 +1,54 @@
+{
+  "id": "41:35",
+  "surah_number": 41,
+  "ayah_number": 35,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَمَا يُلَقَّىٰهَآ إِلَّا ٱلَّذِينَ صَبَرُوا۟ وَمَا يُلَقَّىٰهَآ إِلَّا ذُو حَظٍّ عَظِيمٍ",
+    "arabic_simple": "وَمَا يُلَقَّىهَآ إِلَّا ٱلَّذِينَ صَبَرُوا۟ وَمَا يُلَقَّىهَآ إِلَّا ذُو حَظٍّ عَظِيمٍ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "But none is granted it except those who are patient, and none is granted it except one having a great portion [of good].",
+    "en_pickthall": "But none is granted it save those who are steadfast, and none is granted it save the owner of great happiness.",
+    "en_yusuf_ali": "And no one will be granted such goodness except those who exercise patience and self-restraint,- none but persons of the greatest good fortune."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 61,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

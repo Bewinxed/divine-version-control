@@ -1,0 +1,54 @@
+{
+  "id": "23:107",
+  "surah_number": 23,
+  "ayah_number": 107,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "رَبَّنَآ أَخْرِجْنَا مِنْهَا فَإِنْ عُدْنَا فَإِنَّا ظَـٰلِمُونَ",
+    "arabic_simple": "رَبَّنَآ أَخْرِجْنَا مِنْهَا فَإِنْ عُدْنَا فَإِنَّا ظَـلِمُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Our Lord, remove us from it, and if we were to return [to evil], we would indeed be wrongdoers.\"",
+    "en_pickthall": "Our Lord! Oh, bring us forth from hence! If we return (to evil) then indeed we shall be wrong-doers.",
+    "en_yusuf_ali": "\"Our Lord! bring us out of this: if ever we return (to Evil), then shall we be wrong-doers indeed!\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 74,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

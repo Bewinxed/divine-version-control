@@ -1,0 +1,27 @@
+{
+  "number": 103,
+  "name_arabic": "العصر",
+  "name_transliteration": "Al-'Asr",
+  "name_english": "The Declining Day",
+  "ayah_count": 3,
+  "revelation_period": "makki",
+  "revelation_order": 13,
+  "juz_start": 31,
+  "juz_end": 31,
+  "themes": [],
+  "summary": "The Surah takes its name from the word al-'asr occurring in the first verse.",
+  "ayah_ids": [
+    "103:1",
+    "103:2",
+    "103:3"
+  ],
+  "naskh_stats": {
+    "nasikh_count": 0,
+    "mansukh_count": 0,
+    "disputed_count": 0
+  },
+  "first_commit_id": null,
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "hajj-islamic-rites",
+  "parent_ids": [
+    "qibla-to-makkah"
+  ],
+  "branch_id": "main",
+  "title": "Hajj - Islamic Pilgrimage Legislation",
+  "description": "Hajj, the fifth pillar of Islam, was made obligatory in 9 AH (Year of Delegations) or according to some scholars 6 AH. While the foundations of Hajj trace back to Prophet Ibrahim's establishment of the Ka'bah and its rites, the Islamic legislation of Hajj purified these rituals from jahiliyyah (pre-Islamic) innovations and restored them to their pure Abrahamic form. The obligation applies once in a lifetime for every adult Muslim who is physically and financially able. The Quran details the sacred months, the rites at Safa and Marwah, the standing at Arafat, the remembrance at sacred sites, the prohibition of hunting while in ihram, and the permissibility of trade during Hajj. The Prophet ﷺ performed his Farewell Hajj in 10 AH, practically demonstrating all the rites, saying 'Take from me your rites.' Hajj integrates physical worship, financial sacrifice, and spiritual purification, gathering Muslims from across the world in equality before Allah.",
+  "authorized": true,
+  "change_type": "amendment",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "hajj_pilgrimage",
+    "previous_state": "Hajj rites established by Ibrahim but corrupted during jahiliyyah - idols in Ka'bah, naked tawaf, exclusion from Arafat by some tribes, etc.",
+    "new_state": "Hajj restored to pure Abrahamic monotheism, made obligatory once for able Muslims, jahiliyyah practices removed, complete rites established: ihram, tawaf, sa'i, wuquf at Arafat, Muzdalifah, stoning at Mina, sacrifice, head shaving/trimming"
+  },
+  "hajj_rites": {
+    "ihram": "State of consecration with specific clothing and prohibitions - hunting, sexual relations, perfume, cutting hair/nails forbidden",
+    "tawaf": "Circumambulation of Ka'bah seven times, starting from Black Stone",
+    "sai": "Walking/running between Safa and Marwah hills seven times, commemorating Hajar's search for water",
+    "wuquf_arafat": "Standing at Arafat on 9th Dhul Hijjah - the core of Hajj, 'Hajj is Arafat' (hadith)",
+    "muzdalifah": "Spending night at Muzdalifah after sunset on 9th, gathering pebbles",
+    "rami": "Stoning the three pillars (jamarat) at Mina on 10th-13th Dhul Hijjah",
+    "sacrifice": "Slaughtering animal on Eid al-Adha (10th), commemorating Ibrahim's sacrifice",
+    "halq_or_taqsir": "Shaving head (halq) or shortening hair (taqsir) to exit from ihram",
+    "tawaf_ifadah": "Obligatory tawaf on 10th or days of tashriq",
+    "tawaf_wada": "Farewell tawaf before leaving Makkah"
+  },
+  "ayat_ids": [
+    "2:158",
+    "2:196",
+    "2:197",
+    "2:198",
+    "2:199",
+    "2:200",
+    "2:201",
+    "2:202",
+    "2:203",
+    "3:97",
+    "5:1",
+    "5:2",
+    "5:95",
+    "5:96",
+    "5:97",
+    "22:27",
+    "22:28",
+    "22:29",
+    "22:36",
+    "22:37"
+  ],
+  "source_ids": [
+    "quran:2:158",
+    "quran:2:196-203",
+    "quran:3:97",
+    "quran:5:1-2",
+    "quran:5:95-97",
+    "quran:22:27-29",
+    "quran:22:36-37",
+    "hadith:bukhari:1623",
+    "hadith:bukhari:1662",
+    "hadith:bukhari:1665",
+    "hadith:muslim:1218",
+    "hadith:muslim:1297",
+    "hadith:nasai:hajj_manasik",
+    "hadith:abu_dawud:1905"
+  ],
+  "created_at": "2025-12-29T14:00:00Z",
+  "updated_at": "2025-12-29T14:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 3:97 - 'In it are clear signs [such as] the standing place of Ibrahim. And whoever enters it shall be safe. And [due] to Allah from the people is a pilgrimage to the House - for whoever is able to find thereto a way. But whoever disbelieves - then indeed, Allah is free from need of the worlds.' This verse establishes the obligation. Quran 2:158 - 'Indeed, Safa and Marwah are among the symbols of Allah. So whoever makes Hajj to the House or performs Umrah - there is no blame upon him for walking between them.' Quran 2:196-203 detail various Hajj rulings including ihram, offerings, the days of tashriq, and dhikr at sacred sites. Quran 2:197 - 'Hajj is [during] well-known months, so whoever has made Hajj obligatory upon himself therein [by entering the state of ihram], there is [to be for him] no sexual relations and no disobedience and no disputing during Hajj.' Quran 2:199 - 'Then depart from the place from where [all] the people depart and ask forgiveness of Allah.' This corrects the jahiliyyah practice where Quraysh would not go to Arafat with other people. Quran 22:27-29 - 'And proclaim to the people the Hajj; they will come to you on foot and on every lean camel; they will come from every distant pass, that they may witness benefits for them and mention the name of Allah on known days over what He has provided for them of [sacrificial] animals... Then let them end their untidiness and fulfill their vows and perform tawaf around the ancient House.' The Prophet's Farewell Hajj (10 AH) established the practical Sunnah. He said: 'Learn from me your rites, for I do not know, perhaps I will not perform Hajj after this year' (Muslim 1297). The core of Hajj is standing at Arafat - 'Hajj is Arafat' (Tirmidhi 2975, Nasai, Ibn Majah). Those who miss Arafat on 9th Dhul Hijjah have missed Hajj."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "16:122",
+  "surah_number": 16,
+  "ayah_number": 122,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَءَاتَيْنَـٰهُ فِى ٱلدُّنْيَا حَسَنَةً ۖ وَإِنَّهُۥ فِى ٱلْـَٔاخِرَةِ لَمِنَ ٱلصَّـٰلِحِينَ",
+    "arabic_simple": "وَءَاتَيْنَـهُ فِى ٱلدُّنْيَا حَسَنَةً ۖ وَإِنَّهُ فِى ٱلْـَٔاخِرَةِ لَمِنَ ٱلصَّـلِحِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And We gave him good in this world, and indeed, in the Hereafter he will be among the righteous.",
+    "en_pickthall": "And We gave him good in the world, and in the Hereafter he is among the righteous.",
+    "en_yusuf_ali": "And We gave him Good in this world, and he will be, in the Hereafter, in the ranks of the Righteous."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 70,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

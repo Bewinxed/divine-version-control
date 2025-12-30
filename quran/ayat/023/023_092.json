@@ -1,0 +1,54 @@
+{
+  "id": "23:92",
+  "surah_number": 23,
+  "ayah_number": 92,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "عَـٰلِمِ ٱلْغَيْبِ وَٱلشَّهَـٰدَةِ فَتَعَـٰلَىٰ عَمَّا يُشْرِكُونَ",
+    "arabic_simple": "عَـلِمِ ٱلْغَيْبِ وَٱلشَّهَـدَةِ فَتَعَـلَى عَمَّا يُشْرِكُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "[He is] Knower of the unseen and the witnessed, so high is He above what they associate [with Him].",
+    "en_pickthall": "Knower of the Invisible and the Visible! and Exalted be He over all that they ascribe as partners (unto Him)!",
+    "en_yusuf_ali": "He knows what is hidden and what is open: too high is He for the partners they attribute to Him!"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 74,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "food-etiquette",
+  "parent_ids": [
+    "walimah-legislation"
+  ],
+  "branch_id": "main",
+  "title": "Food and Drink Etiquette - Islamic Table Manners",
+  "description": "The Prophet ﷺ taught comprehensive etiquette for eating and drinking. Key adab include: (1) Say 'Bismillah' (In the name of Allah) before eating - if forgotten, say 'Bismillah awwalahu wa akhirahu' (In Allah's name, at its beginning and end) when remembered. (2) Eat with the right hand - eating/drinking with left hand is forbidden. (3) Eat from what is directly in front of you, not from the middle or others' sides (unless variety of dishes). (4) Do not criticize food - if you like it, eat; if you dislike it, leave it. (5) Praise Allah after eating: 'Alhamdulillah' or 'Alhamdulillahilladhi at'amana wa saqana wa ja'alana muslimeen' (Praise be to Allah who fed us, gave us drink, and made us Muslims). (6) Do not blow on hot food or drink. (7) Drink in three breaths, removing vessel from mouth between sips. (8) Do not drink directly from waterskin/container opening. (9) Eat with three fingers when possible (simplicity). (10) Lick fingers before wiping/washing them - blessing may be in what remains.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "ethics",
+  "prophet": "Muhammad",
+  "revelation_source": "hadith",
+  "affects": {
+    "topic": "eating_drinking_manners",
+    "previous_state": "General mealtime customs existed",
+    "new_state": "Complete Islamic eating/drinking etiquette: Bismillah, right hand, no criticism, gratitude, hygiene"
+  },
+  "source_ids": [
+    "hadith:bukhari:5376",
+    "hadith:muslim:2022",
+    "hadith:muslim:2033",
+    "hadith:tirmidhi:1858",
+    "hadith:abudawud:3768",
+    "hadith:ibnmajah:3267"
+  ],
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "Umar ibn Abi Salamah said: 'I was a boy under the care of the Messenger of Allah ﷺ, and my hand used to wander around the dish. The Messenger of Allah ﷺ said to me: O boy, say Bismillah, eat with your right hand, and eat from what is nearest to you.' (Bukhari 5376, Muslim 2022) The Prophet ﷺ said: 'When one of you eats, let him eat with his right hand, and when he drinks, let him drink with his right hand, for the Shaytan eats with his left hand and drinks with his left hand.' (Muslim 2020) The Prophet ﷺ never criticized food - if he liked it, he ate it, and if he disliked it, he left it (Bukhari 5409). When he finished eating, he would say: 'Alhamdulillahilladhi at'amana wa saqana wa ja'alana muslimeen' (Abu Dawud 3850). The Prophet ﷺ said: 'Do not drink in one breath like a camel, but in two or three breaths.' (Tirmidhi 1885) He forbade blowing into drinks (Tirmidhi 1887). The Prophet ﷺ said: 'When one of you eats, let him lick his fingers, for he does not know in which part of the food the blessing is.' (Muslim 2031)",
+  "ayat_ids": []
+}

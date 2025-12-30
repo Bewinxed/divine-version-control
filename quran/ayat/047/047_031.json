@@ -1,0 +1,54 @@
+{
+  "id": "47:31",
+  "surah_number": 47,
+  "ayah_number": 31,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَلَنَبْلُوَنَّكُمْ حَتَّىٰ نَعْلَمَ ٱلْمُجَـٰهِدِينَ مِنكُمْ وَٱلصَّـٰبِرِينَ وَنَبْلُوَا۟ أَخْبَارَكُمْ",
+    "arabic_simple": "وَلَنَبْلُوَنَّكُمْ حَتَّى نَعْلَمَ ٱلْمُجَـهِدِينَ مِنكُمْ وَٱلصَّـبِرِينَ وَنَبْلُوَا۟ أَخْبَارَكُمْ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And We will surely test you until We make evident those who strive among you [for the cause of Allāh] and the patient, and We will test your affairs.",
+    "en_pickthall": "And verily We shall try you till We know those of you who strive hard (for the cause of Allah) and the steadfast, and till We test your record.",
+    "en_yusuf_ali": "And We shall try you until We test those among you who strive their utmost and persevere in patience; and We shall try your reported (mettle)."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 95,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

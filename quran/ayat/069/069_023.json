@@ -1,0 +1,54 @@
+{
+  "id": "69:23",
+  "surah_number": 69,
+  "ayah_number": 23,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "قُطُوفُهَا دَانِيَةٌ",
+    "arabic_simple": "قُطُوفُهَا دَانِيَةٌ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Its [fruit] to be picked hanging near.",
+    "en_pickthall": "Whereof the clusters are in easy reach.",
+    "en_yusuf_ali": "The Fruits whereof (will hang in bunches) low and near."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 78,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "chosen-people-corruption",
+  "parent_ids": ["ethnic-exclusivity"],
+  "branch_id": "judaism-tahreef",
+
+  "title": "TAHREEF: Misuse of 'Chosen People' Status",
+  "description": "The corruption of the Abrahamic covenant from a conditional spiritual covenant into an unconditional guarantee of salvation based on ethnicity. While Allah did favor the Children of Israel for a time - 'O Children of Israel, remember My favor which I bestowed upon you and that I preferred you over the worlds' (2:47) - this was conditional upon obedience and faith, not an inherent racial superiority or permanent status. The Quran refutes the claim that being descendants of the prophets guarantees Paradise: 'And they say: None will enter Paradise except one who is a Jew or a Christian. That is their wishful thinking. Say: Produce your proof if you should be truthful' (2:111). The very next verse establishes the real criterion: 'Yes, whoever submits his face to Allah while being a doer of good will have his reward with his Lord' (2:112). When Jews and Christians claimed 'We are the children of Allah and His beloved,' Allah responded: 'Then why does He punish you for your sins?' (5:18). The covenant was revocable - proven by Allah's punishment of Bani Israel when they disobeyed, and eventually transferring the final prophethood to the line of Ismail through Muhammad ﷺ.",
+
+  "authorized": false,
+  "change_type": "tahreef",
+  "category": "aqeedah",
+
+  "tahreef_type": "tahreef_manawi",
+  "human_source": "Rabbinical interpretation, ethnocentric theology",
+  "approximate_date": "Post-exilic period (~500 BCE onwards)",
+
+  "affects": {
+    "topic": "covenant_interpretation",
+    "previous_state": "(Original) Covenant conditional on faith and obedience; all humanity equal before Allah",
+    "new_state": "(Tahreef) Chosen status is unconditional birthright; automatic salvation through ethnicity"
+  },
+
+  "source_ids": [
+    "quran:2:47",
+    "quran:2:111-112",
+    "quran:2:80",
+    "quran:5:18",
+    "quran:62:6-8"
+  ],
+
+  "created_at": "2025-12-29T10:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:80: Jews claimed 'Never will the Fire touch us, except for a few days' - presuming automatic salvation. Quran 2:111-112 refutes ethnic/religious exclusivism and establishes universal criteria: submission and good deeds. Quran 62:6-8 issues a direct challenge: 'Say: O you who are Jews, if you claim that you are allies of Allah excluding the people, then wish for death if you should be truthful. But they will not wish for it ever.' They cannot wish for death because they know they have transgressed. The 'chosen' status meant chosen for a particular mission at a particular time - not inherent superiority. Ibrahim's covenant (Genesis 17) was explicitly conditional: 'Walk before me and be blameless.' When Israel broke covenant repeatedly, it was revoked - evidenced by the destruction of the Temple and the final prophecy going to Muhammad ﷺ from the line of Ismail. This is tahreef manawi - corrupting the meaning of 'chosen' from conditional responsibility to unconditional privilege."
+}

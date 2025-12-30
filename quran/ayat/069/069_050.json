@@ -1,0 +1,54 @@
+{
+  "id": "69:50",
+  "surah_number": 69,
+  "ayah_number": 50,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَإِنَّهُۥ لَحَسْرَةٌ عَلَى ٱلْكَـٰفِرِينَ",
+    "arabic_simple": "وَإِنَّهُ لَحَسْرَةٌ عَلَى ٱلْكَـفِرِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And indeed, it will be [a cause of] regret upon the disbelievers.",
+    "en_pickthall": "And lo! it is indeed an anguish for the disbelievers.",
+    "en_yusuf_ali": "But truly (Revelation) is a cause of sorrow for the Unbelievers."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 78,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

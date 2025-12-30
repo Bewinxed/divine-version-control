@@ -1,0 +1,54 @@
+{
+  "id": "83:26",
+  "surah_number": 83,
+  "ayah_number": 26,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "خِتَـٰمُهُۥ مِسْكٌ ۚ وَفِى ذَٰلِكَ فَلْيَتَنَافَسِ ٱلْمُتَنَـٰفِسُونَ",
+    "arabic_simple": "خِتَـمُهُ مِسْكٌ ۚ وَفِى ذَلِكَ فَلْيَتَنَافَسِ ٱلْمُتَنَـفِسُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "The last of it is musk. So for this let the competitors compete.",
+    "en_pickthall": "Whose seal is musk - for this let (all) those strive who strive for bliss -",
+    "en_yusuf_ali": "The seal thereof will be Musk: And for this let those aspire, who have aspirations:"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 86,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

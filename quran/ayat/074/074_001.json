@@ -1,0 +1,61 @@
+{
+  "id": "74:1",
+  "surah_number": 74,
+  "ayah_number": 1,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": " يَـٰٓأَيُّهَا ٱلْمُدَّثِّرُ",
+    "arabic_simple": " يَـٓأَيُّهَا ٱلْمُدَّثِّرُ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "O you who covers himself [with a garment],",
+    "en_pickthall": "O thou enveloped in thy cloak,",
+    "en_yusuf_ali": "O thou wrapped up (in the mantle)!"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 4,
+    "asbab_al_nuzul": "After the pause of revelation (fatra), the Prophet saw Angel Jibreel between heaven and earth and rushed home saying 'Cover me!' This verse was revealed resuming the revelation.",
+    "historical_context": "Revealed after the pause of revelation (fatrat al-wahy), which lasted several months to 3 years. The Prophet saw Jibreel on a throne between heaven and earth, struck with terror, rushed home and asked to be covered. This verse marked the resumption and commanded the Prophet to arise and warn, beginning the public phase of his mission.",
+    "revelation_event": "rev-fatra-resumption",
+    "asbab_source_ids": [
+      "bukhari:4926",
+      "bukhari:3238",
+      "muslim:161"
+    ],
+    "revelation_date": "610-611 CE (several months to 3 years after first revelation)"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

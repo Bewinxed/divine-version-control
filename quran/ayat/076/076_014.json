@@ -1,0 +1,54 @@
+{
+  "id": "76:14",
+  "surah_number": 76,
+  "ayah_number": 14,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَدَانِيَةً عَلَيْهِمْ ظِلَـٰلُهَا وَذُلِّلَتْ قُطُوفُهَا تَذْلِيلًا",
+    "arabic_simple": "وَدَانِيَةً عَلَيْهِمْ ظِلَـلُهَا وَذُلِّلَتْ قُطُوفُهَا تَذْلِيلًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And near above them are its shades, and its [fruit] to be picked will be lowered in compliance.",
+    "en_pickthall": "The shade thereof is close upon them and the clustered fruits thereof bow down.",
+    "en_yusuf_ali": "And the shades of the (Garden) will come low over them, and the bunches (of fruit), there, will hang low in humility."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 98,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "56:79",
+  "surah_number": 56,
+  "ayah_number": 79,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "لَّا يَمَسُّهُۥٓ إِلَّا ٱلْمُطَهَّرُونَ",
+    "arabic_simple": "لَّا يَمَسُّهُٓ إِلَّا ٱلْمُطَهَّرُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "None touch it except the purified [i.e., the angels].",
+    "en_pickthall": "Which none toucheth save the purified,",
+    "en_yusuf_ali": "Which none shall touch but those who are clean:"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 46,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

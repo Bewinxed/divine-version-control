@@ -1,0 +1,57 @@
+{
+  "id": "4:7",
+  "surah_number": 4,
+  "ayah_number": 7,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "لِّلرِّجَالِ نَصِيبٌ مِّمَّا تَرَكَ ٱلْوَٰلِدَانِ وَٱلْأَقْرَبُونَ وَلِلنِّسَآءِ نَصِيبٌ مِّمَّا تَرَكَ ٱلْوَٰلِدَانِ وَٱلْأَقْرَبُونَ مِمَّا قَلَّ مِنْهُ أَوْ كَثُرَ ۚ نَصِيبًا مَّفْرُوضًا",
+    "arabic_simple": "لِّلرِّجَالِ نَصِيبٌ مِّمَّا تَرَكَ ٱلْوَلِدَانِ وَٱلْأَقْرَبُونَ وَلِلنِّسَآءِ نَصِيبٌ مِّمَّا تَرَكَ ٱلْوَلِدَانِ وَٱلْأَقْرَبُونَ مِمَّا قَلَّ مِنْهُ أَوْ كَثُرَ ۚ نَصِيبًا مَّفْرُوضًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "For men is a share of what the parents and close relatives leave, and for women is a share of what the parents and close relatives leave, be it little or much - an obligatory share.",
+    "en_pickthall": "Unto the men (of a family) belongeth a share of that which parents and near kindred leave, and unto the women a share of that which parents and near kindred leave, whether it be little or much - a legal share.",
+    "en_yusuf_ali": "From what is left by parents and those nearest related there is a share for men and a share for women, whether the property be small or large,-a determinate share."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 92,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "nasikh",
+    "abrogates": ["pre-islamic inheritance customs"],
+    "notes": "This verse establishes the foundational principle that both men and women have the right to inherit - abrogating pre-Islamic customs where only adult males inherited."
+  },
+  "related_ayat": ["4:11", "4:12", "4:176", "2:180"],
+  "commit_id": "inheritance-legislation",
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z",
+  "status": "complete"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "43:64",
+  "surah_number": 43,
+  "ayah_number": 64,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌ",
+    "arabic_simple": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـذَا صِرَطٌ مُّسْتَقِيمٌ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\"",
+    "en_pickthall": "Lo! Allah, He is my Lord and your Lord. So worship Him. This is a right path.",
+    "en_yusuf_ali": "\"For Allah, He is my Lord and your Lord: so worship ye Him: this is a Straight Way.\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 63,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "44:19",
+  "surah_number": 44,
+  "ayah_number": 19,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَأَن لَّا تَعْلُوا۟ عَلَى ٱللَّهِ ۖ إِنِّىٓ ءَاتِيكُم بِسُلْطَـٰنٍ مُّبِينٍ",
+    "arabic_simple": "وَأَن لَّا تَعْلُوا۟ عَلَى ٱللَّهِ ۖ إِنِّىٓ ءَاتِيكُم بِسُلْطَـنٍ مُّبِينٍ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And [saying], \"Be not haughty with Allāh. Indeed, I have come to you with clear evidence.",
+    "en_pickthall": "And saying: Be not proud against Allah. Lo! I bring you a clear warrant.",
+    "en_yusuf_ali": "\"And be not arrogant as against Allah: for I come to you with authority manifest."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 64,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

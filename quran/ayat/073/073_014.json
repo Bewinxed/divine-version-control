@@ -1,0 +1,54 @@
+{
+  "id": "73:14",
+  "surah_number": 73,
+  "ayah_number": 14,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "يَوْمَ تَرْجُفُ ٱلْأَرْضُ وَٱلْجِبَالُ وَكَانَتِ ٱلْجِبَالُ كَثِيبًا مَّهِيلًا",
+    "arabic_simple": "يَوْمَ تَرْجُفُ ٱلْأَرْضُ وَٱلْجِبَالُ وَكَانَتِ ٱلْجِبَالُ كَثِيبًا مَّهِيلًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "On the Day the earth and the mountains will convulse and the mountains will become a heap of sand pouring down.",
+    "en_pickthall": "On the day when the earth and the hills rock, and the hills become a heap of running sand.",
+    "en_yusuf_ali": "One Day the earth and the mountains will be in violent commotion. And the mountains will be as a heap of sand poured out and flowing down."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 3,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

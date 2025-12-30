@@ -1,0 +1,289 @@
+{
+  "id": "rev-battle-khandaq",
+  "ayah_ids": [
+    "33:9", "33:10", "33:11", "33:12", "33:13", "33:14", "33:15", "33:16", "33:17", "33:18",
+    "33:19", "33:20", "33:21", "33:22", "33:23", "33:24", "33:25", "33:26", "33:27"
+  ],
+
+  "event": "Battle of the Trench (Battle of the Confederates)",
+  "event_arabic": "غزوة الخندق / غزوة الأحزاب",
+  "alternate_names": [
+    "Battle of Khandaq (غزوة الخندق)",
+    "Battle of Al-Ahzab (غزوة الأحزاب - The Confederates)",
+    "Siege of Madinah"
+  ],
+
+  "date": {
+    "hijri": "Shawwal - Dhu al-Qi'dah, 5 AH",
+    "hijri_details": "Started: 10th Shawwal, Ended: 1st Dhu al-Qi'dah",
+    "gregorian": "January - March 627 CE",
+    "gregorian_details": "Started: 4 March, Ended: 24 March 627 CE",
+    "duration_days": 27,
+    "breakdown": "6 days digging trench + 20-21 nights siege",
+    "precision": "month_and_duration_known"
+  },
+
+  "location": "Madinah (Medina)",
+  "location_arabic": "المدينة المنورة",
+  "location_details": "A trench (khandaq) was dug on the northern approaches to Madinah where the city was most vulnerable to cavalry attack. The defensive perimeter protected the civilian population inside the city.",
+
+  "context": "The most critical siege of Madinah during the Prophet's lifetime. A confederation of Arab tribes led by Quraysh, numbering approximately 10,000 warriors, surrounded Madinah intending to destroy the Muslim community once and for all. At the suggestion of Salman al-Farsi (the Persian), Muslims dug a defensive trench - a strategy unknown to Arabs but used in Persian warfare. The siege lasted nearly a month in harsh winter conditions. The betrayal of Banu Qurayza (a Jewish tribe inside Madinah who broke their treaty) created extreme danger from within. Divine intervention through severe windstorms and the secret work of Nu'aym ibn Mas'ud sowed discord among confederates, causing their withdrawal. Surah Al-Ahzab (33:9-27) was revealed about this trial, praising steadfast believers and exposing hypocrites who tried to flee.",
+
+  "triggered_by": "Multiple revelational occasions: (1) Verses 33:9 revealed reminding of Allah's favor through wind and unseen forces (angels); (2) Verses 33:10-11 describing the extreme fear and test; (3) Verses 33:12-20 exposing hypocrites who sought to flee; (4) Verses 33:21-24 praising steadfast believers; (5) Verses 33:25-27 describing divine victory and dealing with Banu Qurayza",
+
+  "background_cause": "After defeats at Badr and Uhud, Quraysh sought final destruction of Islam. Jewish leaders from exiled Banu Nadir traveled to Makkah and formed a grand coalition of multiple tribes against Muslims.",
+
+  "forces": {
+    "muslims": {
+      "total": 3000,
+      "strategy": "Defensive - digging trench and holding fortified positions",
+      "innovation": "Trench warfare (unknown to Arabs, Persian strategy suggested by Salman al-Farsi)",
+      "challenges": "Severely outnumbered, harsh winter conditions, food scarcity, internal betrayal by Banu Qurayza",
+      "commander": "Prophet Muhammad ﷺ"
+    },
+    "confederates": {
+      "total": 10000,
+      "composition": {
+        "quraysh": 4000,
+        "ghatafan_and_allies": 6000,
+        "breakdown": "4,000 foot-soldiers, 3,000 horsemen in armor, 1,500 camels with provisions, 1,000 camel-riding soldiers"
+      },
+      "tribes": ["Quraysh", "Ghatafan", "Banu Sulaym", "Banu Asad", "Banu Fazara", "Banu Murra"],
+      "strategy": "Siege warfare - surround and starve Madinah into submission",
+      "commanders": "Abu Sufyan ibn Harb (overall), leaders from each tribe",
+      "internal_traitors": "Banu Qurayza (broke treaty mid-siege)"
+    }
+  },
+
+  "key_figures": [
+    "Prophet Muhammad ﷺ (Commander, tied stone to belly from hunger)",
+    "Salman al-Farsi (suggested trench strategy - Persian innovation)",
+    "Sa'd ibn Mu'adh (wounded by arrow, later died as martyr - throne of Allah shook at his death)",
+    "Nu'aym ibn Mas'ud (secretly converted Muslim who sowed discord among confederates with Prophet's permission)",
+    "Abu Bakr al-Siddiq",
+    "Umar ibn al-Khattab",
+    "Ali ibn Abi Talib",
+    "Jabir ibn Abdullah (prepared miraculous meal for 1000 people)",
+    "Abu Sufyan ibn Harb (Confederate commander)",
+    "Huyayy ibn Akhtab (Banu Nadir leader who convinced Banu Qurayza to betray)",
+    "Ka'b ibn Asad (Banu Qurayza chief who broke treaty)"
+  ],
+
+  "battle_sequence": {
+    "phase_1_trench_building": {
+      "duration": "6 days",
+      "description": "Muslims worked urgently to dig trench on northern vulnerable side of Madinah",
+      "miracle_of_rock": "A massive rock appeared that couldn't be broken. Prophet struck it three times, creating flashes of light revealing future conquests of Syria, Persia, and Yemen",
+      "hadith": "Sahih al-Bukhari - rock became like sand after Prophet struck it",
+      "conditions": "Severe hunger - companions had stones tied to bellies; worked through cold winter"
+    },
+    "phase_2_siege_begins": {
+      "duration": "20-21 nights",
+      "description": "Confederate forces of 10,000 surrounded Madinah but could not cross trench",
+      "confederate_surprise": "Arabs had never encountered trench warfare - cavalry rendered useless",
+      "muslim_state": "Extreme fear and hardship - Quran 33:10-11 'hearts reached throats'"
+    },
+    "phase_3_banu_qurayza_betrayal": {
+      "description": "Huyayy ibn Akhtab convinced Banu Qurayza to break their treaty with Muslims",
+      "danger": "Created two-front danger - enemies outside and potential attack from within",
+      "muslim_response": "Prophet sent Sa'd ibn Mu'adh and Sa'd ibn Ubadah to investigate; heightened vigilance",
+      "psychological_impact": "Hypocrites panicked and sought permission to flee (addressed in 33:12-13)"
+    },
+    "phase_4_nuaym_discord": {
+      "description": "Nu'aym ibn Mas'ud, newly converted Muslim (kept secret), got Prophet's permission to deceive enemies",
+      "prophet_permission": "War is deceit (al-harbu khud'ah)",
+      "strategy": "Told Banu Qurayza to demand hostages from Quraysh; told Quraysh that Banu Qurayza planned to betray them by giving hostages to Muslims",
+      "result": "Created mutual distrust and suspicion among confederates"
+    },
+    "phase_5_divine_intervention": {
+      "description": "Severe storm with gale-force winds, sand, rain, and hail struck confederate camp in late Shawwal",
+      "quranic_reference": "33:9 - 'We sent against them a wind and forces you did not see'",
+      "effects": "Tents blown away, fires extinguished, supplies scattered, extreme cold and discomfort",
+      "unseen_forces": "Angels sent but not visible to human eyes",
+      "hadith": "Sahih Bukhari and Muslim - dua taught by Prophet: 'O Allah, cover our weak points and calm our fears'"
+    },
+    "phase_6_withdrawal": {
+      "description": "Demoralized, cold, hungry, and distrustful of each other, confederates withdrew at night",
+      "abu_sufyan": "Ordered withdrawal after storm destroyed morale and supplies",
+      "prophet_statement": "No more will Quraysh attack us; we shall attack them (Sahih Bukhari and Muslim)",
+      "fulfillment": "This prophecy came true - pagans never attacked Muslims again after Khandaq"
+    }
+  },
+
+  "outcome": {
+    "victor": "Muslims",
+    "muslim_casualties": "5-6 martyrs",
+    "confederate_casualties": "3 killed",
+    "explanation": "Minimal casualties due to nature of siege warfare and trench preventing direct combat",
+    "strategic_impact": "Decisive turning point - confederates' failure to destroy Muslims despite overwhelming numbers proved divine protection; Muslim morale soared; Quraysh never attacked again",
+    "immediate_aftermath": "Muslims immediately besieged Banu Qurayza for their betrayal"
+  },
+
+  "hypocrites_exposed": {
+    "behavior": "Sought permission to leave, claiming their homes were vulnerable (33:13)",
+    "reality": "Their homes were not vulnerable - it was a false excuse born of fear",
+    "statement": "Said 'Allah and His Messenger promised us nothing but delusions' (33:12)",
+    "quranic_response": "33:12-20 extensively exposes their cowardice, doubt, and stinginess",
+    "characteristics_revealed": "Would not fight except briefly, stingy toward believers, eager for spoils but absent in hardship",
+    "consequence": "Their hypocrisy permanently recorded in Quran as warning"
+  },
+
+  "believers_praised": {
+    "response_to_trial": "Seeing confederates, they said: 'This is what Allah and His Messenger promised us; Allah and His Messenger spoke truth' (33:22)",
+    "result": "Only increased them in faith and submission",
+    "characteristics": "33:23 - 'Among believers are men true to covenant with Allah. Some have fulfilled their vow, some await, unwavering'",
+    "example": "Prophet as excellent example (33:21) - remained steadfast, patient, remembered Allah much"
+  },
+
+  "miracles": [
+    {
+      "miracle": "Rock Breaking with Prophetic Light",
+      "description": "Massive unbreakable rock appeared during trench digging. Prophet struck it three times, each creating flash of light",
+      "revelations": "First strike: saw palaces of Syria; Second: palaces of Persia (Madayan); Third: palaces of Yemen",
+      "prophecy": "Prophet said 'You will conquer those places'",
+      "fulfillment": "All three regions conquered within decades",
+      "source": "Multiple hadith collections"
+    },
+    {
+      "miracle": "Jabir's Miraculous Meal",
+      "description": "Jabir and wife prepared small meal from one small goat and barley for Prophet alone",
+      "prophet_action": "Called all 1000 workers from trench to eat",
+      "result": "All 1000 ate until satisfied; food remained as much as before anyone ate",
+      "source": "Sahih al-Bukhari 4101",
+      "significance": "Demonstrated divine blessing (barakah) through Prophet's dua"
+    },
+    {
+      "miracle": "Divine Wind and Unseen Forces",
+      "description": "Severe supernatural storm struck only confederate camp",
+      "timing": "After nearly month of siege, when Muslims were exhausted",
+      "effects": "Destroyed tents, extinguished fires, scattered supplies, created unbearable conditions",
+      "quranic_testimony": "33:9 - wind and armies you did not see (angels)",
+      "source": "Quran and sahih hadith"
+    }
+  ],
+
+  "rulings_and_lessons": [
+    {
+      "topic": "Divine Help in Impossible Situations",
+      "ayat": ["33:9"],
+      "lesson": "Remember Allah's favor - He sends help seen (wind) and unseen (angels) when believers are faithful",
+      "application": "Never despair; Allah's help comes in unexpected ways"
+    },
+    {
+      "topic": "Testing Distinguishes True Believers",
+      "ayat": ["33:10-11"],
+      "teaching": "Severe trials test and shake believers, revealing who is sincere",
+      "context": "Fear so intense hearts reached throats, vision blurred, doubts arose"
+    },
+    {
+      "topic": "Hypocrisy Exposed in Hardship",
+      "ayat": ["33:12-20"],
+      "lesson": "Hypocrites revealed by their excuses, complaints, stinginess, and absence in difficulty",
+      "characteristics": "Doubt divine promises, make false excuses, reluctant to sacrifice"
+    },
+    {
+      "topic": "Prophet as Perfect Example",
+      "ayat": ["33:21"],
+      "teaching": "Prophet demonstrated patience, courage, trust in Allah, remembrance despite extreme hardship",
+      "application": "Follow Prophetic model in trials - patience, prayer, perseverance"
+    },
+    {
+      "topic": "Faith Increases Through Trials",
+      "ayat": ["33:22"],
+      "insight": "True believers' response to fulfillment of prophecy (severe trial came as warned) was increased faith",
+      "contrast": "Hypocrites lost faith; believers gained faith from same event"
+    },
+    {
+      "topic": "Covenant with Allah",
+      "ayat": ["33:23"],
+      "teaching": "True believers remain unwavering in their commitment to Allah",
+      "honor": "Some fulfill covenant through martyrdom, others await their turn, none waver"
+    },
+    {
+      "topic": "Divine Sufficiency",
+      "ayat": ["33:25"],
+      "message": "Allah repulsed disbelievers in their rage; they gained no advantage. Allah was sufficient for believers in battle.",
+      "lesson": "Allah alone can grant victory; He is sufficient as Helper and Protector"
+    },
+    {
+      "topic": "Dealing with Traitors",
+      "ayat": ["33:26-27"],
+      "context": "Banu Qurayza who betrayed treaty during siege",
+      "ruling": "Allah brought them down from fortresses, cast terror in hearts; treaty-breakers face consequences",
+      "application": "Treaties must be honored; betrayal has severe consequences"
+    },
+    {
+      "topic": "Innovation in Warfare",
+      "lesson": "Salman's Persian trench strategy - Muslims can adopt beneficial strategies from other cultures",
+      "principle": "Wisdom is the lost property of the believer; take it wherever you find it"
+    },
+    {
+      "topic": "War Deception is Permitted",
+      "hadith": "Prophet said 'War is deceit' when permitting Nu'aym to deceive enemies",
+      "ruling": "Strategic deception against enemies in warfare is permissible",
+      "limitation": "Does not permit lying to fellow Muslims or in matters of religion"
+    }
+  ],
+
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 4101",
+      "text": "Jabir: We were digging on day of Al-Khandaq and came across big solid rock. Prophet struck it and it became like sand. [Regarding food miracle]: Prophet called all people of trench to Jabir's meal; 1000 ate until satisfied, food remained same.",
+      "url": "https://sunnah.com/bukhari:4101"
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari and Sahih Muslim",
+      "text": "After pagans withdrew, Prophet remarked: 'No more will Quraysh attack us; we shall attack them.' This came true - pagans never attacked Muslims after Khandaq.",
+      "topic": "Prophetic statement about future"
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari, Volume 5, Hadith 147",
+      "narrator": "Jabir",
+      "text": "I heard the Prophet saying: 'The Throne of the Beneficent (Ar-Rahman) shook because of the death of Sa'd ibn Mu'adh'",
+      "topic": "Status of Sa'd ibn Mu'adh"
+    },
+    {
+      "type": "hadith",
+      "reference": "Imam Ahmad bin Hanbal, Ibn Abi Hatim",
+      "narrator": "Abu Sa'id",
+      "text": "On day of Al-Khandaq we said: 'O Messenger, is there anything we should say, for our hearts have reached our throats.' He said: 'Yes, say: O Allah, cover our weak points and calm our fears.' Then Allah struck faces of enemy with wind and defeated them with wind.",
+      "topic": "Dua during battle and divine wind"
+    },
+    {
+      "type": "quran",
+      "reference": "Surah Al-Ahzab 33:9",
+      "text": "O you who believe! Remember the favor of Allah upon you when armies came against you, and We sent against them a wind and armies you did not see. And Allah is Ever All-Seer of what you do.",
+      "url": "https://quran.com/33/9"
+    },
+    {
+      "type": "tafsir",
+      "reference": "Tanwir al-Miqbas min Tafsir Ibn Abbas",
+      "text": "Confirms verses 33:9-27 refer to Battle of Khandaq/Ahzab"
+    },
+    {
+      "type": "tafsir",
+      "reference": "Tafsir Ibn Kathir on Surah 33:9-27",
+      "text": "Detailed commentary on the battle, believers' and hypocrites' reactions, and divine intervention"
+    },
+    {
+      "type": "classical",
+      "reference": "Sirah Ibn Hisham",
+      "text": "Detailed historical account of Battle of Khandaq including trench construction, siege, and withdrawal"
+    },
+    {
+      "type": "classical",
+      "reference": "Al-Tabaqat al-Kubra by Ibn Sa'd",
+      "text": "Biographical details of companions involved and their roles"
+    }
+  ],
+
+  "scholarly_notes": "The Battle of Khandaq represents the peak crisis for the early Muslim community - outnumbered 3-to-1, surrounded, betrayed from within, enduring starvation and winter cold. Yet it became the definitive turning point. The Quran's extensive treatment (33:9-27) addresses multiple dimensions: military (divine wind and angels), social (hypocrites exposed), theological (testing increases faith of true believers), and ethical (Prophet as model of patience). The Persian innovation of trench warfare demonstrates Islam's openness to beneficial knowledge from all cultures. Multiple miracles authenticated the Prophet's status. The prophecies during rock-breaking (conquests of Syria, Persia, Yemen) all materialized within decades. The Prophet's statement that Quraysh would never attack again proved accurate - the strategic initiative permanently shifted to Muslims. Banu Qurayza's betrayal and subsequent punishment established the grave consequences of treaty violation. The contrast between believers (faith increased) and hypocrites (made excuses and fled) shows trials as crucibles revealing true character. Nu'aym's permitted deception established the principle that war stratagem is allowed. Sa'd ibn Mu'adh's wounding here led to his death after judging Banu Qurayza - the throne of Allah shook at his death (sahih hadith), indicating his immense spiritual rank. The battle's name 'Al-Ahzab' (Confederates) is preserved in Surah 33's title, eternally commemorating this event.",
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete",
+  "verified": true
+}

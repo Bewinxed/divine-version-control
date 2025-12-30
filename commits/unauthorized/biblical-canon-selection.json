@@ -1,0 +1,32 @@
+{
+  "id": "biblical-canon-selection",
+  "parent_ids": ["gospel-corruption"],
+  "branch_id": "christianity-tahreef",
+
+  "title": "TAHREEF: Selective Biblical Canon Formation",
+  "description": "Church councils selectively chose which gospels and epistles to canonize, while excluding others that may have preserved elements of Isa's original teaching. The Gospel of Barnabas (which some scholars argue contains prophetic references to Muhammad), the Gospel of Thomas, and numerous other early Christian writings were excluded. This selection process was driven by theological considerations rather than preservation of Isa's authentic message. The councils at Nicaea (325 CE), Hippo (393 CE), and Carthage (397 CE) formalized a canon that aligned with emerging orthodox theology, particularly Trinitarian doctrine. This is tahreef manawi (corruption through selection) - choosing what to preserve and what to suppress based on human theological agendas rather than divine guidance.",
+
+  "authorized": false,
+  "change_type": "tahreef",
+  "category": "narrative",
+
+  "tahreef_type": "tahreef_manawi",
+  "human_source": "Council of Nicaea (325 CE), Councils of Hippo (393 CE) and Carthage (397 CE)",
+  "approximate_date": "325-397 CE",
+
+  "affects": {
+    "topic": "scripture_preservation",
+    "previous_state": "(Original) Multiple early Christian texts, diverse traditions",
+    "new_state": "(Tahreef) Selective canon excluding texts that contradicted developing orthodoxy"
+  },
+
+  "source_ids": [
+    "quran:2:79",
+    "quran:3:78"
+  ],
+
+  "created_at": "2025-12-29T10:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:79 warns: 'So woe to those who write the scripture with their own hands, then say: This is from Allah.' Quran 3:78 describes how some 'distort the Book with their tongues so you may think it is from the Book, but it is not from the Book.' The canon selection process was fundamentally a human enterprise - bishops voting on which texts to include. The original Injeel revealed to Isa was never multiple books; it was one revelation. The four canonical gospels (Matthew, Mark, Luke, John) were written decades after Isa by authors who never met him, then selected from among many competing accounts. This is tahreef through selective preservation."
+}

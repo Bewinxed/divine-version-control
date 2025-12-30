@@ -1,0 +1,208 @@
+{
+  "id": "rev-people-of-book",
+  "ayah_ids": [
+    "2:62", "2:109", "2:111", "2:113", "2:120", "2:135", "2:140", "2:159", "2:174",
+    "3:19", "3:64", "3:65", "3:66", "3:67", "3:68", "3:69", "3:70", "3:71", "3:72", "3:75", "3:98", "3:99", "3:110", "3:113", "3:114", "3:115", "3:199",
+    "4:44", "4:47", "4:51", "4:123", "4:153", "4:157", "4:159", "4:171",
+    "5:5", "5:15", "5:18", "5:19", "5:51", "5:57", "5:59", "5:65", "5:66", "5:68", "5:69", "5:77", "5:82",
+    "9:29", "9:30", "9:31", "9:34",
+    "22:17",
+    "29:46",
+    "33:26",
+    "57:27",
+    "59:2", "59:11",
+    "98:1", "98:6"
+  ],
+
+  "event": "Quranic Verses Addressing the People of the Book",
+  "event_arabic": "آيات القرآن في أهل الكتاب",
+
+  "date": {
+    "hijri": "Throughout the Makkan and Madinan periods",
+    "gregorian": "610-632 CE",
+    "precision": "period_spanning"
+  },
+
+  "location": "Makkah and Madinah",
+
+  "context": "The term 'Ahl al-Kitab' (People of the Book) appears more than 50 times in the Quran, referring to Jews, Christians, and Sabians - those who received divine scriptures (Torah, Psalms, Gospel). The Quranic approach to Ahl al-Kitab evolved from the Makkan to Madinan periods. In Makkah, the Prophet believed that Jews and Christians, as fellow monotheists, would recognize him as a prophet, and the verses express hope for alliance. After the Hijrah to Madinah, when most Jews and Christians refused to accept Islam, the verses became more critical of their rejection and distortions of scripture, while still acknowledging the righteous among them. The Quran presents an ambivalent picture - sometimes praising, sometimes condemning - based on their response to the truth and their adherence to their own scriptures.",
+
+  "triggered_by": "Progressive interactions with Jewish and Christian communities throughout the prophetic mission, particularly intensifying after the Hijrah to Madinah",
+
+  "key_figures": [
+    "Prophet Muhammad ﷺ",
+    "Jewish tribes of Madinah (Banu Qaynuqa, Banu Nadir, Banu Qurayza)",
+    "Christian communities (particularly Najran delegation)",
+    "Righteous individuals among Ahl al-Kitab who accepted Islam",
+    "Abdullah ibn Salam (Jewish scholar who embraced Islam)",
+    "Waraqah ibn Nawfal (Christian scholar who recognized Muhammad's prophethood)"
+  ],
+
+  "thematic_categories": {
+    "category_1_common_ground": {
+      "title": "Call to Common Terms and Shared Beliefs",
+      "key_verses": ["3:64", "29:46", "2:62", "5:69"],
+      "theme": "Invitation to unite on core monotheistic principles",
+      "verse_3_64": "Say, 'O People of the Scripture, come to a word that is equitable between us and you - that we will not worship except Allah and not associate anything with Him and not take one another as lords instead of Allah.'",
+      "verse_29_46": "And do not argue with the People of the Scripture except in a way that is best, except for those who commit injustice among them, and say, 'We believe in that which has been revealed to us and revealed to you. And our God and your God is one; and we are Muslims [in submission] to Him.'",
+      "verse_2_62": "Indeed, those who believed and those who were Jews or Christians or Sabeans - those [among them] who believed in Allah and the Last Day and did righteousness - will have their reward with their Lord, and no fear will there be concerning them, nor will they grieve.",
+      "significance": "These verses establish the possibility of salvation for sincere believers among all People of the Book who believe in Allah, the Last Day, and do righteous deeds."
+    },
+
+    "category_2_praise_righteous": {
+      "title": "Praise for the Righteous Among Them",
+      "key_verses": ["3:113-115", "3:199", "5:82", "57:27"],
+      "theme": "Recognition of sincere believers among Ahl al-Kitab",
+      "verse_3_113_115": "They are not [all] the same; among the People of the Scripture is a community standing [in obedience], reciting the verses of Allah during periods of the night and prostrating [in prayer]. They believe in Allah and the Last Day, and they enjoin what is right and forbid what is wrong and hasten to good deeds. And those are among the righteous.",
+      "verse_3_199": "And indeed, among the People of the Scripture are those who believe in Allah and what was revealed to you and what was revealed to them, [being] humbly submissive to Allah. They do not exchange the verses of Allah for a small price. Those will have their reward with their Lord.",
+      "verse_5_82": "You will surely find the most intense of the people in animosity toward the believers [to be] the Jews and those who associate others with Allah; and you will find the nearest of them in affection to the believers those who say, 'We are Christians.' That is because among them are priests and monks and because they are not arrogant.",
+      "significance": "The Quran distinguishes between the righteous minority who accept truth and the majority who reject it, consistently maintaining that Ahl al-Kitab are not a monolithic group."
+    },
+
+    "category_3_theological_corrections": {
+      "title": "Corrections of Theological Errors",
+      "key_verses": ["4:171", "9:30", "4:157", "5:77", "5:18"],
+      "theme": "Rejection of Trinity, divine sonship, and other distortions",
+      "verse_4_171_trinity": "O People of the Scripture, do not commit excess in your religion or say about Allah except the truth. The Messiah, Jesus, the son of Mary, was but a messenger of Allah and His word which He directed to Mary and a soul from Him. So believe in Allah and His messengers. And do not say, 'Three'; desist - it is better for you. Indeed, Allah is but one God. Exalted is He above having a son.",
+      "verse_9_30_divine_sonship": "The Jews say, 'Ezra is the son of Allah'; and the Christians say, 'The Messiah is the son of Allah.' That is their statement from their mouths; they imitate the saying of those who disbelieved [before them]. May Allah destroy them; how are they deluded?",
+      "verse_4_157_crucifixion": "And [for] their saying, 'Indeed, we have killed the Messiah, Jesus, the son of Mary, the messenger of Allah.' And they did not kill him, nor did they crucify him; but [another] was made to resemble him to them... Rather, Allah raised him to Himself.",
+      "verse_5_18_exclusive_claims": "But the Jews and the Christians say, 'We are the children of Allah and His beloved.' Say, 'Then why does He punish you for your sins?' Rather, you are human beings from among those He has created.",
+      "significance": "These verses systematically address and correct major theological deviations in Jewish and Christian doctrine from the Islamic perspective."
+    },
+
+    "category_4_scripture_corruption": {
+      "title": "Concealment and Distortion of Scripture",
+      "key_verses": ["2:159", "2:174", "3:71", "4:44", "5:15", "5:68"],
+      "theme": "Criticism of hiding truth and altering scriptures",
+      "verse_2_159": "Indeed, those who conceal what We sent down of clear proofs and guidance after We made it clear for the people in the Scripture - those are cursed by Allah and cursed by those who curse.",
+      "verse_5_15": "O People of the Scripture, there has come to you Our Messenger making clear to you much of what you used to conceal of the Scripture and overlooking much. There has come to you from Allah a light and a clear Book.",
+      "verse_3_71": "O People of the Scripture, why do you confuse the truth with falsehood and conceal the truth while you know?",
+      "types_of_corruption": {
+        "tahreef_lafzi": "Textual alteration - changing the words themselves",
+        "tahreef_manawi": "Meaning corruption - misinterpreting preserved texts",
+        "kitman": "Concealment - hiding prophecies about Muhammad and other truths",
+        "additions": "Adding human interpretations as divine revelation"
+      },
+      "significance": "The Quran accuses some among Ahl al-Kitab of deliberately concealing or distorting their scriptures, particularly prophecies about the coming of Muhammad."
+    },
+
+    "category_5_rejection_of_prophet": {
+      "title": "Criticism of Rejecting Muhammad Despite Recognizing Truth",
+      "key_verses": ["2:109", "2:120", "2:135", "3:99", "4:153", "5:19"],
+      "theme": "Condemnation of rejecting the Prophet out of envy or tradition",
+      "verse_2_109": "Many of the People of the Scripture wish they could turn you back to disbelief after you have believed, out of envy from themselves [even] after the truth has become clear to them.",
+      "verse_2_120": "And never will the Jews or the Christians approve of you until you follow their religion. Say, 'Indeed, the guidance of Allah is the [only] guidance.' If you were to follow their desires after what has come to you of knowledge, you would have against Allah no protector or helper.",
+      "verse_4_47": "O you who were given the Scripture, believe in what We have sent down [to Muhammad], confirming that which is with you, before We obliterate faces and turn them toward their backs or curse them as We cursed the sabbath-breakers.",
+      "significance": "These verses address the reality that many among Ahl al-Kitab recognized Muhammad as a prophet (even recognizing him as they recognize their own sons, per 2:146) but rejected him out of envy, tribalism, or adherence to ancestral tradition."
+    },
+
+    "category_6_legal_rulings": {
+      "title": "Legal Rulings Concerning Ahl al-Kitab",
+      "key_verses": ["5:5", "9:29", "2:221"],
+      "theme": "Specific laws regarding interaction with People of the Book",
+      "verse_5_5_marriage_food": "This day [all] good foods have been made lawful, and the food of those who were given the Scripture is lawful for you and your food is lawful for them. And [lawful in marriage are] chaste women from among the believers and chaste women from among those who were given the Scripture before you.",
+      "verse_9_29_jizya": "Fight those who do not believe in Allah or in the Last Day and who do not consider unlawful what Allah and His Messenger have made unlawful and who do not adopt the religion of truth from those who were given the Scripture - [fight] until they give the jizyah willingly while they are humbled.",
+      "special_privileges": [
+        "Muslim men may marry women from Ahl al-Kitab",
+        "Their food (meat from permitted animals) is halal",
+        "They may practice their religion freely under Islamic governance",
+        "They are protected as dhimmis (protected minorities) in exchange for jizya tax",
+        "They are exempt from military service"
+      ],
+      "significance": "The Quran grants special privileges to Ahl al-Kitab not extended to polytheists, recognizing their partial preservation of divine truth."
+    },
+
+    "category_7_abrahamic_heritage": {
+      "title": "Abraham as Common Ancestor and True Monotheist",
+      "key_verses": ["2:135", "2:140", "3:65-67"],
+      "theme": "Reclaiming Abraham from sectarian claims",
+      "verse_3_65_67": "O People of the Scripture, why do you argue about Abraham while the Torah and the Gospel were not revealed until after him? Then will you not reason? Here you are - those who have argued about that of which you have [some] knowledge, but why do you argue about that of which you have no knowledge? And Allah knows, while you know not. Abraham was neither a Jew nor a Christian, but he was one inclining toward truth, a Muslim [submitting to Allah]. And he was not of the polytheists.",
+      "significance": "The Quran rejects both Jewish and Christian exclusive claims to Abraham, presenting him as a pure monotheist (hanif) who submitted to Allah (muslim in the linguistic sense) before Judaism and Christianity existed as distinct religions."
+    },
+
+    "category_8_historical_rebellions": {
+      "title": "Historical Rebellions and Punishments",
+      "key_verses": ["4:153", "4:159", "5:77", "33:26", "59:2"],
+      "theme": "Reminders of past disobedience and consequences",
+      "verse_4_153": "The People of the Scripture ask you to bring down to them a book from the heaven. But they had asked of Moses [even] greater than that and said, 'Show us Allah outright,' so the thunderbolt struck them for their wrongdoing.",
+      "verse_5_77_78": "Say, 'O People of the Scripture, do not exceed limits in your religion beyond the truth and do not follow the inclinations of a people who had gone astray before and misled many and have strayed from the soundness of the way.' Cursed were those who disbelieved among the Children of Israel by the tongue of David and of Jesus, the son of Mary. That was because they disobeyed and [habitually] transgressed.",
+      "significance": "The Quran reminds Ahl al-Kitab of historical patterns of rebellion against prophets and the consequences, warning them not to repeat these mistakes with Muhammad."
+    }
+  },
+
+  "makkan_vs_madinan_shift": {
+    "makkan_period": {
+      "characteristics": "More conciliatory, expressing hope for alliance with fellow monotheists",
+      "prophet_expectation": "Muhammad believed Jews and Christians would recognize and accept him as a prophet",
+      "tone": "Emphasis on common ground, shared prophetic heritage, and unity against polytheism",
+      "example_verses": ["29:46"]
+    },
+    "madinan_period": {
+      "characteristics": "More critical, addressing specific theological disputes and political conflicts",
+      "changed_reality": "Most Jews and Christians refused to accept Islam, and some actively opposed the Muslim community",
+      "tone": "More explicit criticism of theological errors, scripture corruption, and rejection of Muhammad, while still acknowledging righteous individuals",
+      "example_verses": ["5:51", "9:29-31"],
+      "historical_context": "Conflicts with Jewish tribes (Banu Qaynuqa, Nadir, Qurayza), debates with Christian delegations (Najran), and ongoing theological disputes"
+    },
+    "consistent_elements": {
+      "throughout_both_periods": [
+        "Recognition that Ahl al-Kitab are not homogeneous",
+        "Praise for the righteous among them",
+        "Call to common monotheistic principles",
+        "Confirmation of core truths in their scriptures",
+        "Correction of theological deviations"
+      ]
+    }
+  },
+
+  "sources": [
+    {
+      "type": "scholarly",
+      "reference": "People of the Book - Wikipedia",
+      "text": "Comprehensive overview of the Islamic concept of Ahl al-Kitab and Quranic treatment.",
+      "url": "https://en.wikipedia.org/wiki/People_of_the_Book"
+    },
+    {
+      "type": "scholarly",
+      "reference": "Islam Question & Answer - Who Are Ahlul Kitab",
+      "text": "Islamic scholarly explanation of who constitutes the People of the Book and their status in Islamic law.",
+      "url": "https://islamqa.info/en/answers/300"
+    },
+    {
+      "type": "scholarly",
+      "reference": "Centre for Muslim-Christian Studies - The Position of the 'ahl al-kitab' in the Qur'an",
+      "text": "Academic analysis of how the Quran treats Christians as Ahl al-Kitab, with case studies.",
+      "url": "https://www.cmcsoxford.org.uk/resources/multimedia/the-position-of-the-ahl-al-kitab-in-the-quran-case-study-of-the-christians"
+    },
+    {
+      "type": "scholarly",
+      "reference": "Britannica - Ahl al-Kitāb",
+      "text": "Encyclopedia entry on People of the Book in Islamic theology and law.",
+      "url": "https://www.britannica.com/topic/Ahl-al-Kitab"
+    },
+    {
+      "type": "scholarly",
+      "reference": "IIUM Today - The Concept of the People of the Book",
+      "text": "Contemporary Islamic scholarly perspective on interfaith relations with Ahl al-Kitab.",
+      "url": "https://news.iium.edu.my/?p=173138"
+    },
+    {
+      "type": "quran",
+      "reference": "My Islam - Qur'an Verses on The People of the Book (48 Ayat)",
+      "text": "Compilation of all major Quranic verses addressing or mentioning the People of the Book.",
+      "url": "https://myislam.org/quran-verses/people-of-the-book/"
+    }
+  ],
+
+  "scholarly_notes": "The Quranic approach to Ahl al-Kitab is sophisticated and nuanced, defying simplistic categorization as either entirely positive or negative. The verses reflect a theological position that: (1) Recognizes the divine origin of previous scriptures (Torah, Psalms, Gospel), (2) Acknowledges righteous individuals among Jews and Christians, (3) Criticizes specific theological deviations (Trinity, divine sonship, crucifixion narrative), (4) Accuses some leaders of deliberate corruption and concealment of scripture, (5) Condemns rejection of Muhammad despite recognizing his prophethood, and (6) Grants legal privileges not extended to polytheists. The shift from Makkan hope for alliance to Madinan critique reflects historical circumstances but maintains consistent principles. The Quran never condemns all Jews or all Christians categorically, always distinguishing between the righteous minority and the rebellious majority.",
+
+  "theological_significance": "These verses establish Islam's relationship to Judaism and Christianity - not as a completely new religion, but as the restoration and completion of the Abrahamic monotheistic tradition. The Quran positions itself as: (1) Confirming core truths in previous scriptures, (2) Correcting human distortions, (3) Completing divine guidance, and (4) Abrogating certain previous laws while retaining others. This 'confirming and correcting' approach is central to Islamic theology and differentiates Islam from both exclusivist claims (complete rejection of other faiths) and relativist positions (all paths equally valid).",
+
+  "historical_impact": "These verses shaped Muslim-Jewish-Christian relations throughout history. The concept of dhimma (protected minority status) for Ahl al-Kitab became a defining feature of Islamic governance, granting them religious freedom and legal protection while maintaining theological distinction. The verses on marriage and food facilitated social interaction while the theological critiques maintained religious boundaries. In modern interfaith dialogue, verses calling to common terms (3:64) and praising righteous believers (3:113-115) are frequently cited, while more critical verses require contextual interpretation.",
+
+  "interfaith_implications": "For contemporary Muslim-Jewish-Christian dialogue, these verses present both opportunities and challenges. Opportunities: recognition of shared heritage, salvation for sincere believers, common ethical ground. Challenges: theological disagreements on Trinity, crucifixion, and Muhammad's prophethood. The Quranic approach suggests engagement based on mutual respect, honest acknowledgment of differences, and cooperation on shared values, while maintaining distinct theological identities.",
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete"
+}

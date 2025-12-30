@@ -1,0 +1,54 @@
+{
+  "id": "76:25",
+  "surah_number": 76,
+  "ayah_number": 25,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَٱذْكُرِ ٱسْمَ رَبِّكَ بُكْرَةً وَأَصِيلًا",
+    "arabic_simple": "وَٱذْكُرِ ٱسْمَ رَبِّكَ بُكْرَةً وَأَصِيلًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And mention the name of your Lord [in prayer] morning and evening",
+    "en_pickthall": "Remember the name of thy Lord at morn and evening.",
+    "en_yusuf_ali": "And celebrate the name of thy Lord morning and evening,"
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 98,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

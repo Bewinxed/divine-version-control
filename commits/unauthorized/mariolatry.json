@@ -1,0 +1,35 @@
+{
+  "id": "mariolatry",
+  "parent_ids": ["trinity-doctrine"],
+  "branch_id": "christianity-tahreef",
+
+  "title": "TAHREEF: Mariolatry - Veneration of Mary",
+  "description": "The elevation of Mary (Maryam) to a status approaching worship, granting her titles like 'Mother of God' (Theotokos), 'Queen of Heaven', 'Co-Redemptrix', and treating her as a mediator between God and humanity. While Mary was indeed a righteous, chosen woman - the best of all women - she was human, not divine. The Quran honors her greatly (an entire surah is named after her), but makes clear she is a servant of Allah. On the Day of Judgment, Allah will ask Isa: 'Did you say to the people: Take me and my mother as deities besides Allah?' Isa will reply: 'Exalted are You! It was not for me to say that to which I have no right' (5:116). The practice of praying to Mary, seeking her intercession, and attributing to her powers that belong to Allah alone is a form of shirk (association of partners with Allah).",
+
+  "authorized": false,
+  "change_type": "tahreef",
+  "category": "aqeedah",
+
+  "tahreef_type": "addition",
+  "human_source": "Church councils (Ephesus 431 CE - Theotokos title), medieval devotional practices",
+  "approximate_date": "431 CE onwards (gradual development)",
+
+  "affects": {
+    "topic": "maryam_status",
+    "previous_state": "(Original) Maryam is a righteous, chosen woman, mother of prophet Isa",
+    "new_state": "(Tahreef) Mary is Mother of God, Queen of Heaven, mediator, worthy of veneration/prayers"
+  },
+
+  "source_ids": [
+    "quran:5:116-117",
+    "quran:3:42-43",
+    "quran:19:16-35",
+    "quran:21:91",
+    "quran:66:12"
+  ],
+
+  "created_at": "2025-12-29T10:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 5:116 directly addresses this tahreef - Allah will question Isa about whether he told people to worship him and his mother. The very question indicates this became a practice. While the Quran honors Mary tremendously (she is the only woman mentioned by name in the Quran), it makes absolutely clear she is human. Quran 3:42 - Allah chose her and purified her and chose her above the women of the worlds - but did not make her divine. The line between veneration and worship was crossed when prayers, intercession, and divine attributes were ascribed to her."
+}

@@ -1,0 +1,59 @@
+{
+  "id": "nuh-preaching",
+  "parent_ids": [
+    "initial-tawheed"
+  ],
+  "branch_id": "nuh-law",
+  "title": "Nuh's 950 Years of Preaching Tawheed",
+  "description": "Prophet Nuh (عليه السلام) called his people to pure monotheism (tawheed) for 950 years. He invited them day and night, publicly and privately, to abandon idol worship and turn to Allah alone. His message was the same as all prophets: worship Allah alone and avoid false gods. His people worshipped idols including Wadd, Suwa', Yaghuth, Ya'uq, and Nasr - righteous men from previous generations who had been turned into objects of worship. Despite his tireless preaching and various approaches, only a small minority believed. This confirms the continuity of the tawheed message from Adam through Nuh.",
+  "authorized": true,
+  "change_type": "confirmation",
+  "category": "aqeedah",
+  "prophet": "Nuh",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "monotheism",
+    "previous_state": "Tawheed established with Adam",
+    "new_state": "Tawheed reaffirmed and preached for 950 years despite widespread shirk"
+  },
+  "confirms": {
+    "commit_id": "initial-tawheed",
+    "notes": "Nuh's entire mission was confirming and calling back to the original tawheed. Quran 71:3 - 'Worship Allah, fear Him, and obey me.' This is the same message as Adam and all prophets."
+  },
+  "source_ids": [
+    "quran:71:1-28",
+    "quran:7:59-64",
+    "quran:11:25-34",
+    "quran:23:23-30",
+    "quran:26:105-122",
+    "quran:29:14"
+  ],
+  "created_at": "2025-12-29T14:30:00Z",
+  "updated_at": "2025-12-29T14:30:00Z",
+  "status": "complete",
+  "research_notes": "Quran 71 (Surah Nuh) provides the most detailed account of Nuh's preaching methodology. Quran 29:14 explicitly states: 'We sent Nuh to his people, and he remained among them for 950 years.' Quran 71:5-9 describes his day-and-night preaching. Quran 71:23-24 names the five major idols: Wadd, Suwa', Yaghuth, Ya'uq, and Nasr. Quran 23:23 - 'We sent Nuh to his people, and he said: O my people! Worship Allah. You have no deity other than Him.' This confirms tawheed as the core message.",
+  "ayat_ids": [
+    "71:1",
+    "71:2",
+    "71:3",
+    "71:4",
+    "71:5",
+    "71:6",
+    "71:7",
+    "71:23",
+    "71:24",
+    "7:59",
+    "7:60",
+    "7:61",
+    "7:62",
+    "7:63",
+    "7:64",
+    "11:25",
+    "11:26",
+    "11:27",
+    "11:28",
+    "11:29",
+    "29:14",
+    "23:23"
+  ]
+}

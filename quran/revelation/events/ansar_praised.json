@@ -1,0 +1,191 @@
+{
+  "id": "rev-ansar-praised",
+  "title": "Quranic Verses Praising the Ansar (Helpers)",
+  "description": "Verses revealed in praise of the Ansar - the Muslims of Madinah from the Aws and Khazraj tribes who welcomed, sheltered, and supported the Muhajirun and the Prophet.",
+
+  "ansar": {
+    "name": "Al-Ansar",
+    "name_arabic": "الأنصار",
+    "definition": "The Helpers - the Muslims of Madinah who aided the Prophet and the Muhajirun",
+    "tribes": ["Aws", "Khazraj"],
+    "significance": "They invited the Prophet to Madinah, pledged to protect him, shared their wealth and homes with the Muhajirun, and supported Islam when it was still weak"
+  },
+
+  "revelation_events": [
+    {
+      "event_id": "ansar-preference-over-themselves",
+      "ayah_ids": ["59:9"],
+
+      "event": "Those Who Prefer Others Over Themselves",
+      "event_arabic": "الذين يؤثرون على أنفسهم",
+
+      "date": {
+        "hijri": "4 AH (after expulsion of Banu Nadir)",
+        "precision": "year_known"
+      },
+
+      "context": "After the expulsion of Banu Nadir, when the Muhajirun received spoils, the Ansar showed no jealousy but rather preferred the Muhajirun over themselves despite their own poverty. This verse praises their selflessness.",
+
+      "ayah_text": {
+        "arabic": "وَٱلَّذِينَ تَبَوَّءُو ٱلدَّارَ وَٱلْإِيمَٰنَ مِن قَبْلِهِمْ يُحِبُّونَ مَنْ هَاجَرَ إِلَيْهِمْ وَلَا يَجِدُونَ فِى صُدُورِهِمْ حَاجَةًۭ مِّمَّآ أُوتُوا۟ وَيُؤْثِرُونَ عَلَىٰٓ أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌۭ ۚ وَمَن يُوقَ شُحَّ نَفْسِهِۦ فَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+        "transliteration": "Waallatheena tabawwaoo alddara waal-eemana min qablihim yuhibboona man hajara ilayhim wala yajidoona fee sudoorihim hajatan mimma ootoo wayu/thiroona AAala anfusihim walaw kana bihim khasasatun waman yooqa shuhha nafsihi faola-ika humu almuflihoona",
+        "translation_sahih": "And [also for] those who were settled in the Home [i.e., al-Madinah] and [adopted] the faith before them. They love those who emigrated to them and find not any want in their breasts of what they [i.e., the emigrants] were given but give [them] preference over themselves, even though they are in privation. And whoever is protected from the stinginess of his soul - it is those who will be the successful."
+      },
+
+      "key_figures": ["The Ansar collectively", "The Muhajirun they supported"],
+
+      "triggered_by": "The Ansar's selfless behavior when spoils were distributed to the Muhajirun",
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Sahih al-Bukhari",
+          "text": "When the Emigrants came from Makkah to Madinah, the Ansar offered their gardens and oases to the Holy Prophet with the request that he distribute them among the emigrant brethren. The Holy Prophet said: 'These people do not know gardening: they have come from a region where there are no gardens. Could it not be that you (the Ansar) continue to work in the gardens and oases and make the Emigrants partners in the produce?' The Ansar submitted: 'We have heard and obeyed.'",
+          "url": "https://sunnah.com/bukhari/63"
+        },
+        {
+          "type": "hadith",
+          "reference": "Various narrations",
+          "text": "In the morning the Ansari went to Allah's Messenger who said, 'Tonight Allah laughed or wondered at your action.' Then Allah revealed: 'But give them (emigrants) preference over themselves even though they were in need of that. And whosoever is saved from the covetousness Such are they who will be successful.'"
+        },
+        {
+          "type": "tafsir",
+          "reference": "Tafsir Ibn Kathir - Surah Al-Hashr 59:9",
+          "text": "Allah the Exalted praised the Ansar and emphasized their virtue, status and honor, preferring to give to others over themselves, even though they were in need, and not feeling enviousness.",
+          "url": "https://quran.com/59:9/tafsirs"
+        }
+      ],
+
+      "significance": "This is one of the highest praises in the Quran - preferring others over oneself despite being in need. Allah says those who do this are the successful (al-muflihun).",
+
+      "scholarly_notes": "The phrase 'min qablihim' (before them) indicates the Ansar had settled in Madinah and established faith there before the Muhajirun arrived. The phrase 'yu'thiruna ala anfusihim' (they prefer over themselves) describes the pinnacle of generosity and selflessness."
+    },
+
+    {
+      "event_id": "ansar-in-anfal",
+      "ayah_ids": ["8:72-74"],
+
+      "event": "Those Who Gave Shelter and Aided",
+      "event_arabic": "الذين آووا ونصروا",
+
+      "date": {
+        "hijri": "2 AH (after Badr)",
+        "precision": "year_known"
+      },
+
+      "context": "Verses revealed after Badr describing the relationship between Muhajirun and Ansar.",
+
+      "ayah_text": {
+        "arabic": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَهَاجَرُوا۟ وَجَٰهَدُوا۟ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ فِى سَبِيلِ ٱللَّهِ وَٱلَّذِينَ ءَاوَوا۟ وَّنَصَرُوٓا۟ أُو۟لَٰٓئِكَ بَعْضُهُمْ أَوْلِيَآءُ بَعْضٍۢ",
+        "transliteration": "Inna allatheena amanoo wahajaroo wajahadoo bi-amwalihim waanfusihim fee sabeeli Allahi waallatheena awaw wanasaroo ola-ika baAAduhum awliyao baAAdin",
+        "translation_sahih": "Indeed, those who have believed and emigrated and fought with their wealth and lives in the cause of Allah and those who gave shelter and aided - they are allies of one another."
+      },
+
+      "key_figures": ["The Ansar", "The Muhajirun"],
+
+      "sources": [
+        {
+          "type": "tafsir",
+          "reference": "Tafsir Ibn Kathir - Surah Al-Anfal 8:72",
+          "text": "Allah mentions the types of believers, dividing them into the Muhajirin and the Ansar, the Muslims of Al-Madinah, who gave asylum to their Muhajirin brethren in their own homes and comforted them with their wealth. They also gave aid to Allah and His Messenger by fighting alongside the Muhajirun.",
+          "url": "https://quran.com/al-anfal/72/tafsirs"
+        }
+      ],
+
+      "significance": "The two actions of the Ansar - 'awaw' (gave shelter/asylum) and 'nasaru' (aided/supported) - are immortalized in this verse. From 'nasaru' comes their title 'Ansar' (helpers).",
+
+      "scholarly_notes": "The verse establishes that Muhajirun and Ansar are 'awliya' (allies/friends/protectors) of one another - a bond stronger than blood ties."
+    },
+
+    {
+      "event_id": "ansar-in-tawbah",
+      "ayah_ids": ["9:100"],
+
+      "event": "The First Forerunners from the Ansar",
+      "event_arabic": "السابقون الأولون من الأنصار",
+
+      "date": {
+        "hijri": "9 AH",
+        "precision": "year_known"
+      },
+
+      "context": "Allah declares His pleasure with the first/foremost among the Ansar.",
+
+      "ayah_text": {
+        "arabic": "وَٱلسَّٰبِقُونَ ٱلْأَوَّلُونَ مِنَ ٱلْمُهَٰجِرِينَ وَٱلْأَنصَارِ وَٱلَّذِينَ ٱتَّبَعُوهُم بِإِحْسَٰنٍۢ رَّضِىَ ٱللَّهُ عَنْهُمْ وَرَضُوا۟ عَنْهُ وَأَعَدَّ لَهُمْ جَنَّٰتٍۢ تَجْرِى تَحْتَهَا ٱلْأَنْهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدًۭا ۚ ذَٰلِكَ ٱلْفَوْزُ ٱلْعَظِيمُ",
+        "transliteration": "Waalssabiqoona al-awwaloona mina almuhajireena waal-ansari waallatheena ittabaAAoohum bi-ihsanin radiya Allahu AAanhum waradoo AAanhu waaAAadda lahum jannatin tajree tahtaha al-anharu khalideena feeha abadan thalika alfawzu alAAatheemu",
+        "translation_sahih": "And the first forerunners [in the faith] among the Muhajireen and the Ansar and those who followed them with good conduct - Allah is well pleased with them and they are well pleased with Him. And He has prepared for them gardens beneath which rivers flow, wherein they will abide forever. That is the great attainment."
+      },
+
+      "significance": "Allah's eternal declaration of pleasure (ridwan) with the first Ansar. This is among the final revelations, serving as a permanent testament to their virtue.",
+
+      "scholarly_notes": "The 'first forerunners' from the Ansar include those who pledged at the First Pledge of Aqabah, the Second Pledge of Aqabah, and those who fought at Badr."
+    },
+
+    {
+      "event_id": "ansar-during-difficulty",
+      "ayah_ids": ["9:117"],
+
+      "event": "Those Who Followed in the Hour of Difficulty",
+      "event_arabic": "الذين اتبعوه في ساعة العسرة",
+
+      "date": {
+        "hijri": "9 AH (after Tabuk)",
+        "precision": "year_known"
+      },
+
+      "context": "Refers to those who accompanied the Prophet in the expedition to Tabuk despite extreme hardship and heat.",
+
+      "ayah_text": {
+        "arabic": "لَقَد تَّابَ ٱللَّهُ عَلَى ٱلنَّبِىِّ وَٱلْمُهَٰجِرِينَ وَٱلْأَنصَارِ ٱلَّذِينَ ٱتَّبَعُوهُ فِى سَاعَةِ ٱلْعُسْرَةِ مِنۢ بَعْدِ مَا كَادَ يَزِيغُ قُلُوبُ فَرِيقٍۢ مِّنْهُمْ ثُمَّ تَابَ عَلَيْهِمْ ۚ إِنَّهُۥ بِهِمْ رَءُوفٌۭ رَّحِيمٌۭ",
+        "transliteration": "Laqad taba Allahu AAala alnnabiyyi waalmuhajireena waal-ansari allatheena ittabaAAoohu fee saAAati alAAusrati min baAAdi ma kada yazeeghu quloobu fareeqin minhum thumma taba AAalayhim innahu bihim raoofun raheemun",
+        "translation_sahih": "Allah has already forgiven the Prophet and the Muhajireen and the Ansar who followed him in the hour of difficulty after the hearts of a party of them had almost inclined [to doubt], and then He forgave them. Indeed, He was to them Kind and Merciful."
+      },
+
+      "significance": "The Ansar's steadfastness during the difficult Tabuk expedition is praised. This pivotal act of selfless generosity and unwavering faith is praised in the Quran in verses such as 9:100 and 9:117.",
+
+      "scholarly_notes": "Tabuk was the most difficult expedition - extreme heat, long distance, at harvest time. Many turned back, but the true Ansar accompanied the Prophet."
+    }
+  ],
+
+  "key_ansar_characteristics": {
+    "hospitality": "Shared their homes with the Muhajirun",
+    "generosity": "Offered to share or give their property and date gardens",
+    "selflessness": "Preferred others over themselves despite their own poverty (ithar)",
+    "loyalty": "Fought alongside the Prophet in all major battles",
+    "love": "Genuinely loved the Muhajirun without envy",
+    "faith": "Had established iman in Madinah before the Hijra"
+  },
+
+  "the_two_pledges_of_aqabah": {
+    "first_pledge": {
+      "date": "621 CE (before Hijra)",
+      "participants": "12 men from Madinah (6 from Khazraj, 6 from Aws)",
+      "significance": "First Muslims from Madinah pledging to the Prophet"
+    },
+    "second_pledge": {
+      "date": "622 CE (just before Hijra)",
+      "participants": "73 men and 2 women from Madinah",
+      "significance": "Pledged to protect the Prophet as they would their own families, inviting him to Madinah",
+      "also_known_as": "Bay'at al-Harb (Pledge of War)"
+    }
+  },
+
+  "prophetic_statements_about_ansar": {
+    "hadith_1": "The Prophet said: 'The sign of faith is love for the Ansar, and the sign of hypocrisy is hatred for the Ansar.' (Sahih Bukhari)",
+    "hadith_2": "The Prophet said: 'Were it not for the Hijrah, I would be a man from the Ansar. If people go one way and the Ansar go another, I would go the way of the Ansar.' (Sahih Bukhari)",
+    "hadith_3": "The Prophet said: 'O Ansar! You are my special people who share my joys and sorrows.' (Sahih Bukhari)"
+  },
+
+  "scholarly_sources": [
+    "Tafsir Ibn Kathir - Surah Al-Hashr, Al-Anfal, At-Tawbah",
+    "Tafsir Maarif-ul-Quran",
+    "Sahih al-Bukhari - Book of Merits of the Ansar",
+    "Sahih Muslim",
+    "Sirah literature on the Pledges of Aqabah"
+  ],
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "status": "complete",
+  "verified": true
+}

@@ -1,0 +1,35 @@
+{
+  "id": "prayer-travel-fear",
+  "parent_ids": [
+    "prayer-times"
+  ],
+  "branch_id": "main",
+  "title": "Prayer Shortened in Travel and Fear (Qasr and Salatul-Khawf)",
+  "description": "Allah legislated two important concessions for prayer: (1) Qasr (shortening of prayer) during travel - reducing four-rakah prayers (Dhuhr, Asr, Isha) to two rakahs, and (2) Salatul-Khawf (prayer of fear) - a special way of performing congregational prayer during warfare or danger, where groups alternate between praying and standing guard. Both are gifts from Allah to ease the burden on believers during difficult circumstances. The Prophet ﷺ practiced both forms throughout his life in travel and in battle.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "prayer_modifications",
+    "previous_state": "Prayer performed in full form regardless of circumstances",
+    "new_state": "Prayer may be shortened during travel (Qasr) and modified during fear/warfare (Salatul-Khawf)"
+  },
+  "ayat_ids": [
+    "4:101",
+    "4:102",
+    "4:103"
+  ],
+  "source_ids": [
+    "quran:4:101",
+    "quran:4:102",
+    "quran:4:103",
+    "hadith:bukhari:1084",
+    "hadith:muslim:686"
+  ],
+  "created_at": "2025-12-29T10:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 4:101 permits shortening prayer during travel, especially when fearing attack. Quran 4:102 details the specific format of Salatul-Khawf where one group prays while another stands guard, then they switch. Quran 4:103 emphasizes that regular prayer at stated times remains obligatory once safety is restored. Scholarly views differ on whether Qasr is obligatory (Hanafi) or recommended (Shafi'i, Hanbali). The Prophet ﷺ said about Qasr: 'A gift that Allah has bestowed on you, so accept His gift' (Muslim). Salatul-Khawf remains valid for all times and has not been abrogated according to scholarly consensus."
+}

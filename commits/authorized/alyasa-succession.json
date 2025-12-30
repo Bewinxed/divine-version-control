@@ -1,0 +1,35 @@
+{
+  "id": "alyasa-succession",
+  "parent_ids": [
+    "ilyas-warning"
+  ],
+  "branch_id": "mosaic-law",
+  "title": "Prophet Al-Yasa Continues Prophetic Mission",
+  "description": "Allah sent Prophet Al-Yasa (Elisha) after Ilyas to continue calling Bani Israel to righteousness and pure monotheism. While the Quran does not detail his specific mission, he is mentioned among the righteous prophets and counted among 'the excellent ones' - those servants who turned constantly to Allah. Al-Yasa continued the prophetic tradition of calling people to worship Allah alone and follow His commandments. His mention alongside other great prophets confirms his status as a messenger who carried the same message of tawheed.",
+  "authorized": true,
+  "change_type": "confirmation",
+  "category": "aqeedah",
+  "prophet": "Al-Yasa",
+  "revelation_source": "torah_original",
+  "confirms": {
+    "commit_id": "initial-tawheed",
+    "notes": "Al-Yasa continued the mission of pure monotheism after Ilyas"
+  },
+  "affects": {
+    "topic": "prophetic_continuity",
+    "previous_state": "Ilyas called people from Baal worship back to Allah",
+    "new_state": "Al-Yasa succeeded him in calling to tawheed and righteousness"
+  },
+  "source_ids": [
+    "quran:6:86",
+    "quran:38:48"
+  ],
+  "created_at": "2025-12-29T16:30:00Z",
+  "updated_at": "2025-12-29T16:30:00Z",
+  "status": "complete",
+  "research_notes": "Quran 6:86 - 'And Ismail and Al-Yasa and Yunus and Lut. And all [of them] We preferred over the worlds.'\n\nQuran 38:48 - 'And remember Ismail and Al-Yasa and Dhul-Kifl. And all are among the outstanding.'\n\nThe Arabic name 'Al-Yasa' (اليسع) corresponds to the Biblical Elisha. He is mentioned twice in the Quran, both times in lists of honored prophets. The Quran does not provide detailed narratives of his mission, but his inclusion among the prophets who were 'preferred over the worlds' and 'among the outstanding' indicates his righteousness and successful prophetic mission.\n\nIslamic scholarly tradition understands that Al-Yasa continued the work of his predecessor Ilyas, calling the Israelites back to the straight path after they had fallen into idolatry and corruption.\n\nThe absence of detailed stories about Al-Yasa in the Quran follows the Quranic pattern of mentioning some prophets briefly while elaborating on others. What matters is that he was a true prophet of Allah who called to tawheed.\n\nIslamic perspective: Every prophet, even those mentioned briefly, carried the same core message - worship Allah alone and obey His commands. Al-Yasa is honored as part of this unbroken chain of prophetic guidance to Bani Israel.",
+  "ayat_ids": [
+    "6:86",
+    "38:48"
+  ]
+}

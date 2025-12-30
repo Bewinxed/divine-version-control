@@ -1,0 +1,54 @@
+{
+  "id": "23:115",
+  "surah_number": 23,
+  "ayah_number": 115,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "أَفَحَسِبْتُمْ أَنَّمَا خَلَقْنَـٰكُمْ عَبَثًا وَأَنَّكُمْ إِلَيْنَا لَا تُرْجَعُونَ",
+    "arabic_simple": "أَفَحَسِبْتُمْ أَنَّمَا خَلَقْنَـكُمْ عَبَثًا وَأَنَّكُمْ إِلَيْنَا لَا تُرْجَعُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Then did you think that We created you uselessly and that to Us you would not be returned?\"",
+    "en_pickthall": "Deemed ye then that We had created you for naught, and that ye would not be returned unto Us?",
+    "en_yusuf_ali": "\"Did ye then think that We had created you in jest, and that ye would not be brought back to Us (for account)?\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 74,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

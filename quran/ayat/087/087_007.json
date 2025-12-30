@@ -1,0 +1,54 @@
+{
+  "id": "87:7",
+  "surah_number": 87,
+  "ayah_number": 7,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "إِلَّا مَا شَآءَ ٱللَّهُ ۚ إِنَّهُۥ يَعْلَمُ ٱلْجَهْرَ وَمَا يَخْفَىٰ",
+    "arabic_simple": "إِلَّا مَا شَآءَ ٱللَّهُ ۚ إِنَّهُ يَعْلَمُ ٱلْجَهْرَ وَمَا يَخْفَى",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Except what Allāh should will. Indeed, He knows what is declared and what is hidden.",
+    "en_pickthall": "Save that which Allah willeth. Lo! He knoweth the disclosed and that which still is hidden;",
+    "en_yusuf_ali": "Except as Allah wills: For He knoweth what is manifest and what is hidden."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 8,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

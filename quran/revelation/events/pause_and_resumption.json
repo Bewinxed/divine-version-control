@@ -1,0 +1,90 @@
+{
+  "id": "rev-fatra-resumption",
+  "ayah_ids": ["74:1", "74:2", "74:3", "74:4", "74:5", "74:6", "74:7"],
+
+  "event": "Pause and Resumption of Revelation (Fatrat al-Wahy)",
+  "event_arabic": "فترة الوحي واستئنافه",
+
+  "date": {
+    "hijri": "Shortly after Ramadan, Year of Prophethood (before Hijra)",
+    "gregorian": "610 CE (3 years after first revelation according to some narrations)",
+    "precision": "period_known",
+    "notes": "The pause (fatra) lasted for a period variously reported as several months to three years. The most common scholarly view is approximately 6 months to 3 years."
+  },
+
+  "location": "Between heaven and earth (vision), then Makkah (home of the Prophet)",
+
+  "context": "After the first revelation in Cave Hira, Waraqah ibn Nawfal died and revelation ceased completely for a period known as fatrat al-wahy (the pause of revelation). During this time, the Prophet Muhammad ﷺ felt depressed and grief-stricken at the absence of revelation, and intensified his prayers and spiritual practices. According to Jabir ibn Abdullah's narration, one day while the Prophet was walking, he suddenly heard a call from heaven. He raised his head and saw the same angel (Jibreel) who had visited him in Cave Hira, now sitting on a throne between heaven and earth. This sight struck great terror into his heart. He rushed home quickly and said to his family, 'Zammilooni! Zammilooni!' (Cover me! Cover me!) or according to another narration 'Dathirooni! Dathirooni!' (Wrap me up! Wrap me up!). The people of his house covered him with a quilt/garment. At that moment, Allah revealed the first seven verses of Surah Al-Muddaththir (74:1-7): 'O you who wraps himself [in clothing], Arise and warn, And your Lord glorify, And your clothing purify, And uncleanliness avoid, And do not confer favor to acquire more, But for your Lord be patient.' From that point onward, revelations became intense and continuous, never ceasing again until the Prophet's death.",
+
+  "triggered_by": "The end of the pause period ordained by Allah; the Prophet's vision of Angel Jibreel between heaven and earth",
+
+  "key_figures": [
+    "Prophet Muhammad ﷺ",
+    "Jibreel (Angel Gabriel)",
+    "Jabir ibn Abdullah (narrator of the event)"
+  ],
+
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih Bukhari 4926",
+      "collection": "Sahih al-Bukhari",
+      "grading": "sahih",
+      "summary": "Narrated by Jabir bin Abdullah: The Prophet describing the pause of revelation (fatrat al-wahy), seeing the angel on a throne between heaven and earth, returning home trembling, and the revelation of 'Yaa Ayyuhal Muddaththir' (74:1-7)."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 161",
+      "collection": "Sahih Muslim",
+      "grading": "sahih",
+      "summary": "Parallel narration of the pause and resumption with Surah Al-Muddaththir."
+    },
+    {
+      "type": "hadith",
+      "reference": "Musnad Ahmad",
+      "collection": "Musnad Ahmad",
+      "grading": "sahih",
+      "summary": "Contains the detailed account narrated by Jabir ibn Abdullah."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Bukhari 3238",
+      "collection": "Sahih al-Bukhari",
+      "grading": "sahih",
+      "summary": "The Prophet came to his family and said 'Cover me, cover me!' Then Allah revealed 'O you (Muhammad) enveloped in garments! Arise and warn...' [al-Muddaththir 74:1-5]."
+    }
+  ],
+
+  "scholarly_notes": "There is some scholarly discussion about whether Surah Al-Muddaththir or Surah Al-Alaq was the first revelation. Some traditions (found in Bukhari, Muslim, Tirmidhi, and Musnad Ahmad) on the authority of Jabir bin Abdullah suggest Al-Muddaththir was first. However, the Muslim Ummah almost unanimously agrees that the earliest revelation consisted of the first five verses of Surah Al-Alaq (96:1-5). What is established by authentic traditions is that after the first revelation (Al-Alaq), no revelation came down for quite some time (the fatra), and when it resumed, it started with the verses of Surah Al-Muddaththir. The fatra period served several purposes: (1) it made the Prophet long intensely for revelation; (2) it was a test of his resolve; (3) it demonstrated that the revelations were not from his own imagination but from an external divine source. The command 'Arise and warn' (Qum fa andhir) in 74:2 marked the beginning of the public preaching phase of Islam, whereas the first revelation was private. From this point forward, revelations became 'intense and continuous' (shaddada and tataba'a) until the Prophet's death in 11 AH.",
+
+  "significance": [
+    "End of the pause of revelation (fatrat al-wahy)",
+    "Beginning of public preaching and warning (da'wah)",
+    "Transition from private to public phase of prophethood",
+    "Command to purify oneself and avoid idolatry",
+    "Establishment of continuous revelation until the Prophet's death"
+  ],
+
+  "fatra_duration_views": [
+    {
+      "view": "Several months",
+      "source": "Some classical scholars"
+    },
+    {
+      "view": "6 months",
+      "source": "Ibn Sa'd and others"
+    },
+    {
+      "view": "2.5 years",
+      "source": "Some historical sources"
+    },
+    {
+      "view": "3 years",
+      "source": "Commonly cited in biographical works"
+    }
+  ],
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete"
+}

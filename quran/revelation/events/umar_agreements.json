@@ -1,0 +1,189 @@
+{
+  "id": "rev-umar-agreements",
+  "ayah_ids": ["8:67", "8:68", "2:125", "33:53", "5:90", "5:91"],
+
+  "event": "Quranic Verses Revealed in Agreement with Umar's Opinion",
+  "event_arabic": "موافقات عمر بن الخطاب",
+
+  "date": {
+    "hijri": "Various dates throughout the Makkan and Madinan periods",
+    "gregorian": "Various dates 622-632 CE",
+    "precision": "multiple_events"
+  },
+
+  "location": "Makkah and Madinah",
+
+  "context": "Umar ibn al-Khattab (RA) was known for his strong judgment, deep understanding, and divinely-inspired insight. On multiple occasions, he expressed an opinion or suggested a course of action to the Prophet, and shortly afterward, Quranic revelation would come down in agreement with what Umar had said. These incidents became known as 'Muwafaqat Umar' (the agreements of Umar). The Prophet himself acknowledged this, and these instances became a testament to Umar's wisdom and his special status among the companions. Classical scholars documented these agreements, with some narrations mentioning up to twenty-one instances where revelation matched Umar's view. The most famous and well-authenticated instances concern the prisoners of Badr, the Station of Ibrahim, the hijab for the Prophet's wives, and the prohibition of wine.",
+
+  "triggered_by": "Umar's intuitive understanding and suggestions that aligned with divine wisdom",
+
+  "key_figures": [
+    "Umar ibn al-Khattab (RA) - the second caliph, known for his insight",
+    "Prophet Muhammad (peace be upon him)",
+    "Abu Bakr (RA) - sometimes had different opinion before revelation clarified",
+    "Various companions present during these events"
+  ],
+
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 1763 (4588)",
+      "collection": "Kitab al-Jihad wa al-Siyar",
+      "url": "https://sunnah.com/muslim:1763",
+      "text": "The hadith about the prisoners of Badr where Abu Bakr suggested ransom while Umar suggested execution, and revelation came agreeing with Umar."
+    },
+    {
+      "type": "hadith",
+      "reference": "At-Tahdhib by an-Nawawi",
+      "text": "The Quran was revealed in agreement with Umar on the prisoners at Badr, on the hijab, on the Station of Ibrahim, and on the prohibition of wine."
+    },
+    {
+      "type": "hadith",
+      "reference": "Fada'il al-Imamayn by Abu Abdullah ash-Shaybani",
+      "text": "Umar agreed with his Lord in twenty-one situations."
+    },
+    {
+      "type": "hadith",
+      "reference": "Various authentic narrations",
+      "text": "Abdullah ibn Masud said: 'The virtue of Umar ibn Al-Khattab over the people is because of four things: his opinion about the captives on the battle of Badr, the hijab, the Station of Ibrahim, and the prohibition of wine.'"
+    }
+  ],
+
+  "major_agreements": [
+    {
+      "number": 1,
+      "topic": "Prisoners of Badr",
+      "ayah_ids": ["8:67", "8:68"],
+      "date": "2 AH, after Battle of Badr",
+      "context": "After the Battle of Badr, the Muslims had captured 70 prisoners from Quraysh. The Prophet consulted his companions about what to do with them.",
+      "abu_bakr_opinion": "Abu Bakr said: 'They are our kith and kin. I think you should release them after getting from them a ransom. This will be a source of strength to us against the infidels. It is quite possible that Allah may guide them to Islam.'",
+      "umar_opinion": "Umar said they should be executed as they were leaders of kufr who fought against Islam. He suggested: 'Give me so-and-so (his relative) and I will strike his neck; give Ali his brother and let him strike his neck.'",
+      "prophet_action": "The Prophet initially took Abu Bakr's view and accepted ransom for the prisoners.",
+      "revelation": "Allah revealed: 'It is not for a prophet to have captives [of war] until he inflicts a massacre [upon Allah's enemies] in the land.' (8:67) and 'Had it not been for a previous ordainment from Allah, a severe penalty would have reached you for what you took [of ransom].' (8:68)",
+      "outcome": "The verses indicated that Umar's opinion was more aligned with what was appropriate, though the Prophet was not blamed due to prior divine decree allowing it.",
+      "hadith": "Sahih Muslim 1763",
+      "significance": "Showed Umar's understanding of the strategic importance of removing enemy leadership"
+    },
+    {
+      "number": 2,
+      "topic": "Station of Ibrahim (Maqam Ibrahim)",
+      "ayah_ids": ["2:125"],
+      "date": "After Hijra, Madinan period",
+      "context": "Umar suggested to the Prophet that the Station of Ibrahim (the stone where Prophet Ibrahim stood while building the Ka'bah) should be adopted as a place of prayer.",
+      "umar_statement": "Umar said: 'O Messenger of Allah, this is the standing place of Ibrahim our father; shall we not take it as a place of prayer?'",
+      "revelation": "Allah revealed: 'And take, [O believers], from the standing place of Ibrahim a place of prayer.' (2:125)",
+      "prophet_response": "When the verse was revealed, the Prophet said to Umar: 'You have been agreed with, O Umar!' or 'Your Lord has agreed with you, O Umar!'",
+      "outcome": "The Maqam Ibrahim became an official place for two rak'ahs after Tawaf",
+      "significance": "Established a permanent ritual practice in Hajj and Umrah"
+    },
+    {
+      "number": 3,
+      "topic": "Hijab for the Prophet's Wives",
+      "ayah_ids": ["33:53"],
+      "date": "5 AH",
+      "context": "Umar had suggested that the Prophet's wives should be veiled and screened from men who were not their mahrams.",
+      "umar_concern": "Umar was concerned about the Prophet's wives being visible to all visitors and suggested they be screened.",
+      "specific_incident": "Zaynab (one of the wives) said to Umar: 'You are with us O son of Al-Khattab and revelation descends in our home.' (She was gently rebuking his suggestion)",
+      "revelation": "Allah revealed: 'And when you ask [his wives] for something, ask them from behind a partition. That is purer for your hearts and their hearts.' (33:53)",
+      "outcome": "The verse of hijab was revealed, establishing special rules for the Prophet's wives",
+      "significance": "Established the practice of hijab for the Mothers of the Believers"
+    },
+    {
+      "number": 4,
+      "topic": "Prohibition of Wine",
+      "ayah_ids": ["5:90", "5:91"],
+      "date": "Progressive revelation, final prohibition around 5-7 AH",
+      "context": "Wine was prohibited in stages. Umar had hoped for and requested a clear prohibition.",
+      "umar_statement": "Umar used to make du'a: 'O Allah, give us a clear ruling regarding wine.'",
+      "progressive_prohibition": [
+        "First: 'They ask you about wine and gambling. Say: In them is great sin and [yet, some] benefit for people. But their sin is greater than their benefit.' (2:219)",
+        "Second: 'O you who believe! Do not approach prayer while intoxicated.' (4:43)",
+        "Third: Final prohibition - 'O you who believe! Intoxicants, gambling, [sacrificing on] stone alters [to other than Allah], and divining arrows are but defilement from the work of Satan, so avoid it.' (5:90-91)"
+      ],
+      "umar_response": "When the final verses were revealed, Umar said: 'We have given up [wine], we have given up [wine]!' (Intahayna, intahayna!)",
+      "outcome": "Complete prohibition of wine was established. Wine flowed in the streets of Madinah as people poured it out.",
+      "significance": "Established one of the fundamental prohibitions in Islam"
+    }
+  ],
+
+  "additional_agreements": {
+    "note": "Classical sources mention up to 21 instances of agreement. The four above are the most famous and well-authenticated. Other mentioned instances include:",
+    "examples": [
+      "Opinion about the hypocrites",
+      "Suggestion about how to deal with certain opponents",
+      "Views on military strategy",
+      "Opinions on community matters",
+      "Suggestions about zakah distribution"
+    ],
+    "documentation": "Many of these additional agreements are mentioned in classical sources but with varying levels of authentication. The four major ones have the strongest chains of narration."
+  },
+
+  "umar_qualities_demonstrated": {
+    "insight": "Deep understanding of Islamic principles and their application",
+    "foresight": "Ability to see the long-term implications of decisions",
+    "courage": "Willingness to express his opinion even when it differed from others",
+    "wisdom": "Sound judgment aligned with divine wisdom",
+    "piety": "His righteousness made his heart aligned with divine will",
+    "sincerity": "Pure intention in seeking what was best for Islam"
+  },
+
+  "prophet_acknowledgment": {
+    "statement": "The Prophet would say to Umar: 'Your Lord has agreed with you, O Umar!' (Wafaqaka rabbuka ya Umar!)",
+    "hadith_about_umar": "The Prophet said: 'There were among those before you people who were inspired (muhaddathun), and if there is anyone like that in my ummah, it is Umar.'",
+    "muhaddathun_meaning": "People whose hearts are inspired with truth, or who speak and it happens as if by divine inspiration",
+    "significance": "This showed Umar's special spiritual status and connection to divine truth"
+  },
+
+  "scholarly_analysis": {
+    "not_revelation": "Umar's opinions were not revelation - he was a human giving his view",
+    "confirmation": "Allah chose to reveal Quran confirming his view, showing it was correct",
+    "divine_wisdom": "This demonstrated that divine wisdom sometimes aligns with human insight when that insight is pure",
+    "umar_knowledge": "Umar didn't know revelation would confirm him - he simply gave his sincere opinion",
+    "prophet_authority": "The Prophet had authority to choose any opinion until revelation clarified the matter",
+    "test_and_mercy": "Sometimes Allah would delay revelation to allow consultation and test the companions' reasoning"
+  },
+
+  "theological_significance": [
+    "Demonstrates the value of consultation (shura) in Islam",
+    "Shows that pious believers can have insight aligned with divine wisdom",
+    "Proves that the Quran was not the Prophet's own composition - if it were, he wouldn't have initially disagreed with what was revealed",
+    "Illustrates the progressive nature of some revelations",
+    "Honors the companions and their role in Islamic legislation",
+    "Shows divine wisdom in involving the community in understanding rulings"
+  ],
+
+  "legal_rulings_established": [
+    "Prisoners of war: Executing enemy leadership can be appropriate in certain contexts",
+    "Maqam Ibrahim: Designated as a place for prayer after Tawaf",
+    "Hijab: Special screening requirements for the Prophet's wives",
+    "Wine: Complete and final prohibition of intoxicants"
+  ],
+
+  "significance": [
+    "Testament to Umar's wisdom and spiritual insight",
+    "Proof of the Quran's divine origin (it wasn't composed to please anyone)",
+    "Demonstration of the value of sincere, knowledgeable consultation",
+    "Shows how Allah honors righteous believers",
+    "Illustrates the interactive nature of revelation responding to community needs",
+    "Establishes Umar's special rank among the companions",
+    "Provides evidence that Islamic law balances divine revelation with human reason"
+  ],
+
+  "scholarly_notes": "The agreements of Umar (Muwafaqat Umar) are well-documented in classical Islamic scholarship. Scholars note that this phenomenon demonstrates several important principles: (1) Umar's deep understanding of Islamic principles even before formal revelation of specific rulings, (2) The Quran's divine nature - if it were the Prophet's composition, there would be no need for this pattern of disagreement followed by revelation, (3) The value of consultation in Islam, and (4) How Allah honors and elevates righteous believers. The Prophet's statement that Umar was among the 'muhaddathun' (inspired) indicates his special spiritual status. Later scholars would say that Umar's heart could 'see' the truth before it was formally revealed.",
+
+  "lessons": [
+    "Sincere piety and knowledge can lead to insight aligned with divine wisdom",
+    "Consultation and different opinions are valued in Islam",
+    "Allah may honor believers by confirming their righteous opinions",
+    "Sound judgment comes from combining knowledge, piety, and sincerity",
+    "Divine revelation is independent of human opinion, even when it agrees with it",
+    "The companions played an active role in understanding and implementing Islam",
+    "Courage to express truth is a virtue, even when it differs from popular opinion"
+  ],
+
+  "historical_impact": "These agreements became a major part of Umar's legacy and contributed to his reputation as one of the most insightful companions. They were cited by later scholars as evidence of the companions' wisdom and the interactive nature of Quranic revelation. The phrase 'Your Lord has agreed with you, O Umar!' became famous in Islamic history as a mark of the highest honor - having one's opinion confirmed by divine revelation.",
+
+  "umar_humility": "Despite these agreements, Umar remained humble. He famously said: 'I agreed with my Lord in three matters' (mentioning only three, not boasting about all of them), showing his humility despite this great honor.",
+
+  "created_at": "2025-12-29T00:00:00Z"
+}

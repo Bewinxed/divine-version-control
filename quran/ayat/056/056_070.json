@@ -1,0 +1,54 @@
+{
+  "id": "56:70",
+  "surah_number": 56,
+  "ayah_number": 70,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "لَوْ نَشَآءُ جَعَلْنَـٰهُ أُجَاجًا فَلَوْلَا تَشْكُرُونَ",
+    "arabic_simple": "لَوْ نَشَآءُ جَعَلْنَـهُ أُجَاجًا فَلَوْلَا تَشْكُرُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "If We willed, We could make it bitter, so why are you not grateful?",
+    "en_pickthall": "If We willed We verily could make it bitter. Why then, give ye not thanks?",
+    "en_yusuf_ali": "Were it Our Will, We could make it salt (and unpalatable): then why do ye not give thanks?"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 46,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "113:4",
+  "surah_number": 113,
+  "ayah_number": 4,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَمِن شَرِّ ٱلنَّفَّـٰثَـٰتِ فِى ٱلْعُقَدِ",
+    "arabic_simple": "وَمِن شَرِّ ٱلنَّفَّـثَـتِ فِى ٱلْعُقَدِ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And from the evil of the blowers in knots",
+    "en_pickthall": "And from the evil of malignant witchcraft,",
+    "en_yusuf_ali": "From the mischief of those who practise secret arts;"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 20,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

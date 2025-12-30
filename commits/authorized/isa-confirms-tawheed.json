@@ -1,29 +1,25 @@
 {
   "id": "isa-confirms-tawheed",
-  "parent_ids": ["isa-v1-merge"],
+  "parent_ids": [
+    "isa-v1-merge"
+  ],
   "branch_id": "injeel-law",
-
   "title": "Isa Confirms Pure Tawheed",
   "description": "Isa ibn Maryam came confirming the same tawheed taught by all prophets before him. He explicitly affirmed that Allah is his Lord and the Lord of all - 'Indeed, Allah is my Lord and your Lord, so worship Him. That is the straight path' (Quran 3:51). He never claimed divinity. When Allah asks him on the Day of Judgment if he told people to worship him and his mother, he will deny it completely (Quran 5:116-117).",
-
   "authorized": true,
   "change_type": "confirmation",
   "category": "aqeedah",
-
   "prophet": "Isa",
   "revelation_source": "injeel_original",
-
   "confirms": {
     "commit_id": "initial-tawheed",
     "notes": "Isa confirmed the same monotheism taught by Ibrahim, Musa, and all prophets"
   },
-
   "affects": {
     "topic": "theology",
     "previous_state": "Tawheed established by previous prophets",
     "new_state": "Tawheed reaffirmed by Isa - he is a servant and prophet, not divine"
   },
-
   "source_ids": [
     "quran:3:51",
     "quran:5:72",
@@ -31,9 +27,13 @@
     "quran:19:30-36",
     "quran:43:63-64"
   ],
-
   "created_at": "2024-01-15T10:00:00Z",
-  "updated_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2025-12-29T09:52:00.024625",
   "status": "complete",
-  "research_notes": "Quran 19:30 - Isa spoke from the cradle saying 'I am the servant of Allah.' Quran 5:72 - 'They have certainly disbelieved who say Allah is the Messiah, son of Maryam. But the Messiah said: O Children of Israel, worship Allah, my Lord and your Lord.'"
+  "research_notes": "Quran 19:30 - Isa spoke from the cradle saying 'I am the servant of Allah.' Quran 5:72 - 'They have certainly disbelieved who say Allah is the Messiah, son of Maryam. But the Messiah said: O Children of Israel, worship Allah, my Lord and your Lord.'",
+  "ayat_ids": [
+    "3:51",
+    "5:72",
+    "19:36"
+  ]
 }

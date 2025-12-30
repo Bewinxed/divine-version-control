@@ -1,0 +1,54 @@
+{
+  "id": "46:27",
+  "surah_number": 46,
+  "ayah_number": 27,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَلَقَدْ أَهْلَكْنَا مَا حَوْلَكُم مِّنَ ٱلْقُرَىٰ وَصَرَّفْنَا ٱلْـَٔايَـٰتِ لَعَلَّهُمْ يَرْجِعُونَ",
+    "arabic_simple": "وَلَقَدْ أَهْلَكْنَا مَا حَوْلَكُم مِّنَ ٱلْقُرَى وَصَرَّفْنَا ٱلْـَٔايَـتِ لَعَلَّهُمْ يَرْجِعُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And We have already destroyed what surrounds you of [those] cities, and We have diversified the signs [or verses] that perhaps they might return [from disbelief].",
+    "en_pickthall": "And verily We have destroyed townships round about you, and displayed (for them) Our revelation, that haply they might return.",
+    "en_yusuf_ali": "We destroyed aforetime populations round about you; and We have shown the Signs in various ways, that they may turn (to Us)."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 66,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

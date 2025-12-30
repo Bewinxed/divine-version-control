@@ -1,0 +1,35 @@
+{
+  "number": 62,
+  "name_arabic": "الجمعة",
+  "name_transliteration": "Al-Jumu'ah",
+  "name_english": "The Congregation, Friday",
+  "ayah_count": 11,
+  "revelation_period": "madani",
+  "revelation_order": 110,
+  "juz_start": 28,
+  "juz_end": 28,
+  "themes": [],
+  "summary": "It is derived from the sentence idha nudiya-lis-salat-imin-yaum-il- Jumu'ati of verse 9. Although in this Surah injunctions about the Friday congregational Prayer also have been given, yet 'Jumu'ah' is not the title of its subject-matter as a whole, but this name too, like the names of other Surahs, is only a symbolic title.",
+  "ayah_ids": [
+    "62:1",
+    "62:2",
+    "62:3",
+    "62:4",
+    "62:5",
+    "62:6",
+    "62:7",
+    "62:8",
+    "62:9",
+    "62:10",
+    "62:11"
+  ],
+  "naskh_stats": {
+    "nasikh_count": 0,
+    "mansukh_count": 0,
+    "disputed_count": 0
+  },
+  "first_commit_id": null,
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

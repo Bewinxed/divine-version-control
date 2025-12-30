@@ -1,0 +1,76 @@
+{
+  "id": "9:1",
+  "surah_number": 9,
+  "ayah_number": 1,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "بَرَآءَةٌ مِّنَ ٱللَّهِ وَرَسُولِهِۦٓ إِلَى ٱلَّذِينَ عَـٰهَدتُّم مِّنَ ٱلْمُشْرِكِينَ",
+    "arabic_simple": "بَرَآءَةٌ مِّنَ ٱللَّهِ وَرَسُولِهِۦٓ إِلَى ٱلَّذِينَ عَـهَدتُّم مِّنَ ٱلْمُشْرِكِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "[This is a declaration of] disassociation, from Allāh and His Messenger, to those with whom you had made a treaty among the polytheists.",
+    "en_pickthall": "Freedom from obligation (is proclaimed) from Allah and His messenger toward those of the idolaters with whom ye made a treaty.",
+    "en_yusuf_ali": "A (declaration) of immunity from Allah and His Messenger, to those of the Pagans with whom ye have contracted mutual alliances:-"
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 113,
+    "asbab_al_nuzul": null,
+    "historical_context": "Proclaimed by Ali RA at Hajj, giving polytheists 4 months notice.",
+    "revelation_date": "9 AH",
+    "revelation_event": "Declaration against polytheists"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "This Surah was revealed to declare the dissolution of all obligations with the idolaters who were in treaty with Allah's Messenger. The opening verse announces complete disassociation (bara'ah) from Allah and His Messenger to those polytheists with whom Muslims had treaties but who repeatedly violated them.",
+        "al_qurtubi": "The Surah begins without Bismillah because it was revealed regarding fighting and severity toward the polytheists, whereas Bismillah is about mercy and compassion. Ibn Abbas said Ali proclaimed this at Hajj, announcing the end of treaty obligations with polytheists who had broken their covenants.",
+        "context": "This announcement was proclaimed by Ali ibn Abi Talib at the Hajj of 9 AH. Originally Abu Bakr was sent to lead the pilgrimage, but Jibril informed the Prophet that the announcement should be made by someone from his family (Arab custom for dissolving treaties). Ali caught up with the pilgrims and proclaimed these verses on the Day of Sacrifice at Mina."
+      },
+      "linguistic_notes": "Bara'ah (براءة) literally means 'disassociation, immunity, freedom from obligation.' This word gives the surah one of its names. The verse structure 'min Allah wa Rasulihi' (from Allah and His Messenger) emphasizes that both Allah and the Prophet are disassociating from treaty-breakers.",
+      "key_terms": [
+        {"term": "bara'ah", "meaning": "disassociation, dissolution of treaty obligations", "arabic": "براءة"},
+        {"term": "mushrikeen", "meaning": "polytheists, those who associate partners with Allah", "arabic": "المشركين"},
+        {"term": "ahadtum", "meaning": "you made treaty with", "arabic": "عاهدتم"}
+      ],
+      "themes": ["treaty_dissolution", "divine_sovereignty", "consequences_of_betrayal", "hajj_announcement"],
+      "related_ayat": ["9:2", "9:3", "9:4", "9:5", "9:7", "48:10"],
+      "scholarly_notes": "This surah is unique as the only one without Bismillah. Scholars offer several reasons: (1) It continues the themes of Surah Al-Anfal about warfare, (2) Bismillah emphasizes mercy but this surah begins with severity toward treaty-breakers, (3) Early companions (Uthman RA) were uncertain if it was a separate surah or continuation of Al-Anfal. The announcement gave polytheists who had broken treaties 4 months safe passage, but those who honored treaties were to be honored until the treaty term ended (9:4). This demonstrates Islamic principle of fulfilling covenants and only dissolving them when the other party violates.",
+      "source_ids": ["event:conquest_makkah", "event:expedition_tabuk"]
+    },
+    "core": {
+      "summary": "Divine declaration dissolving treaty obligations with polytheists of Makkah who repeatedly violated their covenants with the Muslims.",
+      "category": "legal_political",
+      "themes": ["treaty_law", "divine_sovereignty", "accountability"],
+      "key_message": "Allah and His Messenger disassociate from polytheists who betrayed their treaties. This marks the end of the era of tolerating treaty violations in the Arabian Peninsula."
+    },
+    "commandment": {
+      "has_hukm": true,
+      "commandments": [
+        {
+          "id": "cmd-treaty-dissolution-001",
+          "ayah_id": "9:1",
+          "type": "mandatory",
+          "ruling_area": "international_relations",
+          "command_arabic": "بَرَآءَةٌ مِّنَ ٱللَّهِ وَرَسُولِهِۦٓ",
+          "description": "Declaration dissolving treaty obligations with polytheists who violated their covenants. Establishes principle that treaties can be dissolved when other party breaks terms.",
+          "still_applicable": true,
+          "conditions": "Only applies to those who violated treaties, not those who honored them (see 9:4)",
+          "addressed_to": "muslim_leadership"
+        }
+      ],
+      "addressed_to": "muslim_state"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "enriched"
+}

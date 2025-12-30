@@ -1,0 +1,147 @@
+{
+  "id": "rev-jewish-questions",
+  "ayah_ids": [
+    "17:85",
+    "18:9", "18:10", "18:11", "18:12", "18:13", "18:14", "18:15", "18:16", "18:17", "18:18", "18:19", "18:20", "18:21", "18:22", "18:23", "18:24", "18:25", "18:26",
+    "18:83", "18:84", "18:85", "18:86", "18:87", "18:88", "18:89", "18:90", "18:91", "18:92", "18:93", "18:94", "18:95", "18:96", "18:97", "18:98"
+  ],
+
+  "event": "The Three Jewish Questions to Test the Prophet's Prophethood",
+  "event_arabic": "أسئلة اليهود الثلاثة لاختبار النبوة",
+
+  "date": {
+    "hijri": "Before Hijrah (Late Makkan period)",
+    "gregorian": "Approximately 619-621 CE",
+    "precision": "period_known"
+  },
+
+  "location": "Makkah (questions originated from Madinah Jews)",
+
+  "context": "Two prominent opponents of Islam from Quraysh in Makkah - Al-Nadr ibn al-Harith and Uqba ibn al-Mu'it - traveled to Madinah before the Hijrah to consult with the Jewish scholars about how to test and discredit Prophet Muhammad. The Jewish rabbis instructed them to ask three specific questions, promising that if Muhammad could answer correctly, he would be a true prophet; if not, he was an imposter. These questions concerned: (1) The nature of the Ruh (spirit/soul), (2) The story of some young men (People of the Cave/Ashab al-Kahf), and (3) A man who traveled to the east and west of the earth (Dhul-Qarnayn). The Prophet promised to answer the next day but initially forgot to say 'Insha Allah' (God willing), resulting in a delay in revelation that caused him distress.",
+
+  "triggered_by": "Deliberate test by Quraysh polytheists on advice from Madinah Jewish scholars to verify or discredit Muhammad's claim to prophethood",
+
+  "key_figures": [
+    "Prophet Muhammad ﷺ",
+    "Al-Nadr ibn al-Harith - Quraysh opponent who traveled to Madinah",
+    "Uqba ibn al-Mu'it - Quraysh opponent",
+    "Jewish scholars of Madinah (unnamed rabbis)",
+    "Angel Jibreel (Gabriel)"
+  ],
+
+  "the_three_questions": {
+    "question_1_ruh": {
+      "question": "What is the Ruh (spirit/soul)?",
+      "ayah": "17:85",
+      "revelation": "They ask you, [O Muhammad], about the soul. Say, 'The soul is of the affair of my Lord. And mankind have not been given of knowledge except a little.'",
+      "answer_type": "Limited disclosure - Divine mystery",
+      "explanation": "Imam Ibn Ashur states that the Ruh is directly addressed in Surah Al-Isra 17:85. The verse indicates that knowledge of the true nature of the soul is among the secrets of creation known only to Allah. Rather than providing a comprehensive explanation, the revelation establishes that this knowledge is beyond human capacity and is part of Allah's exclusive domain. The concise response demonstrates divine wisdom - some matters are not for human comprehension.",
+      "theological_significance": "Establishes the limits of human knowledge and the existence of divine mysteries that transcend rational inquiry. The brevity of the answer itself is part of the wisdom - acknowledging what cannot be fully known."
+    },
+
+    "question_2_people_of_cave": {
+      "question": "Tell us about some young men who disappeared in ancient times - what was their story?",
+      "ayah_range": "18:9-26",
+      "revelation": "The detailed story of Ashab al-Kahf (People of the Cave)",
+      "answer_type": "Detailed narrative with corrections",
+      "background": "In Christian tradition (Gregory of Tours' account), seven young Christian men fled persecution under Emperor Decius (r. 249-251 CE) and took refuge in a cave near Ephesus where they fell into a miraculous sleep lasting approximately 373 years. The Quranic account describes a group of young believers (not specified as seven) who escaped religious persecution, sought refuge in a cave, and were protected by Allah in a miraculous sleep lasting 309 lunar years.",
+      "key_themes": [
+        "Divine protection of believers during persecution",
+        "Miraculous preservation as a sign of Allah's power",
+        "Proof of resurrection and life after death",
+        "The importance of saying 'Insha Allah' (18:23-24)",
+        "Futility of speculation about unknowable details (18:22)"
+      ],
+      "corrections_to_previous_accounts": "The Quran corrects speculation about the exact number (some say three, some say five, some say seven with their dog being the eighth - 18:22), instructing believers not to dispute about matters of which they have no certain knowledge. The precise duration is given as 300 years plus 9 more (309 lunar years = 300 solar years).",
+      "explanation": "This narrative demonstrated the Prophet's knowledge of ancient history unknown to the Arabs, while also correcting and refining the versions known to the People of the Book. The story emphasizes faith, divine protection, and resurrection."
+    },
+
+    "question_3_dhul_qarnayn": {
+      "question": "Tell us about a man who traveled extensively throughout the earth, reaching both the east and the west",
+      "ayah_range": "18:83-98",
+      "revelation": "The story of Dhul-Qarnayn, the righteous king who traveled to three locations",
+      "answer_type": "Detailed narrative with moral lessons",
+      "key_journeys": [
+        "Journey to the setting place of the sun (west) - found a tyrannical people, established justice",
+        "Journey to the rising place of the sun (east) - found people with no protection from the sun",
+        "Journey to a place between two mountains - found people threatened by Yajuj and Majuj (Gog and Magog), built a barrier to protect them"
+      ],
+      "character_of_dhul_qarnayn": "A righteous, believing ruler whom Allah granted power and authority on earth. He established justice, helped the oppressed, and attributed all success to Allah rather than himself. He refused payment for his help, asking only that people worship Allah alone.",
+      "theological_themes": [
+        "Righteous governance and just rule",
+        "Using power and resources to help the weak",
+        "Attributing success to Allah, not human ability",
+        "Establishing justice across different lands and peoples",
+        "Divine empowerment of righteous leaders"
+      ],
+      "eschatological_element": "The barrier against Yajuj and Majuj (Gog and Magog) which will remain until near the Day of Judgment, when Allah will allow it to be breached as a sign of the end times.",
+      "identity_debates": "Scholars have debated Dhul-Qarnayn's identity - some suggest Alexander the Great (though problematic due to his paganism), others suggest Cyrus the Great of Persia, and some modern scholars suggest King Solomon. The Quran does not specify his identity, focusing instead on his righteous character and just rule as the lesson to be learned."
+    }
+  },
+
+  "revelation_delay_incident": {
+    "what_happened": "When asked these questions, the Prophet told the questioners to return the next day for answers, but he omitted saying 'Insha Allah' (God willing). As a result, revelation was delayed.",
+    "duration_of_delay": "Various reports indicate the delay lasted between 12, 15, or 40 days. During this time, revelation did not come.",
+    "quraysh_reaction": "The Quraysh taunted the Prophet saying: 'We were promised an answer tomorrow, now so many days have passed and we have no answer!' This caused the Prophet significant anxiety and distress.",
+    "resolution": "Angel Jibreel finally came with verses 18:23-24, which teach: 'And never say of anything, Indeed, I will do that tomorrow, except [when adding], If Allah wills. And remember your Lord when you forget and say, Perhaps my Lord will guide me to what is nearer than this to right conduct.'",
+    "lesson": "The incident taught the importance of always acknowledging Allah's will and not making promises about the future without saying 'Insha Allah.' This became a fundamental practice in Islamic etiquette and speech."
+  },
+
+  "surah_al_kahf_revelation": {
+    "complete_surah": "The entire Surah Al-Kahf (Chapter 18) was revealed in response to these questions from the People of the Book.",
+    "structure": "The surah contains four major stories, two of which (People of the Cave and Dhul-Qarnayn) were direct responses to the Jewish questions. The other two stories (the parable of the two gardens, and Musa with Khidr) provide additional wisdom and guidance.",
+    "opening_verse_significance": "The surah opens by praising Allah who revealed the Book to His servant (Muhammad) with no crookedness in it, and warning those who say 'Allah has taken a son' - directly addressing Christian theological errors while answering Jewish questions.",
+    "weekly_recitation": "The Prophet recommended reading Surah Al-Kahf every Friday, indicating its special status and comprehensive wisdom."
+  },
+
+  "sources": [
+    {
+      "type": "tafsir",
+      "reference": "Tafsir Ibn Kathir - Surah Al-Isra 17:85",
+      "text": "Detailed explanation of the question about the Ruh and the revelation that came in response.",
+      "url": "https://quran.com/17:85/tafsirs/en-tafsir-maarif-ul-quran"
+    },
+    {
+      "type": "tafsir",
+      "reference": "Tafsir Ibn Kathir - Surah Al-Kahf",
+      "text": "Comprehensive commentary on all three questions and the stories revealed in response. Ibn Kathir explains: 'The disbelievers of Makkah sent word to the People of the Book and asked them for some information with which they could test the Prophet. They said, Ask him about a man who traveled extensively throughout the earth, and about some young men who nobody knows what they did, and about the Ruh (the soul), then Surat Al-Kahf was revealed.'",
+      "url": "https://quran.com/18/tafsirs"
+    },
+    {
+      "type": "scholarly",
+      "reference": "Hadith of the Day - Dhul-Qarnayn series",
+      "text": "Analysis of the story of Dhul-Qarnayn and its place in Islamic eschatology, including the barrier against Yajuj and Majuj.",
+      "url": "https://hadithoftheday.com/dhul-qarnayn-part-i/"
+    },
+    {
+      "type": "scholarly",
+      "reference": "SeekersGuidance - Sura al-Kahf: The Opening Verse by Shaykh Walead Mosaad",
+      "text": "Scholarly analysis of Surah Al-Kahf's opening verses and the context of its revelation in response to the test questions.",
+      "url": "https://seekersguidance.org/articles/quran-articles/sura-al-kahf-opening-verse/"
+    },
+    {
+      "type": "tafsir",
+      "reference": "Tafsir al-Tabari and other classical sources",
+      "text": "Classical tafsir sources document the historical context of Al-Nadr and Uqba traveling to Madinah to consult Jewish scholars about testing the Prophet.",
+      "url": "https://quranx.com/tafsirs/18.83"
+    },
+    {
+      "type": "historical",
+      "reference": "Sirah literature - accounts of the revelation delay",
+      "text": "Historical accounts of the delay in revelation and the lesson about saying 'Insha Allah' are preserved in multiple sirah sources.",
+      "url": "https://quran.com/18:23/tafsirs"
+    }
+  ],
+
+  "scholarly_notes": "These three questions represent a sophisticated test of prophethood designed by the Jewish scholars of Madinah. The questions required knowledge that was: (1) theological and beyond human speculation (the Ruh), (2) historical and unknown to the Arabs (People of the Cave), and (3) legendary and known only in Jewish and Christian traditions (Dhul-Qarnayn). The fact that the Prophet Muhammad, who was unlettered and had no access to previous scriptures, could provide detailed and accurate answers - while also correcting errors in existing traditions - was viewed as powerful evidence of divine revelation. The delay in revelation served multiple purposes: it taught the importance of saying 'Insha Allah,' it demonstrated that the Prophet did not fabricate revelations (if he had, there would have been no delay), and it showed his complete dependence on divine revelation rather than his own knowledge.",
+
+  "theological_significance": "This event demonstrates several key principles: (1) The Quran as confirming and correcting previous scriptures, (2) The Prophet's complete reliance on revelation, not personal knowledge, (3) The existence of divinely withheld knowledge (mysteries), (4) The importance of acknowledging Allah's will in all affairs, (5) The comprehensiveness of Quranic guidance - covering theology, history, law, and eschatology. The questions were meant to trap or expose the Prophet, but instead became proof of his prophethood.",
+
+  "historical_impact": "The successful answering of these questions, despite the initial delay, strengthened the faith of the believers and confounded the disbelievers. The incident is frequently cited in Islamic apologetics as evidence of the Quran's divine origin. Surah Al-Kahf became one of the most beloved chapters of the Quran, with special merit attached to its Friday recitation. The stories within it - particularly the People of the Cave and Dhul-Qarnayn - have been subjects of extensive scholarly commentary and cultural influence throughout Islamic history.",
+
+  "interfaith_dimension": "This event represents early Muslim-Jewish intellectual engagement. While the Jewish scholars intended to disprove Muhammad's prophethood, the revelation addressed their questions while also correcting aspects of their own traditions. This pattern - confirming core truths while correcting distortions - characterizes the Quran's approach to previous revelations.",
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete"
+}

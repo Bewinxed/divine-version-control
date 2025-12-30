@@ -1,0 +1,54 @@
+{
+  "id": "70:42",
+  "surah_number": 70,
+  "ayah_number": 42,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَذَرْهُمْ يَخُوضُوا۟ وَيَلْعَبُوا۟ حَتَّىٰ يُلَـٰقُوا۟ يَوْمَهُمُ ٱلَّذِى يُوعَدُونَ",
+    "arabic_simple": "فَذَرْهُمْ يَخُوضُوا۟ وَيَلْعَبُوا۟ حَتَّى يُلَـقُوا۟ يَوْمَهُمُ ٱلَّذِى يُوعَدُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "So leave them to converse vainly and amuse themselves until they meet their Day which they are promised -",
+    "en_pickthall": "So let them chat and play until they meet their Day which they are promised,",
+    "en_yusuf_ali": "So leave them to plunge in vain talk and play about, until they encounter that Day of theirs which they have been promised!-"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 79,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "89:3",
+  "surah_number": 89,
+  "ayah_number": 3,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَٱلشَّفْعِ وَٱلْوَتْرِ",
+    "arabic_simple": "وَٱلشَّفْعِ وَٱلْوَتْرِ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And [by] the even [number] and the odd",
+    "en_pickthall": "And the Even and the Odd,",
+    "en_yusuf_ali": "By the even and odd (contrasted);"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 10,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "56:64",
+  "surah_number": 56,
+  "ayah_number": 64,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "ءَأَنتُمْ تَزْرَعُونَهُۥٓ أَمْ نَحْنُ ٱلزَّٰرِعُونَ",
+    "arabic_simple": "ءَأَنتُمْ تَزْرَعُونَهُٓ أَمْ نَحْنُ ٱلزَّرِعُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Is it you who makes it grow, or are We the grower?",
+    "en_pickthall": "Is it ye who foster it, or are We the Fosterer?",
+    "en_yusuf_ali": "Is it ye that cause it to grow, or are We the Cause?"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 46,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

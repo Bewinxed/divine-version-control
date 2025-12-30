@@ -1,0 +1,54 @@
+{
+  "id": "4:67",
+  "surah_number": 4,
+  "ayah_number": 67,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَإِذًا لَّـَٔاتَيْنَـٰهُم مِّن لَّدُنَّآ أَجْرًا عَظِيمًا",
+    "arabic_simple": "وَإِذًا لَّـَٔاتَيْنَـهُم مِّن لَّدُنَّآ أَجْرًا عَظِيمًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And then We would have given them from Us a great reward.",
+    "en_pickthall": "And then We should bestow upon them from Our presence an immense reward,",
+    "en_yusuf_ali": "And We should then have given them from our presence a great reward;"
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 92,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "38:7",
+  "surah_number": 38,
+  "ayah_number": 7,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "مَا سَمِعْنَا بِهَـٰذَا فِى ٱلْمِلَّةِ ٱلْـَٔاخِرَةِ إِنْ هَـٰذَآ إِلَّا ٱخْتِلَـٰقٌ",
+    "arabic_simple": "مَا سَمِعْنَا بِهَـذَا فِى ٱلْمِلَّةِ ٱلْـَٔاخِرَةِ إِنْ هَـذَآ إِلَّا ٱخْتِلَـقٌ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "We have not heard of this in the latest religion. This is not but a fabrication.",
+    "en_pickthall": "We have not heard of this in later religion. This is naught but an invention.",
+    "en_yusuf_ali": "\"We never heard (the like) of this among the people of these latter days: this is nothing but a made-up tale!\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 38,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

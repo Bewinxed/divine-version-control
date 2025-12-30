@@ -1,0 +1,37 @@
+{
+  "id": "eid-prayers",
+  "parent_ids": [
+    "fasting-prescribed"
+  ],
+  "branch_id": "main",
+  "title": "Eid Prayers Legislated",
+  "description": "The Prophet Muhammad ﷺ legislated the two Eid prayers (Salat al-Eid) as an Islamic festival and act of worship: (1) Eid al-Fitr - after completing Ramadan fasting, celebrated on 1st Shawwal, (2) Eid al-Adha - during Hajj season on 10th Dhul-Hijjah, commemorating Prophet Ibrahim's willingness to sacrifice his son. These replaced pre-Islamic Arab festivals. The Eid prayer consists of two rak'ahs with extra takbirat (7 in first rak'ah, 5 in second according to majority), followed by a khutbah (sermon) - uniquely, the khutbah comes AFTER the prayer, unlike Jumu'ah. The prayer is performed in an open area (musalla), not in the mosque, and attendance is strongly encouraged for all Muslims including women and children. Eid is a day of joy, remembrance of Allah, charity, and community gathering.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "eid_prayers_festivals",
+    "previous_state": "Pre-Islamic Arabs had two days of festival/play (Persian Nawruz and Mihragan adopted). Muslims had no legislated festival days.",
+    "new_state": "Two Islamic Eid celebrations established: Eid al-Fitr (celebrating completion of Ramadan) and Eid al-Adha (during Hajj, commemorating sacrifice of Ibrahim). Each includes special 2-rak'ah prayer with extra takbirs, khutbah, charitable giving, and communal celebration while maintaining worship and remembrance of Allah."
+  },
+  "source_ids": [
+    "quran:108:2",
+    "hadith:bukhari:949",
+    "hadith:bukhari:952",
+    "hadith:bukhari:987",
+    "hadith:muslim:889",
+    "hadith:abudawud:1134",
+    "hadith:abudawud:1157",
+    "hadith:tirmidhi:536",
+    "tafsir:ibn_kathir:108:1-3"
+  ],
+  "ayat_ids": [
+    "108:2"
+  ],
+  "created_at": "2025-12-29T14:00:00Z",
+  "updated_at": "2025-12-29T14:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 108:2: 'So pray to your Lord and sacrifice (فَصَلِّ لِرَبِّكَ وَانْحَرْ)' - scholars say this refers to Eid al-Adha prayer and sacrifice, commanding the Prophet to pray the Eid prayer and then sacrifice. The establishment came in Madinah. Bukhari (949) from Anas ibn Malik: 'When the Prophet came to Madinah, they had two days in which they engaged in games/entertainment. He said: Allah has replaced them for you with something better: the day of al-Adha and the day of al-Fitr.' This shows Eid replaced pre-Islamic festivals. EID AL-FITR: Celebrated 1st Shawwal after Ramadan ends. Zakah al-Fitr (charity of breaking fast) must be paid before Eid prayer - purification of the fast and food for the poor. Prophet said: 'The prayer of one who fasts is not complete until he pays zakah al-fitr' (Abu Dawud 1609). Amount: one sa' (approximately 3kg) of staple food per person. EID AL-ADHA: 10th Dhul-Hijjah, the day of sacrifice. Those who can afford it sacrifice an animal (sheep, goat, cow, camel) following the example of Prophet Ibrahim when Allah ransomed his son with a ram. The meat is distributed: one-third for family, one-third for relatives/friends, one-third for the poor. Takbir from Fajr on the day of Arafah (9th) until sunset on 13th Dhul-Hijjah: 'Allahu Akbar, Allahu Akbar, la ilaha illa Allah, Allahu Akbar, Allahu Akbar wa lillahi al-hamd.' PRAYER METHOD: Bukhari (952, 987) - Prophet would go to the musalla (prayer ground), pray 2 rak'ahs with no adhan or iqamah, then deliver khutbah while standing. He encouraged women to attend, even menstruating women (they don't pray but witness the gathering and takbir). Abu Dawud (1157) - the extra takbirat: 7 in first rak'ah before recitation, 5 in second rak'ah before recitation (this is Shafi'i/Hanbali opinion; Hanafi and Maliki differ on exact numbers). Hands raised with each takbir. SUNNAH ACTS: Doing ghusl, wearing best clothes, eating dates before going to Eid al-Fitr (but NOT eating before Eid al-Adha prayer), going to prayer via one route and returning via different route, making takbir on the way. The Prophet would recite Surah al-A'la (87) or Qaf (50) in first rak'ah and Surah al-Ghashiyah (88) or al-Qamar (54) in second. After prayer, people congratulate each other, visit relatives, give gifts to children. Scholarly differences on ruling: majority say wajib (obligatory) for men, some say sunnah mu'akkadah (confirmed sunnah), a few say fard kifayah (communal obligation). All agree it is among the greatest acts of worship and symbols of Islam."
+}

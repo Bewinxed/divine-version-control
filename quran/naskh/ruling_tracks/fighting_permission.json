@@ -1,0 +1,190 @@
+{
+  "id": "fighting-permission",
+  "topic": "Permission and Command to Fight",
+  "topic_arabic": "الإذن بالقتال والأمر به",
+
+  "description": "The evolution of rulings regarding fighting and warfare from complete prohibition/patience in Makkah, to permission for self-defense, to commanded defense, to broader military engagement against aggressors and treaty-breakers. This represents the most complex and debated area of naskh, with scholars differing on whether these are progressive stages, contextual applications, or actual abrogations.",
+
+  "important_note": "SCHOLARLY CONTROVERSY: Whether this represents true naskh or contextual specification (takhsis) and clarification (tabyeen) is heavily debated. The 'sword verse abrogates peace verses' narrative is rejected by the majority of contemporary scholars and many classical scholars. This track documents the progression while noting the disputes.",
+
+  "stages": [
+    {
+      "stage": 1,
+      "ayah_id": "Multiple Makkan verses",
+      "representative_ayah": "16:125",
+      "ruling_state": "Complete patience and non-violence commanded; call to Islam through wisdom and good preaching",
+      "date_context": "Entire Makkan period (13 years)",
+      "legal_basis": "Multiple Makkan verses commanding patience, forgiveness, turning away from ignorant",
+      "notes": "During the Makkan period, Muslims faced severe persecution. The Prophet ﷺ and companions were commanded to be patient, forgive, and respond to evil with good. Fighting was completely prohibited even in self-defense. Examples: 'Invite to the way of your Lord with wisdom and good instruction' (16:125), 'Repel [evil] by that which is better' (41:34), 'Be patient, for indeed Allah is with the patient' (8:46)."
+    },
+    {
+      "stage": 2,
+      "ayah_id": "22:39-40",
+      "ruling_state": "PERMISSION granted to fight in self-defense for those who have been wronged",
+      "date_context": "Shortly after Hijrah to Madinah (1 AH)",
+      "legal_basis": "Explicit Quranic permission - first revelation allowing fighting",
+      "notes": "This is unanimously recognized as the FIRST permission to fight. After 13 years of patience and persecution, Muslims were permitted (not commanded) to defend themselves. The verse explicitly states the reason: 'They have been evicted from their homes without right - only because they say, Our Lord is Allah.' This was permission for defensive fighting only."
+    },
+    {
+      "stage": 3,
+      "ayah_id": "2:190-194",
+      "ruling_state": "Command to fight those who fight you, but do not transgress limits",
+      "date_context": "Early Madinah period (around 2 AH)",
+      "legal_basis": "Quranic command with strict limitations",
+      "notes": "Fighting moves from permission to command, but strictly within defensive parameters. 'Fight in the way of Allah those who fight you but do not transgress. Indeed, Allah does not like transgressors.' Clear rules of engagement: fight only combatants, stop when they stop, reciprocate proportionally. This established the ethical framework for warfare."
+    },
+    {
+      "stage": 4,
+      "ayah_id": "4:74-76, 8:65-66",
+      "ruling_state": "Fighting becomes a duty for believers; those who fight are distinguished from those who sit back",
+      "date_context": "Mid Madinah period (3-5 AH)",
+      "legal_basis": "Quranic encouragement and command to participate in defensive battles",
+      "notes": "As the Muslim state in Madinah faced ongoing threats, fighting in defense became an established duty. Distinctions made between able-bodied who fight vs. those with valid excuses. Battle ratios specified (initially 1:10, then eased to 1:2 in 8:66). Focus remains on fighting oppression and defending the community."
+    },
+    {
+      "stage": 5,
+      "ayah_id": "9:5, 9:29, 9:36",
+      "ruling_state": "Command to fight treaty-breakers and aggressors; disputed whether this expands beyond defensive warfare",
+      "date_context": "Late Madinah period (9 AH - after Treaty of Hudaybiyyah was broken)",
+      "legal_basis": "Quranic commands in context of specific violations and threats",
+      "notes": "HEAVILY DISPUTED STAGE. These verses were revealed in specific historical context: Quraysh and allies broke the Treaty of Hudaybiyyah, threatening Madinah. 9:5 (the 'sword verse') commands fighting 'the polytheists' but context indicates specific treaty-breakers, and verse 9:4 explicitly exempts those who honor their treaties. Whether this represents new offensive warfare or is still contextually defensive is debated."
+    }
+  ],
+
+  "final_ruling": "DISPUTED - No scholarly consensus on a single 'final' ruling",
+  "final_ayah_id": "Various - depending on scholarly interpretation",
+
+  "ruling_area": "jihad",
+
+  "key_verses_detailed": {
+    "makkan_patience_verses": {
+      "16:125": "Invite to the way of your Lord with wisdom and good instruction, and argue with them in a way that is best...",
+      "41:34": "And not equal are the good deed and the bad. Repel [evil] by that [deed] which is better; and thereupon the one whom between you and him is enmity [will become] as though he was a devoted friend.",
+      "73:10": "And be patient over what they say and avoid them with gracious avoidance.",
+      "15:94-95": "Then declare what you are commanded and turn away from the polytheists. Indeed, We are sufficient for you against the mockers.",
+      "role": "Established the initial state: patience, non-violence, da'wah through good character"
+    },
+
+    "first_permission": {
+      "22:39-40": "Permission [to fight] has been given to those who are being fought, because they were wronged. And indeed, Allah is competent to give them victory. [They are] those who have been evicted from their homes without right - only because they say, 'Our Lord is Allah.' And were it not that Allah checks the people, some by means of others, there would have been demolished monasteries, churches, synagogues, and mosques in which the name of Allah is much mentioned...",
+      "role": "FIRST permission to fight - clearly defensive, protecting all houses of worship"
+    },
+
+    "defensive_fighting_commanded": {
+      "2:190": "Fight in the way of Allah those who fight you but do not transgress. Indeed Allah does not like transgressors.",
+      "2:191": "And kill them wherever you overtake them and expel them from wherever they have expelled you, and fitnah is worse than killing. And do not fight them at al-Masjid al-Haram until they fight you there. But if they fight you, then kill them. Such is the recompense of the disbelievers.",
+      "2:192": "And if they cease, then indeed, Allah is Forgiving and Merciful.",
+      "2:193": "Fight them until there is no [more] fitnah and [until] worship is [acknowledged to be] for Allah. But if they cease, then there is to be no aggression except against the oppressors.",
+      "role": "Commands fighting but with strict ethical limits and immediate cessation when enemy stops"
+    },
+
+    "the_disputed_verses": {
+      "9:4": "Excepted are those with whom you made a treaty among the polytheists and then they have not been deficient toward you in anything or supported anyone against you; so complete for them their treaty until their term...",
+      "9:5": "And when the sacred months have passed, then kill the polytheists wherever you find them and capture them and besiege them and sit in wait for them at every place of ambush. But if they should repent, establish prayer, and give zakah, let them [go] on their way. Indeed, Allah is Forgiving and Merciful.",
+      "9:6": "And if any one of the polytheists seeks your protection, then grant him protection so that he may hear the words of Allah. Then deliver him to his place of safety. That is because they are a people who do not know.",
+      "9:29": "Fight those who do not believe in Allah or in the Last Day and who do not consider unlawful what Allah and His Messenger have made unlawful and who do not adopt the religion of truth from those who were given the Scripture - [fight] until they give the jizyah willingly while they are humbled.",
+      "role": "MOST DISPUTED - Context is treaty-breakers; verses 9:4 and 9:6 provide exceptions; whether this is expansion or contextual application is heavily debated"
+    }
+  },
+
+  "scholarly_positions": {
+    "position_1_minority_classical": {
+      "view": "The 'sword verse' (9:5) abrogates all peaceful verses - claims range from 70 to 140+ verses abrogated",
+      "proponents": "Ibn Hazm, some early scholars",
+      "evidence": "Chronologically, Surah 9 is among the last revealed; command appears unrestricted",
+      "critique": "Ignores context, verses 9:4 and 9:6 that limit application, and contradicts principle that naskh should not be claimed without strong evidence. Leads to militaristic interpretation rejected by majority."
+    },
+
+    "position_2_majority_classical_and_modern": {
+      "view": "No wholesale abrogation; verses apply to different contexts. Peaceful verses address da'wah and non-combatants; fighting verses address warfare situations",
+      "proponents": "Ibn Taymiyyah, al-Tabari, al-Qurtubi, modern scholars like Muhammad Abduh, Rashid Rida, Yusuf al-Qaradawi",
+      "evidence": "9:5 is preceded by 9:4 (exempting treaty-keepers) and followed by 9:6 (granting protection). Historical context is specific: Quraysh broke Treaty of Hudaybiyyah. Verses cannot be read in isolation from their context.",
+      "critique": "Requires more nuanced understanding than simple 'this abrogates that' model"
+    },
+
+    "position_3_progressive_legislation": {
+      "view": "Not abrogation but progressive revelation suited to community's circumstances - from weakness (patience) to established state (defensive fighting) to regional power (complex warfare rules)",
+      "proponents": "Many modern scholars",
+      "evidence": "Principle of tadrij (gradualism); Allah legislates according to community capacity; all verses remain valid in their contexts",
+      "critique": "May be seen as avoiding the concept of naskh where it exists"
+    }
+  },
+
+  "historical_context": {
+    "makkan_period": "Muslims were a persecuted minority with no political power or territory. Fighting would have meant annihilation. Patience was the only viable option and built strong faith.",
+
+    "early_madinah": "Muslims had a city-state but faced existential threats from Quraysh and surrounding hostile tribes. Permission to defend themselves was necessary for survival.",
+
+    "mid_madinah": "Battle of Badr (2 AH), Uhud (3 AH), Ahzab (5 AH) - community fighting for survival. Rules of engagement established. Treaty of Hudaybiyyah (6 AH) brought temporary peace.",
+
+    "late_madinah": "Quraysh broke the treaty (8 AH), leading to conquest of Makkah. Surah 9 revealed (9 AH) in context of broken treaties and ongoing threats from Byzantine Empire. Tabuk expedition (9 AH) to deter Byzantine attack.",
+
+    "pattern": "Revelation corresponded to community's capacity and needs. Pacifism when powerless → self-defense when able → complex statecraft when established."
+  },
+
+  "wisdom_and_lessons": [
+    "Gradualism in legislation: Allah legislates according to circumstances and capacity",
+    "Context matters: Verses must be understood in historical and textual context",
+    "Self-defense is permitted: Oppression must be resisted, but with ethical limits",
+    "Treaty obligations are sacred: 9:4 makes clear that treaty-keepers must be honored",
+    "Mercy in warfare: Rules of engagement prohibit harming non-combatants, require cessation when enemy stops",
+    "Protection for seekers: 9:6 mandates protecting those who seek to learn about Islam",
+    "Nuance over simplicity: Islam's approach to warfare cannot be reduced to 'always fight' or 'never fight'"
+  ],
+
+  "prophetic_practice_as_tafsir": {
+    "general_practice": "The Prophet ﷺ never initiated aggression without cause, always honored treaties, showed mercy to defeated enemies, prohibited killing women/children/elderly/monks, forbade destruction of crops and trees",
+
+    "conquest_of_makkah": "Despite 13 years of persecution, entered Makkah peacefully, granted general amnesty to former enemies, destroyed only idols not people",
+
+    "treaties": "Honored Treaty of Hudaybiyyah even though companions found it difficult; only fought after it was violated by Quraysh",
+
+    "farewell_sermon": "Emphasized sanctity of life and property, equality of all people",
+
+    "interpretation": "Prophetic practice demonstrates that fighting verses are not blanket commands but contextual rules of engagement for specific situations of aggression and treaty violation"
+  },
+
+  "rules_of_engagement_established": [
+    "Do not kill women, children, elderly, or monks (Hadith - Bukhari, Muslim)",
+    "Do not destroy crops, trees, or livestock unnecessarily (Abu Bakr's instructions)",
+    "Do not mutilate the dead (Hadith - Muslim)",
+    "Honor truces and treaties (9:4, 9:7, multiple hadith)",
+    "Cease fighting when enemy ceases (2:192)",
+    "Grant protection to those seeking it (9:6)",
+    "Fight only combatants who fight you (2:190)",
+    "Accept peace when offered genuinely (8:61)"
+  ],
+
+  "scholarly_notes": "This is the most complex area in naskh studies. The classical debate between 'sword verse abrogates peaceful verses' (minority) versus 'contextual application without abrogation' (majority) continues today with heightened stakes. Modern scholarship overwhelmingly rejects wholesale abrogation claims, pointing to: (1) Context of 9:5 is specific treaty-breakers per 9:1-4; (2) Verse 9:6 immediately mandates protection for truth-seekers; (3) Prophetic practice shows restraint; (4) Principle that naskh should not be claimed lightly. The progression is better understood as tadrij (gradualism) and takhsis (specification) than simple abrogation. Peaceful verses remain operative in da'wah contexts; fighting verses apply to warfare situations per established ethical limits.",
+
+  "technical_classification": {
+    "naskh_type": "DISPUTED - hukm (if accepted as naskh at all)",
+    "certainty": "Highly disputed - no consensus",
+    "alternative_frameworks": "Takhsis (specification), tabyeen (clarification), tadrij (gradualism)",
+    "contemporary_scholarly_trend": "Away from naskh model toward contextual interpretation"
+  },
+
+  "related_concepts": [
+    "Jihad definition: Broad concept including struggle against evil, self-defense, and spreading truth - not synonymous with offensive warfare",
+    "Just war theory: Islamic ethics of warfare parallel and predate Western just war theory",
+    "Context of revelation (asbab al-nuzul): Essential for understanding these verses",
+    "Prophetic practice (sunnah): Demonstrates how verses were applied in practice"
+  ],
+
+  "modern_application": {
+    "for_individuals": "These verses do not apply to individual Muslims but to legitimate Islamic states and authorities in contexts of warfare and statecraft",
+
+    "for_states": "Defensive warfare permitted; aggressive warfare debated; treaty obligations mandatory; ethical limits non-negotiable; civilian immunity absolute",
+
+    "for_extremists": "Terrorist groups misuse these verses by ignoring context, prophetic practice, scholarly consensus, and ethical limits - universally condemned by authentic scholarship",
+
+    "for_islamophobes": "Critics misuse these verses by presenting them without context to portray Islam as inherently violent - dishonest and ahistorical",
+
+    "balanced_understanding": "Islam permits self-defense and resistance to oppression while mandating strict ethical limits, treaty honoring, and cessation when threat ends"
+  },
+
+  "contemporary_scholarly_consensus": "The 'sword verse abrogates peace verses' interpretation is rejected by mainstream Islamic scholarship as lacking proper understanding of context, abrogation principles, and prophetic practice. Peaceful coexistence is the default; fighting is exception for specific contexts of aggression and treaty violation, always bound by ethical limits.",
+
+  "created_at": "2025-12-29T11:00:00Z",
+  "updated_at": "2025-12-29T11:00:00Z"
+}

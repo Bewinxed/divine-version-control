@@ -1,0 +1,61 @@
+{
+  "id": "74:2",
+  "surah_number": 74,
+  "ayah_number": 2,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "قُمْ فَأَنذِرْ",
+    "arabic_simple": "قُمْ فَأَنذِرْ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Arise and warn.",
+    "en_pickthall": "Arise and warn!",
+    "en_yusuf_ali": "Arise and deliver thy warning!"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 4,
+    "asbab_al_nuzul": "Revealed during the resumption of revelation after the fatra, commanding public preaching.",
+    "historical_context": "Command to 'Arise and warn' - marking transition from private to public preaching. This began the da'wah (call to Islam) phase where the Prophet would openly warn people.",
+    "revelation_event": "rev-fatra-resumption",
+    "asbab_source_ids": [
+      "bukhari:4926",
+      "bukhari:3238",
+      "muslim:161"
+    ],
+    "revelation_date": "610-611 CE (several months to 3 years after first revelation)"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

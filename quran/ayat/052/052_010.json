@@ -1,0 +1,54 @@
+{
+  "id": "52:10",
+  "surah_number": 52,
+  "ayah_number": 10,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَتَسِيرُ ٱلْجِبَالُ سَيْرًا",
+    "arabic_simple": "وَتَسِيرُ ٱلْجِبَالُ سَيْرًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And the mountains will pass on, departing -",
+    "en_pickthall": "And the mountains move away with (awful) movement,",
+    "en_yusuf_ali": "And the mountains will fly hither and thither."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 76,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

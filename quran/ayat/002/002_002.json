@@ -1,0 +1,82 @@
+{
+  "id": "2:2",
+  "surah_number": 2,
+  "ayah_number": 2,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "ذَٰلِكَ ٱلْكِتَـٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ",
+    "arabic_simple": "ذَلِكَ ٱلْكِتَـبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "This is the Book about which there is no doubt, a guidance for those conscious of Allāh -",
+    "en_pickthall": "This is the Scripture whereof there is no doubt, a guidance unto those who ward off (evil).",
+    "en_yusuf_ali": "This is the Book; in it is guidance sure, without doubt, to those who fear Allah;"
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 87,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "Allah says 'This is the Book' - Dhalika (that) is used here to indicate the high status and exaltation of the Quran, as if it is far away because of its high status. It could also mean that this is the Book that was promised to the believers in the previous Books, such as the Torah and Injil, the complete and comprehensive Book. 'La rayba fihi' (no doubt in it) - meaning, this Book, the Quran, is the truth without any doubt. Some scholars said the meaning is: there is no doubt that this Book is from Allah. 'Hudan lil-muttaqin' (guidance for the God-conscious) - the Quran is guidance for all of mankind, but only the muttaqin (those who have taqwa) benefit from it to the fullest. The hearts of the believers are guided by it, and they attain guidance through it in this life and eternal life in the Hereafter. As for the disbelievers, they do not benefit from it because they have locked up their hearts from guidance. Al-Muttaqin are those who fear Allah, perform His commandments and avoid His prohibitions."
+      },
+      "linguistic_notes": "Dhalika (ذلك) means 'that' - used for something far/exalted, emphasizing the Quran's high status. Al-Kitab (الكتاب) with the definite article means 'THE Book' - the ultimate scripture. La rayba (لا ريب) means 'no doubt' - absolute certainty. Hudan (هدى) means 'guidance'. Al-Muttaqin (المتقين) are those with taqwa - God-consciousness, righteousness, those who fear Allah and act accordingly.",
+      "key_terms": [
+        {
+          "arabic": "الكتاب",
+          "transliteration": "Al-Kitab",
+          "meaning": "The Book - referring specifically to the Quran as the ultimate divine scripture"
+        },
+        {
+          "arabic": "ريب",
+          "transliteration": "Rayb",
+          "meaning": "Doubt, uncertainty, suspicion - negated here to affirm the Quran's absolute truth"
+        },
+        {
+          "arabic": "هدى",
+          "transliteration": "Hudan",
+          "meaning": "Guidance - showing the way to truth and righteousness"
+        },
+        {
+          "arabic": "المتقين",
+          "transliteration": "Al-Muttaqin",
+          "meaning": "The God-conscious, the righteous - those who fear Allah and practice taqwa"
+        },
+        {
+          "arabic": "تقوى",
+          "transliteration": "Taqwa",
+          "meaning": "God-consciousness, piety, righteousness - fearing Allah and acting accordingly"
+        }
+      ],
+      "themes": ["quran_authenticity", "divine_guidance", "taqwa", "certainty_of_truth"],
+      "related_ayat": ["2:1", "2:3", "2:4", "2:5", "32:2", "56:77-80"],
+      "scholarly_notes": "This verse immediately follows the mysterious letters (Alif Lam Mim), establishing the Quran's authority. The phrase 'la rayba fihi' (no doubt in it) is a definitive statement - the Quran is absolutely true, from Allah, without any uncertainty. The specification 'guidance for the muttaqin' does not mean the Quran is ONLY for them, but rather they are the ones who truly benefit from it. The next three verses (2:3-5) describe who the muttaqin are: those who believe in the unseen, establish prayer, spend in charity, believe in all revelations, and have certainty in the Hereafter. Imam Mujahid said: 'Four ayat at the beginning of Surat Al-Baqarah describe the believers (2:2-5), two describe the disbelievers (2:6-7), and thirteen describe the hypocrites (2:8-20).'",
+      "source_ids": ["tafsir:ibn_kathir:2:2"]
+    },
+    "core": {
+      "summary": "The Quran is the Book of absolute truth, without any doubt, serving as complete guidance for those who are conscious of Allah (the muttaqin).",
+      "category": "quran_attributes",
+      "themes": ["quran_authenticity", "divine_guidance", "taqwa"],
+      "key_message": "The Quran is the undoubtable Book of Truth from Allah, providing perfect guidance for those who fear Him and act with righteousness."
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": ["2:1", "2:3", "2:4", "2:5", "32:2", "56:77-80"],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T13:00:00Z",
+  "status": "complete"
+}

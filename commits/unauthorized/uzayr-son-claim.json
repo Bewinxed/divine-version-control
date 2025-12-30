@@ -1,0 +1,32 @@
+{
+  "id": "uzayr-son-claim",
+  "parent_ids": ["talmudic-additions"],
+  "branch_id": "judaism-tahreef",
+
+  "title": "TAHREEF: Claiming Uzayr as Son of Allah",
+  "description": "The Quran records that some Jews said 'Uzayr (Ezra) is the son of Allah' (9:30), mirroring the Christian claim about Isa. This represents a fundamental breach of tawheed - attributing a son to Allah, who is Ahad (absolutely One) and As-Samad (the Eternal Refuge who needs no one and whom all need). Allah has no offspring: 'Say: He is Allah, the One, Allah the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent' (112:1-4). The claim may have arisen from extreme veneration of Uzayr who, according to some narrations, was miraculously shown the Torah after it was lost and helped restore it. But exalting a prophet to divine status is shirk, regardless of his righteousness. The Quran draws the parallel: 'The Jews say Uzayr is the son of Allah and the Christians say the Messiah is the son of Allah. That is their statement from their mouths; they imitate the saying of those who disbelieved before' (9:30).",
+
+  "authorized": false,
+  "change_type": "tahreef",
+  "category": "aqeedah",
+
+  "tahreef_type": "addition",
+  "human_source": "Some Jewish sects (historical details uncertain)",
+  "approximate_date": "Post-exilic period (exact date uncertain)",
+
+  "affects": {
+    "topic": "nature_of_god",
+    "previous_state": "(Tawheed) Allah is One, has no offspring",
+    "new_state": "(Tahreef) Uzayr is son of Allah (among some Jews)"
+  },
+
+  "source_ids": [
+    "quran:9:30",
+    "quran:112:1-4"
+  ],
+
+  "created_at": "2025-12-29T10:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 9:30: 'The Jews say: Uzayr is the son of Allah; and the Christians say: The Messiah is the son of Allah. That is a saying from their mouths; they imitate the saying of those who disbelieved before.' The historical extent of this belief is debated - it may have been a particular Jewish sect in Arabia at the time of revelation rather than mainstream Judaism. Some scholars suggest it arose from the miraculous account of Uzayr being dead for 100 years then resurrected by Allah to help restore the Torah. Regardless of prevalence, the Quran records and refutes it as tahreef equivalent to Christian claims about Isa. Both contradict Surah Ikhlas (112): Allah neither begets nor is born."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "visiting-sick",
+  "parent_ids": [
+    "funeral-burial"
+  ],
+  "branch_id": "main",
+  "title": "Visiting the Sick - Rights of Brotherhood",
+  "description": "The Prophet ﷺ established visiting the sick (iyadat al-mareed) as one of the rights of a Muslim over another Muslim. It is highly recommended (mandub) with great reward. Etiquette includes: (1) Visit should be brief unless requested otherwise, not to burden the sick. (2) Make du'a for their recovery using the Prophetic supplications. (3) Give hope and remind of Allah's mercy, not distress them. (4) Sit near them, ask about their condition with empathy. (5) If dying, remind them to say 'La ilaha illa Allah' (Talqeen). The Prophet ﷺ said specific du'as when visiting sick: 'La ba's, tahoorun in sha Allah' (No harm, may it be a purification, if Allah wills). Angels make du'a for one who visits the sick. Visiting removes sins and earns Paradise.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "ethics",
+  "prophet": "Muhammad",
+  "revelation_source": "hadith",
+  "affects": {
+    "topic": "social_rights",
+    "previous_state": "General compassion for sick existed",
+    "new_state": "Visiting sick established as specific Islamic duty with etiquette and prophetic du'as"
+  },
+  "source_ids": [
+    "hadith:bukhari:5660",
+    "hadith:muslim:2568",
+    "hadith:tirmidhi:983",
+    "hadith:abudawud:3098",
+    "hadith:ibnmajah:1442"
+  ],
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "The Prophet ﷺ said: 'Five are the rights of a Muslim over his brother: returning the salam, visiting the sick, following funeral processions, accepting invitations, and saying Yarhamuk Allah when he sneezes.' (Bukhari 1240, Muslim 2162) When the Prophet ﷺ visited a sick person, he would say: 'La ba's, tahoorun in sha Allah' (Bukhari 3616). He also taught: 'Whoever visits a sick person who is not on the verge of death and supplicates seven times: As'alullah al-Adheem Rabbal Arshil Adheem an yashfeek (I ask Allah the Mighty, Lord of the Mighty Throne, to cure you) - Allah will cure him from that illness.' (Abu Dawud 3106)",
+  "ayat_ids": []
+}

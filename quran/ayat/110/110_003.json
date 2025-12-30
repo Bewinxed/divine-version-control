@@ -1,0 +1,62 @@
+{
+  "id": "110:3",
+  "surah_number": 110,
+  "ayah_number": 3,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا",
+    "arabic_simple": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُ كَانَ تَوَّابًۢا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Then exalt [Him] with praise of your Lord and ask forgiveness of Him. Indeed, He is ever Accepting of Repentance.",
+    "en_pickthall": "Then hymn the praises of thy Lord, and seek forgiveness of Him. Lo! He is ever ready to show mercy.",
+    "en_yusuf_ali": "Celebrate the praises of thy Lord, and pray for His Forgiveness: For He is Oft-Returning (in Grace and Mercy)."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 114,
+    "asbab_al_nuzul": "Final verse of the last complete surah. Commands glorification and seeking forgiveness.",
+    "historical_context": "Final verse of the last complete surah revealed to Prophet Muhammad ﷺ. Commands him to glorify Allah and seek forgiveness - understood as preparation for death. The Prophet told companions that he had been informed of his death when this surah was revealed. This marked the completion of the prophetic mission and signaled the approaching end.",
+    "revelation_date": "10 AH, Farewell Pilgrimage, middle of Tashriq Days at Mina (March 632 CE)",
+    "revelation_event": "last-complete-surah",
+    "asbab_source_ids": [
+      "muslim:3024",
+      "ahmad",
+      "nasai",
+      "tirmidhi"
+    ]
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

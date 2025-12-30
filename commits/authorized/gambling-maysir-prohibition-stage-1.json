@@ -1,0 +1,33 @@
+{
+  "id": "gambling-maysir-prohibition-stage-1",
+  "parent_ids": [
+    "wine-prohibition-stage-2"
+  ],
+  "branch_id": "main",
+  "title": "Prohibition of Gambling and Maysir - Stage 1",
+  "description": "Initial mention pairing gambling with wine - when asked about wine (khamr) and gambling (maysir), Allah reveals they contain both sin and benefit for people, but the sin outweighs the benefit. This prepares hearts for prohibition without yet commanding it, following the pattern of gradual legislation (tadarruj).",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "ayat_ids": [
+    "2:219"
+  ],
+  "affects": {
+    "topic": "gambling_maysir_prohibition",
+    "previous_state": "Pre-Islamic Arabs engaged in maysir (games of chance, gambling) freely, particularly arrow-gambling (azlam) for meat distribution",
+    "new_state": "First indication gambling is problematic - contains benefit but sin is greater. Believers begin to question the practice."
+  },
+  "source_ids": [
+    "quran:2:219",
+    "tafsir:ibn_kathir:2:219",
+    "tafsir:tabari:2:219"
+  ],
+  "ruling_track_id": "gambling-prohibition",
+  "stage_number": 1,
+  "created_at": "2025-12-29T13:15:00Z",
+  "updated_at": "2025-12-29T13:15:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:219: 'They ask you about wine and gambling. Say: In them is great sin and [some] benefit for people. But their sin is greater than their benefit.'\n\nKey points:\n\n1. PAIRED WITH WINE: Gambling (maysir) is mentioned alongside wine (khamr), suggesting they will follow similar legislative trajectory\n\n2. ACKNOWLEDGMENT OF BENEFIT: The verse doesn't deny that gambling has some benefits:\n   - Economic benefit for winners\n   - Social entertainment\n   - In pre-Islamic azlam gambling, meat was distributed to the poor from winnings\n\n3. SIN OUTWEIGHS BENEFIT: The harm is greater:\n   - Leads to enmity and hatred\n   - Causes financial ruin\n   - Creates addiction\n   - Diverts from remembrance of Allah\n   - Destroys families and communities\n\n4. GRADUAL APPROACH: Like wine prohibition, Allah begins with moral reasoning rather than immediate prohibition. Ibn Kathir notes this is part of divine wisdom in gradual legislation.\n\nHISTORICAL CONTEXT:\nMaysir in Jahiliyyah included:\n- Azlam (arrow-gambling): Using arrows to distribute camel meat, a form of lottery\n- Various games of pure chance\n- The practice was seen as generous since losers subsidized meat for the poor\n- But it also led to addiction, loss of wealth, and social problems\n\nThis verse planted doubt in believers' hearts about gambling, preparing for complete prohibition."
+}

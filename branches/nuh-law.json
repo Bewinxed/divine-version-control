@@ -1,0 +1,33 @@
+{
+  "id": "nuh-law",
+  "name": "Nuh's Law",
+  "name_arabic": "شريعة نوح",
+
+  "authorized": true,
+  "branch_type": "prophetic",
+
+  "forked_from": "main",
+  "fork_point_commit": "initial-tawheed",
+  "merged_to": "main",
+  "merge_commit": "nuh-v1-merge",
+
+  "prophet": "Nuh",
+  "era_start": "~950 years of preaching",
+  "era_end": "Post-flood, before Ibrahim",
+
+  "protected": false,
+  "stale": true,
+  "still_active": false,
+
+  "commit_ids": [
+    "nuh-preaching",
+    "nuh-ark-salvation",
+    "nuh-covenant"
+  ],
+
+  "description": "The divine law and mission of Prophet Nuh (عليه السلام), who preached pure monotheism (tawheed) for 950 years to a people deeply entrenched in idol worship. His mission represents the first major test of humanity after Adam - the conflict between tawheed and shirk. Despite his tireless efforts using every method of da'wah, only a small group believed. The Great Flood served as divine judgment, destroying the persistent rejecters while saving Nuh and the believers on the Ark. After the flood, Allah established a covenant with Nuh, making his descendants the ancestors of all subsequent humanity. Nuh's story establishes key principles: (1) The continuity of tawheed across all prophets, (2) Allah's pattern of giving prolonged warning before judgment, (3) Faith, not lineage, determines salvation, (4) Allah's mercy in giving humanity new beginnings after destruction. As Quran 37:79 states: 'Peace upon Nuh among the worlds.'",
+
+  "created_at": "2025-12-29T14:30:00Z",
+  "updated_at": "2025-12-29T14:30:00Z",
+  "status": "complete"
+}

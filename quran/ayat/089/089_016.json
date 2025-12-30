@@ -1,0 +1,54 @@
+{
+  "id": "89:16",
+  "surah_number": 89,
+  "ayah_number": 16,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَأَمَّآ إِذَا مَا ٱبْتَلَىٰهُ فَقَدَرَ عَلَيْهِ رِزْقَهُۥ فَيَقُولُ رَبِّىٓ أَهَـٰنَنِ",
+    "arabic_simple": "وَأَمَّآ إِذَا مَا ٱبْتَلَىهُ فَقَدَرَ عَلَيْهِ رِزْقَهُ فَيَقُولُ رَبِّىٓ أَهَـنَنِ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "But when He tries him and restricts his provision, he says, \"My Lord has humiliated me.\"",
+    "en_pickthall": "But whenever He trieth him by straitening his means of life, he saith: My Lord despiseth me.",
+    "en_yusuf_ali": "But when He trieth him, restricting his subsistence for him, then saith he (in despair), \"My Lord hath humiliated me!\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 10,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

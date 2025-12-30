@@ -1,0 +1,256 @@
+{
+  "id": "rev-battle-uhud",
+  "ayah_ids": [
+    "3:121", "3:122", "3:123", "3:124", "3:125", "3:126", "3:127", "3:128", "3:129", "3:130",
+    "3:131", "3:132", "3:133", "3:134", "3:135", "3:136", "3:137", "3:138", "3:139", "3:140",
+    "3:141", "3:142", "3:143", "3:144", "3:145", "3:146", "3:147", "3:148", "3:149", "3:150",
+    "3:151", "3:152", "3:153", "3:154", "3:155", "3:156", "3:157", "3:158", "3:159", "3:160",
+    "3:161", "3:162", "3:163", "3:164", "3:165", "3:166", "3:167", "3:168", "3:169", "3:170",
+    "3:171", "3:172", "3:173", "3:174", "3:175", "3:176", "3:177", "3:178", "3:179", "3:180",
+    "4:88"
+  ],
+
+  "event": "Battle of Uhud",
+  "event_arabic": "غزوة أحد",
+  "alternate_names": ["Ghazwat Uhud"],
+
+  "date": {
+    "hijri": "7 Shawwal, 3 AH",
+    "gregorian": "23 March 625 CE",
+    "day_of_week": "Saturday",
+    "precision": "exact_date"
+  },
+
+  "location": "Mount Uhud (Jabal Uhud), north of Madinah",
+  "location_arabic": "جبل أحد",
+  "location_details": "A valley north of Mount Uhud near Medina. The Muslim archers were positioned on Jabal al-Rumah (Mountain of the Archers). Today visitors can pay respects at the cemetery where 70 companions including Hamza are buried.",
+
+  "context": "The second major battle between Muslims and Quraysh. The Quraysh sought revenge for their defeat at Badr. Despite initial Muslim victory, disobedience of the archers led to a Quraysh counterattack. The battle ended inconclusively but with heavy Muslim casualties including the martyrdom of Hamza, the Prophet's uncle. Extensive Quranic revelation followed, with approximately 60 verses of Surah Al-Imran (3:121-180) addressing the battle, its lessons, and providing comfort to believers. The battle taught crucial lessons about obedience, discipline, and trust in Allah over worldly gain.",
+
+  "triggered_by": "Quraysh desire for revenge after defeat at Badr; multiple revelational occasions: (1) During and after the battle addressing the setback; (2) Addressing archers' disobedience (3:152-155); (3) Comforting believers about martyrs (3:169-171); (4) Addressing hypocrites who abandoned the army (4:88); (5) Teaching lessons about obedience and trust in Allah",
+
+  "background_cause": "The Quraysh suffered a humiliating defeat at the Battle of Badr in 2 AH, losing 70 warriors including several leaders. Abu Sufyan ibn Harb led the Quraysh to seek revenge and restore their honor.",
+
+  "forces": {
+    "muslims": {
+      "initial_total": 1000,
+      "final_total": 700,
+      "defection": "Abdullah ibn Ubayy (chief hypocrite) withdrew with 300 men before battle",
+      "archers": "50 archers positioned on Jabal al-Rumah under Abdullah ibn Jubair",
+      "equipment": "Limited weapons and armor compared to Quraysh",
+      "commander": "Prophet Muhammad ﷺ"
+    },
+    "quraysh": {
+      "total": 3000,
+      "cavalry": "200 horses led by Khalid ibn al-Walid (before his conversion)",
+      "equipment": "Well-equipped with armor, weapons, and supplies",
+      "commanders": "Abu Sufyan ibn Harb (overall commander), Khalid ibn al-Walid (cavalry commander)"
+    }
+  },
+
+  "key_figures": [
+    "Prophet Muhammad ﷺ (wounded in battle - forehead and lip injured)",
+    "Hamza ibn Abdul-Muttalib (martyred - 'Leader of the Martyrs')",
+    "Mus'ab ibn Umayr (martyred - first ambassador of Islam)",
+    "Abdullah ibn Jubair (martyred - leader of archers who stayed at post)",
+    "Anas ibn al-Nadr (martyred)",
+    "Abu Bakr al-Siddiq",
+    "Umar ibn al-Khattab",
+    "Ali ibn Abi Talib",
+    "Sa'd ibn Abi Waqqas",
+    "Talha ibn Ubaydullah (defended the Prophet)",
+    "Abdullah ibn Ubayy (hypocrite who withdrew with 300 men)",
+    "Khalid ibn al-Walid (fought for Quraysh, later converted)",
+    "Abu Sufyan ibn Harb (Quraysh commander)",
+    "Hind bint Utba (sought revenge for her father, ordered Hamza's killing)",
+    "Wahshi ibn Harb (Ethiopian slave who killed Hamza)"
+  ],
+
+  "battle_sequence": {
+    "phase_1_initial_victory": {
+      "description": "Muslims gained upper hand with strategic positioning against Mount Uhud slopes and archers protecting the rear",
+      "result": "Quraysh forces began to retreat, Muslims appeared victorious"
+    },
+    "phase_2_archers_disobedience": {
+      "description": "Seeing Quraysh retreat and spoils available, approximately 40 of 50 archers abandoned their positions despite Prophet's strict orders. Only 10 including Abdullah ibn Jubair remained.",
+      "prophet_order": "If you see us prevail and start to take spoils, do not come to assist us. And if you see us get vanquished and birds eat from our heads, do not come to assist us.",
+      "disobedience_cause": "Desire for worldly gain (spoils of war)",
+      "quranic_reference": "3:152 - 'Some of you were after worldly gain while others desired a heavenly reward'"
+    },
+    "phase_3_khalid_counterattack": {
+      "description": "Khalid ibn al-Walid exploited the exposed flank, attacked remaining archers on the hill, seized the mountainside, then flanked Muslims from the rear",
+      "result": "Confusion ensued, Muslim lines disrupted, Quraysh regained momentum"
+    },
+    "phase_4_prophet_injured": {
+      "description": "Rumors spread that Prophet was killed. In reality he was wounded by stones causing gash on forehead and lip.",
+      "defenders": "Talha ibn Ubaydullah and others defended the Prophet"
+    },
+    "phase_5_hamza_martyrdom": {
+      "description": "Hamza fighting at front line with two swords was struck in abdomen by javelin of Wahshi ibn Harb",
+      "context": "Wahshi was promised freedom by Hind bint Utba if he killed Hamza to avenge her father's death at Badr"
+    }
+  },
+
+  "outcome": {
+    "result": "Inconclusive - Quraysh claimed victory but did not pursue Muslims to Madinah",
+    "muslim_casualties": "70-85 martyrs",
+    "quraysh_casualties": "22-37 killed",
+    "strategic_impact": "Muslims learned crucial lessons about obedience and discipline; Quraysh satisfied their honor but did not destroy Muslim power"
+  },
+
+  "notable_martyrs": [
+    {
+      "name": "Hamza ibn Abdul-Muttalib",
+      "relation": "Prophet's uncle",
+      "title": "Sayyid al-Shuhada (Leader of the Martyrs)",
+      "age": "57-59",
+      "manner_of_death": "Struck by javelin of Wahshi while fighting with two swords at front line",
+      "special_honor": "Prophet prayed 70 times on his body"
+    },
+    {
+      "name": "Mus'ab ibn Umayr",
+      "title": "First ambassador of Islam",
+      "role": "Standard bearer"
+    },
+    {
+      "name": "Abdullah ibn Jubair",
+      "role": "Leader of archers who refused to disobey Prophet's order and remained at post"
+    },
+    {
+      "name": "Anas ibn al-Nadr",
+      "distinction": "Great virtue and sacrifice"
+    }
+  ],
+
+  "martyrs_statistics": {
+    "total": "70-85 (sources vary)",
+    "breakdown": "75 Medinans (43 from Banu Khazraj, 32 from Banu Aws) and 10 Muhajirun",
+    "badr_veterans": "46 of the martyrs had also participated in Battle of Badr",
+    "burial_site": "Mount Uhud cemetery, still visited by pilgrims today"
+  },
+
+  "hypocrites_exposed": {
+    "leader": "Abdullah ibn Ubayy ibn Salul",
+    "action": "Withdrew with 300 men before battle started",
+    "justification": "Claimed Prophet did not take his advice",
+    "quranic_response": "4:88 and other verses in Surah Al-Imran addressing those who turned back",
+    "impact": "Reduced Muslim force from 1000 to 700"
+  },
+
+  "rulings_and_lessons": [
+    {
+      "topic": "Obedience to Leadership",
+      "ayat": ["3:152"],
+      "lesson": "The disobedience of the archers led to defeat. Success comes from following divine commands and prophetic leadership, not personal judgment.",
+      "context": "Archers left positions for worldly gain despite strict orders"
+    },
+    {
+      "topic": "Worldly Gain vs Heavenly Reward",
+      "ayat": ["3:152"],
+      "teaching": "Some sought worldly spoils while others sought Allah's pleasure. Allah tested them and then pardoned them.",
+      "application": "Prioritize akhirah over dunya"
+    },
+    {
+      "topic": "Divine Pardon and Mercy",
+      "ayat": ["3:152", "3:155"],
+      "message": "Despite disobedience causing setback, Allah immediately pardoned the believers",
+      "significance": "Allah is All-Forgiving and Gracious to believers even when they err"
+    },
+    {
+      "topic": "Unity and Discipline",
+      "ayat": ["3:152-155"],
+      "lesson": "Lack of discipline affected entire army though only portion disobeyed. Sin's consequences can affect entire community.",
+      "application": "Maintain unity and collective discipline"
+    },
+    {
+      "topic": "Martyrdom",
+      "ayat": ["3:169-171"],
+      "teaching": "Do not think those killed in Allah's way are dead - they are alive with their Lord, receiving provision",
+      "significance": "Established high status of martyrs (shuhada) in Islamic theology"
+    },
+    {
+      "topic": "Trials Test Faith",
+      "ayat": ["3:140-142", "3:166"],
+      "lesson": "Allah allows trials to distinguish true believers from hypocrites and test steadfastness",
+      "context": "Days of victory and defeat are distributed among people as tests"
+    },
+    {
+      "topic": "Prophet's Gentle Nature",
+      "ayat": ["3:159"],
+      "teaching": "It is by Allah's mercy that you were gentle with them. If you had been harsh, they would have dispersed.",
+      "application": "Leaders should be gentle and forgiving, consulting with followers"
+    },
+    {
+      "topic": "Trust in Allah Over Numbers",
+      "ayat": ["3:160"],
+      "message": "If Allah helps you, none can overcome you. If He forsakes you, who can help you after Him?",
+      "lesson": "Victory depends on divine support, not numerical superiority"
+    },
+    {
+      "topic": "Rumors and Panic",
+      "ayat": ["3:144"],
+      "context": "When rumor spread that Prophet was killed, some Muslims faltered",
+      "lesson": "Do not lose faith even if worst happens; Muhammad is only a messenger who will die like previous messengers"
+    }
+  ],
+
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 3:30:108",
+      "text": "When the Prophet went out for (the battle of) Uhud, some of his companions (hypocrites) returned (home).",
+      "relevance": "Addresses revelation of 4:88 about hypocrites"
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim",
+      "narrator": "Jabir ibn Abd Allah",
+      "text": "Prophet Muhammad referred to Hamza as 'leader of the martyrs' and prayed on his body 70 times",
+      "relevance": "Status of Hamza"
+    },
+    {
+      "type": "tafsir",
+      "reference": "Tafsir Ibn Kathir on Surah 3:121-180",
+      "text": "According to the majority of scholars including Ibn Abbas, Al-Hasan, Qatadah, As-Suddi, these verses describe the Battle of Uhud which occurred on Saturday in Shawwal, 3 AH",
+      "url": "https://quran.com/ali-imran/121/tafsirs"
+    },
+    {
+      "type": "tafsir",
+      "reference": "Tafsir al-Jalalayn on Surah 3:121-178",
+      "text": "Agreement among scholars that these verses were revealed concerning Battle of Uhud"
+    },
+    {
+      "type": "classical",
+      "reference": "Asbab Al-Nuzul by Al-Wahidi",
+      "text": "Primary source documenting occasions of revelation for Surah Al-Imran verses about Uhud"
+    },
+    {
+      "type": "classical",
+      "reference": "Tanwir al-Miqbas min Tafsir Ibn Abbas",
+      "text": "Confirms verses 3:121-178 relate to Battle of Uhud"
+    },
+    {
+      "type": "scholarly",
+      "reference": "Ibnul Qayyim",
+      "text": "Stated that an entire portion of Surah Aal-Imran from verse 137 to 179 was revealed concerning Uhud, containing counsel, comfort and admonition",
+      "scope": "Approximately 42+ verses"
+    },
+    {
+      "type": "historical",
+      "reference": "Ibn al-Athir",
+      "text": "Gives names of 85 Muslims killed: 75 Medinans and 10 Muhajirun. 46 had participated in Badr"
+    },
+    {
+      "type": "historical",
+      "reference": "Sirah Ibn Hisham",
+      "text": "Detailed historical account of Battle of Uhud"
+    }
+  ],
+
+  "scholarly_notes": "The Battle of Uhud is unique in providing extensive Quranic commentary on a military setback - approximately 60 verses address it. This demonstrates the Quran's role not just in celebrating victories but in extracting lessons from trials. The battle exposed the hypocrites (munafiqun) who had been hidden among believers. The immediate divine pardon (3:152, 155) despite disobedience shows Allah's mercy. The archers' mistake - leaving positions for worldly gain - became a timeless lesson prioritizing obedience over immediate benefit. The elevated status given to martyrs (3:169-171) established key Islamic theology about death in Allah's cause. The Prophet's injuries and rumors of his death tested the companions' faith (3:144), teaching that the message transcends the messenger. Scholars note this battle as a defining moment where the community matured through trial, learning that faith requires discipline, not just enthusiasm. The verses revealed show progression: addressing what happened (3:152-155), providing comfort (3:169-171), drawing lessons (3:140-142), and praising Prophet's gentle leadership (3:159).",
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete",
+  "verified": true
+}

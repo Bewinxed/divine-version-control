@@ -1,0 +1,54 @@
+{
+  "id": "61:10",
+  "surah_number": 61,
+  "ayah_number": 10,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ هَلْ أَدُلُّكُمْ عَلَىٰ تِجَـٰرَةٍ تُنجِيكُم مِّنْ عَذَابٍ أَلِيمٍ",
+    "arabic_simple": "يَـٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ هَلْ أَدُلُّكُمْ عَلَى تِجَـرَةٍ تُنجِيكُم مِّنْ عَذَابٍ أَلِيمٍ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "O you who have believed, shall I guide you to a transaction that will save you from a painful punishment?",
+    "en_pickthall": "O ye who believe! Shall I show you a commerce that will save you from a painful doom?",
+    "en_yusuf_ali": "O ye who believe! Shall I lead you to a bargain that will save you from a grievous Penalty?-"
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 109,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

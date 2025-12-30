@@ -1,0 +1,54 @@
+{
+  "id": "53:54",
+  "surah_number": 53,
+  "ayah_number": 54,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَغَشَّىٰهَا مَا غَشَّىٰ",
+    "arabic_simple": "فَغَشَّىهَا مَا غَشَّى",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And covered them by that which He covered.",
+    "en_pickthall": "So that there covered them that which did cover.",
+    "en_yusuf_ali": "So that (ruins unknown) have covered them up."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 23,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

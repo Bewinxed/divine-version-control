@@ -1,0 +1,69 @@
+{
+  "id": "divorce-legislation",
+  "parent_ids": [
+    "marriage-legislation"
+  ],
+  "branch_id": "main",
+
+  "title": "Institution of Islamic Divorce Law (Ṭalāq, Khulʿ, and Iddah)",
+  "description": "Allah established comprehensive divorce legislation regulating dissolution of marriage, waiting periods, maintenance obligations, and reconciliation mechanisms. The Quran addresses divorce in multiple passages: the talaq (husband-initiated divorce) process with waiting period and reconciliation opportunity (2:226-232, 65:1-7); the iddah (waiting period) durations for different circumstances (2:228, 2:234-235, 65:4); khul' (wife-initiated separation by returning mahr) implied in 2:229; rights during waiting period including residence and maintenance (65:6); arbitration process for marital disputes (4:35); financial obligations upon divorce including retained mahr and mut'ah (consolation gift) - 2:229, 2:236-237, 2:241. The legislation transformed pre-Islamic practices where men could divorce unlimited times and revoke endlessly, leaving women in suspended state (mu'allaqah). Islam limited divorce to three pronouncements maximum with specific procedures, established women's rights during iddah, and presented reconciliation as preferred option.",
+
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+
+  "affects": {
+    "topic": "divorce_law",
+    "previous_state": "Pre-Islamic divorce had no limits - men could divorce and revoke endlessly, leaving women suspended (neither married nor free to remarry). Women had no right to seek divorce. No waiting period enforced. No maintenance obligations. No reconciliation process.",
+    "new_state": "Comprehensive divorce system: talaq limited to three pronouncements total; each talaq followed by iddah (waiting period) during which reconciliation possible; after third talaq, remarriage forbidden unless woman marries another man first (2:230); iddah durations specified (three menstrual cycles for menstruating women, three months for non-menstruating, pregnancy until delivery); husband must provide residence and maintenance during iddah; khul' allows wife to seek divorce by returning mahr; arbitration process established for disputes; mut'ah (gift) recommended for divorced women; divorced women retain their mahr unless they willingly return it; specific rules for divorce before consummation."
+  },
+
+  "ayat_ids": [
+    "2:226",
+    "2:227",
+    "2:228",
+    "2:229",
+    "2:230",
+    "2:231",
+    "2:232",
+    "2:234",
+    "2:235",
+    "2:236",
+    "2:237",
+    "2:241",
+    "4:35",
+    "65:1",
+    "65:2",
+    "65:4",
+    "65:6",
+    "65:7"
+  ],
+
+  "source_ids": [
+    "quran:2:226-232",
+    "quran:2:234-235",
+    "quran:2:236-237",
+    "quran:2:241",
+    "quran:4:35",
+    "quran:65:1-7",
+    "hadith:bukhari:5251",
+    "hadith:muslim:1471",
+    "hadith:bukhari:5273",
+    "hadith:abu_dawud:2226",
+    "hadith:ibn_majah:2046",
+    "hadith:bukhari:5252",
+    "tafsir:ibn_kathir:2:228",
+    "tafsir:ibn_kathir:65:1",
+    "tafsir:qurtubi:2:229",
+    "tafsir:tabari:2:228"
+  ],
+
+  "created_at": "2025-12-29T10:45:00Z",
+  "updated_at": "2025-12-29T10:45:00Z",
+  "status": "complete",
+
+  "research_notes": "Islamic divorce law represents sophisticated legislation balancing the right to divorce with protection of family stability and women's rights:\n\n**TALAQ PROCESS & LIMITATIONS:**\n\n**Proper Talaq Method (65:1):** 'O Prophet, when you [Muslims] divorce women, divorce them for [the commencement of] their waiting period and keep count of the waiting period.' This establishes the proper procedure: divorce should be pronounced when wife is in state of purity (not menstruating), during which no intercourse occurred. This is talaq al-sunnah (divorce according to Sunnah). The Prophet ﷺ became angry when Abdullah ibn Umar divorced his wife while she was menstruating and ordered him to take her back (Bukhari 5251, Muslim 1471). Divorce during menstruation is talaq bid'i (innovative divorce) - considered sinful but effective according to majority.\n\n**Three-Divorce Limit (2:229-230):** Verse 2:229 states: 'Divorce is twice. Then [after that], either keep [her] in an acceptable manner or release [her] with good treatment.' This limits revocable divorce to two pronouncements. Verse 2:230 establishes: 'And if he has divorced her [for the third time], then she is not lawful to him afterward until [after] she marries a husband other than him.' This prevents abuse - after third divorce, remarriage forbidden unless woman genuinely marries another man, consummates marriage, and that marriage ends. The intermediary marriage must be genuine, not arranged (tahlil marriage is forbidden - Abu Dawud 2076).\n\n**Pre-Islamic Abuse Abolished (2:231):** 'And when you divorce women and they have [nearly] fulfilled their term, either retain them according to acceptable terms or release them according to acceptable terms, and do not keep them, intending harm, to transgress [against them].' This verse addresses jahiliyyah practice where men would divorce and revoke repeatedly, keeping women suspended indefinitely (mu'allaqah - neither married nor free). Ibn Kathir mentions this verse was revealed specifically about this abuse.\n\n**IDDAH (WAITING PERIOD):**\n\n**Standard Iddah (2:228):** 'Divorced women remain in waiting for three periods (quru').' The term quru' means either menstrual cycles (Shafi'i, Hanbali) or periods of purity between cycles (Hanafi, Maliki). Either way, duration is approximately three months. Purpose: 1) Ensure no pregnancy, 2) Allow reconciliation opportunity, 3) Honor the marriage covenant.\n\n**Iddah for Pregnant Women (65:4):** 'And for those who are pregnant, their term is until they give birth.' Clear and definitive - iddah ends at delivery regardless of duration. This applies even if delivery occurs days after divorce.\n\n**Iddah for Non-Menstruating (65:4):** 'And those who no longer expect menstruation among your women - if you doubt, then their period is three months, and [also for] those who have not menstruated.' Three lunar months for post-menopausal women and those who don't menstruate due to other reasons.\n\n**Iddah for Widows (2:234):** 'And those who are taken in death among you and leave wives behind - they, [the wives], shall wait four months and ten [days].' This is longer than divorce iddah, combining pregnancy detection with mourning period. Pregnant widow's iddah is until delivery (65:4 is general principle).\n\n**RIGHTS DURING IDDAH:**\n\n**Residence Right (65:6):** 'Lodge them [in a section] of where you dwell out of your means and do not harm them in order to oppress them.' The divorced woman has right to reside in marital home (or comparable accommodation) during iddah. She cannot be evicted. Exception: If she commits clear immorality (fahishah mubayyinah), she may be expelled.\n\n**Maintenance During Iddah (65:6-7):** 'And if they should be pregnant, then spend on them until they give birth.' Pregnant divorced women have clear right to maintenance until delivery. For non-pregnant divorcees, scholars differ: majority (Malik, Shafi'i, Ahmad) say maintenance only for pregnant and revocable divorce iddah; Hanafi school extends to all iddah periods. Ibn Kathir notes the verse's emphasis on pregnant women suggests maintenance is specifically obligatory for them.\n\n**Reconciliation During Iddah (2:228):** 'And their husbands have more right to take them back in this [period] if they want reconciliation.' During iddah of first or second divorce, husband can reconcile without new contract or mahr - simply by word or deed indicating desire to continue marriage. This is raj'ah (taking back). After iddah expires, reconciliation requires new marriage contract.\n\n**KHUL' (WIFE-INITIATED DIVORCE):**\n\n**Basis in Quran (2:229):** 'It is not lawful for you to take anything of what you have given them unless both fear that they will not be able to keep [within] the limits of Allah. But if you fear that they will not keep [within] the limits of Allah, then there is no blame upon either of them concerning that by which she ransoms herself.' This establishes khul' - wife can seek divorce by returning mahr (or other compensation). Classical example: Wife of Thabit ibn Qays came to Prophet ﷺ saying she had no complaint about his character or religion but could not stand him. The Prophet ﷺ told her to return the garden (her mahr) and approved the separation (Bukhari 5273).\n\n**Khul' is Irrevocable:** Unlike talaq, khul' is immediately irrevocable (ba'in) - no reconciliation without new contract. Some scholars count it as one of the three divorces, others say it's separate category.\n\n**ARBITRATION (4:35):**\n\n'And if you fear dissension between the two, send an arbitrator from his people and an arbitrator from her people. If they both desire reconciliation, Allah will cause it between them.' This establishes conflict resolution mechanism: each side appoints arbiter, they attempt reconciliation. If reconciliation fails, arbiters have authority (according to some) to separate the couple. This shows Islam's preference for resolving disputes before reaching divorce.\n\n**FINANCIAL OBLIGATIONS:**\n\n**Mahr Retention (2:229):** 'It is not lawful for you to take anything of what you have given them' - husband cannot take back mahr unless wife seeks khul' and willingly returns it.\n\n**Divorce Before Consummation (2:236-237):** If divorce occurs before consummation: if no mahr was specified, give mut'ah (gift); if mahr was specified, wife receives half unless she forgives or husband pays full amount. This protects women from arbitrary divorce.\n\n**Mut'ah (Consolation Gift) - 2:241:** 'And for divorced women is a provision according to what is acceptable - a duty upon the righteous.' Scholars differ on whether this is obligatory or recommended. It's a gift beyond the mahr, showing good character. Some scholars say it's obligatory for all divorced women, others say only when no mahr was specified.\n\n**PROHIBITED ACTIONS:**\n\n**Inheriting Women by Force (4:19):** 'O you who have believed, it is not lawful for you to inherit women by compulsion.' Pre-Islamic practice of inheriting deceased brother's/father's wife is categorically forbidden.\n\n**Preventing Remarriage (2:232):** 'And when you divorce women and they have fulfilled their term, do not prevent them from remarrying their [former] husbands if they agree among themselves on an acceptable basis.' Guardians forbidden from preventing divorced women from remarrying, including to ex-husband if both consent. This verse was revealed about Ma'qil ibn Yasar who refused to let his sister remarry her ex-husband (Abu Dawud 2093).\n\n**REMARRIAGE AFTER DIVORCE:**\n\nAfter first or second divorce and iddah expiry, remarriage allowed with new contract and mahr. After third divorce, remarriage forbidden until woman marries another man, consummates marriage, and that marriage ends naturally (2:230).\n\n**PROHIBITION OF TRIPLE TALAQ IN ONE SITTING:**\n\nDuring Prophet's time and Abu Bakr's caliphate and first two years of Umar's caliphate, three pronouncements in one sitting counted as one. Umar ibn al-Khattab changed this: 'The people have hastened in a matter that used to have deliberation. So if we enforced it upon them [counting it as three]...' (Muslim 1472). This administrative decision to count triple talaq as three is accepted by majority of scholars but disputed by some (Ibn Taymiyyah argued it should count as one).\n\nThe comprehensive divorce legislation protects women's rights while acknowledging divorce as permissible last resort. The Prophet ﷺ said: 'The most hated of permissible things to Allah is divorce' (Abu Dawud 2178 - hasan). The legislation creates obstacles to hasty divorce through iddah, reconciliation opportunities, and financial obligations, while ultimately allowing dissolution when marriage becomes untenable."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "44:42",
+  "surah_number": 44,
+  "ayah_number": 42,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "إِلَّا مَن رَّحِمَ ٱللَّهُ ۚ إِنَّهُۥ هُوَ ٱلْعَزِيزُ ٱلرَّحِيمُ",
+    "arabic_simple": "إِلَّا مَن رَّحِمَ ٱللَّهُ ۚ إِنَّهُ هُوَ ٱلْعَزِيزُ ٱلرَّحِيمُ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Except those [believers] on whom Allāh has mercy. Indeed, He is the Exalted in Might, the Merciful.",
+    "en_pickthall": "Save him on whom Allah hath mercy. Lo! He is the Mighty, the Merciful.",
+    "en_yusuf_ali": "Except such as receive Allah's Mercy: for He is Exalted in Might, Most Merciful."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 64,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

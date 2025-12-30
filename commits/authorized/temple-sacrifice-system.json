@@ -1,0 +1,35 @@
+{
+  "id": "temple-sacrifice-system",
+  "parent_ids": [
+    "ten-commandments"
+  ],
+  "branch_id": "mosaic-law",
+  "title": "Temple Sacrifice System",
+  "description": "Allah instituted an elaborate system of animal sacrifices through Musa as part of Mosaic worship. The Quran references the practice of sacrifice going back to the sons of Adam (Cain and Abel), and mentions the sacrifice of a cow as a command to Bani Israel. While the specific Temple sacrificial system is not detailed in Quran, the principle of animal sacrifice as worship is confirmed. This system was later abrogated in Islamic law, with the exception of the sacrifice on Eid al-Adha commemorating Ibrahim's willingness to sacrifice his son.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Musa",
+  "revelation_source": "torah_original",
+  "affects": {
+    "topic": "sacrificial_worship",
+    "previous_state": "Ibrahimic sacrifice tradition (sacrifice of ram)",
+    "new_state": "Codified Temple sacrificial system with specific animals, rituals, and priestly procedures"
+  },
+  "source_ids": [
+    "quran:5:27",
+    "quran:2:67-71"
+  ],
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 5:27 mentions the sacrifice of the two sons of Adam, establishing the ancient origin of sacrifice. Quran 2:67-71 details the story of the cow sacrifice commanded by Musa, showing that sacrificial worship was part of Mosaic law. The elaborate Temple system itself is not described in Quran but was part of the Torah given to Musa. This system was later superseded by the simpler sacrifice practice in Islam (Udhiyah).",
+  "ayat_ids": [
+    "5:27",
+    "2:67",
+    "2:68",
+    "2:69",
+    "2:70",
+    "2:71"
+  ]
+}

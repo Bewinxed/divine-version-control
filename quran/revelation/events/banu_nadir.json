@@ -1,0 +1,207 @@
+{
+  "id": "rev-banu-nadir",
+  "ayah_ids": [
+    "59:1", "59:2", "59:3", "59:4", "59:5", "59:6", "59:7", "59:8", "59:9", "59:10", "59:11", "59:12", "59:13", "59:14", "59:15", "59:16", "59:17"
+  ],
+
+  "event": "Expulsion of Banu Nadir Jewish Tribe from Madinah",
+  "event_arabic": "إجلاء بني النضير من المدينة",
+
+  "date": {
+    "hijri": "Rabi' al-Awwal, 4 AH",
+    "gregorian": "August 625 CE",
+    "precision": "month_known"
+  },
+
+  "location": "Banu Nadir settlements on the outskirts of Madinah",
+
+  "context": "Banu Nadir was one of the three major Jewish tribes residing in Madinah (along with Banu Qaynuqa and Banu Qurayza). They were wealthy and owned lands and date-palm groves on the outskirts of Madinah. After the Battle of Uhud (3 AH), when the Muslims had suffered a setback, Banu Nadir saw an opportunity to eliminate the Prophet Muhammad. When he visited them to request assistance in paying blood-money (diya) for two men accidentally killed, they conspired to assassinate him by dropping a large rock on him while he sat against a wall. Allah revealed their plot to the Prophet before they could execute it. This assassination attempt was a clear violation of their treaty with the Muslim community. The entire Surah Al-Hashr (Chapter 59) was revealed concerning the subsequent siege and expulsion of Banu Nadir from Madinah.",
+
+  "triggered_by": "Banu Nadir's assassination plot against Prophet Muhammad during his visit to request blood-money assistance",
+
+  "key_figures": [
+    "Prophet Muhammad ﷺ",
+    "Huyai ibn Akhtab - chief of Banu Nadir",
+    "Abdullah ibn Ubayy ibn Salul - leader of hypocrites who promised support but failed to deliver",
+    "Ali ibn Abi Talib - among the Muslims who participated in the siege",
+    "The companions who conducted the siege"
+  ],
+
+  "sequence_of_events": {
+    "1_background_treaty": {
+      "description": "Banu Nadir, like other Jewish tribes, had initially signed a treaty with the Prophet when he arrived in Madinah, agreeing to peaceful coexistence and mutual defense.",
+      "their_status": "They were wealthy landowners with fortified settlements and date-palm plantations. They looked down upon the Arabs and considered themselves superior."
+    },
+
+    "2_the_blood_money_request": {
+      "date": "Rabi' al-Awwal, 4 AH",
+      "occasion": "Two men from the tribe of Banu 'Amir had been killed by mistake by a Muslim. According to the treaty between Muslims and Banu Nadir, the Prophet went to them to request their contribution to the blood-money (diya).",
+      "prophet_visit": "The Prophet visited Banu Nadir with some companions including Abu Bakr, Umar, and Ali. He explained the situation and asked for their assistance in paying the blood-money as stipulated in the treaty.",
+      "outward_response": "The Jews of Banu Nadir outwardly appeared cooperative, saying: 'Yes, O Abu al-Qasim, we will help you.' They asked the Prophet to sit and wait while they prepared food for him."
+    },
+
+    "3_the_assassination_plot": {
+      "the_conspiracy": "Before the Prophet's arrival, Banu Nadir secretly conspired to put an end to his life. They made him sit against a wall of one of their buildings. The plan was for someone to climb up to the roof and drop a large rock or millstone on him from above to kill him.",
+      "the_plotters": "Huyai ibn Akhtab and other leaders of Banu Nadir were involved in this treacherous plan.",
+      "divine_intervention": "Before they could execute their plan, Allah revealed their plot to the Prophet through divine revelation (wahi). The Prophet instantly stood up and left without explanation, returning quickly to Madinah.",
+      "companions_confusion": "The companions who were with him were confused by his sudden departure. They followed him and later learned about the assassination attempt.",
+      "hadith_reference": "This incident is mentioned in Sahih Bukhari hadith collection (Sahih al-Bukhari, 3:39:519) and other authentic sources."
+    },
+
+    "4_prophet_ultimatum": {
+      "message_sent": "After returning to Madinah, the Prophet sent Muhammad ibn Maslamah to Banu Nadir with a clear message: 'You have betrayed the treaty and conspired to kill me. You must leave Madinah. You have ten days to depart. Anyone found here after that will be killed.'",
+      "initial_decision": "Upon receiving this ultimatum, the Jews of Banu Nadir began preparations to leave. They recognized their guilt and started packing their belongings."
+    },
+
+    "5_hypocrites_intervention": {
+      "abdullah_ibn_ubayy_promise": "Abdullah ibn Ubayy ibn Salul, the leader of the hypocrites in Madinah, sent a secret message to Banu Nadir: 'Do not leave your homes and fortresses. We have two thousand men who will support you. We will enter the fortress with you, and if you are attacked, we will fight alongside you. If you are forced to leave, we will leave with you.'",
+      "false_hope": "Based on these promises, Banu Nadir regained their confidence and changed their decision. Their chief, Huyai ibn Akhtab, sent a defiant message to the Prophet: 'We will not leave our houses. Do whatever you like to do.'",
+      "quranic_description": "This false promise is described in Surah Al-Hashr 59:11-12: 'If you are expelled, we will surely leave with you, and we will not obey anyone against you ever. And if you are fought, we will surely aid you.' But Allah reveals the truth: 'If they are expelled, they will not leave with them, and if they are fought, they will not aid them. And [even] if they should aid them, they will surely turn their backs; then [thereafter] they will not be aided.'"
+    },
+
+    "6_the_siege": {
+      "muslim_response": "When Banu Nadir refused to leave despite their treaty violation, the Prophet and his companions laid siege to their fortresses.",
+      "duration": "The siege lasted for approximately 15 days (some reports say 6 nights, others say 15 days).",
+      "tactics": "The Muslims surrounded the fortified settlements of Banu Nadir, cutting them off from supplies and support.",
+      "date_palms": "During the siege, the Prophet gave permission to cut down and burn some of the date-palm trees belonging to Banu Nadir to weaken their resolve and resources. The Jews protested this action.",
+      "jewish_complaint": "Banu Nadir called out: 'O Muhammad! You forbade corruption in the earth, so why are you cutting down trees and burning them?'",
+      "quranic_justification": "Surah Al-Hashr 59:5 was revealed addressing this: 'Whatever you have cut down of [their] palm trees or left standing on their trunks - it was by permission of Allah and so He would disgrace the defiantly disobedient.'"
+    },
+
+    "7_allies_betrayal": {
+      "hypocrites_failed": "Abdullah ibn Ubayy and his promised 2,000 men never came. The hypocrites completely failed to fulfill their promise to Banu Nadir.",
+      "banu_qurayza_neutral": "The Jewish tribe of Banu Qurayza, despite being related to Banu Nadir, remained neutral and did not come to their aid.",
+      "ghatafan_failed": "The Arab tribe of Ghatafan, who had also promised support, failed to keep their promise.",
+      "isolation": "Banu Nadir found themselves completely isolated, besieged with no hope of rescue."
+    },
+
+    "8_surrender": {
+      "divine_terror": "Surah Al-Hashr 59:2 describes: 'It is He who expelled the ones who disbelieved among the People of the Scripture from their homes at the first gathering. You did not think they would leave, and they thought that their fortresses would protect them from Allah; but [the decree of] Allah came upon them from where they had not expected, and He cast terror into their hearts.'",
+      "negotiated_terms": "After realizing the hopelessness of their situation, Banu Nadir agreed to leave. They negotiated terms of departure.",
+      "terms_granted": "The Prophet allowed them to take whatever they could carry on their camels, except weapons and armor which had to be left behind.",
+      "destruction": "Out of spite, before leaving, they destroyed their own homes from within, taking doors, windows, and anything valuable they could remove. Surah 59:2 describes: 'They destroyed their houses by their own hands and the hands of the believers.'"
+    },
+
+    "9_the_exodus": {
+      "departure": "Banu Nadir departed from Madinah in a long caravan of camels loaded with their possessions.",
+      "display_of_wealth": "They made a show of their departure, with women adorned in silk and jewelry, demonstrating their wealth. They had musicians playing to show they were not defeated in spirit.",
+      "destinations": "Some went to Khaybar, a Jewish settlement north of Madinah where they would later cause trouble. Others went to Syria (Sham), particularly to the area of Azru'at in southern Syria.",
+      "continued_enmity": "From Khaybar, they would later incite and support the coalition of Arab tribes that would attack Madinah in the Battle of Khandaq (Trench) in 5 AH."
+    },
+
+    "10_property_distribution": {
+      "spoils_ruling": "The property left behind by Banu Nadir (lands, date-palm groves, fortresses) became fai' - wealth gained without fighting.",
+      "unique_distribution": "Unlike regular war spoils (ghanima) which are distributed among fighters, fai' belonged to the Prophet to distribute as he saw fit for the welfare of the Muslim community.",
+      "quranic_guidance": "Surah Al-Hashr 59:6-10 details how this wealth should be distributed: to the Prophet, his family, orphans, the needy, travelers, and particularly to the Muhajirun (emigrants from Makkah) who had left their wealth behind.",
+      "helping_muhajirun": "The Prophet distributed most of the Banu Nadir lands among the Muhajirun who had been living in hardship, dependent on the generosity of the Ansar. This relieved the economic burden on the Ansar and gave the Muhajirun independent means.",
+      "ansar_generosity": "The Ansar, despite their own need, were pleased that their Muhajir brothers received this help. Only two Ansar received portions: Sahl ibn Hunayf and Abu Dujanah, both of whom were very poor."
+    }
+  },
+
+  "surah_al_hashr_themes": {
+    "name_meaning": "Al-Hashr means 'The Gathering' or 'The Exile' - referring to the gathering of Banu Nadir from their scattered fortresses for expulsion.",
+
+    "verses_2_5_the_siege": {
+      "divine_agency": "Verse 2 emphasizes that it was Allah who expelled them, not merely human effort: 'It is He who expelled the ones who disbelieved among the People of the Scripture from their homes.'",
+      "unexpected_defeat": "Their fortresses did not protect them: 'they thought that their fortresses would protect them from Allah; but [the decree of] Allah came upon them from where they had not expected.'",
+      "psychological_warfare": "'He cast terror into their hearts' - Allah placed fear in them, breaking their will to resist.",
+      "self_destruction": "They destroyed their own homes: 'They destroyed their houses by their own hands and the hands of the believers.'",
+      "date_palms_ruling": "Verse 5 justifies cutting the palm trees during the siege as permitted by Allah to disgrace the defiant."
+    },
+
+    "verses_6_10_distribution": {
+      "fai_not_ghanima": "Verse 6: 'And what Allah restored to His Messenger from them - you did not spur for it [in an expedition] any horses or camels, but Allah gives His messengers power over whom He wills.' - This wealth came without battle.",
+      "beneficiaries": "Verse 7-10 list those who should benefit: Allah's Messenger, relatives, orphans, the needy, travelers, the Muhajirun who were expelled from their homes, and the Ansar who help them.",
+      "muhajirun_description": "Verse 8 beautifully describes the Muhajirun: 'For the poor emigrants who were expelled from their homes and their properties, seeking bounty from Allah and [His] approval and supporting Allah and His Messenger.'",
+      "ansar_generosity": "Verse 9 praises the Ansar: 'And [also for] those who were settled in the Home and [adopted] the faith before them. They love those who emigrated to them and find not any want in their breasts of what they were given but give [them] preference over themselves, even though they are in privation.'",
+      "later_generations": "Verse 10 includes prayers for later generations of Muslims, creating continuity."
+    },
+
+    "verses_11_17_hypocrites": {
+      "false_promises": "Verses 11-12 expose how the hypocrites promised support but never delivered: 'If you are expelled, we will surely leave with you... But Allah testifies that they are liars.'",
+      "comparison": "Verse 13: 'You [believers] are more fearful within their breasts than Allah. That is because they are a people who do not understand.' - The hypocrites and Banu Nadir feared believers more than they feared Allah.",
+      "divided_hearts": "Verse 14: 'They will not fight you all except within fortified cities or from behind walls. Their violence among themselves is severe. You think they are together, but their hearts are diverse.'",
+      "devil_analogy": "Verses 16-17 compare the hypocrites to Satan who encourages sin then abandons the sinner: 'Like the example of Satan when he says to man, Disbelieve. But when he disbelieves, he says, Indeed, I am dissociated from you... Indeed, the outcome for both of them is that they will be in the Fire.'"
+    },
+
+    "verses_18_24_divine_lessons": {
+      "taqwa_reminder": "Verse 18: 'O you who have believed, fear Allah. And let every soul look to what it has put forth for tomorrow.'",
+      "quran_impact": "Verses 21-24 conclude with powerful descriptions of Allah's greatness and the Quran's power: 'If We had sent down this Quran upon a mountain, you would have seen it humbled and coming apart from fear of Allah.'"
+    }
+  },
+
+  "scholarly_notes_on_revelation": {
+    "unanimous_identification": "Scholars are unanimous that 'the followers of the Book whose banishment has been mentioned' refers to Banu Nadir. Yazid bin Ruman, Mujahid, and Muhammad bin Ishaq state that this whole Surah, from beginning to end, came down concerning this battle.",
+
+    "ibn_abbas_testimony": "Hadrat Abdullah bin Abbas used to call this Surah 'Surah Banu Nadir' due to its exclusive focus on this event.",
+
+    "bukhari_muslim_confirmation": "Sahih Bukhari and Sahih Muslim contain a tradition from Sa'id bin Jubair: 'When I asked Hadrat Abdullah bin Abbas about Surah Al-Hashr, he replied that it was sent down concerning the battle against the Bani an-Nadir just as Surah Al-Anfal was sent down concerning the Battle of Badr.'"
+  },
+
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 3:39:519",
+      "text": "Authentic hadith documenting the assassination plot and the expulsion of Banu Nadir.",
+      "grading": "sahih",
+      "url": "https://sunnah.com/bukhari"
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Bukhari and Muslim - narration from Sa'id bin Jubair",
+      "text": "Ibn Abbas stated that Surah Al-Hashr was revealed concerning Banu Nadir just as Surah Al-Anfal was revealed concerning Badr.",
+      "grading": "sahih",
+      "url": "https://sunnah.com/bukhari"
+    },
+    {
+      "type": "tafsir",
+      "reference": "Tafsir Ibn Kathir - Surah Al-Hashr",
+      "text": "Comprehensive commentary on the circumstances of revelation and the siege of Banu Nadir.",
+      "url": "https://quran.com/59:1/tafsirs/en-tafsir-maarif-ul-quran"
+    },
+    {
+      "type": "tafsir",
+      "reference": "Tafheem ul Quran - Surah Al-Hashr 59:1-5",
+      "text": "Detailed explanation of the events leading to and during the expulsion.",
+      "url": "https://www.islamicstudies.info/tafheem.php?sura=59&verse=1&to=5"
+    },
+    {
+      "type": "tafsir",
+      "reference": "Tafsir Ishraq al-Ma'ani - Surah Al-Hashr 59:1-10",
+      "text": "Scholarly analysis of the divine lessons and distribution of spoils.",
+      "url": "https://islamicstudies.info/quran/ishraq.php?sura=59"
+    },
+    {
+      "type": "scholarly",
+      "reference": "Malik's Introduction to Surah Al-Hashr",
+      "text": "Historical background and scholarly consensus on the surah's revelation context.",
+      "url": "https://www.alim.org/quran/introductions/malik/surah/59/"
+    },
+    {
+      "type": "historical",
+      "reference": "Al-Hashr - Wikipedia",
+      "text": "Overview of the chapter and historical details of the Banu Nadir expulsion.",
+      "url": "https://en.wikipedia.org/wiki/Al-Hashr"
+    },
+    {
+      "type": "historical",
+      "reference": "Invasion of Banu Nadir - Wikipedia",
+      "text": "Historical account of the siege and expulsion in August 625 CE (4 AH).",
+      "url": "https://en.wikipedia.org/wiki/Invasion_of_Banu_Nadir"
+    }
+  ],
+
+  "scholarly_notes": "The expulsion of Banu Nadir represents a critical turning point in Muslim-Jewish relations in Madinah. Their assassination attempt against the Prophet was an egregious violation of the treaty that bound all communities in Madinah. Classical scholars emphasize several points: (1) The expulsion was justified by clear treaty violation (assassination plot), not by their religious identity, (2) The Prophet's restraint in allowing them to take their possessions (except weapons) showed mercy, (3) Their self-destruction of homes revealed their spite and lack of wisdom, (4) The hypocrites' betrayal of their promises became a pattern that would repeat, (5) The distribution of their lands to the Muhajirun solved a major economic problem in the Muslim community. The entire event demonstrated divine protection of the Prophet, the futility of plots against Allah's plan, and the consequences of treachery.",
+
+  "theological_significance": "Surah Al-Hashr teaches profound theological lessons: (1) Allah's protection of His Messenger through divine revelation of plots, (2) The psychological dimension of victory - 'casting terror into hearts', (3) The futility of material fortifications against divine decree, (4) The importance of fulfilling promises and the severe consequences of hypocrisy, (5) Proper distribution of communal wealth to support the needy, (6) The unity of the Muslim community (Ansar preferring Muhajirun over themselves), (7) Satan's pattern of encouraging sin then abandoning the sinner. The surah's conclusion with verses about taqwa (God-consciousness) and the Quran's power contextualizes the historical event within broader spiritual truths.",
+
+  "legal_implications": "This event established important legal precedents: (1) The concept of fai' (wealth acquired without fighting) distinct from ghanima (war spoils), (2) The leader's discretion in distributing fai' for community welfare, (3) Justification for expelling groups that violate treaties through attempted assassination or treason, (4) Permission to destroy enemy property (date palms) when militarily necessary, (5) The principle that even promised support cannot be relied upon from hypocrites, requiring self-sufficiency.",
+
+  "historical_impact": "The expulsion of Banu Nadir had far-reaching consequences: (1) Economically empowered the Muhajirun, reducing their dependence on Ansar hospitality, (2) Demonstrated that treaty violations would be punished regardless of the violator's power or status, (3) Those who went to Khaybar would later incite the coalition in the Battle of Khandaq, (4) Set a precedent for dealing with internal threats to the Muslim community, (5) Further exposed the nature of the hypocrites and their unreliability. The event is commemorated in one of the most beautiful surahs of the Quran, ensuring these lessons would be preserved for all generations.",
+
+  "parallels_with_other_events": "This event parallels the earlier expulsion of Banu Qaynuqa (2 AH) and foreshadows the later conflict with Banu Qurayza (5 AH). Each Jewish tribe violated their treaty through different means: Banu Qaynuqa through violence against a Muslim woman, Banu Nadir through assassination attempt, Banu Qurayza through treason during the Battle of Khandaq. The pattern shows progressive escalation and the Prophet's consistent response: treaty violations have consequences.",
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete"
+}

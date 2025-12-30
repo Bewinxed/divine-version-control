@@ -1,0 +1,54 @@
+{
+  "id": "26:154",
+  "surah_number": 26,
+  "ayah_number": 154,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "مَآ أَنتَ إِلَّا بَشَرٌ مِّثْلُنَا فَأْتِ بِـَٔايَةٍ إِن كُنتَ مِنَ ٱلصَّـٰدِقِينَ",
+    "arabic_simple": "مَآ أَنتَ إِلَّا بَشَرٌ مِّثْلُنَا فَأْتِ بِـَٔايَةٍ إِن كُنتَ مِنَ ٱلصَّـدِقِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "You are but a man like ourselves, so bring a sign, if you should be of the truthful.\"",
+    "en_pickthall": "Thou art but a mortal like us. So bring some token if thou art of the truthful.",
+    "en_yusuf_ali": "\"Thou art no more than a mortal like us: then bring us a Sign, if thou tellest the truth!\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 47,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

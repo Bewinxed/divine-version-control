@@ -1,0 +1,54 @@
+{
+  "id": "54:48",
+  "surah_number": 54,
+  "ayah_number": 48,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "يَوْمَ يُسْحَبُونَ فِى ٱلنَّارِ عَلَىٰ وُجُوهِهِمْ ذُوقُوا۟ مَسَّ سَقَرَ",
+    "arabic_simple": "يَوْمَ يُسْحَبُونَ فِى ٱلنَّارِ عَلَى وُجُوهِهِمْ ذُوقُوا۟ مَسَّ سَقَرَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "The Day they are dragged into the Fire on their faces [it will be said], \"Taste the touch of Saqar.\"",
+    "en_pickthall": "On the day when they are dragged into the Fire upon their faces (it is said unto them): Feel the touch of hell.",
+    "en_yusuf_ali": "The Day they will be dragged through the Fire on their faces, (they will hear:) \"Taste ye the touch of Hell!\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 37,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

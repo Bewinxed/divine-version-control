@@ -1,0 +1,125 @@
+{
+  "id": "animal-welfare",
+  "parent_ids": [
+    "final-dietary-laws"
+  ],
+  "branch_id": "main",
+  "title": "Rights and Welfare of Animals in Islamic Law",
+  "description": "Allah established comprehensive rights for animals and commanded mercy in their treatment, elevating animal welfare to a matter of divine accountability. The Quran describes animals as communities like humans (6:38), all glorifying Allah in ways we may not understand (24:41), and created for human benefit but not for abuse (16:5-8). Islamic legislation requires: proper feeding and care, prohibition of unnecessary harm or torture, no overburdening, no mutilation while alive, no causing animals to fight each other for entertainment, humane slaughter with sharp blade and mention of Allah's name (to minimize suffering and acknowledge the sacredness of life), and not using them as targets for practice. The Prophet ﷺ taught that acts of mercy to animals can lead to Paradise, and cruelty can lead to Hell - making this an ethical and spiritual matter, not merely practical. Animals have rights (huquq) upon their owners that will be questioned on the Day of Judgment.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "ethics",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "animal_welfare_rights",
+    "previous_state": "Animals were treated purely as property with no divine legislation regarding their welfare; pre-Islamic practices included extreme cruelty, mutilation for sport, and abuse",
+    "new_state": "Animals recognized as communities like humans, all glorifying Allah; comprehensive welfare requirements including proper feeding, no unnecessary harm, no torture, no overburdening, humane slaughter; mercy to animals can lead to Paradise, cruelty to Hell"
+  },
+  "ayat_ids": [
+    "6:38",
+    "16:5",
+    "16:6",
+    "16:7",
+    "16:8",
+    "22:37",
+    "24:41"
+  ],
+  "source_ids": [
+    "quran:6:38",
+    "quran:16:5-8",
+    "quran:22:37",
+    "quran:24:41",
+    "hadith:bukhari:3482",
+    "hadith:muslim:2242",
+    "hadith:muslim:2244",
+    "hadith:bukhari:5514",
+    "hadith:abudawud:2550"
+  ],
+  "key_quranic_principles": {
+    "animals_as_communities": "6:38 - 'There is no creature on earth nor bird that flies with its wings except [that they are] communities like you. We have not neglected in the Register a thing.' Animals are not mere objects but communities (umam) with their own purpose and will be resurrected for judgment.",
+    "animals_glorify_allah": "24:41 - 'Do you not see that Allah is exalted by whomever is within the heavens and the earth and [by] the birds with wings spread [in flight]? Each [of them] has known his [means of] prayer and exalting [Him].' Animals worship Allah in their own way.",
+    "created_for_benefit_not_abuse": "16:5-8 - Animals created with warmth (wool, fur), food (meat, milk), beauty, and transportation in them - but this is amin (trust) not license for abuse. Verse 16:8 mentions horses, mules, donkeys for riding and adornment, and promises 'He creates what you do not know.'",
+    "slaughter_is_sacred": "22:37 - 'Their meat will not reach Allah, nor will their blood, but what reaches Him is taqwa (piety) from you.' Slaughter is not casual but spiritual act requiring consciousness of Allah, proper method, and purpose."
+  },
+  "hadith_teachings": {
+    "woman_punished_for_cat": {
+      "source": "Sahih Bukhari 3482, Muslim 2242",
+      "narration": "A woman was punished in Hell because of a cat she had imprisoned until it died. She did not feed it or give it water, nor did she set it free to eat from the vermin of the earth.",
+      "lesson": "Cruelty to animals, even by neglect, can lead to Hell - animal welfare is matter of eternal consequence"
+    },
+    "man_forgiven_for_dog": {
+      "source": "Sahih Bukhari 174, Muslim 2244",
+      "narration": "A prostitute saw a dog circling a well, nearly dead from thirst. She took off her shoe, tied it to her veil, drew water, and gave it to the dog. She was forgiven because of that.",
+      "lesson": "Mercy to animals, even a single act, can lead to Paradise and forgiveness of sins"
+    },
+    "sharpen_blade_conceal_from_animal": {
+      "source": "Sahih Muslim 1955",
+      "narration": "Allah has prescribed ihsan (excellence/mercy) in all things. When you kill, kill well; when you slaughter, slaughter well. Let each one of you sharpen his blade and spare suffering to the animal.",
+      "lesson": "Slaughter must minimize suffering - sharp blade, quick cut, done mercifully"
+    },
+    "do_not_sharpen_in_front_of_animal": {
+      "source": "Musnad Ahmad, Al-Hakim - Hasan",
+      "narration": "The Prophet ﷺ saw a man sharpening his knife while the animal was watching. He said: 'Do you want to kill it twice? Why did you not sharpen it before laying it down?'",
+      "lesson": "Even psychological distress to animal before slaughter is prohibited - must be done with utmost mercy"
+    },
+    "do_not_use_as_targets": {
+      "source": "Sahih Muslim 1958",
+      "narration": "Ibn Umar passed by some boys who had made a bird a target. When they saw Ibn Umar they dispersed. Ibn Umar said: 'Who did this? The Prophet ﷺ cursed the one who takes anything possessing a soul as a target.'",
+      "lesson": "Using living creatures for target practice is cursed practice"
+    },
+    "do_not_overburden": {
+      "source": "Sahih Bukhari 3317, Muslim 2593",
+      "narration": "The Prophet ﷺ passed by a camel that was so emaciated its back had met its stomach. He said: 'Fear Allah regarding these mute animals. Ride them when they are in good condition and feed them when they are in good condition.'",
+      "lesson": "Animals have right to proper feeding and not being overburdened beyond their capacity"
+    },
+    "prohibition_of_mutilation": {
+      "source": "Sahih Muslim 1956",
+      "narration": "The Prophet ﷺ forbade muthla (mutilation of animals).",
+      "lesson": "Cutting parts of living animals, branding on face, or any disfigurement is prohibited"
+    },
+    "animal_fights_for_entertainment": {
+      "source": "Sunan Abu Dawud 2562, Ibn Majah",
+      "narration": "The Prophet ﷺ forbade inciting animals to fight one another.",
+      "lesson": "Making animals fight for human entertainment is prohibited (cockfights, dogfights, etc.)"
+    }
+  },
+  "rights_of_animals": [
+    "Right to proper feeding and water - animal must be fed adequately; starvation is major sin",
+    "Right not to be overburdened - must not be loaded beyond capacity or worked beyond strength",
+    "Right to rest - riding animals must be given breaks, not exhausted to death",
+    "Right to humane slaughter - sharp blade, quick cut, bismillah said, minimal suffering, not slaughtered in view of other animals",
+    "Right not to be mutilated - no cutting parts while alive, no branding on face, no disfigurement",
+    "Right not to be tortured - no beating excessively, no burning, no causing unnecessary pain",
+    "Right not to be used as targets - living creatures may not be used for archery or weapon practice",
+    "Right to medical care - sick animals must be treated if possible, or mercifully put down if terminal and suffering",
+    "Right not to be separated from young while nursing - mother and offspring should not be separated during nursing period",
+    "Right to natural behavior - animals should be allowed to express natural behaviors within practical limits"
+  ],
+  "prohibited_practices": [
+    "Muthla - mutilation of animals alive or dead",
+    "Mujathama - using living animals as targets",
+    "Tahrish - inciting animals to fight each other",
+    "Dhaba'ih - slaughtering animal in view of another animal",
+    "Excessive beating or torture",
+    "Overburdening beyond capacity",
+    "Starvation or denial of water",
+    "Separating mother from nursing young",
+    "Branding on the face (permitted on other parts if necessary for identification)",
+    "Castration if it causes harm (scholars differ - some permit if done young and without torture for practical benefit)",
+    "Using animals for experiments that cause suffering unless there is dire necessity and no alternative (modern ijtihad issue)"
+  ],
+  "scholarly_notes": "Animal welfare in Islam predates modern animal rights movements by 14 centuries. The foundation is that animals are Allah's creation, they worship Him, and humans are accountable for how they treat them. The hadith of the woman in Hell for a cat shows this is not optional ethics but binding law with eschatological consequences. Classical scholars like Ibn Qayyim and modern scholars emphasize that ihsan (excellence, mercy) is not just recommended but obligatory in slaughter and treatment. The environmental dimension is also present: 6:38 states Allah has 'not neglected in the Register a thing' - meaning all creation, including animals and ecosystems, is recorded and has purpose in divine plan. The Prophet ﷺ said if the Hour is about to happen and one has a seedling in hand, plant it - showing care for creation to the very end.",
+  "practical_applications": {
+    "ownership": "Owning animals is permitted but comes with responsibilities that are divinely mandated, not optional",
+    "food_industry": "Modern industrial farming must comply with Islamic welfare standards - animals cannot be tortured even if they will be slaughtered for food",
+    "transport": "Animals in transport must have adequate space, food, water, and not be overcrowded",
+    "slaughter_method": "Islamic slaughter (dhabihah) with sharp knife, cutting trachea and esophagus swiftly while saying bismillah is both ritual requirement AND animal welfare law",
+    "work_animals": "Animals used for labor (horses, camels, oxen) have right to adequate rest, feeding, and not being worked beyond capacity",
+    "pets": "Keeping animals as pets requires fulfilling their rights - improper care makes one sinful and accountable on Judgment Day"
+  },
+  "created_at": "2025-12-29T12:30:00Z",
+  "updated_at": "2025-12-29T12:30:00Z",
+  "status": "complete",
+  "research_notes": "This legislation represents a holistic Islamic worldview where all creation has value before Allah, not merely instrumental value for humans. The severity of punishment for cruelty (woman in Hell) and magnitude of reward for mercy (prostitute forgiven) shows that animal welfare is not peripheral but central to Islamic ethics. It connects to tawheed (animals worship Allah), to ihsan (excellence in all actions), and to accountability (will be questioned). Modern applications include debates on: factory farming, animal testing, zoos, circuses, hunting for sport, genetic modification of animals, and environmental destruction affecting wildlife. Islamic principles provide clear guidance: necessity may permit some practices, but cruelty, torture, and unnecessary harm are absolutely prohibited regardless of human benefit."
+}

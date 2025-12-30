@@ -1,0 +1,54 @@
+{
+  "id": "72:8",
+  "surah_number": 72,
+  "ayah_number": 8,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَأَنَّا لَمَسْنَا ٱلسَّمَآءَ فَوَجَدْنَـٰهَا مُلِئَتْ حَرَسًا شَدِيدًا وَشُهُبًا",
+    "arabic_simple": "وَأَنَّا لَمَسْنَا ٱلسَّمَآءَ فَوَجَدْنَـهَا مُلِئَتْ حَرَسًا شَدِيدًا وَشُهُبًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And we have sought [to reach] the heaven but found it filled with powerful guards and burning flames.",
+    "en_pickthall": "And (the Jinn who had listened to the Qur'an said): We had sought the heaven but had found it filled with strong warders and meteors.",
+    "en_yusuf_ali": "'And we pried into the secrets of heaven; but we found it filled with stern guards and flaming fires."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 40,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

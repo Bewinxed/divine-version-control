@@ -1,0 +1,54 @@
+{
+  "id": "107:2",
+  "surah_number": 107,
+  "ayah_number": 2,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ",
+    "arabic_simple": "فَذَلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "For that is the one who drives away the orphan",
+    "en_pickthall": "That is he who repelleth the orphan,",
+    "en_yusuf_ali": "Then such is the (man) who repulses the orphan (with harshness),"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 17,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

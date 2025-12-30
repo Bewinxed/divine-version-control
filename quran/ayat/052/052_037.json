@@ -1,0 +1,54 @@
+{
+  "id": "52:37",
+  "surah_number": 52,
+  "ayah_number": 37,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "أَمْ عِندَهُمْ خَزَآئِنُ رَبِّكَ أَمْ هُمُ ٱلْمُصَۣيْطِرُونَ",
+    "arabic_simple": "أَمْ عِندَهُمْ خَزَآئِنُ رَبِّكَ أَمْ هُمُ ٱلْمُصَۣيْطِرُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Or have they the depositories [containing the provision] of your Lord? Or are they the controllers [of them]?",
+    "en_pickthall": "Or do they own the treasures of thy Lord? Or have they been given charge (thereof)?",
+    "en_yusuf_ali": "Or are the Treasures of thy Lord with them, or are they the managers (of affairs)?"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 76,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

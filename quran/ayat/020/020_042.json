@@ -1,0 +1,54 @@
+{
+  "id": "20:42",
+  "surah_number": 20,
+  "ayah_number": 42,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "ٱذْهَبْ أَنتَ وَأَخُوكَ بِـَٔايَـٰتِى وَلَا تَنِيَا فِى ذِكْرِى",
+    "arabic_simple": "ٱذْهَبْ أَنتَ وَأَخُوكَ بِـَٔايَـتِى وَلَا تَنِيَا فِى ذِكْرِى",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Go, you and your brother, with My signs and do not slacken in My remembrance.",
+    "en_pickthall": "Go, thou and thy brother, with My tokens, and be not faint in remembrance of Me.",
+    "en_yusuf_ali": "\"Go, thou and thy brother, with My Signs, and slacken not, either of you, in keeping Me in remembrance."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 45,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

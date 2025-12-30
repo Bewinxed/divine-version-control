@@ -1,0 +1,42 @@
+{
+  "id": "hudud-zina",
+  "parent_ids": [
+    "seal-of-prophethood"
+  ],
+  "branch_id": "main",
+  "title": "Hudud for Zina (Adultery and Fornication)",
+  "description": "Divine legislation establishing the hadd punishment for zina (unlawful sexual intercourse): 100 lashes for unmarried persons (fornication) and stoning (rajm) for married persons (adultery) based on the Sunnah. The punishment requires four eyewitnesses to the actual act or repeated voluntary confession, making it extremely difficult to prove and emphasizing the protection of honor and privacy. The legislation balances severe consequences for public immorality with high evidentiary barriers, reflecting that the purpose is deterrence rather than widespread implementation. Special provisions exist for spouses accusing each other (li'an).",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "ayat_ids": [
+    "24:2",
+    "24:3",
+    "24:4",
+    "24:13"
+  ],
+  "affects": {
+    "topic": "criminal_law_sexual_morality",
+    "previous_state": "General prohibition of zina mentioned but specific punishment not detailed in earlier revelations",
+    "new_state": "Clear hadd punishment: 100 lashes for unmarried, stoning for married (established in Sunnah); four witnesses required or repeated confession; special li'an procedure for spouses"
+  },
+  "source_ids": [
+    "quran:24:2",
+    "quran:24:3",
+    "quran:24:4",
+    "quran:24:13",
+    "quran:24:6-9",
+    "hadith:bukhari:6814",
+    "hadith:muslim:1690",
+    "hadith:bukhari:6815",
+    "hadith:muslim:1691",
+    "hadith:bukhari:6824",
+    "hadith:muslim:1695"
+  ],
+  "created_at": "2025-12-29T10:05:00Z",
+  "updated_at": "2025-12-29T10:05:00Z",
+  "status": "complete",
+  "research_notes": "PRIMARY QURANIC BASIS:\n\nQuran 24:2 - 'The fornicatress and the fornicator, flog each of them with a hundred stripes. Let not pity withhold you in their case, in a punishment prescribed by Allah, if you believe in Allah and the Last Day. And let a party of the believers witness their punishment.'\n\nQuran 24:3 - 'The fornicator does not marry except a [female] fornicator or polytheist, and none marries her except a fornicator or a polytheist, and that has been made unlawful to the believers.' [Note: This verse establishes the moral gravity, though some scholars interpret it as describing natural consequences rather than legal prohibition of marriage]\n\nQuran 24:4 - 'And those who accuse chaste women and then do not produce four witnesses - lash them with eighty lashes and do not accept from them testimony ever after. And those are the defiantly disobedient.' [This establishes the witness requirement]\n\nQuran 24:13 - 'Why did they [who slandered] not produce for it four witnesses? And when they do not produce the witnesses, then it is they, in the sight of Allah, who are the liars.'\n\nTWO CATEGORIES OF ZINA:\n\n1. UNMARRIED PERSONS (Bikr - Virgin/Never Married):\n- Punishment: 100 lashes as specified in Quran 24:2\n- Applied to both male and female\n- Must be done publicly with believers witnessing\n- Additional: One year exile according to some hadith and scholars\n\n2. MARRIED PERSONS (Muhsan - Fortified/Married):\n- Punishment: Rajm (stoning to death)\n- Established through authentic Sunnah, not explicitly in Quran\n- Sahih Bukhari 6814, 6815: Multiple instances of the Prophet ordering stoning\n- Sahih Muslim 1691: Ma'iz ibn Malik confessed to zina and was stoned\n- Sahih Bukhari 6824: The Ghamidiyyah woman who confessed and was stoned\n- Umar ibn al-Khattab's statement: 'The verse of stoning was revealed and we recited it, and the Messenger of Allah stoned and we stoned after him' (Bukhari, Muslim)\n\nEVIDENTIARY REQUIREMENTS (EXTREMELY STRICT):\n\n1. FOUR EYEWITNESSES:\n- Quran 24:4, 24:13: Four witnesses required\n- They must have seen the actual act of penetration ('like a kohl stick entering a kohl container' - classical fiqh description)\n- All four must be adult, sane, Muslim, and of good character (adl)\n- All four must testify together and their testimonies must match exactly\n- If even one witness is missing or testimony conflicts, the hadd falls away and the accusers are punished for qadhf (false accusation)\n- Historical reality: This standard is almost never met, by design\n\n2. CONFESSION:\n- Must be repeated four times in separate sessions (based on Hadith of Ma'iz)\n- Must be voluntary with no coercion\n- Person must be of sound mind\n- The Prophet would turn away from confessors, giving them opportunity to retract\n- Sahih Muslim 1695: The Prophet repeatedly told Ma'iz to go away, trying to avert the punishment\n- Withdrawal of confession at any time stops the hadd\n\n3. PREGNANCY (Disputed):\n- Pregnancy of unmarried woman without credible explanation\n- Majority view: Not sufficient alone without confession or witnesses\n- Minority view (historically applied in some regions): Can be evidence\n- Modern scholarly consensus: Pregnancy alone is not proof due to possibilities of rape, coercion, etc.\n\nSPECIAL CASE: LI'AN (Mutual Cursing Between Spouses):\n\nQuran 24:6-9 - When a husband accuses his wife of zina but has no witnesses:\n- The husband takes four oaths by Allah that he is truthful\n- Fifth oath: May Allah's curse be upon him if he is lying\n- The wife can avert punishment by taking four oaths by Allah that he is lying\n- Fifth oath: May Allah's wrath be upon her if he is truthful\n- Result: The marriage is permanently dissolved, no hadd punishment applied to either party\n- The child (if any) is attributed to the mother alone\n\nCONDITIONS FOR HADD APPLICATION:\n\n1. MUHSAN STATUS (for rajm):\n- Must have been married in valid Islamic marriage\n- Must have consummated the marriage\n- Must be Muslim, sane, and adult at time of offense\n- Freedom (not slavery) - disputed among schools\n\n2. VOLUNTARY ACT:\n- Rape victim is NOT punished - this is fundamental\n- Any coercion or force removes culpability entirely\n- Hadith: 'Allah has pardoned my ummah for mistakes, forgetfulness, and what they are forced to do'\n\n3. NO SHUBHAH (Doubt):\n- Any doubt whatsoever prevents the hadd\n- Claiming marriage (even invalid) creates shubhah\n- Doubt about witnesses' testimony\n- Doubt about whether person knew it was forbidden\n- The principle: 'Avert the hudud with doubts' (hadith)\n\nWISDOM AND CONTEXT:\n\n1. PROTECTION OF HONOR AND PRIVACY:\n- Four witness requirement makes it virtually impossible to prove unless act is brazenly public\n- Islam strongly discourages spying and seeking out others' sins\n- The legislation protects against false accusations while maintaining moral standards\n\n2. DETERRENCE NOT IMPLEMENTATION:\n- The severe punishment exists primarily as deterrent\n- Historical records show hudud for zina was very rarely applied\n- When applied, it was usually through repeated voluntary confession\n- The Prophet actively discouraged people from confessing\n\n3. REPENTANCE:\n- Sincere repentance between the person and Allah is always available\n- Not confessing is encouraged - covering one's sin is better\n- Hadith (Bukhari): 'Whoever has committed any of these filthy sins, let him conceal himself with the concealment of Allah'\n\n4. SOCIAL ORDER:\n- Protects lineage and family structure\n- Prevents spread of immorality\n- Maintains societal values of chastity and modesty\n\nSCHOLARLY CONSENSUS AND DIFFERENCES:\n\n- All four madhahib agree on basic punishment (lashes for unmarried, rajm for married)\n- Differences exist on:\n  * Whether exile is added to lashes for unmarried\n  * Exact definition of muhsan status\n  * Whether pregnancy can be evidence\n  * Procedural details of stoning\n\nMODERN DISCUSSIONS:\n\n- Many Muslim-majority countries have not implemented hudud punishments\n- Scholars emphasize the high evidentiary standards and protective mechanisms\n- Rape must never be conflated with zina - this is a grave injustice\n- The legislation assumes a functioning Islamic judicial system with qualified judges\n- Cannot be applied arbitrarily or without proper legal framework\n\nRELATION TO OTHER HUDUD:\n- Links to hudud-qadhf (false accusation of zina)\n- Both protect honor and sexual morality\n- High standards ensure justice and prevent abuse"
+}

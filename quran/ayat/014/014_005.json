@@ -1,0 +1,54 @@
+{
+  "id": "14:5",
+  "surah_number": 14,
+  "ayah_number": 5,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَلَقَدْ أَرْسَلْنَا مُوسَىٰ بِـَٔايَـٰتِنَآ أَنْ أَخْرِجْ قَوْمَكَ مِنَ ٱلظُّلُمَـٰتِ إِلَى ٱلنُّورِ وَذَكِّرْهُم بِأَيَّىٰمِ ٱللَّهِ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّكُلِّ صَبَّارٍ شَكُورٍ",
+    "arabic_simple": "وَلَقَدْ أَرْسَلْنَا مُوسَى بِـَٔايَـتِنَآ أَنْ أَخْرِجْ قَوْمَكَ مِنَ ٱلظُّلُمَـتِ إِلَى ٱلنُّورِ وَذَكِّرْهُم بِأَيَّىمِ ٱللَّهِ ۚ إِنَّ فِى ذَلِكَ لَـَٔايَـتٍ لِّكُلِّ صَبَّارٍ شَكُورٍ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And We certainly sent Moses with Our signs, [saying], \"Bring out your people from darknesses into the light and remind them of the days of Allāh.\" Indeed in that are signs for everyone patient and grateful.",
+    "en_pickthall": "We verily sent Moses with Our revelations, saying: Bring thy people forth from darkness unto light. And remind them of the days of Allah. Lo! therein are revelations for each steadfast, thankful (heart).",
+    "en_yusuf_ali": "We sent Moses with Our signs (and the command). \"Bring out thy people from the depths of darkness into light, and teach them to remember the Days of Allah.\" Verily in this there are Signs for such as are firmly patient and constant,- grateful and appreciative."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 72,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

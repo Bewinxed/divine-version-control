@@ -1,0 +1,438 @@
+{
+  "id": "slavery-regulations",
+  "title": "Islamic Regulations on Bondage and Manumission",
+  "category": "fiqh/social",
+  "type": "amendment",
+  "prophet": "muhammad",
+  "revelation_source": "quran_and_hadith",
+  "chronology": {
+    "primary_period": "medinan",
+    "meccan_foundations": "Early emphasis on freeing slaves as virtuous act",
+    "note": "Gradual transformation of slavery institution through legal restrictions and moral incentives"
+  },
+  "parent_commits": ["prisoners-of-war-rulings"],
+  "description": "Islamic legislation that fundamentally transformed the institution of slavery from what existed in pre-Islamic Arabia and ancient world. Rather than immediate abolition (which would have caused economic collapse), Islam restricted sources, expanded pathways to freedom, mandated humane treatment, and created strong incentives for manumission, establishing trajectory toward eventual elimination.",
+  "summary": "Islam did not invent slavery - it was a universal institution in the ancient world. What Islam did was revolutionary: it drastically restricted who could be enslaved (only POWs from justified wars), gave slaves unprecedented rights and dignity, made freeing slaves one of the highest acts of worship, and created multiple obligatory and recommended pathways to manumission. The trajectory was clearly toward elimination through incremental reform.",
+  "legal_rulings": {
+    "sources_of_slavery": {
+      "pre_islamic_sources": [
+        "Capture in war (legitimate or not)",
+        "Kidnapping and slave raids",
+        "Children sold by parents",
+        "Debt slavery",
+        "Punishment for crimes",
+        "Inherited slave status"
+      ],
+      "islamic_restrictions": [
+        "ONLY legitimate source: Prisoners of war from justified defensive jihad",
+        "All other sources forbidden",
+        "Even POWs: Islamic ruler may choose to free them, ransom them, or enslave them based on best interest",
+        "Children born to slaves remain in bondage, BUT freeing them is highly rewarded",
+        "Kidnapping and slave trading of free persons: major sin, curse of Allah"
+      ],
+      "prohibited_in_islam": [
+        "Kidnapping free persons for enslavement",
+        "Slave raids against innocents",
+        "Enslaving Muslims (except if captured while fighting against Islam, and even then discouraged)",
+        "Debt slavery",
+        "Selling oneself or children into slavery"
+      ]
+    },
+    "rights_of_slaves": [
+      "Must be fed from what you eat",
+      "Must be clothed from what you wear",
+      "Cannot be overburdened with work beyond their capacity",
+      "Cannot be struck on the face",
+      "Cannot be physically abused",
+      "Cannot be verbally abused or humiliated",
+      "Cannot be called by degrading terms ('my slave' discouraged; use 'my young man/woman')",
+      "Have right to marry (with owner's permission)",
+      "Have right to buy their freedom (mukataba contract)",
+      "Have right to own property (in some conditions)",
+      "Have right to seek Islamic education",
+      "Female slaves cannot be forced into prostitution",
+      "Must be treated with kindness and dignity"
+    ],
+    "obligations_of_owners": [
+      "Provide adequate food, clothing, shelter",
+      "Not burden them beyond their capacity",
+      "Assist them in their work if it is difficult",
+      "Allow them time for worship",
+      "Teach them Islam if they are ignorant",
+      "Marry them to suitable spouses (for both male and female slaves)",
+      "Free them if they request mukataba and you know them to be trustworthy",
+      "Consider freeing them as expiation for sins",
+      "Treat them as family members, not property"
+    ],
+    "pathways_to_freedom": {
+      "obligatory_manumission": [
+        "Kafarat al-yamin: Breaking an oath - must free a slave",
+        "Kafarat al-zihar: Harmful statement to wife - must free a slave",
+        "Kafarat al-qatl: Accidental killing - must free a believing slave",
+        "Kafarat al-jima': Breaking fast intentionally through intercourse - must free a slave",
+        "Mukataba: If slave requests contract to buy freedom and is trustworthy, owner must agree"
+      ],
+      "automatic_manumission": [
+        "Umm walad: Female slave who bears owner's child is automatically freed upon his death",
+        "Tadbir: Owner declares slave will be freed upon owner's death",
+        "Physical mutilation: If owner seriously injures slave (e.g., blinds them), they are automatically freed",
+        "Close relatives: If one inherits or acquires a close relative (parent, child, sibling) as slave, they are automatically freed"
+      ],
+      "highly_recommended": [
+        "Freeing slaves as general charity",
+        "Freeing slaves on special occasions (Ramadan, hajj, etc.)",
+        "Freeing slaves with zakat funds (one of eight categories)",
+        "Freeing slaves from inheritance/wealth",
+        "Assisting slaves in mukataba contracts with charity"
+      ]
+    },
+    "special_protections": {
+      "female_slaves": [
+        "Cannot be forced into prostitution (explicitly prohibited in Quran)",
+        "If owner has relations with female slave, she has rights and child is free",
+        "She becomes umm walad - cannot be sold, freed on owner's death",
+        "Her child with owner is legitimate and inherits",
+        "She must be provided for and protected like a wife"
+      ],
+      "family_unity": [
+        "Mother and young child should not be separated in sale",
+        "Spouses should not be separated if possible",
+        "Freeing one family member creates incentive to free others"
+      ]
+    },
+    "prohibitions": [
+      "Harming or abusing slaves physically",
+      "Humiliating or degrading them verbally",
+      "Overworking them beyond capacity",
+      "Separating mother from young child in sale",
+      "Forcing female slaves into prostitution",
+      "Branding them on the face",
+      "Depriving them of basic necessities",
+      "Forcing them to do religiously prohibited acts"
+    ],
+    "legal_status_transformation": {
+      "pre_islamic": "Slave was property with no rights, could be killed, abused, worked to death",
+      "islamic": "Slave is a human being with dignity and rights, temporary state, owner is custodian not absolute owner, strong incentive to free"
+    }
+  },
+  "evidence": {
+    "quran": [
+      {
+        "surah": 90,
+        "ayah": "12-13",
+        "arabic": "وَمَا أَدْرَاكَ مَا الْعَقَبَةُ * فَكُّ رَقَبَةٍ",
+        "translation": "And what can make you know what is [breaking through] the difficult pass? It is the freeing of a slave...",
+        "context": "Meccan - among the highest deeds",
+        "significance": "Freeing slaves listed as path to righteousness, elevated to highest spiritual rank"
+      },
+      {
+        "surah": 24,
+        "ayah": "33",
+        "arabic": "وَلْيَسْتَعْفِفِ الَّذِينَ لَا يَجِدُونَ نِكَاحًا حَتَّىٰ يُغْنِيَهُمُ اللَّهُ مِن فَضْلِهِ ۗ وَالَّذِينَ يَبْتَغُونَ الْكِتَابَ مِمَّا مَلَكَتْ أَيْمَانُكُمْ فَكَاتِبُوهُمْ إِنْ عَلِمْتُمْ فِيهِمْ خَيْرًا ۖ وَآتُوهُم مِّن مَّالِ اللَّهِ الَّذِي آتَاكُمْ ۚ وَلَا تُكْرِهُوا فَتَيَاتِكُمْ عَلَى الْبِغَاءِ إِنْ أَرَدْنَ تَحَصُّنًا",
+        "translation": "And let those who find not the means to marry keep chaste, until Allah gives them means out of His bounty. And those slaves who seek a contract [to buy their freedom], make such a contract with them, if you know of any good in them, and give them of the wealth of Allah which He has given you. And do not compel your slave girls to prostitution when they desire chastity...",
+        "context": "Medinan - Surah al-Nur, social legislation",
+        "significance": "Obligates owners to grant mukataba (freedom contract) if slave requests and is trustworthy; explicitly prohibits forced prostitution"
+      },
+      {
+        "surah": 4,
+        "ayah": "36",
+        "arabic": "وَاعْبُدُوا اللَّهَ وَلَا تُشْرِكُوا بِهِ شَيْئًا ۖ وَبِالْوَالِدَيْنِ إِحْسَانًا وَبِذِي الْقُرْبَىٰ وَالْيَتَامَىٰ وَالْمَسَاكِينِ وَالْجَارِ ذِي الْقُرْبَىٰ وَالْجَارِ الْجُنُبِ وَالصَّاحِبِ بِالْجَنبِ وَابْنِ السَّبِيلِ وَمَا مَلَكَتْ أَيْمَانُكُمْ",
+        "translation": "Worship Allah and associate nothing with Him, and to parents do good, and to relatives, orphans, the needy, the near neighbor, the neighbor farther away, the companion at your side, the traveler, and those whom your right hands possess [slaves].",
+        "context": "Medinan - comprehensive social obligations",
+        "significance": "Commands good treatment of slaves alongside other vulnerable groups"
+      },
+      {
+        "surah": 2,
+        "ayah": "177",
+        "arabic": "وَآتَى الْمَالَ عَلَىٰ حُبِّهِ ذَوِي الْقُرْبَىٰ وَالْيَتَامَىٰ وَالْمَسَاكِينَ وَابْنَ السَّبِيلِ وَالسَّائِلِينَ وَفِي الرِّقَابِ",
+        "translation": "And gives wealth, in spite of love for it, to relatives, orphans, the needy, the traveler, those who ask [for help], and for freeing slaves.",
+        "context": "Medinan - definition of righteousness",
+        "significance": "Spending wealth to free slaves is among the highest forms of charity"
+      },
+      {
+        "surah": 9,
+        "ayah": "60",
+        "arabic": "إِنَّمَا الصَّدَقَاتُ لِلْفُقَرَاءِ وَالْمَسَاكِينِ وَالْعَامِلِينَ عَلَيْهَا وَالْمُؤَلَّفَةِ قُلُوبُهُمْ وَفِي الرِّقَابِ",
+        "translation": "Zakah expenditures are only for the poor and for the needy and for those employed to collect [zakah] and for bringing hearts together [for Islam] and for freeing slaves...",
+        "context": "Medinan - eight categories of zakat",
+        "significance": "Freeing slaves is one of the eight obligatory uses of zakat funds"
+      },
+      {
+        "surah": 4,
+        "ayah": "92",
+        "arabic": "وَمَا كَانَ لِمُؤْمِنٍ أَن يَقْتُلَ مُؤْمِنًا إِلَّا خَطَأً ۚ وَمَن قَتَلَ مُؤْمِنًا خَطَأً فَتَحْرِيرُ رَقَبَةٍ مُّؤْمِنَةٍ",
+        "translation": "And never is it for a believer to kill a believer except by mistake. And whoever kills a believer by mistake - then the freeing of a believing slave...",
+        "context": "Medinan - expiation for accidental killing",
+        "significance": "Freeing a slave is obligatory atonement for manslaughter"
+      },
+      {
+        "surah": 58,
+        "ayah": "3",
+        "arabic": "وَالَّذِينَ يُظَاهِرُونَ مِن نِّسَائِهِمْ ثُمَّ يَعُودُونَ لِمَا قَالُوا فَتَحْرِيرُ رَقَبَةٍ مِّن قَبْلِ أَن يَتَمَاسَّا",
+        "translation": "And those who pronounce zihar from their wives and then [wish to] take back what they said - then [there must be] the freeing of a slave before they touch one another.",
+        "context": "Medinan - expiation for zihar",
+        "significance": "Freeing slave as expiation creates constant pathway to manumission"
+      },
+      {
+        "surah": 5,
+        "ayah": "89",
+        "arabic": "فَمَن لَّمْ يَجِدْ فَصِيَامُ ثَلَاثَةِ أَيَّامٍ ۚ ذَٰلِكَ كَفَّارَةُ أَيْمَانِكُمْ إِذَا حَلَفْتُمْ",
+        "translation": "But whoever cannot find [slaves to free] - then a fast of three days. That is the expiation for oaths when you have sworn.",
+        "context": "Medinan - implies freeing slave is primary expiation",
+        "significance": "Fasting is alternative only when one cannot find a slave to free, showing preference for manumission"
+      }
+    ],
+    "hadith": [
+      {
+        "source": "Sahih Bukhari",
+        "book": "49",
+        "number": "2517",
+        "narrator": "Abu Hurairah",
+        "text": "The Prophet ﷺ said, 'Whoever frees a Muslim slave, Allah will free from the Fire every part of his body corresponding to every part of the slave's body, even his private parts.'",
+        "grading": "Sahih",
+        "significance": "Freeing slave brings salvation from Hellfire - enormous spiritual incentive"
+      },
+      {
+        "source": "Sahih Muslim",
+        "book": "27",
+        "number": "1661",
+        "narrator": "Abu Mas'ud al-Badri",
+        "text": "The Prophet ﷺ said, 'Whoever beats his slave or slaps him, his expiation is to free him.'",
+        "grading": "Sahih",
+        "significance": "Physical abuse of slave obligates freeing them"
+      },
+      {
+        "source": "Sahih Muslim",
+        "book": "15",
+        "number": "4079",
+        "narrator": "Abu Dharr",
+        "text": "The Prophet ﷺ said, 'Your slaves are your brothers. Allah has placed them under your authority. Whoever has a brother under his authority should feed him from what he eats and clothe him from what he wears, and not burden him beyond his capacity. And if you burden him, then help him.'",
+        "grading": "Sahih",
+        "significance": "Establishes brotherhood and equal treatment - revolutionary concept"
+      },
+      {
+        "source": "Sahih Bukhari",
+        "book": "49",
+        "number": "2548",
+        "narrator": "Abu Hurairah",
+        "text": "The Prophet ﷺ said, 'If one of you has a slave girl and he teaches her good manners and educates her well, then frees her and marries her, he will have a double reward.'",
+        "grading": "Sahih",
+        "significance": "Incentive to educate, free, and marry former slaves"
+      },
+      {
+        "source": "Sahih Bukhari",
+        "book": "3",
+        "number": "69",
+        "narrator": "Marur",
+        "text": "Abu Dharr said, 'I abused a man by calling his mother with bad names.' The Prophet ﷺ said to him, 'O Abu Dharr! Did you abuse him by calling his mother with bad names? You still have some characteristics of jahiliyyah. Your slaves are your brothers and Allah has put them under your command. So whoever has a brother under his command should feed him of what he eats and dress him of what he wears. Do not ask them to do things beyond their capacity, and if you do so, then help them.'",
+        "grading": "Sahih",
+        "significance": "Context: Abu Dharr called someone 'son of a black woman' - Prophet condemned this and reminded him slaves are brothers"
+      },
+      {
+        "source": "Sahih Muslim",
+        "book": "15",
+        "number": "4082",
+        "narrator": "Abu Hurairah",
+        "text": "The Prophet ﷺ said, 'None of you should say 'my slave' (abdi) or 'my slave girl' (amati), and a slave should not say 'my lord' (rabbi) or 'my lady' (rabbati). Instead, you should say 'my young man' (fataya), 'my young woman' (fatati), and the slave should say 'my master' (sayyidi) and 'my mistress' (sayyidati).'",
+        "grading": "Sahih",
+        "significance": "Even linguistic forms should preserve dignity - avoid terms implying absolute ownership"
+      },
+      {
+        "source": "Sahih Bukhari",
+        "book": "67",
+        "number": "5224",
+        "narrator": "Anas",
+        "text": "The Prophet ﷺ never beat a servant, nor a woman, nor did he ever strike anything with his hand.",
+        "grading": "Sahih",
+        "significance": "Prophet's personal example of never striking slaves or servants"
+      },
+      {
+        "source": "Sunan Abu Dawud",
+        "book": "41",
+        "number": "5155",
+        "narrator": "Ibn Umar",
+        "text": "A man came to the Prophet ﷺ and said, 'O Messenger of Allah, how many times should I forgive my servant?' He remained silent. Then he asked again, 'O Messenger of Allah, how many times should I forgive my servant?' He said, 'Forgive him seventy times a day.'",
+        "grading": "Sahih",
+        "significance": "Endless forgiveness and patience with servants/slaves"
+      },
+      {
+        "source": "Sunan Ibn Majah",
+        "number": "2692",
+        "narrator": "Abu Hurairah",
+        "text": "The Prophet ﷺ said, 'Three persons Allah has obliged Himself to help: the mujahid in the way of Allah, the mukatab (slave seeking to buy his freedom) who wants to pay off his debt, and the one who gets married seeking to remain chaste.'",
+        "grading": "Sahih (authenticated by al-Albani)",
+        "significance": "Allah Himself helps the slave seeking freedom through mukataba"
+      },
+      {
+        "source": "Sunan al-Tirmidhi",
+        "number": "1547",
+        "narrator": "Amr ibn al-Ahwas",
+        "text": "In his farewell sermon, the Prophet ﷺ said, 'Fear Allah concerning those whom your right hands possess. Feed them from what you eat and clothe them from what you wear, and if they commit a sin you are not willing to forgive, then sell them. Do not punish Allah's creation.'",
+        "grading": "Hasan",
+        "significance": "Final instructions about slave treatment in the Farewell Sermon - if you cannot forgive them, sell them, but do not torture them"
+      },
+      {
+        "source": "Sahih Muslim",
+        "book": "10",
+        "number": "3901",
+        "narrator": "Jabir",
+        "text": "The Prophet ﷺ forbade separating a mother from her child (in a sale).",
+        "grading": "Sahih",
+        "significance": "Protection of family bonds even in slavery"
+      }
+    ],
+    "scholarly_notes": [
+      {
+        "source": "Ibn Taymiyyah",
+        "reference": "Majmu' al-Fatawa 31/381",
+        "note": "Islam found slavery as a universal institution in all civilizations. Rather than abolishing it suddenly - which would have collapsed the economy and left freed slaves destitute - Islam created a gradual trajectory toward elimination by: (1) restricting sources to only POWs, (2) expanding pathways to freedom, (3) establishing comprehensive rights, (4) making manumission among the highest deeds, (5) using it as expiation for sins. The trajectory was clear."
+      },
+      {
+        "source": "Al-Shawkani",
+        "reference": "Nayl al-Awtar 6/317",
+        "note": "The mukataba contract is unique to Islamic law. When a slave requests to buy their freedom and the owner knows they are trustworthy and capable, the owner is OBLIGATED to grant the contract. Furthermore, the community is encouraged to help the slave pay through zakat and charity. This creates a pathway to freedom unavailable in any other legal system of the time."
+      },
+      {
+        "source": "Ibn Hajar al-Asqalani",
+        "reference": "Fath al-Bari 5/177",
+        "note": "The hadith about freeing a Muslim slave resulting in Allah freeing you from Fire is among the strongest incentives in all of Islamic law. Every limb freed corresponds to your limb being freed from punishment. This is why the Companions competed to free slaves, and why slave markets in Islamic lands eventually became rare."
+      },
+      {
+        "source": "Al-Qurtubi",
+        "reference": "Tafsir al-Qurtubi 12/244",
+        "note": "The prohibition of forcing slave girls into prostitution was directly revealed in response to a practice by one of the hypocrites in Medina (Abdullah ibn Ubayy). He was forcing his slave girls into prostitution for profit. Allah revealed 24:33 explicitly forbidding this and threatening severe punishment. This shows Islam's immediate intervention against sexual exploitation."
+      },
+      {
+        "source": "Ibn al-Qayyim",
+        "reference": "Ahkam Ahl al-Dhimmah 1/328",
+        "note": "Scholars differed on enslaving free dhimmi (non-Muslim citizens under Islamic rule). The correct position is that dhimmi cannot be enslaved - they have a covenant of protection. The only legitimate source is prisoners of actual war. Kidnapping, slave raids, and trading in free persons is forbidden and cursed."
+      }
+    ]
+  },
+  "historical_context": {
+    "universal_institution": {
+      "ancient_world": "Slavery existed in every major civilization: Egypt, Greece, Rome, Persia, China, India, pre-Islamic Arabia",
+      "biblical_law": "Torah regulated but did not abolish slavery; New Testament did not abolish it",
+      "economic_foundation": "Ancient economies were built on slave labor; immediate abolition would have caused collapse",
+      "islamic_approach": "Gradual transformation through restrictions, rights, and incentives for freedom"
+    },
+    "pre_islamic_arabia": {
+      "sources": "War, kidnapping, debt, birth, punishment - virtually unlimited sources",
+      "treatment": "Slaves were property with no rights, could be killed, tortured, overworked",
+      "freedom": "Rare, usually only through owner's generosity",
+      "social_status": "Absolute bottom of society, no dignity"
+    },
+    "islamic_transformation": {
+      "restrictions": "Reduced sources to essentially only legitimate POWs",
+      "rights": "Established comprehensive rights - food, clothing, not overburdened, dignity, opportunity for freedom",
+      "manumission": "Made freeing slaves one of the highest deeds and obligatory for many expiations",
+      "social_elevation": "Former slaves became leaders (Bilal, Salman, Zayd ibn Haritha adopted as son)",
+      "trajectory": "Clear movement toward elimination"
+    },
+    "companions_examples": {
+      "bilal": "Freed slave became first muezzin, treasurer of early Islamic state",
+      "salman_al_farisi": "Former slave became great scholar, governor of Mada'in",
+      "zayd_ibn_haritha": "Freed slave, adopted by Prophet ﷺ, commander of armies",
+      "abu_bakr": "Spent wealth freeing slaves, especially those tortured for Islam (Bilal, Amir ibn Fuhayrah, etc.)"
+    }
+  },
+  "fiqh_details": {
+    "mukataba_contract": {
+      "definition": "Contract where slave agrees to pay specific amount in installments for freedom",
+      "obligation_to_grant": "If slave requests and owner knows them to be trustworthy, owner must agree (Quran 24:33)",
+      "payment_terms": "Installments agreed upon, usually generous terms",
+      "community_support": "Can be helped with zakat funds; community encouraged to assist",
+      "status_during": "Partially free - has more rights than full slaves",
+      "upon_completion": "Complete freedom"
+    },
+    "umm_walad": {
+      "definition": "Female slave who bears owner's child",
+      "status": "Cannot be sold; essentially becomes like a wife",
+      "freedom": "Automatically freed upon owner's death",
+      "child_status": "Child is free and legitimate, inherits from father",
+      "significance": "Major pathway to freedom for female slaves; encouraged integration"
+    },
+    "wala": {
+      "definition": "Bond of loyalty between freed slave and former owner",
+      "inheritance": "Former owner inherits from freed slave if they have no blood relatives",
+      "obligations": "Mutual support and care, like extended family",
+      "significance": "Integrated freed slaves into families, provided support network"
+    },
+    "schools_consensus": "All madhahib agree on rights of slaves, prohibition of abuse, encouragement of manumission. Minor differences in details of mukataba and wala."
+  },
+  "relationship_to_previous_law": {
+    "mosaic_law": {
+      "connection": "Torah regulated slavery, set limits (Hebrew slaves freed after 6 years, Exodus 21)",
+      "differences": "Islam extended rights to all slaves regardless of ethnicity/religion, created more pathways to freedom",
+      "nature": "amendment and expansion"
+    },
+    "injeel_law": {
+      "connection": "New Testament did not abolish slavery but taught masters to treat slaves well (Ephesians 6:9, Colossians 4:1)",
+      "islamic_perspective": "Islam provided legal framework for what Isa taught morally",
+      "nature": "confirmation and legal implementation"
+    }
+  },
+  "theological_significance": {
+    "spiritual_equality": "All humans are equal before Allah regardless of status - 'No Arab over non-Arab except in taqwa'",
+    "test_of_character": "How you treat those under your power reveals your character",
+    "connection_to_freedom_in_akhira": "Freeing slaves in dunya earns freedom from Fire in akhira",
+    "divine_mercy": "Allah loves those who show mercy to the vulnerable"
+  },
+  "modern_context": {
+    "abolition": {
+      "historical_outcome": "Islamic lands gradually eliminated slavery as institution weakened by Islamic restrictions and incentives",
+      "formal_abolition": "19th-20th century formal abolition in Muslim countries",
+      "islamic_trajectory": "Islam's gradual approach had already drastically reduced slavery before modern era",
+      "modern_consensus": "Contemporary scholars agree slavery as institution is effectively ended; POW rules now use other frameworks"
+    },
+    "contemporary_issues": {
+      "human_trafficking": "Absolutely forbidden in Islam - kidnapping and enslaving free persons is cursed",
+      "forced_labor": "Violates Islamic principles of workers' rights and human dignity",
+      "modern_slavery": "All forms of debt bondage, forced labor, trafficking forbidden",
+      "misapplication": "Some extremist groups misapplying classical rules; mainstream scholars reject this"
+    }
+  },
+  "clarifications": {
+    "why_not_immediate_abolition": [
+      "Slavery was economic foundation of ancient world - immediate abolition would cause collapse",
+      "Freed slaves with no skills, property, or support would face destitution",
+      "Gradual approach allowed integration and social transformation",
+      "Islam's restrictions and incentives created trajectory toward elimination",
+      "Compare: Western abolition came 1200+ years later and required civil war in USA"
+    ],
+    "sexual_relations": {
+      "clarification": "Islam permitted relations between owner and female slave, but:",
+      "conditions": [
+        "She must be legally owned (not kidnapped or stolen)",
+        "Cannot be forced (must consent)",
+        "If she bears child, she becomes umm walad - cannot be sold, freed on his death",
+        "Child is legitimate and free, inherits",
+        "She must be provided for and treated with dignity",
+        "Cannot force her into prostitution - explicitly forbidden"
+      ],
+      "modern_understanding": "Most contemporary scholars say this ruling is now effectively inoperative as the institution of slavery no longer exists"
+    },
+    "misconceptions": [
+      "Islam invented slavery - FALSE, it was universal; Islam transformed it",
+      "Islam perpetuates slavery - FALSE, Islam created trajectory toward elimination",
+      "Slaves had no rights - FALSE, Islam gave unprecedented rights and dignity",
+      "Only source is race - FALSE, only legitimate source is POWs from justified war, not race-based"
+    ]
+  },
+  "related_commits": [
+    "prisoners-of-war-rulings",
+    "orphan-protection",
+    "inheritance-legislation"
+  ],
+  "branch": "main",
+  "tags": ["muhammad-v1", "fiqh", "social-law", "meccan", "medinan"],
+  "research_notes": {
+    "confidence": "absolute",
+    "primary_sources": "Extensive Quranic legislation and mutawatir hadith",
+    "scholarly_consensus": "Ijma' on rights of slaves and encouragement of manumission",
+    "sensitive_topic": "This is a difficult topic for modern readers. Must be contextualized historically while acknowledging Islam's transformative approach.",
+    "key_insight": "Islam didn't abolish slavery overnight, but it transformed it so fundamentally and created such strong incentives for freedom that it set the trajectory toward elimination. The proof: Islamic societies eventually moved away from slavery through these very mechanisms.",
+    "historical_note": "The Companions competed in freeing slaves as the highest form of charity. Abu Bakr spent most of his wealth freeing slaves. This culture of liberation is Islam's real stance, not the institution itself.",
+    "modern_application": "Contemporary scholars nearly universally agree the institution is ended. The rulings remain in books as historical fiqh, but POWs today are handled through Geneva Conventions and international law, which is consistent with Islamic principles of justice and mercy."
+  }
+}

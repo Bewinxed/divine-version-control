@@ -1,0 +1,108 @@
+{
+  "id": "rev-najran-christians",
+  "ayah_ids": [
+    "3:1", "3:2", "3:3", "3:4", "3:5", "3:6", "3:7", "3:8", "3:9", "3:10",
+    "3:11", "3:12", "3:13", "3:14", "3:15", "3:16", "3:17", "3:18", "3:19", "3:20",
+    "3:21", "3:22", "3:23", "3:24", "3:25", "3:26", "3:27", "3:28", "3:29", "3:30",
+    "3:31", "3:32", "3:33", "3:34", "3:35", "3:36", "3:37", "3:38", "3:39", "3:40",
+    "3:41", "3:42", "3:43", "3:44", "3:45", "3:46", "3:47", "3:48", "3:49", "3:50",
+    "3:51", "3:52", "3:53", "3:54", "3:55", "3:56", "3:57", "3:58", "3:59", "3:60",
+    "3:61", "3:62", "3:63", "3:64", "3:65", "3:66", "3:67", "3:68", "3:69", "3:70",
+    "3:71", "3:72", "3:73", "3:74", "3:75", "3:76", "3:77", "3:78", "3:79", "3:80"
+  ],
+
+  "event": "Christian Delegation from Najran and the Mubahala Challenge",
+  "event_arabic": "وفد نصارى نجران والمباهلة",
+
+  "date": {
+    "hijri": "9 AH",
+    "gregorian": "631 CE",
+    "precision": "year_known"
+  },
+
+  "location": "Madinah al-Munawwarah",
+
+  "context": "The first eighty-three verses of Surah Al-Imran were revealed concerning the delegation from the Christians of Najran who arrived in Madinah in the ninth year of Hijrah (632 CE). The delegation consisted of approximately 60 horsemen, including fourteen of their chiefs and leaders. Among the most prominent were Al-'Aqib (also known as 'Abdul-Masih), As-Sayyid (also known as Al-Ayham), and Abu Harithah bin 'Alqamah. The discussions centered on core Christological differences: the Najran Christians affirmed Jesus as divine, the Son of God, and co-eternal within the Trinity, while the Prophet Muhammad presented the Quranic position that Jesus was a created prophet and messenger, not divine or begotten.",
+
+  "triggered_by": "Theological dispute with Christians regarding the nature of Jesus Christ",
+
+  "key_figures": [
+    "Prophet Muhammad ﷺ",
+    "Al-'Aqib ('Abdul-Masih) - leader of Najran delegation",
+    "As-Sayyid (Al-Ayham) - leader of Najran delegation",
+    "Abu Harithah bin 'Alqamah - Christian scholar and bishop",
+    "Ali ibn Abi Talib - participated in Mubahala",
+    "Fatimah bint Muhammad - participated in Mubahala",
+    "Hasan ibn Ali - participated in Mubahala",
+    "Husayn ibn Ali - participated in Mubahala"
+  ],
+
+  "incident_details": {
+    "initial_encounter": "The delegation of Najran came to see the Prophet and he invited them to surrender to Allah. One of them said: 'We have surrendered to Allah before you'. The Prophet said: 'You lie! Three things prevent you from surrendering to Allah: your prostration before the cross, your claim that Allah has a son and your consumption of wine.'",
+
+    "theological_debate": "The commentators of the Quran said: The delegation of Najran said to the Messenger of Allah: 'Why do you insult Jesus?' He said: 'What did I say about him?' They said: 'You say that he is a servant'. He said: 'Indeed, he is the servant and messenger of Allah, as well as His word which He cast into the Virgin Mary'. They became angry and said: 'Have you ever seen a human being who was born without a father?'",
+
+    "mubahala_challenge": "After theological discussions proved inconclusive, verses 3:59-61 were revealed, including the call for Mubahala. Verse 3:61 states: 'Then whoever argues with you about it after [this] knowledge has come to you - say, Come, let us call our sons and your sons, our women and your women, ourselves and yourselves, then supplicate earnestly [together] and invoke the curse of Allah upon the liars [among us].'",
+
+    "prophet_preparation": "The Prophet Muhammad proceeded to the Mubahala with Ali ibn Abi Talib, Fatimah bint Muhammad, Hasan ibn Ali, and Husayn ibn Ali - his closest family members (Ahl al-Bayt).",
+
+    "najran_withdrawal": "The Christian leaders discussed the matter amongst themselves and decided against going forward with the Mubahala. They reasoned: 'We will not be able to pray for a curse. By God, no nation has engaged in Mubahala with a messenger of God except that they were laid to waste.' When they saw the Prophet emerge with his family, they recognized the sincerity and truth in his face and refused to proceed.",
+
+    "treaty_agreement": "The Najran Christians later met with the Prophet and said: 'Muhammad, we will remain on our religion, and your followers will remain on your religion. We shall make peace with you that you will not fight against us, nor will you turn us away from our religion. We will also pay the Jizya taxes twice a year.' A treaty was established granting them freedom of worship in exchange for jizya (tax for non-Muslim citizens under Islamic rule)."
+  },
+
+  "quranic_themes": {
+    "jesus_as_prophet": "Verses 3:59-60 establish the Islamic position on Jesus: 'Indeed, the example of Jesus to Allah is like that of Adam. He created him from dust; then He said to him, Be, and he was. The truth is from your Lord, so do not be among the doubters.'",
+
+    "call_to_common_terms": "Verse 3:64 extends an invitation to mutual understanding: 'Say, O People of the Scripture, come to a word that is equitable between us and you - that we will not worship except Allah and not associate anything with Him and not take one another as lords instead of Allah.'",
+
+    "divine_authority": "The opening verses (3:1-6) emphasize Allah's revelation of the Book with truth, confirming previous scriptures while correcting distortions.",
+
+    "rejection_of_trinity": "The verses reject the Christian doctrine of Trinity and the divinity of Jesus while acknowledging him as a miraculous prophet and the Messiah."
+  },
+
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim, Book 33, Hadith 2404",
+      "text": "Narrations detailing the event of Mubahala, describing the Prophet's selection of Ali, Fatimah, Hasan, and Husayn as participants.",
+      "grading": "sahih",
+      "url": "https://sunnah.com/muslim"
+    },
+    {
+      "type": "hadith",
+      "reference": "Jami' al-Tirmidhi, Hadith 2999",
+      "text": "Account of the Mubahala challenge with the Christians of Najran.",
+      "grading": "hasan sahih",
+      "url": "https://sunnah.com/tirmidhi"
+    },
+    {
+      "type": "tafsir",
+      "reference": "Tafsir Ibn Kathir - Surah Al-Imran",
+      "text": "Ibn Kathir states that the first eighty-three verses relate to the delegation from Najran that arrived in Al-Madinah on the ninth year of Hijrah. He provides detailed commentary on the theological discussions and the Mubahala incident.",
+      "url": "https://www.alim.org/tafsir/ibn-kathir/3/"
+    },
+    {
+      "type": "scholarly",
+      "reference": "Asbab al-Nuzul by al-Wahidi",
+      "text": "Al-Wahidi's classical work on occasions of revelation documents the circumstances surrounding the revelation of these verses in response to the Najran delegation.",
+      "url": "https://wajibad.wordpress.com/2013/09/05/asbab-al-nuzul-sura-al-imran"
+    },
+    {
+      "type": "sirah",
+      "reference": "Muhammad bin Ishaq bin Yasar - Sirah",
+      "text": "Ibn Ishaq's famous Sirah provides historical details about the composition of the delegation (60 horsemen with 14 chiefs) and the names of the key participants.",
+      "url": "https://quran.com/en/ali-imran/59/tafsirs"
+    }
+  ],
+
+  "scholarly_notes": "Classical Sunni exegetes such as Ibn Kathir emphasize this event as a pivotal demonstration of the Prophet Muhammad's veracity in theological disputes. The Mubahala challenge represents a unique method of resolving irreconcilable doctrinal disputes through mutual invocation of divine judgment. The fact that the Christian delegation, despite being learned and confident in their theology, withdrew from the challenge is viewed as an implicit acknowledgment of the truth of the Prophet's message. The verses revealed address not only the specific Christological errors but also establish broader principles for interfaith dialogue and the Islamic understanding of previous prophets and scriptures. Hadrat Abdullah bin Abbas used to call this Surah 'Surah Ahl Najran' due to the extensive discussion of this event.",
+
+  "theological_significance": "This event establishes several key Islamic theological positions: (1) Jesus as a prophet and messenger, not divine; (2) The miraculous virgin birth does not imply divinity (as Adam was created without father or mother); (3) Rejection of the Trinity doctrine; (4) Confirmation and correction approach to previous scriptures; (5) The call to common theological ground with People of the Book. The Mubahala itself demonstrates the concept of seeking divine judgment in matters of truth.",
+
+  "historical_impact": "The peaceful resolution through treaty rather than confrontation set a precedent for Muslim relations with Christian communities. The Najran Christians were granted religious freedom and protection in exchange for jizya, establishing a model for dhimmi (protected minority) status in Islamic governance. This event is frequently cited in discussions of Islamic pluralism and interfaith relations.",
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete"
+}

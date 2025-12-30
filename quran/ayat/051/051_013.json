@@ -1,0 +1,54 @@
+{
+  "id": "51:13",
+  "surah_number": 51,
+  "ayah_number": 13,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "يَوْمَ هُمْ عَلَى ٱلنَّارِ يُفْتَنُونَ",
+    "arabic_simple": "يَوْمَ هُمْ عَلَى ٱلنَّارِ يُفْتَنُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "[It is] the Day they will be tormented over the Fire.",
+    "en_pickthall": "(It is) the day when they will be tormented at the Fire,",
+    "en_yusuf_ali": "(It will be) a Day when they will be tried (and tested) over the Fire!"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 67,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

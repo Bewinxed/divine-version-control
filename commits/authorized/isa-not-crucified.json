@@ -1,38 +1,37 @@
 {
   "id": "isa-not-crucified",
-  "parent_ids": ["seal-of-prophethood"],
+  "parent_ids": [
+    "seal-of-prophethood"
+  ],
   "branch_id": "main",
-
   "title": "Correction: Isa Was Not Crucified",
   "description": "The Quran definitively corrects the crucifixion narrative that became central to Christianity. Isa was neither killed nor crucified - it was made to appear so to them. Allah raised Isa to Himself. Those who differ about it are in doubt, following only conjecture. This correction is one of the most explicit examples of the Quran undoing tahreef, restoring the truth about what happened to Isa.",
-
   "authorized": true,
   "change_type": "correction",
   "category": "narrative",
-
   "prophet": "Muhammad",
   "revelation_source": "quran",
-
   "corrects": {
     "tahreef_commit_id": "crucifixion-narrative",
     "restoration": "Isa was not killed or crucified. Allah raised him to Himself. He will return before the Day of Judgment."
   },
-
   "affects": {
     "topic": "isa_narrative",
     "previous_state": "(In tahreef) Isa died on cross, resurrected, ascended",
     "new_state": "Isa was raised alive by Allah, not killed. Crucifixion narrative was illusion/substitution."
   },
-
   "source_ids": [
     "quran:4:157-158",
     "quran:3:55",
     "hadith:bukhari:3448",
     "hadith:muslim:155"
   ],
-
   "created_at": "2024-01-15T10:00:00Z",
-  "updated_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2025-12-29T09:52:00.008853",
   "status": "complete",
-  "research_notes": "Quran 4:157-158 - 'They did not kill him, nor did they crucify him; but it was made to appear so to them... Rather, Allah raised him to Himself.' Hadith confirm Isa will return and break the cross (symbolically refuting this doctrine)."
+  "research_notes": "Quran 4:157-158 - 'They did not kill him, nor did they crucify him; but it was made to appear so to them... Rather, Allah raised him to Himself.' Hadith confirm Isa will return and break the cross (symbolically refuting this doctrine).",
+  "ayat_ids": [
+    "4:157",
+    "4:158"
+  ]
 }

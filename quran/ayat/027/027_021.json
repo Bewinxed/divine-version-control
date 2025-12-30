@@ -1,0 +1,54 @@
+{
+  "id": "27:21",
+  "surah_number": 27,
+  "ayah_number": 21,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "لَأُعَذِّبَنَّهُۥ عَذَابًا شَدِيدًا أَوْ لَأَا۟ذْبَحَنَّهُۥٓ أَوْ لَيَأْتِيَنِّى بِسُلْطَـٰنٍ مُّبِينٍ",
+    "arabic_simple": "لَأُعَذِّبَنَّهُ عَذَابًا شَدِيدًا أَوْ لَأَا۟ذْبَحَنَّهُٓ أَوْ لَيَأْتِيَنِّى بِسُلْطَـنٍ مُّبِينٍ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "I will surely punish him with a severe punishment or slaughter him unless he brings me clear authorization.\"",
+    "en_pickthall": "I verily will punish him with hard punishment or I verily will slay him, or he verily shall bring me a plain excuse.",
+    "en_yusuf_ali": "\"I will certainly punish him with a severe penalty, or execute him, unless he bring me a clear reason (for absence).\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 48,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

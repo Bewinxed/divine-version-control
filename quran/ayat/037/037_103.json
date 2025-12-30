@@ -1,0 +1,54 @@
+{
+  "id": "37:103",
+  "surah_number": 37,
+  "ayah_number": 103,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَلَمَّآ أَسْلَمَا وَتَلَّهُۥ لِلْجَبِينِ",
+    "arabic_simple": "فَلَمَّآ أَسْلَمَا وَتَلَّهُ لِلْجَبِينِ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And when they had both submitted and he put him down upon his forehead,",
+    "en_pickthall": "Then, when they had both surrendered (to Allah), and he had flung him down upon his face,",
+    "en_yusuf_ali": "So when they had both submitted their wills (to Allah), and he had laid him prostrate on his forehead (for sacrifice),"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 56,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

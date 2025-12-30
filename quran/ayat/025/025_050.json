@@ -1,0 +1,54 @@
+{
+  "id": "25:50",
+  "surah_number": 25,
+  "ayah_number": 50,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَلَقَدْ صَرَّفْنَـٰهُ بَيْنَهُمْ لِيَذَّكَّرُوا۟ فَأَبَىٰٓ أَكْثَرُ ٱلنَّاسِ إِلَّا كُفُورًا",
+    "arabic_simple": "وَلَقَدْ صَرَّفْنَـهُ بَيْنَهُمْ لِيَذَّكَّرُوا۟ فَأَبَىٓ أَكْثَرُ ٱلنَّاسِ إِلَّا كُفُورًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And We have certainly distributed it among them that they might be reminded, but most of the people refuse except disbelief.",
+    "en_pickthall": "And verily We have repeated it among them that they may remember, but most of mankind begrudge aught save ingratitude.",
+    "en_yusuf_ali": "And We have distributed the (water) amongst them, in order that they may celebrate (our) praises, but most men are averse (to aught) but (rank) ingratitude."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 42,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

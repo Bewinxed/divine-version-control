@@ -1,0 +1,45 @@
+{
+  "id": "contracts-obligations",
+  "parent_ids": [
+    "trade-commerce-ethics"
+  ],
+  "branch_id": "main",
+  "title": "Contracts, Obligations, and Commercial Law",
+  "description": "Comprehensive Islamic contract law revealed, including: (1) Obligation to fulfill all contracts and covenants (2) Detailed requirements for documenting debts and financial transactions (2:282 - longest verse in Quran) (3) Requirements for witnesses, written contracts, and collateral (4) Prohibition of consuming others' wealth unlawfully (5) Requirement of mutual consent in trade (6) Rules for contracts, pledges, and commercial dealings.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "ayat_ids": [
+    "2:282",
+    "2:283",
+    "4:29",
+    "5:1",
+    "16:91",
+    "17:34",
+    "23:8"
+  ],
+  "affects": {
+    "topic": "contracts_commercial_law",
+    "previous_state": "Informal commercial practices, oral agreements, often leading to disputes and exploitation",
+    "new_state": "Comprehensive contract law: (1) All contracts must be honored (2) Debts must be written down with witnesses (3) Two witnesses required, or one man and two women (4) Collateral accepted if writing unavailable (5) Trade must be by mutual consent (6) Unlawful consumption of others' wealth forbidden (7) Trusts and covenants are sacred obligations"
+  },
+  "source_ids": [
+    "quran:2:282",
+    "quran:2:283",
+    "quran:4:29",
+    "quran:5:1",
+    "quran:16:91",
+    "quran:17:34",
+    "quran:23:8",
+    "hadith:bukhari:2287",
+    "hadith:muslim:1513",
+    "tafsir:ibn_kathir:2:282",
+    "tafsir:qurtubi:5:1"
+  ],
+  "created_at": "2025-12-29T13:00:00Z",
+  "updated_at": "2025-12-29T13:00:00Z",
+  "status": "complete",
+  "research_notes": "This commit establishes Islamic contract law (fiqh al-mu'amalat). Key components:\n\n1. GENERAL OBLIGATION TO FULFILL CONTRACTS:\n- 5:1: 'O you who have believed, fulfill [all] contracts' (awfu bil-'uqud) - General command establishing sanctity of agreements\n- 17:34: 'Fulfill the covenant; indeed, the covenant will be questioned [on Day of Judgment]'\n- 16:91: 'Fulfill the covenant of Allah when you have taken it, and do not break oaths after their confirmation while you have made Allah, over you, a witness'\n- 23:8: 'Those who are to their trusts and their promises attentive' - characteristic of successful believers\n\n2. DETAILED CONTRACT DOCUMENTATION (2:282 - LONGEST AYAH):\n- Write down debts with a specified term\n- Scribe should write with justice, not refusing\n- Debtor should dictate what they owe\n- Debtor should fear Allah and not reduce the amount\n- If debtor is incompetent, weak, or unable, their guardian should dictate\n- Two male witnesses, or one male and two females (so if one forgets, the other can remind)\n- Don't tire of writing it down, small or large, with its term\n- This is more just with Allah, stronger as evidence, and prevents doubt\n- Exception: Immediate hand-to-hand transactions don't need writing\n- Witnesses should testify when called\n- If traveling and no scribe available, take collateral (rahn)\n- If you trust each other, the trusted one should discharge their trust and fear Allah\n- Do not conceal testimony - concealing is sin of the heart\n\n3. MUTUAL CONSENT REQUIREMENT:\n- 4:29: 'O you who have believed, do not consume one another's wealth unjustly but only [in lawful] business by mutual consent (an taraḍin minkum)'\n- Trade must be voluntary from both parties\n- Coercion invalidates contracts\n\n4. PROHIBITION OF UNLAWFUL CONSUMPTION:\n- 4:29: Prohibits consuming others' wealth through falsehood (batil)\n- Includes: fraud, usury, gambling, theft, bribery, etc.\n\n5. COLLATERAL/PLEDGE:\n- 2:283: Collateral (rahn) is acceptable when traveling or when writing is unavailable\n- The one entrusted should discharge their trust faithfully\n\nHADITH ELABORATIONS:\n- Bukhari 2287: Details of debt documentation and witnesses\n- Muslim 1513: 'The Muslims will be held to their conditions'\n- The Prophet ﷺ himself used contracts, witnesses, and even gave his shield as collateral to a Jew for barley\n\nSCHOLARLY IMPACT:\nThese verses established sophisticated commercial law 1400 years ago:\n- Written contracts for debt protection\n- Witness requirements for accountability  \n- Gender considerations in witnessing based on typical roles (scholars note this relates to primary engagement in commerce at the time)\n- Collateral as risk mitigation\n- Mutual consent as foundation of valid contracts\n- Sacred nature of fulfilling agreements\n\nIslamic jurisprudence developed detailed contract categories from these foundations: bay' (sale), ijarah (lease), musharakah (partnership), mudarabah (profit-sharing), and many others. The principles remain foundational to Islamic finance today."
+}

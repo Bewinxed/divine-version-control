@@ -1,0 +1,317 @@
+{
+  "id": "rev-last-revelations",
+  "note": "The 'last revelation' has multiple scholarly opinions with different verses claimed as the final revelation. This file documents all major candidates with their evidence.",
+
+  "candidates": [
+    {
+      "candidate_id": "last-5:3",
+      "ayah_ids": ["5:3"],
+      "verse_text": "This day I have perfected for you your religion and completed My favor upon you and have approved for you Islam as religion.",
+      "verse_arabic": "الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الْإِسْلَامَ دِينًا",
+      "claim": "Last major revelation signifying completion of Islamic legislation",
+      "strength": "strong_majority",
+
+      "date": {
+        "hijri": "9 Dhul-Hijjah, 10 AH",
+        "gregorian": "6 March 632 CE",
+        "day_of_week": "Friday",
+        "precision": "exact_date"
+      },
+
+      "location": "Mount Arafat (Jabal al-Rahmah), Uranah Valley, during the Farewell Pilgrimage",
+
+      "context": "This verse was revealed to Prophet Muhammad ﷺ on the Day of Arafah during the Farewell Pilgrimage (Hajjat al-Wada), the only Hajj the Prophet performed. Over 100,000 companions were present. The revelation occurred on a Friday, making it a doubly blessed day (Friday + Arafah). According to authentic hadith, Umar ibn al-Khattab was asked by a Jewish man who said that if this verse had been revealed to the Jews, they would have made that day a festival. Umar replied: 'By Allah! I know when and where this verse was revealed to Allah's Messenger. It was the evening on the Day of Arafah on a Friday.' When this verse was revealed, Umar cried, and when asked why, he said: 'What made me cry is that our religion is being perfected for us. Now it is perfect, nothing is perfect but it is bound to deteriorate.' The Prophet confirmed: 'You have said the truth.' After the revelation of this verse, the Prophet lived for only 81 days, passing away on 12 Rabi' al-Awwal, 11 AH.",
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Sahih Bukhari 45",
+          "collection": "Sahih al-Bukhari",
+          "grading": "sahih",
+          "summary": "Narrated by Umar ibn al-Khattab about a Jew mentioning that had this verse been revealed to them, they would have celebrated that day. Umar confirmed it was revealed on the Day of Arafah on a Friday."
+        },
+        {
+          "type": "hadith",
+          "reference": "Sahih Muslim 3017",
+          "collection": "Sahih Muslim",
+          "grading": "sahih",
+          "summary": "Similar narration about the revelation on Arafah during the Farewell Pilgrimage."
+        },
+        {
+          "type": "hadith",
+          "reference": "Musnad Ahmad",
+          "collection": "Musnad Ahmad",
+          "grading": "sahih",
+          "summary": "Narration by Tariq bin Shihab about the conversation between Umar and the Jewish man."
+        }
+      ],
+
+      "scholarly_view": "The majority of Sunni scholars consider this the last major revelation signifying the completion and perfection of Islamic law and religion. It marks the finalization of legislative verses, though individual verses may have been revealed afterward. Theodor Nöldeke and mainstream Islamic scholarship accept this view.",
+
+      "significance": [
+        "Declaration of the perfection of Islam as a religion",
+        "Completion of divine favor upon the Muslim ummah",
+        "Divine approval of Islam as the final religion",
+        "Occurred on the doubly blessed day (Friday + Arafah)",
+        "Last major theological milestone before the Prophet's death"
+      ],
+
+      "sunni_shia_difference": "Sunni sources say this was revealed at Arafat during the Farewell Pilgrimage to signal completion of Islamic legislation. Shia authorities are nearly unanimous that this verse was revealed at Ghadir Khumm following the Prophet's announcement about Ali, after the Farewell Pilgrimage."
+    },
+
+    {
+      "candidate_id": "last-2:281",
+      "ayah_ids": ["2:281"],
+      "verse_text": "And fear a Day when you will be returned to Allah. Then every soul will be compensated for what it earned, and they will not be treated unjustly.",
+      "verse_arabic": "وَاتَّقُوا يَوْمًا تُرْجَعُونَ فِيهِ إِلَى اللَّهِ ثُمَّ تُوَفَّىٰ كُلُّ نَفْسٍ مَا كَسَبَتْ وَهُمْ لَا يُظْلَمُونَ",
+      "claim": "The very last verse revealed to the Prophet",
+      "strength": "strong",
+
+      "date": {
+        "hijri": "Late Dhul-Qa'dah or early Dhul-Hijjah, 10 AH (possibly after the Farewell Pilgrimage)",
+        "gregorian": "632 CE",
+        "precision": "month_estimated"
+      },
+
+      "location": "Madinah",
+
+      "context": "According to Ibn Abbas, this was the last verse of the Quran to be revealed to the Prophet ﷺ. After this verse was revealed, the Prophet lived for only 9 more days before passing away on the night before Monday, 12 Rabi' al-Awwal, 11 AH. The verse serves as a final warning and reminder about the Day of Judgment and divine justice. Ibn Hajar stated this is the soundest view concerning the last verse to be revealed. The verse fits appropriately as a final message - a reminder of accountability and divine justice.",
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Reported by Ibn Abbas",
+          "collection": "Sahih Bukhari (referenced in Fath al-Bari VIII, 164f.)",
+          "grading": "sahih",
+          "summary": "Ibn Abbas narrated that this verse was the last revelation granted to the Prophet, who died shortly afterwards."
+        }
+      ],
+
+      "scholarly_view": "Ibn Hajar (may Allah have mercy on him) held that this is the soundest view concerning the last verse to be revealed. Most scholars who hold this opinion emphasize that this was the very last verse revealed chronologically, even after 5:3. According to the evidence of Ibn Abbas, the Prophet lived for 9 more days after this revelation.",
+
+      "significance": [
+        "Final divine warning about the Day of Judgment",
+        "Emphasis on individual accountability",
+        "Assurance of divine justice (no one will be wronged)",
+        "Fitting conclusion to revelation with eschatological reminder",
+        "Revealed just 9 days before the Prophet's death"
+      ]
+    },
+
+    {
+      "candidate_id": "last-4:176",
+      "ayah_ids": ["4:176"],
+      "verse_text": "They request from you a [legal] ruling. Say, 'Allah gives you a ruling concerning one having neither descendants nor ascendants [as heirs]...'",
+      "verse_arabic": "يَسْتَفْتُونَكَ قُلِ اللَّهُ يُفْتِيكُمْ فِي الْكَلَالَةِ",
+      "claim": "Last verse revealed according to some companions",
+      "strength": "strong",
+
+      "date": {
+        "hijri": "10 or 11 AH",
+        "gregorian": "631-632 CE",
+        "precision": "year_estimated"
+      },
+
+      "location": "Madinah",
+
+      "context": "This verse deals with the complex inheritance ruling regarding al-Kalalah (one who dies without direct descendants or ascendants - neither parents/grandparents nor children/grandchildren). Al-Bara' narrated that the last surah to be revealed was Surah Bara'ah (chapter 9) and the last ayah to be revealed was the verse about Kalalah (4:176). Umar ibn al-Khattab had deep concerns about this ruling and stated: 'There are three matters that I wished the Messenger of Allah had explained to us...' and 'There is nothing that I asked the Messenger of Allah about its meaning more than the Kalalah, until he stabbed me with his finger in my chest and said: The Ayah that is in the end of Surah An-Nisa should suffice for you.' Umar also said: 'Had I asked the Messenger of Allah regarding three things, it would have been better for me than red camels: who should be the Khalifah after him; about a people who said We agree to pay Zakah but not to you, if we are allowed to fight them; and about the Kalalah.'",
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Sahih Bukhari (Al-Bara' narration)",
+          "collection": "Sahih al-Bukhari",
+          "grading": "sahih",
+          "summary": "Al-Bara' said that the last Surah to be revealed was Surah Bara'ah (9) and the last Ayah was about al-Kalalah (4:176)."
+        },
+        {
+          "type": "hadith",
+          "reference": "Sahih Muslim (Chapter: The Last Verse To Be Revealed Was The Verse Of Kalalah)",
+          "collection": "Sahih Muslim",
+          "grading": "sahih",
+          "url": "https://sounah.com/en/bab/4655/",
+          "summary": "Dedicated chapter on this verse being the last revealed."
+        }
+      ],
+
+      "scholarly_view": "This view is supported by authentic narrations in both Bukhari and Muslim. The verse addresses a complex legal matter that Umar ibn al-Khattab himself found confusing. Abu Bakr's interpretation (that kalalah means one with no descendants or ascendants) became the accepted view through consensus (ijma'). The difficulty of this ruling and Umar's persistent questioning suggest it may have been among the final legislative revelations.",
+
+      "significance": [
+        "Resolves complex inheritance law",
+        "One of the matters Umar most wanted clarified",
+        "Required scholarly interpretation and consensus",
+        "Demonstrates the completion of Islamic legal framework",
+        "Subject of dedicated chapter in Sahih Muslim"
+      ]
+    },
+
+    {
+      "candidate_id": "last-riba-verses",
+      "ayah_ids": ["2:278", "2:279", "2:280"],
+      "verse_text": "O you who have believed, fear Allah and give up what remains [due to you] of interest, if you should be believers. And if you do not, then be informed of a war [against you] from Allah and His Messenger...",
+      "verse_arabic": "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَذَرُوا مَا بَقِيَ مِنَ الرِّبَا إِن كُنتُم مُّؤْمِنِينَ",
+      "claim": "Last verse(s) revealed according to Ibn Abbas",
+      "strength": "strong",
+
+      "date": {
+        "hijri": "Late 10 AH or early 11 AH",
+        "gregorian": "632 CE",
+        "precision": "year_estimated",
+        "notes": "Reported as 9 days, 7 days, 3 days, or 3 hours before the Prophet's death - varying narrations"
+      },
+
+      "location": "Madinah",
+
+      "context": "Al-Bukhari reports a hadith from Ibn Abbas stating 'the last verse that was revealed to the Prophet is the verse of usury (riba)' - referring to 2:278-280. These verses establish the absolute prohibition of interest/usury in Islam. They were revealed about a dispute between Bani 'Amr bin 'Umayr (sub-tribe of Thaqif) and Bani Al-Mughirah (from Bani Makhzum), who had outstanding riba transactions from the time of Jahiliyyah (pre-Islamic era). When both tribes became Muslim, Thaqif demanded payment of the riba, but Bani Al-Mughirah refused, saying 'We do not pay riba in Islam.' The verses contain the gravest warning in the Quran for any sin after disbelief: a declaration of 'war from Allah and His Messenger' against those who persist in riba. The Prophet cursed the one who consumes riba, gives it, records it, and its two witnesses. As-Suyuti (d. 911 H/1505 CE) attempted to reconcile different opinions by suggesting that verses 2:278-281 were all revealed together at the same time and were collectively the last to be revealed.",
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Sahih Bukhari (Ibn Abbas narration)",
+          "collection": "Sahih al-Bukhari",
+          "grading": "sahih",
+          "summary": "Ibn Abbas said: 'The last verse to be revealed was the verse of Riba.'"
+        }
+      ],
+
+      "scholarly_view": "According to the unanimous consensus of classical Islamic scholarship, the prohibition of riba detailed in Surah Al-Baqarah (2:275-281) represents one of the most severe injunctions in the Quran. Authorities like Ibn Kathir and Al-Qurtubi explain that these verses were among the last revealed, establishing a definitive and absolute ban on exploitative interest-based transactions. As-Suyuti tried to reconcile opinions by suggesting 2:278-281 were revealed together as the final passage.",
+
+      "significance": [
+        "Final and absolute prohibition of riba/usury",
+        "Contains the gravest Quranic warning (war from Allah)",
+        "Completes Islamic economic legislation",
+        "Resolved pre-Islamic debt disputes",
+        "Among the most severe injunctions in the Quran"
+      ],
+
+      "timing_variants": [
+        "9 days before the Prophet's death",
+        "7 days before the Prophet's death",
+        "3 days before the Prophet's death",
+        "3 hours before the Prophet's death"
+      ]
+    },
+
+    {
+      "candidate_id": "last-complete-surah",
+      "ayah_ids": ["110:1", "110:2", "110:3"],
+      "verse_text": "When the victory of Allah has come and the conquest, And you see the people entering into the religion of Allah in multitudes, Then exalt [Him] with praise of your Lord and ask forgiveness of Him. Indeed, He is ever Accepting of repentance.",
+      "verse_arabic": "إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ",
+      "claim": "Last complete surah revealed in its entirety",
+      "strength": "strong_consensus",
+
+      "date": {
+        "hijri": "10 AH, during the Farewell Pilgrimage, in the middle of Tashriq Days at Mina",
+        "gregorian": "March 632 CE",
+        "precision": "occasion_known"
+      },
+
+      "location": "Mina, during the Farewell Pilgrimage",
+
+      "context": "Hadrat Abdullah bin Abbas narrated: 'Are you aware of the last Surah which was revealed in the Qur'an as a whole?' The response was: 'Yes, When came the help from Allah and the victory.' Ibn Abbas confirmed: 'You have told the truth.' (Sahih Muslim 3024). According to Abdullah bin Umar, this Surah was sent down on the occasion of the Farewell Pilgrimage in the middle of the Tashriq Days at Mina, after which the Prophet rode his she-camel and gave his well-known Farewell Sermon. A few individual verses are believed to have been revealed after Surah Nasr, but no complete Surah was sent down after it. There was an interval of approximately three months between the revelation of Surah An-Nasr and the Prophet's death. When this Surah was revealed, the Prophet said that he had been informed of his death and his time had approached. The surah is understood as a divine indication of the completion of the Prophet's mission and an announcement of his approaching death.",
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Sahih Muslim 3024",
+          "collection": "Sahih Muslim",
+          "grading": "sahih",
+          "summary": "Ubaidullah b. Abdullah b. Utba reported: Ibn Abbas said to me: 'Are you aware of the last Surah which was revealed in the Qur'an as a whole?' I said: 'Yes, When came the help from Allah and the victory.' He said: 'You have told the truth.'"
+        },
+        {
+          "type": "hadith",
+          "reference": "Musnad Ahmad, Nasai, Tabarani, Ibn Abi Shaibah, Ibn Marduyah",
+          "collection": "Multiple collections",
+          "grading": "sahih",
+          "summary": "Hadrat Abdullah bin Abbas states this is the last complete Surah revealed."
+        },
+        {
+          "type": "hadith",
+          "reference": "Tirmidhi, Bazzar, Baihaqi",
+          "collection": "Multiple collections",
+          "grading": "sahih",
+          "summary": "According to Abdullah bin Umar, revealed during Farewell Pilgrimage in middle of Tashriq Days at Mina."
+        }
+      ],
+
+      "scholarly_view": "There is strong consensus among scholars (including Ibn Abbas) that Surah An-Nasr was the last complete Surah revealed to the Prophet ﷺ, though individual verses (like in Surah Al-Ma'idah or Al-Baqarah) may have been revealed later. The surah served as a divine notification to the Prophet of his approaching death and the completion of his mission.",
+
+      "significance": [
+        "Last complete surah revealed",
+        "Divine announcement of the Prophet's approaching death",
+        "Confirmation of the mission's completion",
+        "Command to seek forgiveness and glorify Allah",
+        "Interval of ~3 months before the Prophet's death",
+        "The Prophet understood it as notification of his death"
+      ]
+    },
+
+    {
+      "candidate_id": "disputed-9:128-129",
+      "ayah_ids": ["9:128", "9:129"],
+      "verse_text": "There has certainly come to you a Messenger from among yourselves. Grievous to him is what you suffer; [he is] concerned over you and to the believers is kind and merciful. But if they turn away, [O Muhammad], say, 'Sufficient for me is Allah; there is no deity except Him. On Him I have relied, and He is the Lord of the Great Throne.'",
+      "verse_arabic": "لَقَدْ جَاءَكُمْ رَسُولٌ مِّنْ أَنفُسِكُمْ عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ حَرِيصٌ عَلَيْكُم بِالْمُؤْمِنِينَ رَءُوفٌ رَّحِيمٌ",
+      "claim": "Last verses of Surah Tawbah, disputed authenticity by some",
+      "strength": "disputed_but_accepted",
+
+      "date": {
+        "hijri": "9 AH (during compilation under Abu Bakr)",
+        "gregorian": "631 CE",
+        "precision": "period_estimated"
+      },
+
+      "location": "Madinah (discovered during Quranic compilation)",
+
+      "context": "During the compilation of the Quran under Caliph Abu Bakr, overseen by Zayd ibn Thabit, these verses were found with Khuzaymah ibn Thabit. It is recorded in the Sahih that Zayd bin Thabit said: 'I found the last Ayah in Surah Bara'ah with Khuzaymah bin Thabit.' Ubayy ibn Ka'b reported that when they compiled the Quran, the scribes thought 9:127 was the end of the surah, but he informed them: 'The messenger taught me two verses after this.' Umar ibn al-Khattab said he would have made them a separate surah if they had been three verses, but decided to place them at the end of Surah Tawbah. Some polemicists have questioned the authenticity, claiming only Khuzaymah knew these verses. However, traditional scholars clarify that what Zayd meant was he did not find written copies that had been written in front of the Prophet - the verses were known through oral transmission by multiple companions including Ubayy bin Ka'b, Ibn Abbas, and Anas.",
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Sahih al-Bukhari (Zayd ibn Thabit narration)",
+          "collection": "Sahih al-Bukhari",
+          "grading": "sahih",
+          "summary": "Zayd bin Thabit said: 'I found the last Ayah in Surah Bara'ah with Khuzaymah bin Thabit.'"
+        },
+        {
+          "type": "hadith",
+          "reference": "Mustadrak Al-Hakim 3254",
+          "collection": "Mustadrak Al-Hakim",
+          "grading": "sahih (according to Hakim and Dhahabi)",
+          "summary": "Ubay bin Ka'b said: 'Last of what was revealed in the Qur'an is, Verily there has come to you a Messenger from amongst yourselves...'"
+        }
+      ],
+
+      "scholarly_view": "Verses 9:128-129 'are from the Qur'an (Words of Allah) according to the consensus of Muslims from the time of al-Sahabah, al-Tabi'een and Imams to this time.' The mainstream position affirms their authenticity based on multiple hadith and scholarly consensus. The dispute centers not on whether they are authentic, but on the nature of their discovery during compilation. Modern polemicists have questioned them, but traditional Islamic scholarship unanimously accepts them as authentic Quranic text.",
+
+      "significance": [
+        "Beautiful description of the Prophet's character",
+        "Emphasis on the Prophet's concern for believers",
+        "Declaration of reliance on Allah alone",
+        "Accepted by consensus despite compilation questions",
+        "Demonstrates rigorous verification during Quranic compilation"
+      ],
+
+      "controversy_note": "Some modern critics question these verses based on the hadith about Khuzaymah. Traditional scholars explain this refers to written testimony, not memorization. Multiple companions (Ubayy, Ibn Abbas, Anas) knew these verses through oral transmission. The consensus of the Ummah from the time of the Companions until now is that these are authentic Quranic verses."
+    }
+  ],
+
+  "reconciliation_notes": {
+    "scholarly_approach": "Abu Bakr Al-Baqillani noted that 'The Companions and those who came after them differed concerning which verse of the Quran was the last to be revealed.' There is no report directly from the Prophet concerning this - rather it is based on scholarly reasoning (ijtihad) based on circumstantial evidence.",
+
+    "possible_explanation": "It may be that what was stated by each companion was based on the last thing they personally heard from the Prophet, while someone else heard something revealed after that. As-Suyuti suggested that multiple verses (2:278-281) were revealed together at the same time and collectively were the last.",
+
+    "categories": {
+      "last_complete_surah": "110:1-3 (Surah An-Nasr) - strong consensus",
+      "last_major_legislative_revelation": "5:3 - completion of religion",
+      "last_verse_chronologically": "2:281 or 2:278-280 (riba verses) - both views from Ibn Abbas",
+      "last_legal_ruling_verse": "4:176 (kalalah inheritance)",
+      "last_found_during_compilation": "9:128-129"
+    },
+
+    "timeline_estimate": "All these 'last revelations' occurred in 10 AH (632 CE), in the final months of the Prophet's life, with the exception of 9:128-129 which may have been revealed in 9 AH. The Prophet died in Rabi' al-Awwal, 11 AH (June 632 CE)."
+  },
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete"
+}

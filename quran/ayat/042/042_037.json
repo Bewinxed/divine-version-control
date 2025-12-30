@@ -1,0 +1,54 @@
+{
+  "id": "42:37",
+  "surah_number": 42,
+  "ayah_number": 37,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَٱلَّذِينَ يَجْتَنِبُونَ كَبَـٰٓئِرَ ٱلْإِثْمِ وَٱلْفَوَٰحِشَ وَإِذَا مَا غَضِبُوا۟ هُمْ يَغْفِرُونَ",
+    "arabic_simple": "وَٱلَّذِينَ يَجْتَنِبُونَ كَبَـٓئِرَ ٱلْإِثْمِ وَٱلْفَوَحِشَ وَإِذَا مَا غَضِبُوا۟ هُمْ يَغْفِرُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And those who avoid the major sins and immoralities, and when they are angry, they forgive,",
+    "en_pickthall": "And those who shun the worst of sins and indecencies and, when they are wroth, forgive,",
+    "en_yusuf_ali": "Those who avoid the greater crimes and shameful deeds, and, when they are angry even then forgive;"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 62,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "gospel-corruption",
+  "parent_ids": ["pauline-law-abrogation"],
+  "branch_id": "christianity-tahreef",
+
+  "title": "TAHREEF: Corruption of the Injeel (Gospel)",
+  "description": "The loss and alteration of the original Injeel (Gospel) revealed to Isa. What exists today are not the words revealed to Isa, but accounts written decades later by various authors, compiled and edited by church authorities. The Quran states: 'From those who say: We are Christians, We took their covenant; but they forgot a portion of what they were reminded. So We caused among them animosity and hatred until the Day of Resurrection' (5:14). The original Injeel confirmed the Torah and brought new guidance, but this original revelation was not preserved. What we have instead are Matthew, Mark, Luke, and John - biographical accounts, not the direct revelation to Isa. These differ from each other, contain historical contradictions, and include theological additions (like the divinity of Isa) that contradict his actual message of pure monotheism. The original Injeel's message of tawheed, the prophethood of Isa (not his divinity), and prophecies of the final prophet were lost or altered.",
+
+  "authorized": false,
+  "change_type": "tahreef",
+  "category": "narrative",
+
+  "tahreef_type": "deletion",
+  "human_source": "Loss of original text, replaced by later Gospel accounts (70-110 CE)",
+  "approximate_date": "First century CE onwards",
+
+  "affects": {
+    "topic": "scripture_preservation",
+    "previous_state": "(Original) Injeel revealed to Isa containing guidance, confirming Torah, pure tawheed",
+    "new_state": "(Tahreef) Original lost; replaced by 4 Gospel accounts written by others, containing theological additions"
+  },
+
+  "source_ids": [
+    "quran:5:14",
+    "quran:5:46-47",
+    "quran:3:3",
+    "quran:57:27"
+  ],
+
+  "created_at": "2025-12-29T10:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 5:14 - 'They forgot a portion of what they were reminded' - indicating loss of original revelation. Quran 5:46-47 - 'We sent Isa son of Maryam, confirming the Torah... and We gave him the Injeel containing guidance and light, confirming the Torah.' This describes what the Injeel WAS - a revealed scripture to Isa. What we have now (Gospels of Matthew, Mark, Luke, John) are not claimed to be direct revelations to Isa, but biographical accounts written by others. They are not in first person from Isa ('I was given this revelation'), but third person ('Jesus said', 'Jesus did'). The tahreef is not just alteration but REPLACEMENT - the original Injeel was lost, and later accounts took its place. This is tahreef by deletion/substitution. Unlike the Quran, which was meticulously preserved through mass transmission (tawatur), the Injeel was lost within a generation."
+}

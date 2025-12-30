@@ -2,31 +2,31 @@
   "id": "initial-tawheed",
   "parent_ids": [],
   "branch_id": "main",
-
   "title": "Initial Tawheed - Pure Monotheism",
   "description": "The foundational truth upon which all divine revelation is built: La ilaha illa Allah - There is no god but Allah. This is the first principle, the root of the entire tree of divine law. Every prophet, from Adam to Muhammad ﷺ, came with this same message. Tawheed (monotheism) is not just one teaching among many - it is THE teaching, the axis around which all else revolves. Shirk (polytheism) is the only sin Allah does not forgive if one dies upon it (Quran 4:48).",
-
   "authorized": true,
   "change_type": "initial",
   "category": "aqeedah",
-
   "prophet": "Adam",
   "revelation_source": "divine_origin",
-
   "affects": {
     "topic": "theology",
     "previous_state": null,
     "new_state": "Pure monotheism (tawheed) - Allah alone is worthy of worship"
   },
-
   "source_ids": [
     "quran:112:1-4",
     "quran:21:25",
     "quran:16:36"
   ],
-
   "created_at": "2024-01-15T10:00:00Z",
-  "updated_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2025-12-29T09:52:00.069838",
   "status": "complete",
-  "research_notes": "Quran 21:25 - 'We did not send any messenger before you except that We revealed to him that there is no deity except Me, so worship Me.' Quran 16:36 - 'We sent to every nation a messenger [saying]: Worship Allah and avoid taghut (false gods).'"
+  "research_notes": "Quran 21:25 - 'We did not send any messenger before you except that We revealed to him that there is no deity except Me, so worship Me.' Quran 16:36 - 'We sent to every nation a messenger [saying]: Worship Allah and avoid taghut (false gods).'",
+  "ayat_ids": [
+    "112:1",
+    "112:2",
+    "112:3",
+    "112:4"
+  ]
 }

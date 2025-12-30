@@ -1,0 +1,172 @@
+{
+  "id": "rev-bilal-verses",
+  "title": "Revelation Events Related to Bilal ibn Rabah",
+  "description": "While Bilal ibn Rabah is not explicitly mentioned by name in the Quran, he is connected to several revelation contexts, particularly verses about persecution of early believers, freeing slaves, and the equality of all believers regardless of race or social status.",
+
+  "companion": {
+    "name": "Bilal ibn Rabah",
+    "name_arabic": "بلال بن رباح",
+    "also_known_as": "Bilal al-Habashi (the Abyssinian)",
+    "birth": "580 CE, Makkah",
+    "death": "640 CE, Damascus",
+    "ethnicity": "Abyssinian (Ethiopian/Eritrean) descent",
+    "original_status": "Enslaved",
+    "significance": "First muezzin (caller to prayer) in Islam, among the earliest converts, suffered severe torture for his faith, freed by Abu Bakr, close companion of the Prophet"
+  },
+
+  "persecution_and_faith": {
+    "context": "Bilal was enslaved by Umayyah ibn Khalaf, a staunch enemy of Islam. When Bilal accepted Islam, he became one of the seventh person to publicly declare faith. His persecution was among the most severe endured by early Muslims.",
+
+    "torture": {
+      "method": "Umayyah ibn Khalaf would force Bilal to wear armor, throw him face-down in the scorching desert sand at the hottest part of the day, and place a massive rock on his chest, demanding he renounce Muhammad and worship al-Lat and al-Uzza",
+      "response": "Bilal would endure this torture while saying only 'Ahad, Ahad' (One [God], One [God])",
+      "quranic_connection": "This represents the ultimate testimony to Tawhid (monotheism), the central message of Islam"
+    },
+
+    "freedom": {
+      "liberator": "Abu Bakr as-Siddiq",
+      "context": "Abu Bakr, moved by Bilal's steadfast faith, purchased him from Umayyah and immediately freed him for the sake of Allah",
+      "related_verses": "This act is connected to the verses praising Abu Bakr in Surah Al-Layl (92:17-21) about the one who spends wealth to purify himself"
+    }
+  },
+
+  "related_revelation_contexts": [
+    {
+      "theme": "Persecution of Early Believers",
+      "ayah_ids": ["90:11-18"],
+
+      "event": "Freeing Slaves and Enduring Hardship",
+      "event_arabic": "فك الرقبة والمشقة",
+
+      "context": "Surah Al-Balad was revealed in Makkah when persecution was severe and slavery was widespread. The surah emphasizes freeing slaves (fakk raqabah) as one of the greatest acts. Bilal's situation - being enslaved and tortured, then freed by Abu Bakr - exemplifies this theme.",
+
+      "ayah_text": {
+        "arabic": "فَلَا ٱقْتَحَمَ ٱلْعَقَبَةَ ۝ وَمَآ أَدْرَىٰكَ مَا ٱلْعَقَبَةُ ۝ فَكُّ رَقَبَةٍ ۝ أَوْ إِطْعَٰمٌۭ فِى يَوْمٍۢ ذِى مَسْغَبَةٍۢ ۝ يَتِيمًۭا ذَا مَقْرَبَةٍ ۝ أَوْ مِسْكِينًۭا ذَا مَتْرَبَةٍۢ ۝ ثُمَّ كَانَ مِنَ ٱلَّذِينَ ءَامَنُوا۟ وَتَوَاصَوْا۟ بِٱلصَّبْرِ وَتَوَاصَوْا۟ بِٱلْمَرْحَمَةِ ۝ أُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلْمَيْمَنَةِ",
+        "transliteration": "Fala iqtahama alAAaqabata. Wama adraka ma alAAaqabatu. Fakku raqabatin. Aw itAAamun fee yawmin thee masghabatin. Yateeman tha maqrabatin. Aw miskeenan tha matrabatin. Thumma kana mina allatheena amanoo watawasaw bialssabri watawasaw bialmarhamati. Ola-ika as-habu almaymanati",
+        "translation_sahih": "But he has not broken through the difficult pass. And what can make you know what is [breaking through] the difficult pass? It is the freeing of a slave, Or feeding on a day of severe hunger, An orphan of near relationship, Or a needy person in misery, And then being among those who believed and advised one another to patience and advised one another to compassion. Those are the companions of the right."
+      },
+
+      "connection_to_bilal": "Abu Bakr freed Bilal (and six other enslaved Muslims) for the sake of Allah. Bilal exemplifies patient endurance (sabr) during torture. This surah was revealed when such persecutions were occurring.",
+
+      "sources": [
+        {
+          "type": "tafsir",
+          "reference": "Tafsir on Surah Al-Balad",
+          "text": "Surah al-Balad was revealed in Makkah when Islam was surrounded by powerful enemies. When some of the slaves like Ammar ibn Yasir and his family, Bilal ibn Rabah, and others, accepted Islam, their plight became worse. Then it became clear that the only way to save them was to buy them from their masters. Abu Bakr was the first to rise to the occasion.",
+          "url": "https://www.quran-wiki.com/ayat.php?sura=90&aya=13"
+        }
+      ],
+
+      "significance": "The concept of 'fakk raqabah' (freeing a slave) is elevated to breaking through a steep pass - one of the highest acts in Islam. Bilal's freedom represents this supreme act."
+    },
+
+    {
+      "theme": "Equality of All Believers",
+      "ayah_ids": ["49:13"],
+
+      "event": "True Nobility is in Taqwa, Not Race or Status",
+      "event_arabic": "الكرم بالتقوى لا بالنسب",
+
+      "context": "This verse was revealed to establish that superiority in Islam is based only on taqwa (God-consciousness), not on race, tribe, wealth, or social status. Bilal, as a Black African former slave, exemplifies this principle.",
+
+      "ayah_text": {
+        "arabic": "يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍۢ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًۭا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌۭ",
+        "transliteration": "Ya ayyuha alnnasu inna khalaqnakum min thakarin wao-ntha wajaAAalnakum shuAAooban waqaba-ila litaAAarafoo inna akramakum AAinda Allahi atqakum inna Allaha AAaleemun khabeerun",
+        "translation_sahih": "O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allah is the most righteous of you. Indeed, Allah is Knowing and Acquainted."
+      },
+
+      "connection_to_bilal": "Bilal rose from enslaved status to become the Prophet's personal muezzin, chosen for his beautiful voice and deep faith. He represents the Islamic principle that nobility comes from piety, not lineage or race.",
+
+      "historical_incident": "When someone spoke with contempt about Salman being Persian (a similar situation), the Prophet recited this verse. The same principle applied to Bilal and all companions regardless of ethnic or social background.",
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Various authentic sources",
+          "text": "The Prophet said to those who mocked Bilal for his race: 'You still have some traces of jahiliyyah (ignorance) in you.'",
+          "context": "When Abu Dharr called Bilal 'son of a black woman' in anger, the Prophet rebuked him severely"
+        }
+      ],
+
+      "significance": "Bilal's elevation from the lowest social status to one of the most honored companions demonstrates the Quranic principle that only taqwa matters before Allah."
+    },
+
+    {
+      "theme": "Early Believers Praised",
+      "ayah_ids": ["16:106-110"],
+
+      "event": "Those Who Endured Persecution",
+      "event_arabic": "الذين صبروا على العذاب",
+
+      "context": "These verses were revealed about those who endured persecution in Makkah. Bilal is among the foremost examples of those who endured torture but refused to renounce faith.",
+
+      "ayah_text": {
+        "arabic": "مَن كَفَرَ بِٱللَّهِ مِنۢ بَعْدِ إِيمَٰنِهِۦٓ إِلَّا مَنْ أُكْرِهَ وَقَلْبُهُۥ مُطْمَئِنٌّۢ بِٱلْإِيمَٰنِ وَلَٰكِن مَّن شَرَحَ بِٱلْكُفْرِ صَدْرًۭا فَعَلَيْهِمْ غَضَبٌۭ مِّنَ ٱللَّهِ وَلَهُمْ عَذَابٌ عَظِيمٌۭ ۝ ذَٰلِكَ بِأَنَّهُمُ ٱسْتَحَبُّوا۟ ٱلْحَيَوٰةَ ٱلدُّنْيَا عَلَى ٱلْـَٔاخِرَةِ وَأَنَّ ٱللَّهَ لَا يَهْدِى ٱلْقَوْمَ ٱلْكَٰفِرِينَ ۝ أُو۟لَٰٓئِكَ ٱلَّذِينَ طَبَعَ ٱللَّهُ عَلَىٰ قُلُوبِهِمْ وَسَمْعِهِمْ وَأَبْصَٰرِهِمْ ۖ وَأُو۟لَٰٓئِكَ هُمُ ٱلْغَٰفِلُونَ ۝ لَا جَرَمَ أَنَّهُمْ فِى ٱلْـَٔاخِرَةِ هُمُ ٱلْخَٰسِرُونَ ۝ ثُمَّ إِنَّ رَبَّكَ لِلَّذِينَ هَاجَرُوا۟ مِنۢ بَعْدِ مَا فُتِنُوا۟ ثُمَّ جَٰهَدُوا۟ وَصَبَرُوٓا۟ إِنَّ رَبَّكَ مِنۢ بَعْدِهَا لَغَفُورٌۭ رَّحِيمٌۭ",
+        "translation_excerpt_verse_110": "Then, indeed your Lord, to those who emigrated after they had been compelled [to renounce their religion] and thereafter fought [for the cause of Allah] and were patient - indeed, your Lord, after that, is Forgiving and Merciful."
+      },
+
+      "connection_to_bilal": "Bilal was among those tortured severely. Though verse 106 permits concealing faith under compulsion, Bilal refused to renounce even outwardly, saying only 'Ahad, Ahad.' He later emigrated and fought in battles, fulfilling verse 110.",
+
+      "significance": "Bilal represents the highest level of faith - refusing to compromise even under extreme torture, though he would have been excused if he had."
+    },
+
+    {
+      "theme": "The First Muezzin",
+      "connection": "Appointed by the Prophet",
+
+      "event": "Chosen as the First Caller to Prayer",
+      "event_arabic": "أول مؤذن في الإسلام",
+
+      "context": "When the method of calling to prayer was established in Madinah, the Prophet chose Bilal for his beautiful and far-reaching voice. This was a position of immense honor and visibility.",
+
+      "prophetic_statement": "The Prophet said: 'Go and teach it to Bilal for he has a more beautiful and far-reaching voice.' For the first time Madinah resonated with the adhan as Bilal was saying it. It was only fitting that the one who uttered the word of Tawhid under the harshest of torture should utter it during the adhan.",
+
+      "significance": "From being tortured for saying 'Ahad' (One), Bilal rose to proclaim 'Allahu Akbar' and 'Ash-hadu an la ilaha illallah' five times daily from the highest point in Madinah - a powerful symbol of Islam's victory and transformation."
+    }
+  ],
+
+  "bilals_life_summary": {
+    "early_life": "Born into slavery in Makkah to Abyssinian parents",
+    "conversion": "Seventh person to accept Islam publicly",
+    "persecution": "Tortured in the desert with a boulder on his chest, responded only 'Ahad, Ahad'",
+    "freedom": "Freed by Abu Bakr for the sake of Allah",
+    "hijra": "Emigrated to Madinah with the Prophet",
+    "role": "First muezzin of Islam, personally chosen by the Prophet",
+    "battles": "Fought in all major battles including Badr, Uhud, Khandaq, and others",
+    "badr_revenge": "Killed his former torturer Umayyah ibn Khalaf at the Battle of Badr",
+    "after_prophet": "After the Prophet's death, couldn't bear to give adhan in Madinah, moved to Syria",
+    "final_adhan": "Called adhan one final time when Umar visited Syria, bringing everyone to tears",
+    "death": "Died in Damascus in 640 CE, buried there"
+  },
+
+  "prophetic_statements_about_bilal": [
+    "The Prophet called him 'Bilal of the beautiful voice'",
+    "The Prophet said he heard Bilal's footsteps in Paradise",
+    "The Prophet honored him by saying the one who says 'Ahad' under torture should call the adhan"
+  ],
+
+  "historical_significance": "Bilal ibn Rabah represents:",
+  "representations": [
+    "The victory of faith over oppression",
+    "The Islamic principle of racial equality",
+    "The transformation from the lowest social status to highest spiritual honor",
+    "The steadfastness of early Muslims under persecution",
+    "The fulfillment of Islamic ideals about freeing slaves",
+    "The voice of Islam - from 'Ahad' under torture to the adhan from minarets"
+  ],
+
+  "scholarly_sources": [
+    "Sahih al-Bukhari - Multiple locations",
+    "Sahih Muslim",
+    "Sirah Ibn Hisham",
+    "Tafsir Ibn Kathir - Surah Al-Balad, An-Nahl, Al-Hujurat",
+    "Al-Isabah fi Tamyiz al-Sahabah by Ibn Hajar",
+    "Biographical works on the Sahabah"
+  ],
+
+  "note": "While Bilal is not mentioned by name in the Quran, he is intimately connected to multiple revelation contexts and represents many Quranic principles. His story is preserved in authentic hadith and sirah literature, making him one of the most well-known companions.",
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "status": "complete",
+  "verified": true
+}

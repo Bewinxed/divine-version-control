@@ -1,0 +1,54 @@
+{
+  "id": "26:89",
+  "surah_number": 26,
+  "ayah_number": 89,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "إِلَّا مَنْ أَتَى ٱللَّهَ بِقَلْبٍ سَلِيمٍ",
+    "arabic_simple": "إِلَّا مَنْ أَتَى ٱللَّهَ بِقَلْبٍ سَلِيمٍ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "But only one who comes to Allāh with a sound heart.\"",
+    "en_pickthall": "Save him who bringeth unto Allah a whole heart.",
+    "en_yusuf_ali": "\"But only he (will prosper) that brings to Allah a sound heart;"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 47,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

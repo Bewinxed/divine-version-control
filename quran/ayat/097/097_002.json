@@ -1,0 +1,54 @@
+{
+  "id": "97:2",
+  "surah_number": 97,
+  "ayah_number": 2,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَمَآ أَدْرَىٰكَ مَا لَيْلَةُ ٱلْقَدْرِ",
+    "arabic_simple": "وَمَآ أَدْرَىكَ مَا لَيْلَةُ ٱلْقَدْرِ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And what can make you know what is the Night of Decree?",
+    "en_pickthall": "Ah, what will convey unto thee what the Night of Power is!",
+    "en_yusuf_ali": "And what will explain to thee what the night of power is?"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 25,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "96:8",
+  "surah_number": 96,
+  "ayah_number": 8,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "إِنَّ إِلَىٰ رَبِّكَ ٱلرُّجْعَىٰٓ",
+    "arabic_simple": "إِنَّ إِلَى رَبِّكَ ٱلرُّجْعَىٓ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Indeed, to your Lord is the return.",
+    "en_pickthall": "Lo! unto thy Lord is the return.",
+    "en_yusuf_ali": "Verily, to thy Lord is the return (of all)."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 1,
+    "asbab_al_nuzul": "After describing transgression from wealth, Allah reminds that all return to Him for judgment.",
+    "historical_context": "This verse shifts from warning about transgression to reminder of accountability - all will return to Allah and be judged for their actions, including Abu Jahl's opposition to the Prophet's worship.",
+    "revelation_event": "First revelation",
+    "revelation_date": "610 CE, Ramadan (verses 6-19 revealed after verses 1-5)"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "After mentioning man's transgression due to perceived self-sufficiency, Allah now reminds: 'Indeed, to your Lord is the return.' This is both warning and comfort - warning to the transgressor that he will return to Allah for judgment, comfort to the oppressed that justice will be established. All wealth, power, and worldly status are temporary; the ultimate destination is return to Allah. The transgressor may think himself powerful now, but he will stand before his Creator accountable for every deed. This 'rujoo' (return) refers to resurrection, judgment, and final accounting.",
+        "al_tabari": "The meaning is: ultimately, all return to Allah for recompense and accounting. The wealthy transgressor, the arrogant oppressor, the humble believer - all will return to their Lord. This is a warning to those who transgress and a consolation to those who are oppressed. The return is inevitable, inescapable. Therefore, let not the transgressor be deluded by temporary worldly power, and let not the oppressed despair - for final justice rests with Allah.",
+        "al_qurtubi": "Al-ruj'a means the return, the ultimate destination. All creation will return to Allah for judgment. This verse connects to the earlier reminder of human origins (the clinging clot) - you began from Allah's creation and will return to Him for accounting. The one who transgressed due to perceived wealth will discover that all belonged to Allah, was temporary, and now comes the permanent abode based on how that trust was used."
+      },
+      "linguistic_notes": "Inna (إِنَّ) is emphatic: 'Indeed,' 'Surely.' Ila (إِلَى) means 'to' or 'toward,' indicating destination. Rabbika (رَبِّكَ) - 'your Lord' - personalizes the relationship, though the meaning extends to all. Al-ruj'a (الرُّجْعَى) means 'the return,' from r-j-' (ر-ج-ع) meaning to return, come back, go back. This is a definitive statement with no exceptions - all will return to Allah.",
+      "key_terms": [
+        {
+          "arabic": "الرُّجْعَى",
+          "transliteration": "Al-Ruj'a",
+          "meaning": "The return, coming back",
+          "significance": "Refers to the ultimate return of all creation to Allah for judgment and accounting. A core belief in Islamic eschatology - this worldly life is temporary, and all will return to their Creator."
+        }
+      ],
+      "themes": [
+        "return_to_Allah",
+        "accountability",
+        "day_of_judgment",
+        "warning_to_transgressors",
+        "comfort_to_oppressed",
+        "eschatology"
+      ],
+      "related_ayat": [
+        "2:156",
+        "3:185",
+        "21:35",
+        "29:57",
+        "42:15",
+        "88:25-26"
+      ],
+      "scholarly_notes": "This verse serves as a hinge between the description of transgression (6-7) and the specific case of Abu Jahl (9-19). It provides the theological foundation for divine justice: if transgressors seem to prosper now, remember that all return to Allah for final accounting. The phrase 'to your Lord is the return' appears multiple times in the Quran, always in contexts of accountability. It counters the short-term thinking that wealth and power create - the transgressor focuses on this temporary world, forgetting the permanent return. For Muslims facing persecution in early Makkah, this was immense comfort - their oppressors' power was temporary; ultimate justice awaited with Allah.",
+      "source_ids": [
+        "tafsir:ibn_kathir:96:8",
+        "tafsir:al_tabari:96:8",
+        "tafsir:al_qurtubi:96:8"
+      ]
+    },
+    "core": {
+      "summary": "A reminder that all will ultimately return to Allah for judgment - warning the transgressor and comforting the oppressed that divine justice is certain.",
+      "category": "aqeedah",
+      "themes": [
+        "return_to_Allah",
+        "day_of_judgment",
+        "accountability",
+        "divine_justice"
+      ],
+      "key_message": "All return to Allah for final accounting - temporary worldly power means nothing compared to eternal judgment."
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [
+    "2:156",
+    "3:185",
+    "21:35",
+    "88:25-26"
+  ],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete"
+}

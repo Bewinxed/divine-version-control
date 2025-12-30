@@ -1,0 +1,31 @@
+{
+  "number": 107,
+  "name_arabic": "الماعون",
+  "name_transliteration": "Al-Ma'un",
+  "name_english": "The Small kindnesses",
+  "ayah_count": 7,
+  "revelation_period": "makki",
+  "revelation_order": 17,
+  "juz_start": 31,
+  "juz_end": 31,
+  "themes": [],
+  "summary": "The Surah has been titled after the word al-ma'un occurring at the end of the last verse.",
+  "ayah_ids": [
+    "107:1",
+    "107:2",
+    "107:3",
+    "107:4",
+    "107:5",
+    "107:6",
+    "107:7"
+  ],
+  "naskh_stats": {
+    "nasikh_count": 0,
+    "mansukh_count": 0,
+    "disputed_count": 0
+  },
+  "first_commit_id": null,
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,185 @@
+{
+  "id": "rev-walid-ibn-mughira",
+  "ayah_ids": ["74:11", "74:12", "74:13", "74:14", "74:15", "74:16", "74:17", "74:18", "74:19", "74:20", "74:21", "74:22", "74:23", "74:24", "74:25", "74:26", "68:10", "68:11", "68:12", "68:13", "68:14", "68:15", "68:16"],
+
+  "event": "Divine Description of Walid ibn al-Mughira",
+  "event_arabic": "وصف الوليد بن المغيرة",
+
+  "date": {
+    "hijri": "Early Makkan period",
+    "gregorian": "Approximately 613-615 CE",
+    "precision": "period_estimate"
+  },
+
+  "location": "Makkah",
+
+  "context": "Al-Walid ibn al-Mughira al-Makhzumi (550-622 CE) was the chief of the Banu Makhzum clan of Quraysh and one of the wealthiest and most influential men in Makkah. He was one of the five principal opponents of Prophet Muhammad and played a leading role in persecuting Muslims. Despite being given abundant wealth, sons, property, and influence by Allah, he remained obstinate in his disbelief. When the Quraysh gathered to discuss how to discredit the Prophet during the annual fair season (when pilgrims came to Makkah), they asked Walid for his opinion on how to describe Muhammad. Initially, when he heard the Quran recited, he was deeply moved and acknowledged its miraculous nature, saying it had 'sweetness and elegance' unlike any human speech. However, under pressure from Abu Jahl and the other leaders, he ultimately declared it to be 'sorcery from the ancients.' In response to his ingratitude, arrogance, and deliberate mischaracterization of the Quran after recognizing its truth, Allah revealed verses in Surah Al-Muddaththir and Surah Al-Qalam describing him and warning of his fate.",
+
+  "triggered_by": "Walid ibn al-Mughira's deliberate rejection and mischaracterization of the Quran as 'sorcery' after initially acknowledging its miraculous nature",
+
+  "key_figures": [
+    "Prophet Muhammad (peace be upon him)",
+    "Al-Walid ibn al-Mughira - wealthy Quraysh leader and chief opponent",
+    "Abu Jahl - pressured Walid to denounce the Quran"
+  ],
+
+  "sources": [
+    {
+      "type": "historical",
+      "reference": "Islamic historical sources",
+      "text": "Al-Walid ibn al-Mughira met the Prophet who read to him a passage of the Quran. It appeared as though al-Walid softened a bit. Abu Jahl heard of this, so he went to al-Walid and pressured him."
+    },
+    {
+      "type": "tafsir",
+      "reference": "Ibn Abbas - Tafsir tradition",
+      "text": "Allah had favored Walid with abundant wealth, property and children. His land, property and gardens stretched from Makkah to Ta'if."
+    },
+    {
+      "type": "historical",
+      "reference": "Sirah literature",
+      "text": "Walid initially praised the Quran saying: 'By Allah! I have heard such a speech from him as can neither be the speech of a mortal, nor of Jinn. It has sweetness and elegance. Its upper part is fruit-bearing, and its lower part causes water to flow. Its beauty, no doubt, surpasses the beauty of all speeches, and cannot be superseded. It is not the speech of any human being.'"
+    },
+    {
+      "type": "tafsir",
+      "reference": "Tafsir Ibn Kathir and classical sources",
+      "text": "The Quraysh warned people attending the fair about Muhammad. According to Muslim historians, Allah revealed verses 11-25 in Surah 74 concerning al-Walid. When he thought it over under pressure from Abu Jahl, he said of the Quran: 'This is sorcery taken from olden times.'"
+    },
+    {
+      "type": "tafsir",
+      "reference": "Tafsir of Surah Al-Qalam 68:10-16",
+      "text": "Some say these verses refer to Walid bin Mughirah; another view says Aswad bin Abd-i Yaghuth; still another applies this to Akhnas bin Shurayq. The Quran described attributes without naming him, showing that in Makkah the man was so notorious for such qualities there was no need to name him."
+    }
+  ],
+
+  "quranic_verses_muddaththir": {
+    "74:11": "Leave Me with the one I created alone",
+    "74:12": "And to whom I granted extensive wealth",
+    "74:13": "And children present [with him]",
+    "74:14": "And spread [everything] before him, easing [his life].",
+    "74:15": "Then he desires that I should add more.",
+    "74:16": "No! Indeed, he has been toward Our verses obstinate.",
+    "74:17": "I will cover him with arduous torment.",
+    "74:18": "Indeed, he thought and deliberated.",
+    "74:19": "So may he be destroyed [for] how he deliberated.",
+    "74:20": "Then may he be destroyed [for] how he deliberated.",
+    "74:21": "Then he considered [again];",
+    "74:22": "Then he frowned and scowled;",
+    "74:23": "Then he turned back and was arrogant",
+    "74:24": "And said, 'This is not but magic imitated [from others].",
+    "74:25": "This is not but the word of a human being.'",
+    "74:26": "I will drive him into Saqar (Hellfire)."
+  },
+
+  "quranic_verses_qalam": {
+    "68:10": "And do not obey every worthless habitual swearer",
+    "68:11": "A defamer and a slanderer, going about with malicious gossip,",
+    "68:12": "A preventer of good, transgressing and sinful,",
+    "68:13": "Cruel, moreover, and an illegitimate pretender.",
+    "68:14": "Because he is a possessor of wealth and children,",
+    "68:15": "When Our verses are recited to him, he says, 'Legends of the former peoples.'",
+    "68:16": "We will brand him upon the snout."
+  },
+
+  "walid_description": {
+    "wealth": "Extremely wealthy - owned extensive lands, gardens, and property stretching from Makkah to Ta'if",
+    "children": "Had ten sons (some sources say more) who were present with him and supported him",
+    "influence": "Chief of Banu Makhzum, one of the most powerful clans of Quraysh",
+    "age": "Elderly at the time of the Prophet's mission (died 622 CE at age ~72)",
+    "title": "Known as one of the 'five principal offenders' against Muhammad",
+    "character_flaws": [
+      "Habitual swearer and liar",
+      "Slanderer and backbiter",
+      "Spreader of malicious gossip",
+      "Preventer of good",
+      "Transgressor and sinful",
+      "Cruel and harsh",
+      "Arrogant due to wealth and children",
+      "Obstinate against divine signs"
+    ]
+  },
+
+  "the_incident": {
+    "initial_encounter": "The Prophet recited Quran to Walid, possibly seeking to soften his heart",
+    "walid_moved": "Walid was deeply affected and made his famous statement praising the Quran's miraculous nature",
+    "his_testimony": "He declared the Quran had sweetness, elegance, was fruit-bearing and flowing like water, surpassing all human speech",
+    "abu_jahl_intervention": "Abu Jahl heard of this and went to Walid, pressuring him by questioning his loyalty to Quraysh",
+    "walid_capitulation": "Abu Jahl said: 'Your people are raising money for you because you went to Muhammad to see what you might gain from him.' Walid defended himself saying he was the richest among them.",
+    "request_for_time": "Walid said: 'Give me time to think.'",
+    "deliberation": "He thought deeply, frowning and scowling as described in the Quran",
+    "final_verdict": "He declared: 'This is sorcery taken from olden times' and 'This is nothing but the word of a human being'",
+    "divine_response": "Verses were immediately revealed exposing his thought process and declaring his doom"
+  },
+
+  "prophecy_and_fulfillment": {
+    "prophecy": "The verses prophesied he would never embrace Islam and would die in disbelief",
+    "branding": "The verse 'We will brand him upon the snout' (68:16) predicted a distinguishing mark of disgrace",
+    "death": "He died in 622 CE in a state of disbelief",
+    "eternal_record": "His name and character are eternally recorded in the Quran as a warning"
+  },
+
+  "divine_favors_mentioned": {
+    "created_alone": "Allah created him as a solitary individual, then granted him everything",
+    "extensive_wealth": "Granted immense wealth and property",
+    "children_present": "Sons who were with him, supporting and honoring him",
+    "ease_of_life": "Everything was made smooth and easy for him",
+    "ingratitude": "Despite all these blessings, he desired more and showed no gratitude"
+  },
+
+  "attributes_condemned": {
+    "obstinacy": "Stubborn rejection despite clear signs",
+    "deliberate_deception": "Knew the truth but deliberately denied it",
+    "arrogance": "Pride in his wealth and status",
+    "influence_abuse": "Used his position to mislead others",
+    "slander": "Spread lies about the Prophet and the Quran",
+    "cruelty": "Harsh and cruel in his opposition",
+    "greed": "Never satisfied despite abundant blessings"
+  },
+
+  "multiple_identifications": {
+    "primary_view": "Most scholars identify the person in Surah Al-Muddaththir as Walid ibn al-Mughira",
+    "surah_qalam_disputed": "Scholars differ on whether 68:10-16 refers to Walid, Aswad ibn Abd Yaghuth, or Akhnas ibn Shurayq",
+    "unnamed_deliberately": "The Quran didn't name him directly, showing he was so notorious that attributes alone identified him",
+    "universal_application": "While revealed about specific individuals, the verses apply to all who share these characteristics"
+  },
+
+  "legal_rulings_established": [
+    "Wealth and children are not signs of divine favor if accompanied by disbelief",
+    "Recognizing truth but denying it out of social pressure is worse than simple ignorance",
+    "Deliberate lying about divine revelation incurs severe punishment",
+    "Social status provides no excuse for opposing truth"
+  ],
+
+  "significance": [
+    "Exposes the psychology of those who reject truth despite recognizing it",
+    "Demonstrates that some disbelievers know the truth but deny it for worldly reasons",
+    "Shows divine justice in exposing hypocritical enemies",
+    "Warns against the influence of peer pressure over conscience",
+    "Establishes that wealth and status mean nothing without faith",
+    "Records for history the testimony of an enemy about the Quran's miraculous nature",
+    "Proves the Quran's divine origin through even its opponents' testimony"
+  ],
+
+  "scholarly_notes": "The fact that Walid ibn al-Mughira initially acknowledged the miraculous nature of the Quran is itself a powerful testimony to its divine origin - this came from one of the Prophet's fiercest enemies and a master of Arabic eloquence. Classical scholars note the irony that his own testimony (that the Quran cannot be human speech) is preserved alongside his deliberate lie (that it is sorcery). The detailed description of his thought process (74:18-22) shows Allah's complete knowledge of what happened in his mind. The 'branding on the snout' is understood both literally (a mark of disgrace) and metaphorically (eternal disgrace in the Quran). This incident is crucial in demonstrating that opposition to Islam often comes not from lack of evidence but from arrogance, social pressure, and attachment to status.",
+
+  "lessons": [
+    "Acknowledge truth when you see it, regardless of social consequences",
+    "Wealth and children are tests, not necessarily signs of divine pleasure",
+    "Peer pressure should never overcome knowledge of truth",
+    "Deliberate lying about divine signs has severe consequences",
+    "Arrogance and status-seeking are barriers to accepting truth",
+    "Allah knows the innermost thoughts and deliberations of people",
+    "Even enemies of Islam testified to the Quran's miraculous nature",
+    "Ingratitude for blessings leads to loss in both worlds"
+  ],
+
+  "historical_impact": "Walid's initial testimony about the Quran's miraculous nature became a powerful piece of evidence for the Quran's divine origin, cited by Muslim scholars throughout history. His story serves as a warning about the dangers of rejecting known truth for social acceptance. The verses about him are recited in prayers, eternally preserving both his condemnation and, ironically, his testimony to the Quran's inimitability.",
+
+  "death_details": {
+    "year": "622 CE",
+    "state": "Died in disbelief as prophesied",
+    "age": "Approximately 72 years old",
+    "legacy": "Left behind wealth and children but earned eternal condemnation"
+  },
+
+  "created_at": "2025-12-29T00:00:00Z"
+}

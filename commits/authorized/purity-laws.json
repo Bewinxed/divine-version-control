@@ -1,0 +1,32 @@
+{
+  "id": "purity-laws",
+  "parent_ids": [
+    "kosher-laws"
+  ],
+  "branch_id": "mosaic-law",
+  "title": "Ritual Purity Laws",
+  "description": "Allah prescribed detailed laws of ritual purity (taharah) to Bani Israel through Musa. While the Quran does not detail the Mosaic purity system, it establishes that ritual purification was part of Mosaic law and later Islam. The Quran mentions that restrictions were placed on Bani Israel for their wrongdoing, some of which pertained to purity. Islam maintained the principle of taharah but with significant simplification - wudu, ghusl, and tayammum replacing the more complex Mosaic system. The core principle of approaching worship in a state of purity is confirmed across all revelations.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Musa",
+  "revelation_source": "torah_original",
+  "affects": {
+    "topic": "ritual_purity",
+    "previous_state": "Basic purification practices",
+    "new_state": "Detailed laws of taharah - what makes impure, how to purify, restrictions during impurity"
+  },
+  "source_ids": [
+    "quran:5:6",
+    "quran:4:43"
+  ],
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 5:6 prescribes wudu and ghusl, showing that purification before worship is divinely mandated. Quran 4:43 also mentions purification. While these verses give the Islamic rulings, they establish the principle that was present in earlier revelations. The Mosaic purity system was more elaborate with categories of impurity and purification. Islam simplified while maintaining the core principle that worship requires ritual purity. The Quran mentions that some restrictions on Bani Israel were punitive (4:160), which may have included elaborate purity restrictions.",
+  "ayat_ids": [
+    "5:6",
+    "4:43",
+    "4:160"
+  ]
+}

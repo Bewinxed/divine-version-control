@@ -1,0 +1,54 @@
+{
+  "id": "70:40",
+  "surah_number": 70,
+  "ayah_number": 40,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَلَآ أُقْسِمُ بِرَبِّ ٱلْمَشَـٰرِقِ وَٱلْمَغَـٰرِبِ إِنَّا لَقَـٰدِرُونَ",
+    "arabic_simple": "فَلَآ أُقْسِمُ بِرَبِّ ٱلْمَشَـرِقِ وَٱلْمَغَـرِبِ إِنَّا لَقَـدِرُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "So I swear by the Lord of [all] risings and settings that indeed We are able",
+    "en_pickthall": "But nay! I swear by the Lord of the rising-places and the setting-places of the planets that We verily are Able",
+    "en_yusuf_ali": "Now I do call to witness the Lord of all points in the East and the West that We can certainly-"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 79,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

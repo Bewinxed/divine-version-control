@@ -1,0 +1,29 @@
+{
+  "id": "ashura-fasting",
+  "parent_ids": [
+    "muhammad-v1-merge"
+  ],
+  "branch_id": "main",
+  "title": "Fasting of Ashura Instituted",
+  "description": "When the Prophet Muhammad ﷺ arrived in Madinah, he found the Jews fasting on the 10th of Muharram (Ashura), commemorating the day Allah saved Musa (Moses) and Bani Israel from Pharaoh. The Prophet ﷺ said, 'We have more right to Musa than you,' and commanded the Muslims to fast this day. It was initially obligatory, but after the obligation of Ramadan was revealed in 2 AH, Ashura fasting became voluntary (sunnah mu'akkadah - highly recommended). The Prophet ﷺ later said to fast the 9th along with the 10th to differ from the Jews.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran_and_sunnah",
+  "affects": {
+    "topic": "voluntary_fasting",
+    "previous_state": "No specific fasting days commanded in Islam yet (this was in 1 AH, before Ramadan)",
+    "new_state": "Fasting on 10th Muharram (Ashura) instituted, initially obligatory, later voluntary"
+  },
+  "source_ids": [
+    "hadith:bukhari:2004",
+    "hadith:bukhari:3943",
+    "hadith:muslim:1130",
+    "hadith:muslim:1134"
+  ],
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "Bukhari 2004: Aisha reported that the people used to fast on Ashura before the fasting of Ramadan was made obligatory. And on that day the Ka'bah was covered with a cover. When Allah made the fasting of Ramadan obligatory, Allah's Messenger said, 'Whoever wishes to fast (on Ashura) may do so; and whoever wishes to leave it can do so.' Muslim 1134: Ibn Abbas narrated that when the Prophet fasted on the day of Ashura and ordered it to be fasted, they (the Companions) said, 'O Messenger of Allah, it is a day revered by the Jews and Christians.' The Prophet said, 'When the next year comes - if Allah wills - we will fast on the ninth day (as well).' Ibn Abbas said: 'But the next year did not come before the Messenger of Allah died.' This shows the progression: (1) Initially obligatory (2) Made optional after Ramadan (3) Recommended to fast 9th and 10th to differ from Jews."
+}

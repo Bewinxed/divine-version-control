@@ -1,0 +1,54 @@
+{
+  "id": "17:11",
+  "surah_number": 17,
+  "ayah_number": 11,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَيَدْعُ ٱلْإِنسَـٰنُ بِٱلشَّرِّ دُعَآءَهُۥ بِٱلْخَيْرِ ۖ وَكَانَ ٱلْإِنسَـٰنُ عَجُولًا",
+    "arabic_simple": "وَيَدْعُ ٱلْإِنسَـنُ بِٱلشَّرِّ دُعَآءَهُ بِٱلْخَيْرِ ۖ وَكَانَ ٱلْإِنسَـنُ عَجُولًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And man supplicates for evil [when angry] as he supplicates for good, and man is ever hasty.",
+    "en_pickthall": "Man prayeth for evil as he prayeth for good; for man was ever hasty.",
+    "en_yusuf_ali": "The prayer that man should make for good, he maketh for evil; for man is given to hasty (deeds)."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 50,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "23:7",
+  "surah_number": 23,
+  "ayah_number": 7,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَمَنِ ٱبْتَغَىٰ وَرَآءَ ذَٰلِكَ فَأُو۟لَـٰٓئِكَ هُمُ ٱلْعَادُونَ",
+    "arabic_simple": "فَمَنِ ٱبْتَغَى وَرَآءَ ذَلِكَ فَأُو۟لَـٓئِكَ هُمُ ٱلْعَادُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "But whoever seeks beyond that, then those are the transgressors -",
+    "en_pickthall": "But whoso craveth beyond that, such are transgressors -",
+    "en_yusuf_ali": "But those whose desires exceed those limits are transgressors;-"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 74,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

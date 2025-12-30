@@ -1,0 +1,113 @@
+{
+  "id": "4:59",
+  "surah_number": 4,
+  "ayah_number": 59,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَطِيعُوا۟ ٱللَّهَ وَأَطِيعُوا۟ ٱلرَّسُولَ وَأُو۟لِى ٱلْأَمْرِ مِنكُمْ ۖ فَإِن تَنَـٰزَعْتُمْ فِى شَىْءٍ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ إِن كُنتُمْ تُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ ۚ ذَٰلِكَ خَيْرٌ وَأَحْسَنُ تَأْوِيلًا",
+    "arabic_simple": "يَـٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَطِيعُوا۟ ٱللَّهَ وَأَطِيعُوا۟ ٱلرَّسُولَ وَأُو۟لِى ٱلْأَمْرِ مِنكُمْ ۖ فَإِن تَنَـزَعْتُمْ فِى شَىْءٍ فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ إِن كُنتُمْ تُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ ۚ ذَلِكَ خَيْرٌ وَأَحْسَنُ تَأْوِيلًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "O you who have believed, obey Allāh and obey the Messenger and those in authority among you. And if you disagree over anything, refer it to Allāh and the Messenger, if you should believe in Allāh and the Last Day. That is the best [way] and best in result.",
+    "en_pickthall": "O ye who believe! Obey Allah, and obey the messenger and those of you who are in authority; and if ye have a dispute concerning any matter, refer it to Allah and the messenger if ye are (in truth) believers in Allah and the Last Day. That is better and more seemly in the end.",
+    "en_yusuf_ali": "O ye who believe! Obey Allah, and obey the Messenger, and those charged with authority among you. If ye differ in anything among yourselves, refer it to Allah and His Messenger, if ye do believe in Allah and the Last Day: That is best, and most suitable for final determination."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 92,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "This verse establishes the hierarchy of obedience in Islam. Allah commands obedience to three: (1) Allah - through following the Quran, (2) the Messenger - through following the Sunnah, (3) those in authority (uli al-amr) - scholars and rulers. Note that Allah repeated the command 'obey' for Himself and His Messenger separately, but said 'and those in authority among you' without repeating 'obey' - indicating that obedience to rulers is conditional and derived from obedience to Allah and His Messenger. The scholars differed on who 'uli al-amr' refers to: some say Muslim rulers, others say scholars, most say both. Critically, the verse establishes that if there is disagreement over any matter, it must be referred back to Allah (Quran) and the Messenger (Sunnah) - this is the foundation of Islamic jurisprudence. The condition 'if you believe in Allah and the Last Day' emphasizes this is obligatory for believers. 'That is better and best in result' indicates returning to revelation is superior to all other methods of dispute resolution."
+      },
+      "linguistic_notes": "Ati'u (أَطِيعُوا) means obey. Uli al-amr (أُولِي الْأَمْرِ) literally means 'those possessing authority/command.' Tanaza'tum (تَنَازَعْتُمْ) means you dispute/disagree. Rudduhu (رُدُّوهُ) means return/refer it. Ta'wilan (تَأْوِيلًا) means interpretation/result/outcome. The repetition of 'obey' for Allah and Messenger but not for uli al-amr is grammatically significant.",
+      "key_terms": [
+        "taah",
+        "uli_al_amr",
+        "sunnah",
+        "rujuu_ila_allah_wa_rasul",
+        "sources_of_legislation"
+      ],
+      "themes": [
+        "authority",
+        "obedience",
+        "dispute_resolution",
+        "sources_of_law",
+        "political_theology"
+      ],
+      "related_ayat": [
+        "3:32",
+        "24:54",
+        "33:36",
+        "59:7"
+      ],
+      "scholarly_notes": "This verse is foundational for Islamic political and legal theory. It establishes that: (1) Ultimate sovereignty belongs to Allah, (2) The Messenger's authority is divinely derived, (3) Human authority (rulers/scholars) is conditional and must align with revelation, (4) Quran and Sunnah are the final arbiters in all disputes. The Prophet (ﷺ) said: 'There is no obedience to creation in disobedience to the Creator' - clarifying that obedience to rulers is conditional on their adherence to Islam. The phrase 'among you' (minkum) indicates rulers must be Muslims. Scholars use this verse to derive the principle that all Islamic legislation and dispute resolution must ultimately trace back to Quran and Sunnah. The verse was revealed in the context of military expeditions where some questioned the commanders' decisions."
+    },
+    "source_ids": [
+      "tafsir:ibn_kathir:4:59",
+      "hadith:ahmad:1095",
+      "hadith:bukhari:7257"
+    ]
+  },
+  "core": {
+    "summary": "Obey Allah, obey the Messenger, and obey those in authority among you. When you disagree over anything, refer it to Allah and the Messenger if you truly believe. This is best and has the best outcome.",
+    "category": "aqeedah_and_fiqh",
+    "themes": [
+      "obedience",
+      "authority",
+      "dispute_resolution",
+      "sources_of_law",
+      "belief"
+    ],
+    "key_message": "Hierarchy of authority requires obedience to Allah, His Messenger, and righteous leaders, with all disputes ultimately resolved by returning to Quran and Sunnah."
+  },
+  "commandment": {
+    "has_hukm": true,
+    "commandments": [
+      {
+        "id": "cmd-obey-allah-001",
+        "ayah_id": "4:59",
+        "type": "wajib",
+        "ruling_area": "aqeedah",
+        "command_arabic": "أَطِيعُوا اللَّهَ",
+        "description": "Obligation to obey Allah by following the Quran",
+        "still_applicable": true
+      },
+      {
+        "id": "cmd-obey-messenger-001",
+        "ayah_id": "4:59",
+        "type": "wajib",
+        "ruling_area": "aqeedah",
+        "command_arabic": "وَأَطِيعُوا الرَّسُولَ",
+        "description": "Obligation to obey the Messenger by following the Sunnah",
+        "still_applicable": true
+      },
+      {
+        "id": "cmd-obey-authority-001",
+        "ayah_id": "4:59",
+        "type": "wajib",
+        "ruling_area": "governance",
+        "command_arabic": "وَأُولِي الْأَمْرِ مِنْكُمْ",
+        "description": "Obligation to obey those in authority (Muslim scholars and rulers) as long as they do not command disobedience to Allah",
+        "still_applicable": true
+      },
+      {
+        "id": "cmd-refer-disputes-001",
+        "ayah_id": "4:59",
+        "type": "wajib",
+        "ruling_area": "dispute_resolution",
+        "command_arabic": "فَإِنْ تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ",
+        "description": "Obligation to refer all disputes to Allah (Quran) and the Messenger (Sunnah) for resolution",
+        "still_applicable": true
+      }
+    ],
+    "addressed_to": "believers"
+  }
+}

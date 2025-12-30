@@ -1,0 +1,54 @@
+{
+  "id": "50:28",
+  "surah_number": 50,
+  "ayah_number": 28,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "قَالَ لَا تَخْتَصِمُوا۟ لَدَىَّ وَقَدْ قَدَّمْتُ إِلَيْكُم بِٱلْوَعِيدِ",
+    "arabic_simple": "قَالَ لَا تَخْتَصِمُوا۟ لَدَىَّ وَقَدْ قَدَّمْتُ إِلَيْكُم بِٱلْوَعِيدِ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "[Allāh] will say, \"Do not dispute before Me, while I had already presented to you the threat [i.e., warning].",
+    "en_pickthall": "He saith: Contend not in My presence, when I had already proffered unto you the warning.",
+    "en_yusuf_ali": "He will say: \"Dispute not with each other in My Presence: I had already in advance sent you Warning."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 34,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

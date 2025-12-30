@@ -1,0 +1,226 @@
+{
+  "id": "rev-salman-farsi",
+  "title": "Revelation Events Related to Salman al-Farsi",
+  "description": "Quranic verses and revelation contexts related to Salman al-Farsi (Salman the Persian), who journeyed from Persia seeking truth and became one of the most learned companions.",
+
+  "companion": {
+    "name": "Salman al-Farsi",
+    "name_arabic": "سلمان الفارسي",
+    "also_known_as": ["Salman al-Muhammadi", "Salman the Persian", "Salman the Seeker"],
+    "origin": "Persia (modern-day Iran)",
+    "original_religion": "Zoroastrian, then Christian, then Islam",
+    "significance": "Traveled for years seeking truth, suggested digging the trench at Khandaq, highly learned companion, first to translate Quran into Persian, known for his wisdom and knowledge of previous scriptures",
+    "title_from_prophet": "The Prophet said: 'Salman is from us, Ahl al-Bayt (the household)' - an exceptional honor"
+  },
+
+  "remarkable_journey": {
+    "summary": "Salman's journey to Islam spanned decades and continents, moving from Zoroastrianism in Persia, to Christianity under various monks, being betrayed and sold into slavery, until finally meeting Prophet Muhammad in Madinah.",
+    "duration": "Approximately 30+ years of searching for truth",
+    "challenges": "Betrayal, slavery, hardship, travel across vast distances",
+    "outcome": "Found the final Prophet and completed his lifelong quest for truth"
+  },
+
+  "related_revelation_contexts": [
+    {
+      "theme": "Battle of the Trench (Khandaq)",
+      "ayah_ids": ["33:9-27"],
+
+      "event": "The Trench Strategy",
+      "event_arabic": "استراتيجية الخندق",
+
+      "date": {
+        "hijri": "Shawwal, 5 AH",
+        "gregorian": "March 627 CE",
+        "precision": "month_known"
+      },
+
+      "location": "Madinah",
+
+      "context": "When the Confederate armies (Quraysh and allied tribes, ~10,000 warriors) marched on Madinah, Salman al-Farsi suggested a Persian military tactic: digging a defensive trench around the exposed parts of the city. This was unprecedented in Arabian warfare. The strategy succeeded in keeping the enemy at bay during the siege.",
+
+      "ayah_text": {
+        "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱذْكُرُوا۟ نِعْمَةَ ٱللَّهِ عَلَيْكُمْ إِذْ جَآءَتْكُمْ جُنُودٌۭ فَأَرْسَلْنَا عَلَيْهِمْ رِيحًۭا وَجُنُودًۭا لَّمْ تَرَوْهَا ۚ وَكَانَ ٱللَّهُ بِمَا تَعْمَلُونَ بَصِيرًا",
+        "transliteration": "Ya ayyuha allatheena amanoo othkuroo niAAmata Allahi AAalaykum ith jaatkum junoodun faarsalna AAalayhim reehan wajunoodan lam tarawha wakana Allahu bima taAAmaloona baseeran",
+        "translation_sahih": "O you who have believed, remember the favor of Allah upon you when armies came to [attack] you and We sent upon them a wind and armies [of angels] you did not see. And ever is Allah, of what you do, Seeing."
+      },
+
+      "salman_role": {
+        "suggestion": "O Messenger of Allah, in Persia when we feared an attack of cavalry, we would surround ourselves with a trench, so let us dig a trench about us now.",
+        "prophet_response": "The Prophet accepted this suggestion and the Muslims dug the trench",
+        "enemy_reaction": "When Abu Sufyan, the leader of the Makkan disbelievers, saw the ditch, he said, 'This strategy has not been employed by the Arabs before.'"
+      },
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Various authentic sources",
+          "text": "Salman advised: 'O Messenger of Allah, in Persia when we feared an attack of cavalry, we would surround ourselves with a trench, so let us dig a trench about us now.' The Prophet accepted his advice.",
+          "url": "https://www.islamweb.net/en/fatwa/384112/salman-al-farisis-advise-to-dig-the-trench"
+        },
+        {
+          "type": "tafsir",
+          "reference": "Tafsir on Surah Al-Ahzab 33:9",
+          "text": "Allah says in the Quran about this battle: 'O you who have believed, remember the favor of Allah upon you when armies came to [attack] you and We sent upon them a wind and armies [of angels] you did not see.'",
+          "url": "https://quran.com/33:9/tafsirs"
+        }
+      ],
+
+      "significance": "Salman's strategic knowledge from his Persian background directly contributed to one of the most important defensive victories in early Islamic history. The entire Surah Al-Ahzab deals with this battle and its aftermath.",
+
+      "scholarly_notes": "The trench (khandaq) was approximately 5 km long and took 6 days to dig. During the digging, the Prophet and Salman shared a cloak as they had no other. This battle is also called the Battle of Ahzab (the Confederates)."
+    },
+
+    {
+      "theme": "Prophecies During Trench Digging",
+      "related_ayah": "3:26",
+
+      "event": "Prophecies of Future Conquests",
+      "event_arabic": "نبوءات الفتوحات المستقبلية",
+
+      "context": "During the digging of the trench, the Prophet struck a rock that emitted sparks. With each strike, he prophesied future Islamic conquests of Persia, Rome, and Yemen. The hypocrites mocked these prophecies. Allah revealed verse 3:26 in this context.",
+
+      "ayah_text": {
+        "arabic": "قُلِ ٱللَّهُمَّ مَٰلِكَ ٱلْمُلْكِ تُؤْتِى ٱلْمُلْكَ مَن تَشَآءُ وَتَنزِعُ ٱلْمُلْكَ مِمَّن تَشَآءُ وَتُعِزُّ مَن تَشَآءُ وَتُذِلُّ مَن تَشَآءُ ۖ بِيَدِكَ ٱلْخَيْرُ ۖ إِنَّكَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌۭ",
+        "transliteration": "Quli allahumma malika almulki tu/tee almulka man tashao watanziAAu almulka mimman tashao watuAAizzu man tashao watuthillu man tashao biyadika alkhayru innaka AAala kulli shayin qadeerun",
+        "translation_sahih": "Say, 'O Allah, Owner of Sovereignty, You give sovereignty to whom You will and You take sovereignty away from whom You will. You honor whom You will and You humble whom You will. In Your hand is [all] good. Indeed, You are over all things competent.'"
+      },
+
+      "connection_to_salman": "When the hypocrites ridiculed the Prophet's prophecies during the digging (while Muslims were under siege and in danger), Allah revealed this verse affirming that sovereignty belongs to Allah alone. Salman, having witnessed the fall of empires in his travels, understood this deeply. The prophecy about Persia directly concerned his homeland.",
+
+      "fulfillment": "All three prophecies came true within decades - Persia and Byzantine territories were conquered during the Rashidun Caliphate, fulfilling what seemed impossible during the siege.",
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Various collections",
+          "text": "When the hypocrites of Madinah heard about the Prophet's prophecies during the digging, they ridiculed the Muslims. It was in answer to these people that Allah revealed verse 3:26.",
+          "url": "https://quran.com/en/3:26/tafsirs/en-tafsir-maarif-ul-quran"
+        }
+      ],
+
+      "significance": "This verse affirmed Allah's power over kingdoms during a time when Muslims were besieged and weak. For Salman, it meant his beloved Persia would enter Islam."
+    },
+
+    {
+      "theme": "Brotherhood Beyond Race",
+      "ayah_ids": ["49:13"],
+
+      "event": "Superiority is in Taqwa, Not Ethnicity",
+      "event_arabic": "الفضل بالتقوى لا بالعرق",
+
+      "context": "When someone spoke disparagingly about Salman being Persian (non-Arab), the Prophet Muhammad recited verse 49:13, establishing that the most noble in Allah's sight is the most righteous, not the most Arab or from any particular race.",
+
+      "ayah_text": {
+        "arabic": "يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍۢ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًۭا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌۭ",
+        "transliteration": "Ya ayyuha alnnasu inna khalaqnakum min thakarin wao-ntha wajaAAalnakum shuAAooban waqaba-ila litaAAarafoo inna akramakum AAinda Allahi atqakum inna Allaha AAaleemun khabeerun",
+        "translation_sahih": "O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allah is the most righteous of you. Indeed, Allah is Knowing and Acquainted."
+      },
+
+      "connection_to_salman": "Salman, being Persian in an Arab society, faced some discrimination. When someone spoke with contempt about Salman being Persian, Prophet Muhammad recited verse 13 from Surah Al-Hujurat, which highlights that superiority is based on faith, virtue and righteousness rather than ethnic boundaries.",
+
+      "prophet_statement": "The Prophet said: 'Salman is from us, Ahl al-Bayt (the household)' - an extraordinary honor placing a Persian convert on the same level as the Prophet's own family.",
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Various authentic sources",
+          "text": "When someone disparaged Salman for being Persian, the Prophet recited this verse and declared: 'Salman is from us, Ahl al-Bayt.'",
+          "grading": "authentic tradition"
+        }
+      ],
+
+      "significance": "This establishes the universal nature of Islam and that ethnicity, race, or tribal affiliation mean nothing before Allah. Only taqwa (God-consciousness) matters."
+    },
+
+    {
+      "theme": "If You Turn Back, Allah Will Replace You",
+      "ayah_ids": ["47:38"],
+
+      "event": "Warning Against Turning Away",
+      "event_arabic": "تحذير من الإعراض عن الدين",
+
+      "context": "According to some commentators, the last part of verse 47:38 was revealed in direct reference to Salman al-Farsi, indicating that if the Arabs turn away from Islam, Allah will bring another people who will not be like them.",
+
+      "ayah_text": {
+        "arabic": "هَٰٓأَنتُمْ هَٰٓؤُلَآءِ تُدْعَوْنَ لِتُنفِقُوا۟ فِى سَبِيلِ ٱللَّهِ فَمِنكُم مَّن يَبْخَلُ ۖ وَمَن يَبْخَلْ فَإِنَّمَا يَبْخَلُ عَن نَّفْسِهِۦ ۚ وَٱللَّهُ ٱلْغَنِىُّ وَأَنتُمُ ٱلْفُقَرَآءُ ۚ وَإِن تَتَوَلَّوْا۟ يَسْتَبْدِلْ قَوْمًا غَيْرَكُمْ ثُمَّ لَا يَكُونُوٓا۟ أَمْثَٰلَكُم",
+        "transliteration": "Ha antum haola-i tudAAawna litunfiqoo fee sabeeli Allahi faminkum man yabkhalu waman yabkhal fa-innama yabkhalu AAan nafsihi waAllahu alghaniyyu waantumu alfuqarao wa-in tatawallaw yastabdil qawman ghayrakum thumma la yakoonoo amthalakum",
+        "translation_sahih": "Here you are - those invited to spend in the cause of Allah - but among you are those who withhold [out of greed]. And whoever withholds only withholds [benefit] from himself. And Allah is the Free of need, while you are the needy. And if you turn away, He will replace you with another people; then they will not be the likes of you."
+      },
+
+      "connection_to_salman": "According to some commentators of the Holy Quran, the last part of verse 38 of Surah Muhammad was revealed in direct reference to Salman, suggesting that people like Salman (non-Arabs who embrace Islam wholeheartedly) could replace Arabs if they turn away from faith.",
+
+      "historical_context": "Some companions asked the Prophet who these 'other people' would be. The Prophet placed his hand on Salman's shoulder and said words to the effect that they would be like this man and his people (Persians).",
+
+      "sources": [
+        {
+          "type": "tafsir",
+          "reference": "Various classical tafsirs",
+          "text": "Some commentators state that verse 47:38 was revealed regarding Salman and the Persians.",
+          "url": "https://qurangallery.app/topics/battle-of-the-trench-khandaq-ahzab-quran"
+        }
+      ],
+
+      "significance": "This shows that Islam is universal and not limited to Arabs. Salman represented the non-Arab Muslims who would carry Islam after the companions. Indeed, some of the greatest Islamic scholars were Persian (like Imam Bukhari, Imam Muslim, al-Ghazali, etc.)."
+    },
+
+    {
+      "theme": "First Translation of the Quran",
+      "significance": "Linguistic Bridge",
+
+      "event": "Translation into Persian",
+      "event_arabic": "ترجمة القرآن إلى الفارسية",
+
+      "context": "During the lifetime of the Prophet, Salman al-Farsi translated the Quran into Persian. He was the first person to translate the Quran into a foreign language. This became significant because Salman was an expert of Divine scriptures at that time.",
+
+      "importance": "This made the Quran accessible to Persian-speaking peoples and established the precedent for translating the Quran to spread its message, while maintaining that the Arabic Quran is the revealed word.",
+
+      "connection_to_revelation": "Salman's deep knowledge of previous scriptures (Torah, Gospel) and languages enabled him to understand the Quran's connection to and fulfillment of previous revelations.",
+
+      "sources": [
+        {
+          "type": "historical",
+          "reference": "Classical Islamic sources",
+          "text": "Salman al-Farsi was the first to translate portions of the Quran into Persian during the Prophet's lifetime."
+        }
+      ]
+    }
+  ],
+
+  "salman_characteristics": {
+    "seeking_knowledge": "Spent 30+ years searching for truth across continents",
+    "previous_scriptures": "Expert in Torah and Gospel, studied under Christian monks",
+    "strategic_wisdom": "Provided the trench strategy that saved Madinah",
+    "humility": "Despite his knowledge and honor, remained humble",
+    "universality": "Represented Islam's universality beyond Arab culture",
+    "loyalty": "Remained enslaved patiently until Muslims could purchase his freedom"
+  },
+
+  "prophet_statements_about_salman": [
+    "'Salman is from us, Ahl al-Bayt (the household)' - placing him with the Prophet's family",
+    "'If faith were suspended in the Pleiades, men from Persia would reach it' - indicating Persian contribution to Islam",
+    "Accepted his strategic advice for the Battle of the Trench without hesitation"
+  ],
+
+  "salman_legacy": {
+    "bridge": "Bridge between Islamic revelation and previous scriptures",
+    "universality": "Living proof of Islam's universal message",
+    "knowledge": "Contributed deep understanding of previous religions to Islamic scholarship",
+    "strategy": "Provided crucial military innovation that changed Islamic history",
+    "translation": "Pioneered making Quran accessible to non-Arabic speakers"
+  },
+
+  "scholarly_sources": [
+    "Sahih al-Bukhari",
+    "Sirah literature on the Battle of Khandaq",
+    "Tafsir Ibn Kathir - Surah Al-Ahzab, Muhammad, Al-Hujurat",
+    "Tafsir al-Tabari",
+    "Biographical works on Salman al-Farsi",
+    "Works on early Islamic conquests"
+  ],
+
+  "note": "Salman al-Farsi represents the universal message of Islam and the value of diverse knowledge and backgrounds in the Muslim community. His story from Zoroastrian Persia to becoming 'from Ahl al-Bayt' demonstrates Islam's power to transcend all ethnic and cultural boundaries.",
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "status": "complete",
+  "verified": true
+}

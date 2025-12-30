@@ -1,0 +1,112 @@
+{
+  "id": "96:3",
+  "surah_number": 96,
+  "ayah_number": 3,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ",
+    "arabic_simple": "ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Recite, and your Lord is the most Generous -",
+    "en_pickthall": "Read: And thy Lord is the Most Bounteous,",
+    "en_yusuf_ali": "Proclaim! And thy Lord is Most Bountiful,-"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 1,
+    "asbab_al_nuzul": "Part of the first revelation in Cave Hira. Revealed as continuation of the initial divine command.",
+    "historical_context": "Third verse of the first revelation. Emphasizes Allah's generosity and the importance of reading/reciting in His name.",
+    "revelation_date": "Ramadan, 610 CE (likely last 10 nights, possibly 21st or 27th)",
+    "revelation_event": "rev-first-iqra",
+    "asbab_source_ids": [
+      "bukhari:3",
+      "bukhari:4953",
+      "muslim:160"
+    ]
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "Allah repeats the command 'Iqra' (Read/Recite) a second time, but now with added encouragement and motivation. The first command was accompanied by mentioning Allah as Creator; this second command is accompanied by mentioning His generosity - 'and your Lord is the Most Generous' (al-Akram). This teaches that the path of knowledge and reading is a path of divine generosity and blessing. Al-Akram is the superlative form, meaning 'the Most Generous,' 'the Most Noble,' 'the Most Bountiful.' Allah's generosity is seen in that He teaches His servants, reveals His knowledge to them, and does not leave them in ignorance. The repetition of the command also reflects what happened in the cave - Jibreel commanded three times before the revelation was completed.",
+        "al_tabari": "When Allah says 'Read, and your Lord is the Most Generous,' He is encouraging His Prophet and giving him confidence. As if to say: Read and do not fear, for your Lord is generous and will not burden you beyond your capacity. He is the Most Generous who gives abundantly without being asked, who teaches without withholding, who guides His creation to what benefits them. This attribute 'al-Akram' is specifically mentioned to remove any hesitation - the Prophet initially said 'I cannot read,' but Allah reassures that His generosity will enable what seems impossible. This is the nature of divine teaching: Allah grants ability along with the command.",
+        "al_qurtubi": "The coupling of the command to read with the attribute of divine generosity (al-Akram) establishes a profound principle: seeking knowledge is seeking Allah's generosity, for knowledge is among the greatest of His gifts. The scholars noted that Allah began His revelation by describing Himself as Creator (Rabb) and as Most Generous (Akram) - the former establishes His right to command, the latter His willingness to give. Generosity here encompasses: teaching humanity what they didn't know, revealing the Quran, sending prophets, creating the means of knowledge (intellect, senses, language), and accepting the worship and obedience of His servants despite His having no need of them."
+      },
+      "linguistic_notes": "The verb 'iqra' is repeated from verse 1, maintaining the imperative mood. The particle 'wa' (and) before 'rabbuka' (your Lord) can indicate a circumstantial clause: 'Read, while/knowing that your Lord is the Most Generous.' Al-Akram (الأَكْرَمُ) is the superlative form (af'al pattern) of karim (generous/noble), meaning 'the most generous,' 'the most noble,' 'the most honored.' This superlative form indicates that Allah's generosity is absolute and unlimited - no one is more generous than Him. The repetition of 'rabbuka' (your Lord) maintains the personal, intimate relationship between Allah and His servant, while shifting from His creative power (verse 1) to His generous nature (verse 3).",
+      "key_terms": [
+        {
+          "arabic": "الأَكْرَمُ",
+          "transliteration": "Al-Akram",
+          "meaning": "The Most Generous, The Most Noble, The Most Bountiful",
+          "significance": "A divine attribute emphasizing Allah's unlimited generosity in teaching, giving, and blessing His creation. The mention of this attribute alongside the command to read establishes that knowledge-seeking is an act of receiving divine generosity."
+        },
+        {
+          "arabic": "رَبُّكَ",
+          "transliteration": "Rabbuka",
+          "meaning": "Your Lord",
+          "significance": "Repeated from verse 1, maintaining the personal relationship and now associated with divine generosity rather than just creative power. The Lord who created you is also the Most Generous who teaches you."
+        }
+      ],
+      "themes": [
+        "divine_generosity",
+        "encouragement",
+        "knowledge_as_divine_gift",
+        "names_and_attributes_of_Allah",
+        "divine_pedagogy",
+        "reassurance"
+      ],
+      "related_ayat": [
+        "55:1-4",
+        "2:31",
+        "16:78",
+        "17:70",
+        "27:40",
+        "82:6"
+      ],
+      "scholarly_notes": "This verse represents a beautiful moment in the first revelation - after the initial command (verse 1) and reminder of human origin (verse 2), Allah now encourages and reassures. The shift from 'created' to 'most generous' shows divine pedagogy: first establish authority through creation, then encourage through generosity. The scholars noted that 'al-Akram' encompasses multiple dimensions: (1) generosity in giving knowledge freely, (2) nobility in not reproaching the ignorant, (3) honor bestowed upon students of knowledge, (4) bountifulness in multiplying the reward for seeking knowledge. Ibn Abbas said this attribute means 'the one who gives before being asked and gives more than is deserved.' In the context of the first revelation, this reassured the Prophet ﷺ who was overwhelmed and fearful - your Lord who commands you is generous and will support you. The repetition of 'iqra' here is not redundant but represents the actual event: Jibreel commanded three times, each time pressing the Prophet, before the full revelation came. This shows that even prophetic reception of revelation required process and effort, though ultimately enabled by divine generosity.",
+      "source_ids": [
+        "bukhari:3",
+        "bukhari:4953",
+        "muslim:160",
+        "tafsir:ibn_kathir:96:3",
+        "tafsir:al_tabari:96:3",
+        "tafsir:al_qurtubi:96:3"
+      ]
+    },
+    "core": {
+      "summary": "The command to read is repeated with encouragement - your Lord is the Most Generous (al-Akram), who gives knowledge freely and abundantly.",
+      "category": "aqeedah",
+      "themes": [
+        "divine_generosity",
+        "knowledge",
+        "encouragement",
+        "Allah_attributes"
+      ],
+      "key_message": "Seeking knowledge is seeking Allah's generosity - He is the Most Generous who teaches humanity and gives abundantly."
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam",
+    "abrogates": null,
+    "abrogated_by": null,
+    "notes": null
+  },
+  "related_ayat": [
+    "55:1-4",
+    "2:31",
+    "16:78",
+    "17:70"
+  ],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete"
+}

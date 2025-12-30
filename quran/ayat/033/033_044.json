@@ -1,0 +1,54 @@
+{
+  "id": "33:44",
+  "surah_number": 33,
+  "ayah_number": 44,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "تَحِيَّتُهُمْ يَوْمَ يَلْقَوْنَهُۥ سَلَـٰمٌ ۚ وَأَعَدَّ لَهُمْ أَجْرًا كَرِيمًا",
+    "arabic_simple": "تَحِيَّتُهُمْ يَوْمَ يَلْقَوْنَهُ سَلَـمٌ ۚ وَأَعَدَّ لَهُمْ أَجْرًا كَرِيمًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Their greeting the Day they meet Him will be, \"Peace.\" And He has prepared for them a noble reward.",
+    "en_pickthall": "Their salutation on the day when they shall meet Him will be: Peace. And He hath prepared for them a goodly recompense.",
+    "en_yusuf_ali": "Their salutation on the Day they meet Him will be \"Peace!\"; and He has prepared for them a generous Reward."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 90,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

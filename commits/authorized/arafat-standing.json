@@ -1,0 +1,75 @@
+{
+  "id": "arafat-standing",
+  "parent_ids": [
+    "hajj-origins"
+  ],
+  "branch_id": "main",
+  "title": "Wuquf at Arafat - The Essential Pillar of Hajj",
+  "description": "Allah legislated the standing at Arafat (wuquf) as the absolute essential pillar (rukn) of Hajj, such that the Prophet ﷺ declared: 'Hajj is Arafat' (Tirmidhi 2975, authenticated). On the 9th day of Dhul Hijjah (Yawm Arafah), pilgrims gather on the plain of Arafat from noon until sunset, standing before Allah in worship, supplication, and remembrance. This gathering represents the Day of Judgment - millions standing together regardless of race, wealth, or status, wearing simple white garments, crying out to their Lord for forgiveness. It is a day of immense mercy when Allah descends to the lowest heaven (in a manner befitting His majesty) and boasts about His servants to the angels. The Prophet ﷺ said: 'There is no day on which Allah frees more people from the Fire than the Day of Arafat' (Muslim 1348). Any pilgrim who misses the standing at Arafat during the prescribed time has missed Hajj entirely, regardless of performing all other rites. After sunset, pilgrims depart for Muzdalifah, following the Sunnah of departing calmly with tranquility (sakinah). This rite recalls Adam and Hawwa's reunion after their descent from Paradise, and represents humanity's collective standing before the Divine.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "hajj_essential_pillar",
+    "previous_state": "Hajj rites existed from Ibrahim but during jahiliyyah, Quraysh arrogantly refused to stand at Arafat with other people, stopping at Muzdalifah instead",
+    "new_state": "Standing at Arafat made the absolute rukn (pillar) of Hajj - from noon to sunset on 9th Dhul Hijjah. Missing it invalidates Hajj. Equality enforced - all pilgrims must stand at Arafat together."
+  },
+  "arafat_details": {
+    "timing": {
+      "date": "9th day of Dhul Hijjah - called Yawm Arafah (Day of Arafat)",
+      "start_time": "After zawwal (when sun passes zenith/noon) on 9th Dhul Hijjah",
+      "end_time": "Sunset on 9th Dhul Hijjah",
+      "duration": "Approximately 6-7 hours from noon to sunset",
+      "critical_requirement": "Must be present at Arafat for at least a moment during this time period, preferably standing during daylight and remaining until sunset"
+    },
+    "location": {
+      "plain_of_arafat": "Large plain approximately 20 km east of Makkah",
+      "boundaries": "The entire plain of Arafat is valid for standing - no specific spot required",
+      "jabal_al_rahmah": "The Mount of Mercy (small hill in Arafat) - the Prophet ﷺ stood here but it is not required. The entire plain is Arafat.",
+      "masjid_namirah": "The mosque at Arafat where the Imam delivers the khutbah and leads combined Dhuhr-Asr prayer",
+      "valley_of_uranah": "Small valley at the edge of Arafat - NOT part of Arafat boundaries, must not stand there"
+    },
+    "acts_of_worship": {
+      "dhuhr_asr_combined": "Pray Dhuhr and Asr combined and shortened (qasr) at Dhuhr time, with one adhan and two iqamas",
+      "standing_facing_qibla": "Stand facing the Ka'bah direction if possible, though not required",
+      "dua_dhikr": "Engage in intense du'a, dhikr, seeking forgiveness, crying to Allah. The best du'a is the du'a of Arafat.",
+      "raising_hands": "Raise hands in supplication - a time when du'a is most accepted",
+      "humility_weeping": "Display complete humility, broken-heartedness, and neediness before Allah",
+      "avoid_worldly_talk": "Avoid wasting time in idle conversation - this is the greatest opportunity for forgiveness"
+    },
+    "prophetic_teaching": {
+      "hajj_is_arafat": "The Prophet ﷺ said: 'Hajj is Arafat, Hajj is Arafat, Hajj is Arafat. Whoever reaches the night of Jam' (Muzdalifah) before Fajr, his Hajj is complete.' (Tirmidhi 2975, Nasai, authenticated)",
+      "best_dua": "The Prophet ﷺ said: 'The best supplication is the supplication on the Day of Arafat, and the best of what I and the prophets before me have said is: La ilaha illallahu wahdahu la shareeka lah, lahul-mulku wa lahul-hamdu wa huwa ala kulli shay'in qadeer (None has the right to be worshiped but Allah alone, without partner. To Him belongs dominion and praise, and He has power over all things).' (Tirmidhi 3585, Malik)",
+      "most_freed_from_fire": "The Prophet ﷺ said: 'There is no day on which Allah frees more people from the Fire than the Day of Arafat. He draws near and then boasts about them to the angels, saying: \"What do these people want?\"' (Muslim 1348)",
+      "devils_humiliation": "The Prophet ﷺ said: 'Satan is never seen more humiliated, more defeated, more despicable, and more angry than on the Day of Arafat, because of the mercy that descends and Allah's forgiveness of major sins.' (Muwatta Malik)"
+    },
+    "departure": {
+      "after_sunset": "Depart for Muzdalifah only after complete sunset - leaving before invalidates this rukn",
+      "with_sakinah": "Travel calmly with tranquility, not rushing dangerously. The Prophet ﷺ said: 'O people, calmness, calmness!' when people rushed.",
+      "destination": "Proceed directly to Muzdalifah for the night, praying Maghrib and Isha there (combined and shortened)"
+    },
+    "spiritual_significance": "Arafat represents the gathering on Judgment Day - all of humanity standing before Allah, equal in their need for His mercy. It is a day of new beginnings, wiping clean the slate of sins. The Prophet ﷺ said whoever performs Hajj properly 'will return as on the day his mother gave birth to him' - sinless."
+  },
+  "ayat_ids": [
+    "2:198",
+    "2:199"
+  ],
+  "source_ids": [
+    "quran:2:198",
+    "quran:2:199",
+    "hadith:muslim:1348",
+    "hadith:muslim:1218",
+    "hadith:tirmidhi:2975",
+    "hadith:tirmidhi:3585",
+    "hadith:nasai:3016",
+    "hadith:abu_dawud:1949",
+    "hadith:ibn_majah:3014",
+    "hadith:malik:muwatta:hajj"
+  ],
+  "created_at": "2025-12-29T15:30:00Z",
+  "updated_at": "2025-12-29T15:30:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:198: 'There is no blame upon you for seeking bounty from your Lord [during Hajj]. But when you depart from Arafat, remember Allah at al-Mash'ar al-Haram [Muzdalifah]. And remember Him, as He has guided you, for indeed, you were before that among those astray.' Quran 2:199: 'Then depart from the place from where [all] the people depart and ask forgiveness of Allah. Indeed, Allah is Forgiving and Merciful.' This verse corrected the jahiliyyah practice where Quraysh (al-Hums) would arrogantly not go to Arafat with the rest of the people, instead staying at Muzdalifah. Allah commanded them to 'depart from where the people depart' - meaning go to Arafat like everyone else. Hadith (Tirmidhi 2975, graded sahih): 'Hajj is Arafat. Whoever reaches the night of Jam' (i.e., reaches Muzdalifah) before the rising of Fajr, then he has caught Hajj.' This establishes Arafat as the essential pillar. Hadith (Muslim 1348): 'There is no day on which Allah frees more people from the Fire than the Day of Arafat. He draws near and then boasts about them to the angels, saying: \"What do these people want?\"' Hadith (Tirmidhi 3585): The best du'a is the du'a of Arafat, and the best statement is 'La ilaha illallah wahdahu la shareeka lah...' Hadith (Muslim 1218 - Jabir's Hajj narration): Details the Prophet's standing at Arafat - he stood near the rocks at Mount of Mercy, faced the qibla, continuously made du'a and dhikr with raised hands from after Dhuhr until sunset, then departed after full sunset to Muzdalifah with calmness. Historical context: This was the place where Adam and Hawwa met after being separated upon descent from Paradise. The Day of Arafat for non-pilgrims is also blessed - fasting on this day expiates sins of two years (previous and coming year) - Muslim 1162."
+}

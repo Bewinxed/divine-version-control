@@ -1,0 +1,54 @@
+{
+  "id": "56:57",
+  "surah_number": 56,
+  "ayah_number": 57,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "نَحْنُ خَلَقْنَـٰكُمْ فَلَوْلَا تُصَدِّقُونَ",
+    "arabic_simple": "نَحْنُ خَلَقْنَـكُمْ فَلَوْلَا تُصَدِّقُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "We have created you, so why do you not believe?",
+    "en_pickthall": "We created you. Will ye then admit the truth?",
+    "en_yusuf_ali": "It is We Who have created you: why will ye not witness the Truth?"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 46,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

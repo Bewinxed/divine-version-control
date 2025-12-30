@@ -1,0 +1,157 @@
+{
+  "id": "rev-abu-lahab-curse",
+  "ayah_ids": ["111:1", "111:2", "111:3", "111:4", "111:5"],
+
+  "event": "Curse of Abu Lahab and His Wife",
+  "event_arabic": "لعنة أبي لهب وزوجته",
+
+  "date": {
+    "hijri": "Early Makkan period, after revelation of 26:214",
+    "gregorian": "Approximately 613 CE",
+    "precision": "year_estimate"
+  },
+
+  "location": "Mount Safa, Makkah",
+
+  "context": "When the verse 'And warn your tribe of near-kindred' (26:214) was revealed, the Prophet Muhammad was commanded to publicly warn his close relatives. He ascended Mount Safa and called out to the various clans of Quraysh using the traditional warning cry used when danger approached. The people of Makkah, including all the tribes of Quraysh, gathered expecting urgent news. The Prophet asked them: 'If I told you that there is an enemy cavalry in the valley intending to attack you, would you believe me?' They all responded: 'Yes, for we have not found you telling anything other than the truth.' He then said: 'I am a warner to you in face of a terrific punishment.' Instead of heeding the warning, his uncle Abu Lahab immediately responded with hostility, saying: 'May you perish (tabban laka)! Is it for this that you have gathered us?' In response to this rejection and curse from his own uncle, Allah immediately revealed Surah Al-Masad, declaring Abu Lahab's doom and that of his wife who supported him in enmity against the Prophet.",
+
+  "triggered_by": "Abu Lahab's hostile rejection and curse upon the Prophet during the public warning at Mount Safa",
+
+  "key_figures": [
+    "Prophet Muhammad (peace be upon him)",
+    "Abu Lahab (Abd al-Uzza ibn Abd al-Muttalib) - paternal uncle of the Prophet and fierce enemy",
+    "Umm Jamil (Arwah bint Harb) - wife of Abu Lahab, sister of Abu Sufyan, carrier of slander"
+  ],
+
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari",
+      "text": "When the verse 'And warn your tribe of near-kindred' (26:214) was revealed, the Prophet ascended Safa and started calling, 'O Bani Fihr! O Bani Adi!' addressing various tribes of Quraish till they were assembled. Those who could not come themselves, sent their messengers. Abu Lahab and other people from Quraish came. The Prophet said, 'Suppose I told you that there is an enemy cavalry in the valley intending to attack you, would you believe me?' They said, 'Yes, for we have not found you telling anything other than the truth.' He then said, 'I am a warner to you in face of a terrific punishment.' Abu Lahab said: 'May your hands perish all this day (tabban laka). Is it for this that you have gathered us?' Then Allah revealed: 'Perish the hands of Abu Lahab and perish he!'"
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim",
+      "text": "Contains the same narration with slight variations, confirming the context."
+    },
+    {
+      "type": "tafsir",
+      "reference": "Tafsir Ibn Kathir",
+      "url": "https://quran.com/111:4/tafsirs/en-tafisr-ibn-kathir",
+      "text": "Explains that Abu Lahab used to often cause harm to the Messenger of Allah. He hated and scorned him and his religion."
+    }
+  ],
+
+  "quranic_verses": {
+    "111:1": "May the hands of Abu Lahab be ruined, and ruined is he.",
+    "111:2": "His wealth will not avail him or that which he gained.",
+    "111:3": "He will [enter to] burn in a Fire of [blazing] flame",
+    "111:4": "And his wife [as well] - the carrier of firewood.",
+    "111:5": "Around her neck is a rope of [twisted] fiber."
+  },
+
+  "abu_lahab_identity": {
+    "real_name": "Abd al-Uzza ibn Abd al-Muttalib",
+    "nickname_meaning": "Abu Lahab means 'Father of Flame' - referring to his ruddy, glowing complexion",
+    "relationship": "Paternal uncle of the Prophet Muhammad - son of Abd al-Muttalib",
+    "polytheistic_name": "The Quran avoided using his real name 'Abd al-Uzza' (slave of the idol Uzza)",
+    "nickname_significance": "His kunyat (Abu Lahab - Father of Flame) ironically foreshadowed his fate in the flames of Hell",
+    "status": "One of the leading men of Quraysh, wealthy and influential",
+    "character": "Known for his intense hatred of Islam and constant harm to the Prophet"
+  },
+
+  "abu_lahab_enmity": {
+    "constant_harassment": "He would follow the Prophet wherever he went to contradict him and turn people away from Islam",
+    "public_humiliation": "He would throw stones and filth at the Prophet",
+    "family_pressure": "He pressured his two sons to divorce the Prophet's daughters Ruqayyah and Umm Kulthum after the Prophet declared his message",
+    "economic_boycott": "Participated in the brutal boycott of Banu Hashim",
+    "death_circumstances": "Died of a malignant pustule (a terrible disease) shortly after the Battle of Badr, abandoned by his own family who feared contagion"
+  },
+
+  "umm_jamil_identity": {
+    "name": "Arwah bint Harb ibn Umayyah",
+    "relationship": "Sister of Abu Sufyan ibn Harb (who later became Muslim)",
+    "status": "One of the leading noble women of Quraysh",
+    "character": "Supported her husband in opposing the Prophet and actively participated in harming him"
+  },
+
+  "umm_jamil_actions": {
+    "interpretation_1": "Physical harm - She used to strew thorns and sharp objects at the Prophet's door at night so he would step on them",
+    "interpretation_2": "Slander and gossip - She carried evil tales and slander from one person to another to create hatred between people (the 'firewood' being metaphorical fuel for discord)",
+    "interpretation_3": "Material opposition - She used to wear an expensive pearl necklace and boast she would spend its worth in opposing the Prophet",
+    "scholarly_views": [
+      "Abdullah ibn Abbas: She strewed thorns at the Prophet's door",
+      "Qatadah, Ikrimah, Hasan Basri, Mujahid: She carried slander and gossip",
+      "Sa'id ibn al-Musayyib: She wore expensive jewelry and vowed to spend it against Islam"
+    ]
+  },
+
+  "umm_jamil_reaction": {
+    "when_surah_revealed": "When she heard that a surah was revealed cursing her and her husband",
+    "came_to_kaaba": "She came out wailing with a stone in her hand, looking for the Prophet",
+    "found_abu_bakr": "The Prophet was sitting in the Masjid al-Haram with Abu Bakr",
+    "miracle": "Despite her rage, Allah prevented her from seeing the Prophet although he was right there",
+    "spoke_to_abu_bakr": "She said to Abu Bakr: 'I hear that your companion has satirized me.' Abu Bakr replied: 'No, by the Lord of this house, he has not satirized you.'",
+    "left_without_seeing": "She left, still unable to see the Prophet who was sitting there",
+    "abu_bakr_worried": "Abu Bakr said: 'O Messenger of Allah! She is coming and I fear that she will see you.' The Prophet said: 'She will not see me.'"
+  },
+
+  "prophecy_fulfillment": {
+    "certain_death_in_disbelief": "The surah was a prophecy that Abu Lahab would die in disbelief and enter Hellfire",
+    "could_have_disproved": "If Abu Lahab had simply declared Islam (even falsely), he could have made the Quran appear false",
+    "never_converted": "Despite having years to do so, he never converted - proving the divine knowledge in the Quran",
+    "miserable_death": "Abu Lahab died of a malignant pustule (described as a plague-like disease) after the Battle of Badr",
+    "abandoned": "His sons left him alone to die, fearing the contagious disease",
+    "dishonorable_burial": "They did not even bury him properly - his body was left for days until they finally pushed it into a pit with sticks and covered it with stones from a distance",
+    "prophecy_proven": "Within a few years, everyone witnessed the literal fulfillment of this surah's prophecy"
+  },
+
+  "unique_aspects": {
+    "named_individual": "Abu Lahab is one of the very few individuals mentioned by name (or nickname) in the Quran in a negative context",
+    "prophecy_nature": "The surah contains a definitive prophecy about a living person's fate",
+    "miraculous_element": "That Abu Lahab never tried to disprove it by fake conversion is itself miraculous",
+    "wife_included": "His wife is also specifically cursed, though not by name",
+    "no_bismillah_context": "Some scholars note this surah's harsh tone is appropriate for such severe enemies"
+  },
+
+  "legal_rulings_established": [
+    "Family ties do not excuse opposition to truth",
+    "Wealth and status provide no protection against divine justice",
+    "Active enmity against Islam and the Prophet incurs severe punishment",
+    "Supporting evil, even as a spouse, brings shared accountability"
+  ],
+
+  "significance": [
+    "Divine defense of the Prophet against his most vicious familial opponent",
+    "Proof of the Quran's divine origin through prophecy fulfillment",
+    "Demonstration that lineage to the Prophet means nothing without faith",
+    "Warning that wealth and status are worthless without Islam",
+    "Establishing that Islam transcends tribal and family loyalty",
+    "The severest enemies may be from one's own household",
+    "Eternal record of the punishment awaiting enemies of Islam"
+  ],
+
+  "scholarly_notes": "Classical scholars point out the remarkable nature of this surah: it was revealed when Abu Lahab was still alive and active in opposing Islam. He could have easily undermined its credibility by pretending to accept Islam, yet he never did - his hatred was so intense that he fulfilled the Quran's prophecy about him. The fact that he is mentioned by his kunyah (nickname) rather than his real polytheistic name shows the Quran's precision. His horrible death and undignified burial were witnessed by all of Makkah, confirming the surah's prophecy. Some scholars note that his wife was specifically mentioned because she was particularly active in her opposition, carrying slander and causing physical harm.",
+
+  "lessons": [
+    "Truth must be proclaimed even when family members oppose it",
+    "Wealth and social status mean nothing without faith",
+    "Family ties do not excuse opposition to Islam",
+    "Active opposition to Islam has severe consequences",
+    "Divine justice will manifest in this world and the next",
+    "Prophecies in the Quran are always fulfilled",
+    "Supporting evil brings accountability",
+    "The fate of disbelievers is sealed if they die in disbelief"
+  ],
+
+  "linguistic_notes": {
+    "tabbat": "The word 'tabbat' (may they perish/be ruined) is a powerful curse in Arabic",
+    "lahab": "Flame/fire - his nickname itself indicated his destiny",
+    "hammalat_al_hatab": "Carrier of firewood - either literal or metaphorical for carrying slander",
+    "habl_min_masad": "Rope of palm fiber - either literal rope she carried wood with, or the rope by which she'll be bound in Hell"
+  },
+
+  "historical_impact": "This surah became a permanent testimony against Abu Lahab. Even his own family in later generations who became Muslim could not erase this eternal condemnation. His name became synonymous with enmity to Islam. The surah serves as an eternal warning that opposing the truth leads to ruin in both worlds.",
+
+  "created_at": "2025-12-29T00:00:00Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "monastic-celibacy",
+  "parent_ids": ["trinity-doctrine"],
+  "branch_id": "christianity-tahreef",
+
+  "title": "TAHREEF: Monasticism and Celibacy Innovation",
+  "description": "The institution of monasticism - total withdrawal from worldly life, mandatory celibacy for clergy, and the elevation of celibacy as spiritually superior to marriage - is an innovation not prescribed by Allah. The Quran explicitly states: 'And monasticism they innovated - We did not prescribe it for them - only seeking Allah's approval, but they did not observe it with its due observance' (57:27). This contradicts the natural way (fitrah) that Allah created humans. Marriage is part of the Sunnah of all prophets. The elevation of celibacy as 'holier' than marriage contradicts the example of the prophets themselves, who married and had families. Isa himself never commanded celibacy. This practice developed later through misguided asceticism and was institutionalized by church law.",
+
+  "authorized": false,
+  "change_type": "tahreef",
+  "category": "fiqh",
+
+  "tahreef_type": "addition",
+  "human_source": "Early Christian ascetics, later formalized by Church councils and canon law",
+  "approximate_date": "~300 CE onwards (gradual development and formalization)",
+
+  "affects": {
+    "topic": "marriage_celibacy",
+    "previous_state": "(Original teaching) Marriage is good, part of natural way and prophetic example",
+    "new_state": "(Tahreef) Celibacy is spiritually superior; mandatory for priests, monks withdraw from society"
+  },
+
+  "source_ids": [
+    "quran:57:27",
+    "quran:24:32",
+    "quran:30:21"
+  ],
+
+  "created_at": "2025-12-29T10:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 57:27 is explicit - monasticism is an innovation (bid'ah) not prescribed by Allah. The verse even acknowledges they innovated it seeking Allah's pleasure, but then failed to observe it properly (reference to monks who violated their own vows). Islam's position is clear: marriage is part of faith (hadith: 'Marriage is my sunnah, and whoever turns away from my sunnah is not from me'). The natural way Allah created humans includes sexual desire and family life - suppressing this entirely was never commanded. Quran 24:32 - 'Marry the unmarried among you.' Quran 30:21 - marriage and love between spouses is from Allah's signs."
+}

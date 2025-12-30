@@ -1,0 +1,31 @@
+{
+  "id": "fighting-permission-stage-2",
+  "parent_ids": [
+    "fighting-permission-stage-1"
+  ],
+  "branch_id": "main",
+  "title": "Permission and Command to Fight - Stage 2",
+  "description": "PERMISSION granted to fight in self-defense for those who have been wronged",
+  "authorized": true,
+  "change_type": "amendment",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "ayat_ids": [
+    "22:39",
+    "22:40"
+  ],
+  "affects": {
+    "topic": "Permission and Command to Fight",
+    "previous_state": "Complete patience and non-violence commanded; call to Islam through wisdom and good preaching",
+    "new_state": "PERMISSION granted to fight in self-defense for those who have been wronged"
+  },
+  "source_ids": [
+    "quran:22:39-40"
+  ],
+  "ruling_track_id": "fighting-permission",
+  "stage_number": 2,
+  "created_at": "2025-12-29T09:49:37.066210",
+  "updated_at": "2025-12-29T09:49:37.066224",
+  "status": "complete"
+}

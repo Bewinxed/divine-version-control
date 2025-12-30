@@ -1,0 +1,364 @@
+{
+  "id": "rev-hudaybiyyah",
+  "ayah_ids": [
+    "48:1", "48:2", "48:3", "48:4", "48:5", "48:6", "48:7", "48:8", "48:9", "48:10",
+    "48:11", "48:12", "48:13", "48:14", "48:15", "48:16", "48:17", "48:18", "48:19", "48:20",
+    "48:21", "48:22", "48:23", "48:24", "48:25", "48:26", "48:27", "48:28", "48:29"
+  ],
+
+  "event": "Treaty of Hudaybiyyah",
+  "event_arabic": "صلح الحديبية",
+  "alternate_names": ["Sulh al-Hudaybiyyah", "Bay'ah al-Ridwan (Pledge of Ridwan/Pleasure)"],
+
+  "date": {
+    "hijri": "Dhul Qa'dah, 6 AH",
+    "gregorian": "March 628 CE",
+    "sacred_month": "Yes - Dhul Qa'dah is one of four sacred months forbidding warfare",
+    "precision": "month_known"
+  },
+
+  "location": "Hudaybiyyah, approximately 9 miles (14 km) northwest of Makkah",
+  "location_arabic": "الحديبية",
+  "location_details": "An area on the northwestern boundary of Makkah's sacred territory. The famous Bay'ah al-Ridwan was taken under an acacia tree at this location.",
+
+  "context": "Following a vision in which he saw himself performing Umrah at the Ka'bah, Prophet Muhammad ﷺ set out from Madinah with approximately 1,400 unarmed Muslims dressed in ihram for pilgrimage during the sacred month. This was not a military expedition but a peaceful religious journey. However, the Quraysh blocked them at Hudaybiyyah, refusing entry to Makkah. After tense negotiations involving Uthman ibn Affan as envoy, a treaty was signed that appeared disadvantageous to Muslims - they had to return without performing Umrah, accept asymmetric terms, and commit to a 10-year truce. Many companions, especially Umar, were deeply troubled by the seemingly unfair terms. However, Surah Al-Fath (The Victory) was immediately revealed, declaring it a 'manifest victory.' Within two years, the treaty's wisdom became clear: Islam spread rapidly, Muslim numbers doubled from 1,400 to 10,000, Khaybar was conquered, diplomatic relations were established with world powers, and the treaty's violation by Quraysh led to the bloodless conquest of Makkah. This event represents one of the greatest examples of prophetic wisdom and divine strategy.",
+
+  "triggered_by": "Surah Al-Fath (48:1-29) revealed during return journey to Madinah: (1) Verse 1 declaring it a 'manifest victory' despite apparent setback; (2) Verses 10, 18-19 validating the Pledge of Ridwan under the tree; (3) Verses 11-17 addressing those who stayed behind and didn't join pilgrimage; (4) Verses 27 prophesying Muslims would enter Sacred Mosque; (5) Entire surah comforting dejected believers and revealing long-term strategic benefits",
+
+  "background_cause": "Prophet's vision of performing Umrah at Ka'bah - he shared this with companions, leading to collective decision to undertake peaceful pilgrimage during sacred month when warfare was prohibited by Arabian custom",
+
+  "forces": {
+    "muslims": {
+      "total": "1,400 companions",
+      "state": "Unarmed, dressed in ihram (pilgrim garments)",
+      "weapons": "Only traveler's swords (sheathed)",
+      "animals": "70 camels for sacrifice",
+      "intention": "Peaceful pilgrimage (Umrah), not warfare",
+      "leader": "Prophet Muhammad ﷺ",
+      "tribal_allies": "Most Bedouin tribes declined to join, showing lack of commitment"
+    },
+    "quraysh": {
+      "position": "Armed and ready to prevent Muslim entry to Makkah",
+      "stance": "Refused to allow pilgrimage despite sacred month",
+      "fear": "Muslims would enter Makkah and diminish Quraysh prestige",
+      "negotiators": "Suhail ibn Amr (led Quraysh delegation)"
+    }
+  },
+
+  "key_figures": [
+    "Prophet Muhammad ﷺ (Leader of Muslim delegation)",
+    "Uthman ibn Affan (Envoy sent to negotiate - rumors of his martyrdom sparked pledge)",
+    "Umar ibn al-Khattab (Most vocal objector to treaty terms)",
+    "Abu Bakr al-Siddiq (Supported Prophet's decision)",
+    "Ali ibn Abi Talib (Scribe who wrote treaty)",
+    "Suhail ibn Amr (Quraysh chief negotiator)",
+    "Budayl ibn Warqa (Mediator from Khuza'ah tribe)",
+    "Urwah ibn Mas'ud (Quraysh representative who came to observe Muslims)"
+  ],
+
+  "sequence_of_events": {
+    "phase_1_vision_and_departure": {
+      "description": "Prophet saw vision of performing Umrah at Ka'bah. Announced pilgrimage during sacred month.",
+      "muslim_response": "1,400 joined; most Bedouin tribes declined",
+      "preparation": "Dressed in ihram, brought animals for sacrifice, sheathed swords only",
+      "significance": "Demonstrated peaceful intentions"
+    },
+    "phase_2_blocked_at_hudaybiyyah": {
+      "description": "Muslims reached Hudaybiyyah, 9 miles from Makkah. Quraysh sent armed force to prevent entry.",
+      "prophet_camel": "Prophet's camel (Al-Qaswa) stopped and refused to proceed - sign from Allah",
+      "prophet_statement": "She is not being stubborn; but she is held back by Him who restrained the elephant (referring to Year of Elephant)",
+      "muslim_camp": "Set up camp at Hudaybiyyah"
+    },
+    "phase_3_initial_negotiations": {
+      "quraysh_emissaries": "Budayl ibn Warqa and Urwah ibn Mas'ud came to assess situation",
+      "urwah_observation": "Amazed by companions' devotion - they rushed to collect water Prophet used for wudu",
+      "urwah_report": "Told Quraysh: 'I have been to kings - Caesar, Khosrow, Negus - but never seen subjects honor their king as Muhammad's companions honor him'",
+      "prophet_message": "We came only for Umrah, not war"
+    },
+    "phase_4_uthman_envoy": {
+      "description": "Prophet sent Uthman ibn Affan as envoy (he had family ties in Makkah)",
+      "delay": "Uthman delayed in returning",
+      "false_rumor": "Rumor spread that Quraysh had killed Uthman",
+      "prophet_response": "If true, we will not leave until we fight them"
+    },
+    "phase_5_bayah_ridwan": {
+      "description": "Prophet sat under acacia tree and called companions to pledge readiness to fight to death",
+      "total_pledged": "All 1,400 companions",
+      "prophet_action": "Placed his own hand over the other representing Uthman",
+      "name": "Bay'ah al-Ridwan (Pledge of Allah's Pleasure)",
+      "quranic_validation": "48:10, 18-19 - Allah was pleased with believers when they pledged under the tree",
+      "divine_response": "Allah sent tranquility (sakinah) upon them",
+      "significance": "Demonstrated absolute commitment and unity; considered great honor for participants",
+      "tree_fate": "Later cut down by Umar's order to prevent veneration"
+    },
+    "phase_6_uthman_returns_negotiations_begin": {
+      "description": "Uthman returned safely; serious negotiations began",
+      "quraysh_delegate": "Suhail ibn Amr led negotiation team",
+      "atmosphere": "Tense but professional"
+    },
+    "phase_7_treaty_terms": {
+      "controversial_points": [
+        {
+          "term": "Muslims must return to Madinah without performing Umrah this year",
+          "reaction": "Deep disappointment - traveled so far only to be turned back"
+        },
+        {
+          "term": "Muslims can return next year for 3 days only",
+          "limitation": "Short duration, controlled visit"
+        },
+        {
+          "term": "10-year truce - cessation of hostilities",
+          "benefit": "Period of peace"
+        },
+        {
+          "term": "Asymmetric return policy: Any Quraysh member fleeing to Madinah must be returned; Muslims fleeing to Makkah won't be returned",
+          "reaction": "Seemed grossly unfair; Umar and others protested strongly"
+        },
+        {
+          "term": "Tribes free to join either side",
+          "result": "Opened alliances"
+        },
+        {
+          "term": "Prophet's title: Treaty written as 'Muhammad ibn Abdullah' not 'Messenger of Allah'",
+          "ali_refusal": "Ali initially refused to erase 'Messenger of Allah'",
+          "prophet_action": "Prophet erased it himself, saying 'I am Messenger of Allah even if they deny it'"
+        }
+      ]
+    },
+    "phase_8_umar_objection": {
+      "description": "Umar ibn al-Khattab came to Prophet expressing frustration",
+      "umar_questions": "Aren't we upon truth and they upon falsehood? Why accept humiliation in our religion?",
+      "prophet_response": "I am the Messenger of Allah. I do not disobey Him, and He will help me",
+      "umar_statement": "Later said if he had 100 men he would have seceded",
+      "umar_later": "Regretted his reaction; performed extra good deeds to expiate",
+      "abu_bakr_response": "When Umar questioned him similarly, Abu Bakr gave same answers as Prophet",
+      "lesson": "Even great companions struggled with divine wisdom when it contradicted apparent interests"
+    },
+    "phase_9_surah_fath_revealed": {
+      "timing": "During return journey to Madinah",
+      "first_verse": "Indeed, We have granted you a clear victory (Fath Mubeen)",
+      "companion_reaction": "Confused - how is this a victory when we returned without Umrah?",
+      "prophet_explanation": "Yes, it is the greatest victory",
+      "umar_comforted": "Revelation specifically addressed dejected believers",
+      "prophecy_48_27": "You shall enter Sacred Mosque, if Allah wills, in safety - fulfilled next year and at conquest"
+    },
+    "phase_10_abu_jandal_incident": {
+      "description": "During treaty signing, Abu Jandal (Suhail's own son) escaped from Makkah in chains",
+      "abu_jandal_plea": "Begged Muslims to protect him from persecution",
+      "suhail_demand": "Return him as first test of treaty",
+      "prophet_position": "Honored treaty despite personal pain",
+      "abu_jandal_fate": "Returned to Makkah but later escaped to coastal area with other Muslims",
+      "lesson": "Prophet's commitment to treaty even in most difficult circumstances"
+    }
+  },
+
+  "immediate_aftermath": {
+    "muslim_mood": "Dejected, confused, feeling defeated",
+    "prophet_command": "Shave heads, sacrifice animals here at Hudaybiyyah",
+    "initial_non_compliance": "Companions so depressed they didn't immediately respond",
+    "umm_salamah_advice": "Prophet's wife suggested he perform sacrifice himself first",
+    "prophet_action": "Did sacrifice and shaved; companions immediately followed",
+    "surah_fath": "Revealed, transforming understanding of event from defeat to victory"
+  },
+
+  "long_term_benefits": {
+    "recognition": {
+      "significance": "Quraysh implicitly recognized Muslim state as equal by signing treaty",
+      "diplomatic": "First formal treaty between Muslims and Quraysh",
+      "legitimacy": "Elevated Muslims from rebel group to legitimate political entity"
+    },
+    "rapid_expansion": {
+      "numbers": "Muslim population grew from <5,000 before treaty to 10,000+ within two years",
+      "explanation": "Peace allowed free movement, interaction, and da'wah",
+      "conversions": "More embraced Islam in two years post-treaty than entire previous period"
+    },
+    "khaybar_conquest": {
+      "timing": "Three months after treaty (7 AH)",
+      "significance": "Secure from Quraysh, Muslims neutralized Jewish Khaybar fortress to the north",
+      "strategic": "Eliminated threat between Makkah and Madinah",
+      "economic": "Rich agricultural lands of Khaybar enriched Muslim state"
+    },
+    "diplomatic_missions": {
+      "byzantium": "Letter to Heraclius, Byzantine Emperor",
+      "persia": "Letter to Khosrow II (who tore it; Persia later fell)",
+      "abyssinia": "Letter to Negus (Najashi) of Abyssinia",
+      "egypt": "Letter to Muqawqis, ruler of Egypt",
+      "yemen": "Letter to Himyarite prince of Yemen",
+      "impact": "Established Islam as international political force"
+    },
+    "tribal_alliances": {
+      "joined_muslims": "Aslam, Ghifar, Daus, Bani Salim, Khuza'ah",
+      "joined_quraysh": "Bani Bakr",
+      "significance": "Strengthened Muslim position across Arabia"
+    },
+    "umrah_next_year": {
+      "year": "7 AH",
+      "muslims": "2,000+ performed Umrah peacefully",
+      "duration": "3 days as agreed",
+      "impact": "Makkans witnessed Islamic worship; many converted",
+      "prophecy_fulfilled": "Quran 48:27"
+    },
+    "conquest_of_makkah": {
+      "trigger": "Banu Bakr (Quraysh ally) attacked Khuza'ah (Muslim ally) with Quraysh support - treaty violation",
+      "year": "8 AH (two years after treaty)",
+      "muslim_army": "10,000 (up from 1,400 at Hudaybiyyah)",
+      "nature": "Bloodless conquest",
+      "result": "Makkah submitted peacefully; general amnesty granted",
+      "ultimate_victory": "Full realization of the 'manifest victory' of Hudaybiyyah"
+    }
+  },
+
+  "treaty_violation_by_quraysh": {
+    "year": "8 AH (two years into 10-year treaty)",
+    "incident": "Banu Bakr (Quraysh allies) attacked Khuza'ah (Muslim allies)",
+    "quraysh_involvement": "Provided weapons and covert support",
+    "treaty_clause_violated": "Tribes joining either side should be protected",
+    "abu_sufyan_panic": "Came to Madinah trying to renew treaty; rejected",
+    "result": "Treaty nullified; Muslims marched to Makkah"
+  },
+
+  "rulings_and_lessons": [
+    {
+      "topic": "Divine Wisdom Beyond Human Understanding",
+      "ayat": ["48:1-3"],
+      "teaching": "What appears as setback may be greatest victory; trust Allah's plan",
+      "example": "Treaty seemed humiliating but led to conquest of Makkah"
+    },
+    {
+      "topic": "Treaty Sanctity in Islam",
+      "lesson": "Prophet honored treaty even when Abu Jandal (tortured Muslim) escaped",
+      "principle": "Muslims must honor agreements even when difficult",
+      "exception": "Only when other party violates (as Quraysh did at Khuza'ah)"
+    },
+    {
+      "topic": "Patience and Strategic Thinking",
+      "ayat": ["48:24-26"],
+      "context": "Allah restrained both sides from battle at Hudaybiyyah",
+      "wisdom": "Muslims not yet strong enough; time was needed for growth",
+      "application": "Accept strategic compromises for long-term benefit"
+    },
+    {
+      "topic": "Bay'ah al-Ridwan - Covenant of Loyalty",
+      "ayat": ["48:10", "48:18-19"],
+      "teaching": "Those who pledge to Messenger pledge to Allah; Allah's hand above theirs",
+      "honor": "All 1,400 companions at Hudaybiyyah praised; Allah pleased with them",
+      "lesson": "True believer pledges loyalty unto death"
+    },
+    {
+      "topic": "Tranquility (Sakinah) from Allah",
+      "ayat": ["48:4", "48:18"],
+      "teaching": "Allah sent sakinah upon believers' hearts during trial",
+      "purpose": "To increase faith alongside faith; to strengthen resolve",
+      "application": "In difficult times, seek divine tranquility through trust"
+    },
+    {
+      "topic": "Believers vs Hypocrites in Hardship",
+      "ayat": ["48:11-17"],
+      "context": "Bedouin tribes who refused to join pilgrimage",
+      "their_excuse": "Our properties and families occupied us",
+      "reality": "They thought Prophet and believers would perish",
+      "lesson": "Hardship reveals true believers from hypocrites"
+    },
+    {
+      "topic": "No Compulsion in Pilgrimage",
+      "ayat": ["48:17"],
+      "ruling": "Blind, lame, sick have no blame for not joining",
+      "principle": "Islamic law accommodates genuine hardship"
+    },
+    {
+      "topic": "Promise of Future Spoils",
+      "ayat": ["48:15-21"],
+      "prophecy": "Those at Hudaybiyyah would get spoils (Khaybar); those who stayed behind would not share unless they joined future battles",
+      "fulfillment": "Khaybar conquest three months later"
+    },
+    {
+      "topic": "No Intercessor Against Allah",
+      "ayat": ["48:22-23"],
+      "teaching": "If Quraysh had fought, they would have been defeated; this is Allah's established way",
+      "lesson": "Allah's decree cannot be prevented; allies and numbers don't help against divine will"
+    },
+    {
+      "topic": "Prophet as Mercy to Mankind",
+      "ayat": ["48:29"],
+      "description": "Muhammad is Messenger of Allah; those with him are stern toward disbelievers, merciful among themselves",
+      "characteristics": "Bowing, prostrating, seeking Allah's bounty and pleasure",
+      "mark": "Signs of prostration on their faces from sujud"
+    },
+    {
+      "topic": "Diplomatic Pragmatism",
+      "example": "Prophet accepted being called 'Muhammad ibn Abdullah' instead of 'Messenger of Allah' in treaty text",
+      "principle": "In treaties, substance matters more than titles",
+      "application": "Muslims can compromise on non-essential matters for strategic benefit"
+    },
+    {
+      "topic": "Vision and Prophecy Fulfillment",
+      "ayat": ["48:27"],
+      "prophecy": "You shall enter Sacred Mosque in safety, heads shaved, hair shortened, without fear",
+      "fulfillment": "Next year's Umrah (7 AH) and Conquest of Makkah (8 AH)",
+      "lesson": "Allah's promises to Prophet always materialized, even if delayed"
+    }
+  ],
+
+  "sources": [
+    {
+      "type": "quran",
+      "reference": "Surah Al-Fath 48:1-29",
+      "text": "Indeed, We have granted you a clear victory (Fath Mubeen)...",
+      "url": "https://quran.com/48",
+      "significance": "Entire surah revealed about this event during return to Madinah"
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari",
+      "text": "Umar to Prophet: 'Aren't we upon truth and they upon falsehood?' Prophet: 'Yes.' Umar: 'Then why accept humiliation in our religion?' Prophet: 'I am Messenger of Allah. I do not disobey Him, and He will help me.'",
+      "topic": "Umar's objection and Prophet's response"
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari",
+      "narrator": "Miswar ibn Makhrama and Marwan",
+      "text": "Detailed account of negotiations, treaty terms, incidents including Abu Jandal, Ali writing treaty, Umm Salamah's advice",
+      "topic": "Comprehensive narration of Hudaybiyyah events"
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim",
+      "text": "Account of Bay'ah al-Ridwan under the tree; Prophet placing his hand over other hand representing Uthman",
+      "topic": "Pledge of Ridwan"
+    },
+    {
+      "type": "hadith",
+      "reference": "Multiple collections",
+      "text": "Urwah ibn Mas'ud's observation: 'I have been to kings - Caesar, Khosrow, Negus - but never seen subjects honor their king as Muhammad's companions honor him.'",
+      "topic": "Quraysh emissary's amazement at companions' devotion"
+    },
+    {
+      "type": "tafsir",
+      "reference": "Tafsir Ibn Kathir on Surah Al-Fath",
+      "text": "Detailed commentary on how treaty was 'manifest victory' and its long-term strategic benefits",
+      "url": "https://quran.com/48/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "type": "classical",
+      "reference": "Sirah Ibn Hisham",
+      "text": "Comprehensive historical account of Hudaybiyyah events, negotiations, and aftermath"
+    },
+    {
+      "type": "classical",
+      "reference": "Al-Waqidi, Kitab al-Maghazi",
+      "text": "Detailed military/expedition account of the journey and treaty"
+    },
+    {
+      "type": "scholarly",
+      "reference": "Modern historians - Fred Donner and others",
+      "text": "Analysis of treaty's strategic importance: freed Muslims from Makkah threat, allowed Khaybar conquest, facilitated Islam's spread"
+    }
+  ],
+
+  "scholarly_notes": "The Treaty of Hudaybiyyah represents one of the most sophisticated demonstrations of prophetic wisdom and divine strategy in Islamic history. What appeared as humiliating defeat transformed into 'manifest victory' (Fath Mubeen) within two years. The treaty's genius lay in multiple dimensions: (1) Political - Quraysh implicitly recognized Muslim state as equal; (2) Demographic - peace allowed Islam to spread; Muslim numbers doubled from 1,400 to 10,000; (3) Strategic - secure from Makkah, Muslims conquered Khaybar, neutralizing northern threat; (4) Diplomatic - enabled letters to world powers (Byzantine, Persian, Abyssinian emperors); (5) Psychological - demonstrated Muslim strength and discipline; (6) Religious - next year's Umrah allowed Makkans to witness Islamic worship, leading to conversions. The companions' initial dismay, especially Umar's protest, shows even great believers struggle when divine wisdom contradicts apparent interests. The revelation of Surah Al-Fath during the return journey was masterful divine timing - transforming dejection into confidence. Bay'ah al-Ridwan became defining moment - 1,400 companions pledging readiness to die earned eternal divine pleasure (48:18). The Prophet's adherence to treaty despite Abu Jandal's heartbreaking plea established uncompromising Islamic principle: honor agreements even when painful. The asymmetric terms (return Quraysh refugees but not Muslims) seemed unfair but proved beneficial - Muslim women who escaped to Madinah were eventually exempted by revelation (60:10), and Muslims who escaped from Makkah formed coastal community that harassed Quraysh until Quraysh begged for the clause's cancellation. The treaty's violation by Quraysh (Banu Bakr attacking Khuza'ah) provided legitimate cause for conquest. When Muslims entered Makkah with 10,000 in 8 AH (from 1,400 in 6 AH), the full meaning of 'manifest victory' was realized. Modern scholars call it 'mother of all peace treaties' in Islamic history - the template for strategic patience, diplomatic pragmatism, and trust in divine wisdom over immediate gratification.",
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete",
+  "verified": true
+}

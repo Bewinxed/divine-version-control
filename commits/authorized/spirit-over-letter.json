@@ -1,0 +1,33 @@
+{
+  "id": "spirit-over-letter",
+  "parent_ids": [
+    "dietary-relaxation-isa"
+  ],
+  "branch_id": "injeel-law",
+  "title": "Emphasis on Spirit Over Letter of Law",
+  "description": "Isa emphasized inner righteousness and the spirit of the law over mere external ritualistic compliance. This was an authorized divine amendment to counter the hypocrisy and excessive legalism that had crept into Jewish religious practice. The Quran confirms this aspect of Isa's mission - he came to confirm the Torah while relaxing some of its burdens and emphasizing sincerity of faith. This is distinct from Paul's later unauthorized complete abolition of law. Isa's teaching was: the law remains, but your heart must be in it, not just external performance. Islam continues this principle - emphasizing both correct action AND correct intention (niyyah).",
+  "authorized": true,
+  "change_type": "amendment",
+  "category": "ethics",
+  "prophet": "Isa",
+  "revelation_source": "injeel_original",
+  "affects": {
+    "topic": "law_interpretation",
+    "previous_state": "Excessive focus on external compliance, ritualism, and legalistic hair-splitting",
+    "new_state": "Balance between outward observance and inner sincerity; law remains but heart is emphasized"
+  },
+  "source_ids": [
+    "quran:3:50",
+    "quran:5:46",
+    "quran:57:27"
+  ],
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 3:50 - Isa came confirming Torah while making some things lawful, showing amendment not abolition. Quran 5:46 - 'We sent Isa son of Maryam, confirming the Torah that had come before him. And We gave him the Injeel containing guidance and light, confirming the Torah.' The emphasis on guidance and light (hudan wa nur) indicates spiritual emphasis. Quran 57:27 mentions that Allah 'placed compassion and mercy in the hearts of those who followed him' - showing the heart-focus of Isa's teaching. This is confirmed in hadith literature describing Isa's emphasis on sincerity. However, Paul later distorted this into complete law-abrogation.",
+  "ayat_ids": [
+    "3:50",
+    "5:46",
+    "57:27"
+  ]
+}

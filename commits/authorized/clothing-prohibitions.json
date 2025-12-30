@@ -1,0 +1,142 @@
+{
+  "id": "clothing-prohibitions",
+  "parent_ids": [
+    "hijab-modesty-legislation"
+  ],
+  "branch_id": "main",
+  "title": "Clothing Prohibitions: Silk and Gold for Men, Isbaal, Gender Imitation",
+  "description": "The Prophet ﷺ established specific clothing prohibitions through authenticated hadith that complement the general modesty legislation in the Quran. These rulings include: (1) Silk and gold are haram for Muslim men but halal for Muslim women - establishing gender distinction in adornment while allowing women beauty and men simplicity; (2) Isbaal (garments extending below ankles) is strongly discouraged, especially if done out of pride, though scholars differ on whether prohibition is absolute or primarily when accompanied by arrogance; (3) Men are prohibited from imitating women's dress/appearance and women from imitating men's - preserving gender distinctions; (4) Wearing garments of fame/vanity purely for showing off is discouraged. These legislations were revealed in Madinah through prophetic teaching, refining the Muslim community's practice and establishing that Islamic dress serves modesty, humility, gender distinction, and avoidance of extravagance.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "hadith",
+  "affects": {
+    "topic": "mens_clothing_prohibitions",
+    "previous_state": "General modesty established through Quranic hijab verses, but specific materials and styles not detailed for men",
+    "new_state": "Silk and gold haram for men, halal for women; isbaal (below ankles) discouraged/haram especially with pride; men prohibited from resembling women and vice versa; extravagant/fame-seeking dress discouraged"
+  },
+  "source_ids": [
+    "hadith:bukhari:5829",
+    "hadith:bukhari:5837",
+    "hadith:bukhari:5834",
+    "hadith:bukhari:5785",
+    "hadith:muslim:2066",
+    "hadith:muslim:2077",
+    "hadith:abudawud:4031",
+    "hadith:tirmidhi:1762"
+  ],
+  "key_prohibitions": {
+    "silk_for_men": {
+      "sources": [
+        "Sahih Bukhari 5829, Muslim 2066",
+        "Sahih Bukhari 5837"
+      ],
+      "narration": "The Prophet ﷺ said: 'Wearing silk and gold has been made unlawful for the males of my Ummah and lawful for the females.'",
+      "details": {
+        "pure_silk_haram": "Pure silk (hareer/khazz) garments are haram for men to wear",
+        "silk_blend_permitted_if_minority": "If silk is minority of fabric (less than 50% or a few fingers' width as trim), it is permitted according to majority",
+        "medical_exception": "Silk permitted for men with medical necessity (skin conditions, rashes). Proven by hadith of Abdur-Rahman ibn Awf and Zubayr who had itching and were permitted silk (Bukhari 5839)",
+        "warfare_exception": "Some scholars permit silk in battle for protection, but this is disputed",
+        "small_amount": "Trim of silk less than 4 fingers' width on collar, cuffs permitted according to hadith (Abu Dawud 4057)"
+      },
+      "wisdom": "Silk is luxury and softness that can lead to effeminacy in men; men should be characterized by strength and simplicity; women are permitted adornment and beauty"
+    },
+    "gold_for_men": {
+      "sources": [
+        "Sahih Bukhari 5864, Muslim 2090",
+        "Sahih Muslim 2090"
+      ],
+      "narration": "The Prophet ﷺ took silk in his right hand and gold in his left and said: 'These two are haram for the males of my Ummah.'",
+      "details": {
+        "gold_jewelry_haram": "Gold rings, necklaces, bracelets, chains - all prohibited for men",
+        "silver_permitted": "Silver ring permitted for men (the Prophet ﷺ wore silver ring - Bukhari 5866)",
+        "silver_limit": "Some scholars say silver should not exceed weight of one mithqal (approx 4.25g) based on limiting pride",
+        "gold_teeth_permitted": "Gold used for dental purposes (crowns, fillings) permitted by necessity (modern ijtihad)",
+        "white_gold_is_gold": "Contemporary scholars clarify white gold is still gold alloy, thus haram",
+        "watch_details_disputed": "Gold-plated or gold parts on watches - scholars differ; some permit if gold is insignificant coating, others prohibit any gold"
+      },
+      "wisdom": "Gold is ultimate symbol of luxury and pride; prohibiting it keeps men humble and prevents class distinction through adornment; women permitted as they naturally incline to adornment"
+    },
+    "isbaal_below_ankles": {
+      "sources": [
+        "Sahih Bukhari 5787, Muslim 2085",
+        "Sahih Bukhari 5788",
+        "Sunan Abu Dawud 4093"
+      ],
+      "narration": "The Prophet ﷺ said: 'Whatever of the lower garment hangs below the ankles is in the Fire.' And: 'There are three to whom Allah will not speak on the Day of Resurrection: the one who lets his garment trail out of pride...'",
+      "details": {
+        "ankle_is_limit": "Garment should end above ankles (kurah) for men",
+        "prohibition_if_pride": "Definite haram if done out of pride/arrogance (kibr) - this is consensus",
+        "without_pride_disputed": "If below ankles without pride, scholars differ: (1) Still haram absolutely (Dhahiri, some Hanbali); (2) Haram but lesser sin (some Shafi'i); (3) Makruh but not haram (some Hanafi); (4) Permissible if no pride (minority)",
+        "strongest_view": "Majority lean toward prohibition even without pride based on hadith 'whatever is below ankles is in Fire' (unconditional), though punishment more severe with pride",
+        "women_different": "Women's garments may extend to cover feet for modesty - not same ruling",
+        "modern_trousers": "Applies to all lower garments: thobes, pants, trousers, robes"
+      },
+      "wisdom": "Trailing garments were sign of pride and arrogance in Arabian society; walking on dragging clothes shows vanity; also practically gets dirty and wasteful; Islam commands humility in appearance",
+      "scholarly_debate": "Some note the Prophet ﷺ told Abu Bakr 'You do not do it out of pride' when Abu Bakr worried his garment sometimes hung low, suggesting pride is the key factor. Others say this was specific to Abu Bakr and general rule is still prohibition."
+    },
+    "gender_imitation": {
+      "sources": [
+        "Sahih Bukhari 5885",
+        "Sunan Abu Dawud 4097"
+      ],
+      "narration": "The Prophet ﷺ cursed men who imitate women and women who imitate men.",
+      "details": {
+        "tashabbuh_prohibition": "Deliberate resemblance (tashabbuh) to opposite gender in dress, adornment, mannerisms is haram",
+        "culturally_specific": "What constitutes men's vs. women's clothing varies by culture, but deliberate cross-dressing or adopting opposite gender's cultural dress is prohibited",
+        "modern_implications": "Men wearing women's clothing, jewelry, makeup, perfume that is distinctively feminine; women wearing men's clothing in mannish way; both prohibited",
+        "unisex_items": "Items that are genuinely unisex in a culture (like certain modern athletic wear) are not the intended meaning - refers to distinctively gendered clothing"
+      },
+      "wisdom": "Preserving gender distinctions (fitrah - natural disposition); preventing sexual confusion; each gender has dignity in their created nature; blurring distinctions leads to societal problems"
+    },
+    "garment_of_fame": {
+      "sources": [
+        "Sunan Abu Dawud 4029",
+        "Sunan Ibn Majah 3607"
+      ],
+      "narration": "The Prophet ﷺ said: 'Whoever wears a garment of fame in this world, Allah will clothe him in a garment of humiliation on the Day of Resurrection.'",
+      "details": {
+        "libas_al_shuhrah": "Clothing worn purely for fame, showing off, or standing out in prideful way is discouraged/haram",
+        "applies_both_ways": "Can mean extravagantly expensive clothing OR intentionally shabby clothing if done for pride/fame",
+        "not_about_quality": "Permissible to wear nice, good-quality clothing if affordable and not for showing off (the Prophet ﷺ loved beautiful clothing)",
+        "intention_matters": "Wearing expensive clothing for blessing of Allah and appropriate appearance is permitted; wearing it to boast or belittle others is haram"
+      },
+      "wisdom": "Humility in appearance; avoiding class distinction and arrogance; sincerity over showing off"
+    }
+  },
+  "permitted_for_men": {
+    "silver_jewelry": "Silver ring permitted, worn on right or left hand (scholars differ on preference). Prophet ﷺ wore silver ring (Bukhari 5866).",
+    "other_metals": "Rings and jewelry of iron, steel, copper, etc. are permitted as long as not imitating women's jewelry",
+    "leather_watches": "Watches with leather or stainless steel - permitted",
+    "cotton_linen_wool": "All natural fabrics besides silk are permitted",
+    "synthetic_fabrics": "Polyester, nylon, etc. - permitted as they are not silk",
+    "colors": "All colors permitted for men including white (most loved by Prophet ﷺ), green, black, etc. except some scholars discourage saffron-dyed for men (disputed)",
+    "good_clothing": "The Prophet ﷺ said 'Allah loves to see the effect of His blessing on His servant' (Tirmidhi 2819) - wearing nice clothing is encouraged if affordable and not for pride"
+  },
+  "permitted_for_women": {
+    "silk": "Fully permitted for women - no restriction",
+    "gold": "Fully permitted - rings, bracelets, necklaces, anklets all allowed",
+    "adornment": "Women permitted to adorn themselves for their husbands and among other women (within mahram)",
+    "colors": "All colors permitted",
+    "condition": "Must still observe hijab and modesty when in public or before non-mahram men"
+  },
+  "revelation_context": {
+    "madinah_period": "These hadith are from Madinah period when Muslim society was being refined with detailed fiqh",
+    "social_context": "Arabian society had class distinctions shown through clothing. Islam aimed to reduce this while maintaining gender distinctions.",
+    "practical_wisdom": "Desert environment meant dragging clothes got dirty quickly and was wasteful; silk and gold were foreign luxuries that could soften men's character; gender distinction was being blurred in some pre-Islamic practices"
+  },
+  "contemporary_applications": {
+    "mens_jewelry": "Wedding bands - scholars differ. Many permit white gold or platinum as not pure gold, others prohibit. Silver bands clearly permitted.",
+    "ties_and_suits": "Western business attire permitted as long as not silk and not below ankles",
+    "athletic_wear": "Shorts and sports clothing must still cover awrah (navel to knee minimum for men)",
+    "gold_plating": "Watches with gold plating - scholars differ; precaution is to avoid",
+    "medical_devices": "Gold in medical devices (dental, surgical implants) - permitted by necessity",
+    "transgender_ideology": "Prohibition of gender imitation directly contradicts modern transgender ideology; classical rulings maintain biological gender distinctions in dress"
+  },
+  "scholarly_notes": "These prohibitions are specific to men, showing that Islam has different regulations for each gender based on their nature and roles. The prohibition of silk and gold is definite (qat'i) with multiple authentic hadith from different chains. Isbaal has scholarly difference on severity when done without pride, but consensus that it's prohibited when done with pride. The gender imitation prohibition is relevant to contemporary debates on gender identity - Islam maintains that biological gender has inherent dignity and should not be obscured or imitated. Some modern 'Islamic fashion' may violate these principles if it includes silk for men, gold accessories, or imitation of opposite gender's styles. The overall philosophy is: men should dress with simplicity, strength, and humility; women may beautify themselves but maintain modesty; both should avoid extravagance, showing off, and blurring of gender distinctions.",
+  "created_at": "2025-12-29T13:00:00Z",
+  "updated_at": "2025-12-29T13:00:00Z",
+  "status": "complete",
+  "research_notes": "This legislation is entirely from Sunnah (hadith), complementing the Quranic modesty verses which don't specify materials or styles. The multiple chains and repetition in Sahih collections show this was emphasized teaching. The medical exception for silk (skin conditions) shows Islamic law accounts for necessity. The isbaal issue remains debated: textualists (Zahiri, some Hanbali) say 'whatever is below ankles is in Fire' is absolute; contextualists emphasize the pride element based on Abu Bakr incident. Safest position is to keep garments above ankles. Modern challenges include: (1) Western men's fashion often includes silk ties - scholars permit if small amount; (2) Wedding rings in gold - better to use silver or non-gold metal; (3) Skinny jeans and fashion trends that may resemble women's clothing; (4) Distinction between cultural clothing and religious cross-dressing."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "7:204",
+  "surah_number": 7,
+  "ayah_number": 204,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَإِذَا قُرِئَ ٱلْقُرْءَانُ فَٱسْتَمِعُوا۟ لَهُۥ وَأَنصِتُوا۟ لَعَلَّكُمْ تُرْحَمُونَ",
+    "arabic_simple": "وَإِذَا قُرِئَ ٱلْقُرْءَانُ فَٱسْتَمِعُوا۟ لَهُ وَأَنصِتُوا۟ لَعَلَّكُمْ تُرْحَمُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "So when the Qur’ān is recited, then listen to it and pay attention that you may receive mercy.",
+    "en_pickthall": "And when the Qur'an is recited, give ear to it and pay heed, that ye may obtain mercy.",
+    "en_yusuf_ali": "When the Qur'an is read, listen to it with attention, and hold your peace: that ye may receive Mercy."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 39,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,325 @@
+{
+  "id": "laylat-al-qadr",
+  "parent_ids": ["fasting-prescribed"],
+  "type": "addition",
+  "category": "worship",
+  "subcategory": "fasting",
+  "prophet": "muhammad",
+  "branch": "main",
+  "chronology": {
+    "phase": "meccan",
+    "year_ah": -11,
+    "year_ce": 610,
+    "order": 1,
+    "note": "Revelation of first ayat occurred on Laylat al-Qadr. Surah Al-Qadr revealed in Mecca describing its virtue. The practice of seeking it in last 10 days established in Madinah."
+  },
+  "title": "Laylat al-Qadr - The Night of Power",
+  "title_arabic": "ليلة القدر",
+  "description": "The most blessed night of the year, during which the Quran was first revealed. Better in value than a thousand months (83+ years). Legislation on seeking it in the odd nights of the last ten days of Ramadan, its signs, and the special supplications for this night. This night contains the decree (qadr) of all matters for the coming year.",
+  "legislation": {
+    "added": [
+      {
+        "law": "Laylat al-Qadr is better than a thousand months of worship",
+        "law_arabic": "ليلة القدر خير من ألف شهر",
+        "details": "Worship performed on this single night is better than worship performed over a thousand months (more than 83 years). This makes it the most valuable night of the entire year.",
+        "scope": "universal",
+        "binding": "established_fact"
+      },
+      {
+        "law": "Laylat al-Qadr occurs in the last ten nights of Ramadan",
+        "law_arabic": "التمسوها في العشر الأواخر من رمضان",
+        "details": "The night is concealed but occurs in the last ten nights of Ramadan. It should be sought throughout all ten nights.",
+        "scope": "universal",
+        "binding": "established_guidance"
+      },
+      {
+        "law": "Laylat al-Qadr is most likely in the odd nights of the last ten",
+        "law_arabic": "تحروا ليلة القدر في الوتر من العشر الأواخر",
+        "details": "The Prophet guided his ummah to seek it particularly in the odd nights: 21st, 23rd, 25th, 27th, and 29th. The 27th night has the strongest indication.",
+        "scope": "universal",
+        "binding": "prophetic_guidance"
+      },
+      {
+        "law": "The Quran was revealed on Laylat al-Qadr",
+        "law_arabic": "إنا أنزلناه في ليلة القدر",
+        "details": "The Quran was first revealed to the Prophet Muhammad (peace be upon him) on this blessed night. It is also the night when the Quran was brought down to the lowest heaven from the Preserved Tablet.",
+        "scope": "universal",
+        "binding": "established_fact"
+      },
+      {
+        "law": "Angels descend and there is peace until dawn on Laylat al-Qadr",
+        "law_arabic": "تنزل الملائكة والروح فيها بإذن ربهم من كل أمر، سلام هي حتى مطلع الفجر",
+        "details": "The angels, including Jibril, descend in great numbers on this night. There is safety, blessings, and peace until the break of dawn.",
+        "scope": "universal",
+        "binding": "established_fact"
+      },
+      {
+        "law": "Recommended supplication for Laylat al-Qadr",
+        "law_arabic": "اللهم إنك عفو تحب العفو فاعف عني",
+        "details": "When Aisha asked what to say if she found Laylat al-Qadr, the Prophet taught her: 'Allahumma innaka 'afuwwun tuhibbu al-'afwa fa'fu 'anni' (O Allah, You are Most Forgiving, You love forgiveness, so forgive me).",
+        "scope": "universal",
+        "binding": "recommended"
+      },
+      {
+        "law": "Whoever stands in prayer on Laylat al-Qadr with faith and expectation is forgiven",
+        "law_arabic": "من قام ليلة القدر إيماناً واحتساباً غفر له ما تقدم من ذنبه",
+        "details": "Whoever stands in prayer (qiyam) on Laylat al-Qadr with sincere faith and hoping for reward from Allah will have all their previous sins forgiven.",
+        "scope": "universal",
+        "binding": "established_promise"
+      },
+      {
+        "law": "The decree of all matters for the year is determined on this night",
+        "law_arabic": "فيها يفرق كل أمر حكيم",
+        "details": "On this night, the decree of life, death, provision, and all affairs for the coming year is dispatched from the Preserved Tablet to the recording angels.",
+        "scope": "universal",
+        "binding": "theological_fact"
+      },
+      {
+        "law": "Signs of Laylat al-Qadr",
+        "law_arabic": "علامات ليلة القدر",
+        "details": "Reported signs include: a night that is neither hot nor cold, a bright night with gentle light, calm weather, the sun rising without strong rays the next morning, a feeling of peace and serenity.",
+        "scope": "universal",
+        "binding": "observational_guidance"
+      },
+      {
+        "law": "Itikaf is legislated to catch Laylat al-Qadr",
+        "law_arabic": "الاعتكاف لإدراك ليلة القدر",
+        "details": "The Prophet's practice of performing itikaf in the last ten days was specifically to seek and catch Laylat al-Qadr without missing it.",
+        "scope": "universal",
+        "binding": "wisdom_of_legislation"
+      }
+    ],
+    "modified": [],
+    "abrogated": [],
+    "confirmed": [
+      {
+        "law": "The Quran as divine revelation",
+        "law_arabic": "القرآن كلام الله",
+        "parent_commit": "quran-revelation",
+        "note": "Laylat al-Qadr marks the beginning of Quranic revelation"
+      }
+    ]
+  },
+  "primary_sources": [
+    {
+      "type": "quran",
+      "surah": 97,
+      "ayah": 1,
+      "text_arabic": "إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ",
+      "text_english": "Indeed, We sent it [the Quran] down during the Night of Decree.",
+      "relevance": "Primary verse establishing that the Quran was revealed on Laylat al-Qadr",
+      "url": "https://quran.com/97/1"
+    },
+    {
+      "type": "quran",
+      "surah": 97,
+      "ayah": 2,
+      "text_arabic": "وَمَا أَدْرَاكَ مَا لَيْلَةُ الْقَدْرِ",
+      "text_english": "And what can make you know what is the Night of Decree?",
+      "relevance": "Rhetorical question emphasizing the greatness and mystery of this night",
+      "url": "https://quran.com/97/2"
+    },
+    {
+      "type": "quran",
+      "surah": 97,
+      "ayah": 3,
+      "text_arabic": "لَيْلَةُ الْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ",
+      "text_english": "The Night of Decree is better than a thousand months.",
+      "relevance": "Establishes the exceptional value of worship on this night",
+      "url": "https://quran.com/97/3"
+    },
+    {
+      "type": "quran",
+      "surah": 97,
+      "ayah": 4,
+      "text_arabic": "تَنَزَّلُ الْمَلَائِكَةُ وَالرُّوحُ فِيهَا بِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍ",
+      "text_english": "The angels and the Spirit [Jibril] descend therein by permission of their Lord for every matter.",
+      "relevance": "Describes the descent of angels on this blessed night",
+      "url": "https://quran.com/97/4"
+    },
+    {
+      "type": "quran",
+      "surah": 97,
+      "ayah": 5,
+      "text_arabic": "سَلَامٌ هِيَ حَتَّىٰ مَطْلَعِ الْفَجْرِ",
+      "text_english": "Peace it is until the emergence of dawn.",
+      "relevance": "Emphasizes the peace and blessings that pervade this night until Fajr",
+      "url": "https://quran.com/97/5"
+    },
+    {
+      "type": "quran",
+      "surah": 44,
+      "ayah": 3,
+      "text_arabic": "إِنَّا أَنزَلْنَاهُ فِي لَيْلَةٍ مُّبَارَكَةٍ ۚ إِنَّا كُنَّا مُنذِرِينَ",
+      "text_english": "Indeed, We sent it down during a blessed night. Indeed, We were to warn [mankind].",
+      "relevance": "Another verse confirming the Quran was revealed on a blessed night (Laylat al-Qadr)",
+      "url": "https://quran.com/44/3"
+    },
+    {
+      "type": "quran",
+      "surah": 44,
+      "ayah": 4,
+      "text_arabic": "فِيهَا يُفْرَقُ كُلُّ أَمْرٍ حَكِيمٍ",
+      "text_english": "On that night is made distinct every precise matter.",
+      "relevance": "Establishes that divine decrees for the year are determined on this night",
+      "url": "https://quran.com/44/4"
+    },
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": 185,
+      "text_arabic": "شَهْرُ رَمَضَانَ الَّذِي أُنزِلَ فِيهِ الْقُرْآنُ",
+      "text_english": "The month of Ramadan is that in which was revealed the Quran.",
+      "relevance": "Confirms that the Quran was revealed during Ramadan (specifically on Laylat al-Qadr)",
+      "url": "https://quran.com/2/185"
+    }
+  ],
+  "secondary_sources": [
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 32,
+      "number": 2014,
+      "narrator": "Abu Huraira",
+      "text_arabic": "قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: مَنْ قَامَ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+      "text_english": "The Messenger of Allah (peace be upon him) said: 'Whoever stands (in prayer) on Laylat al-Qadr out of faith and seeking reward, his previous sins will be forgiven.'",
+      "grade": "sahih",
+      "relevance": "Primary hadith on the reward of worshipping on Laylat al-Qadr",
+      "url": "https://sunnah.com/bukhari:2014"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 32,
+      "number": 2015,
+      "narrator": "Aisha",
+      "text_arabic": "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُجَاوِرُ فِي الْعَشْرِ الأَوَاخِرِ مِنْ رَمَضَانَ وَيَقُولُ: تَحَرَّوْا لَيْلَةَ الْقَدْرِ فِي الْعَشْرِ الأَوَاخِرِ مِنْ رَمَضَانَ",
+      "text_english": "The Messenger of Allah (peace be upon him) used to practice itikaf in the last ten days of Ramadan and he used to say: 'Seek Laylat al-Qadr in the last ten days of Ramadan.'",
+      "grade": "sahih",
+      "relevance": "Establishes seeking Laylat al-Qadr in the last ten days",
+      "url": "https://sunnah.com/bukhari:2015"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 32,
+      "number": 2017,
+      "narrator": "Ubadah ibn al-Samit",
+      "text_arabic": "خَرَجَ النَّبِيُّ صلى الله عليه وسلم لِيُخْبِرَنَا بِلَيْلَةِ الْقَدْرِ فَتَلاَحَى رَجُلاَنِ مِنَ الْمُسْلِمِينَ فَقَالَ: خَرَجْتُ لأُخْبِرَكُمْ بِلَيْلَةِ الْقَدْرِ فَتَلاَحَى فُلاَنٌ وَفُلاَنٌ فَرُفِعَتْ وَعَسَى أَنْ يَكُونَ خَيْرًا لَكُمْ فَالْتَمِسُوهَا فِي التَّاسِعَةِ وَالسَّابِعَةِ وَالْخَامِسَةِ",
+      "text_english": "The Prophet (peace be upon him) came out to inform us about Laylat al-Qadr, but two Muslim men were quarreling. He said: 'I came out to inform you about Laylat al-Qadr, but so-and-so and so-and-so quarreled, so knowledge of its exact date was taken away. Perhaps that is better for you. So seek it on the 29th, 27th, and 25th (of Ramadan).'",
+      "grade": "sahih",
+      "relevance": "Explains why the exact date is concealed and emphasizes odd nights",
+      "url": "https://sunnah.com/bukhari:2017"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "book": 13,
+      "number": 1165,
+      "narrator": "Abu Huraira",
+      "text_arabic": "قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: أُرِيتُ لَيْلَةَ الْقَدْرِ ثُمَّ أَيْقَظَنِي بَعْضُ أَهْلِي فَنُسِّيتُهَا فَالْتَمِسُوهَا فِي الْعَشْرِ الْغَوَابِرِ",
+      "text_english": "The Messenger of Allah (peace be upon him) said: 'I was shown Laylat al-Qadr, then someone from my family woke me and I forgot it. So seek it in the last ten nights.'",
+      "grade": "sahih",
+      "relevance": "Another narration explaining the concealment and guidance to seek it in last ten",
+      "url": "https://sunnah.com/muslim:1165"
+    },
+    {
+      "type": "hadith",
+      "collection": "sunan_al-tirmidhi",
+      "book": 48,
+      "number": 3513,
+      "narrator": "Aisha",
+      "text_arabic": "قُلْتُ: يَا رَسُولَ اللَّهِ، أَرَأَيْتَ إِنْ عَلِمْتُ أَىَّ لَيْلَةٍ لَيْلَةُ الْقَدْرِ مَا أَقُولُ فِيهَا؟ قَالَ: قُولِي: اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+      "text_english": "I (Aisha) said: 'O Messenger of Allah, what should I say if I know which night is Laylat al-Qadr?' He said: 'Say: O Allah, You are Most Forgiving, You love forgiveness, so forgive me.'",
+      "grade": "sahih",
+      "relevance": "Provides the recommended supplication for Laylat al-Qadr",
+      "url": "https://sunnah.com/tirmidhi:3513"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "book": 13,
+      "number": 1167,
+      "narrator": "Ibn Umar",
+      "text_arabic": "أَنَّ رِجَالاً مِنْ أَصْحَابِ النَّبِيِّ صلى الله عليه وسلم أُرُوا لَيْلَةَ الْقَدْرِ فِي الْمَنَامِ فِي السَّبْعِ الأَوَاخِرِ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: أَرَى رُؤْيَاكُمْ قَدْ تَوَاطَأَتْ فِي السَّبْعِ الأَوَاخِرِ فَمَنْ كَانَ مُتَحَرِّيهَا فَلْيَتَحَرَّهَا فِي السَّبْعِ الأَوَاخِرِ",
+      "text_english": "Some men among the Companions of the Prophet (peace be upon him) were shown Laylat al-Qadr in their dreams during the last seven nights, so the Messenger of Allah said: 'I see that your dreams agree on the last seven nights. So whoever seeks it should seek it in the last seven nights.'",
+      "grade": "sahih",
+      "relevance": "Emphasizes the last seven nights particularly",
+      "url": "https://sunnah.com/muslim:1167"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "book": 13,
+      "number": 1168,
+      "narrator": "Abu Saeed al-Khudri",
+      "text_arabic": "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُجَاوِرُ فِي الْعَشْرِ الَّتِي فِي وَسَطِ الشَّهْرِ فَإِذَا كَانَ مِنْ حِينِ يُمْسِي مِنْ عِشْرِينَ لَيْلَةً تَمْضِي وَيَسْتَقْبِلُ إِحْدَى وَعِشْرِينَ رَجَعَ إِلَى مَسْكَنِهِ... ثُمَّ اعْتَكَفَ الْعَشْرَ الأَوَاخِرَ... فَمَنْ كَانَ اعْتَكَفَ مَعَهُ فَلْيَعْتَكِفِ الْعَشْرَ الأَوَاخِرَ... وَقَدْ رَأَيْتُ هَذِهِ اللَّيْلَةَ فَأُنْسِيتُهَا فَالْتَمِسُوهَا فِي الْعَشْرِ الأَوَاخِرِ فِي كُلِّ وِتْرٍ",
+      "text_english": "The Messenger of Allah used to observe itikaf in the middle ten days of Ramadan. One year he observed itikaf until twenty nights had passed... then he observed itikaf for the last ten days... 'Whoever was observing itikaf with me should observe itikaf for the last ten days. I saw this night (Laylat al-Qadr) but I forgot it. So seek it in the last ten days, on every odd night.'",
+      "grade": "sahih",
+      "relevance": "Comprehensive narration on seeking it in odd nights of last ten days",
+      "url": "https://sunnah.com/muslim:1168"
+    }
+  ],
+  "scholarly_notes": [
+    {
+      "scholar": "Ibn Kathir",
+      "work": "Tafsir Ibn Kathir",
+      "note": "The name 'Laylat al-Qadr' has two meanings: (1) The Night of Decree, when Allah decrees all matters for the coming year, and (2) The Night of Value/Honor, because of its immense worth. Better than a thousand months means that worship in this single night brings more reward than 83 years and 4 months of worship.",
+      "relevance": "Etymology and meaning of the name"
+    },
+    {
+      "scholar": "Imam Al-Nawawi",
+      "work": "Sharh Sahih Muslim",
+      "note": "The scholars have differed on whether Laylat al-Qadr is on the same date every year or changes. The most correct opinion is that it changes and could be on any of the last ten nights, but is most likely in the odd nights, with the 27th having the strongest indication. The concealment is a mercy so people strive throughout the last ten days.",
+      "relevance": "Whether date is fixed or changes"
+    },
+    {
+      "scholar": "Ibn Hajar al-Asqalani",
+      "work": "Fath al-Bari",
+      "note": "More than forty opinions have been stated about which night is Laylat al-Qadr. The strongest is that it is in the last ten nights of Ramadan, particularly the odd nights, and most particularly the 27th night. The wisdom in concealing it is similar to concealing the blessed hour on Friday and the great name of Allah - so that people increase in worship and supplication.",
+      "relevance": "Comprehensive analysis of scholarly opinions"
+    },
+    {
+      "scholar": "Imam Al-Qurtubi",
+      "work": "Tafsir al-Qurtubi",
+      "note": "The phrase 'better than a thousand months' refers to worship and deeds. One night of sincere worship on Laylat al-Qadr outweighs more than 83 years of worship. This is one of the unique gifts Allah gave to the Ummah of Muhammad, as previous nations had longer lifespans but this Ummah was given this blessed night.",
+      "relevance": "Special gift to the Ummah of Muhammad"
+    },
+    {
+      "scholar": "Sheikh Ibn Baz",
+      "work": "Fatawa on Ramadan",
+      "note": "One should strive in worship on all ten nights, especially the odd ones. Worship should include: lengthy night prayer, abundant Quran recitation, dhikr, istighfar, and especially the dua taught by the Prophet. The signs of Laylat al-Qadr may appear during or after it, such as the sun rising without strong rays the next morning.",
+      "relevance": "Practical guidance for seeking Laylat al-Qadr"
+    }
+  ],
+  "theological_significance": {
+    "summary": "Laylat al-Qadr is the pinnacle of blessing in the Islamic calendar, marking both the beginning of Quranic revelation and an annual night where worship is amplified beyond human lifetime. The night demonstrates Allah's mercy in providing concentrated opportunity for forgiveness and reward, while its concealment encourages sustained effort throughout the last ten nights. It connects the cosmic (annual divine decree), the historical (first revelation), and the personal (individual worship and forgiveness).",
+    "principles": [
+      "Divine mercy through concentrated blessing in time",
+      "The Quran as the greatest gift to humanity, revealed on the greatest night",
+      "Concealment encourages greater effort and sincerity",
+      "Quality of worship exceeds quantity (one night > 1000 months)",
+      "Integration of worship, supplication, and seeking forgiveness"
+    ],
+    "cosmic_significance": [
+      "Annual divine decree for all matters dispatched on this night",
+      "Descent of angels and Jibril by Allah's permission",
+      "The night when revelation began - connection to prophetic mission",
+      "Peace and blessing pervading the night until dawn",
+      "Greater connection between heaven and earth"
+    ]
+  },
+  "related_commits": [
+    "fasting-prescribed",
+    "itikaf-legislation",
+    "quran-revelation",
+    "night-prayer-qiyam"
+  ],
+  "metadata": {
+    "created": "2025-12-29",
+    "author": "COMMIT_RESEARCHER",
+    "confidence": "high",
+    "sources_count": 15,
+    "scholarly_consensus": "unanimous"
+  }
+}

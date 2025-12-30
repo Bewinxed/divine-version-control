@@ -1,0 +1,121 @@
+{
+  "id": "hunting-legislation",
+  "parent_ids": [
+    "final-dietary-laws"
+  ],
+  "branch_id": "main",
+  "title": "Islamic Legislation on Hunting and Game",
+  "description": "Allah revealed comprehensive legislation regarding hunting (sayd), distinguishing between hunting during ihram (state of consecration for Hajj/Umrah) when it is forbidden, and hunting in normal state when it is permitted with conditions. The legislation addresses: what animals may be hunted, the requirement to mention Allah's name when releasing a hunting animal or projectile, conditions for hunting animals (must be trained, kill by catching not by eating), prohibition of hunting land game while in ihram, permissibility of sea game even during ihram, and the ethical requirement that hunting be for food or benefit, not mere sport that wastes life. The verses were revealed in Madinah after the Hajj rituals were established, providing clarity for the Muslim community on a practice that was common in Arabian society but needed divine regulation to align with tawheed, mercy, and the sacred state of ihram.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "hunting_game_sayd",
+    "previous_state": "Hunting was unrestricted practice in Arabian society; dietary laws established halal animals but hunting regulations were unclear, especially regarding ihram state",
+    "new_state": "Comprehensive hunting legislation: land game forbidden during ihram, sea game always permitted, trained hunting animals may be used if they catch without eating, bismillah must be said, hunting must be for food/benefit not wasteful sport, compensation required if game killed during ihram"
+  },
+  "ayat_ids": [
+    "5:1",
+    "5:2",
+    "5:4",
+    "5:94",
+    "5:95",
+    "5:96"
+  ],
+  "source_ids": [
+    "quran:5:1-4",
+    "quran:5:94-96",
+    "hadith:bukhari:175",
+    "hadith:muslim:1929",
+    "hadith:abudawud:2846",
+    "hadith:bukhari:5484"
+  ],
+  "key_legislation": {
+    "general_permissibility": {
+      "ayah": "5:1",
+      "ruling": "'Lawful for you are the animals of grazing livestock except what is recited to you [as prohibited], hunting not being permitted while you are in the state of ihram.' General principle: hunting permitted except during ihram.",
+      "conditions": "Must be halal animals, must be hunted properly, must mention Allah's name"
+    },
+    "hunting_during_ihram_forbidden": {
+      "ayah": "5:95",
+      "ruling": "'O you who have believed, do not kill game while you are in the state of ihram. Whoever kills it intentionally - the penalty is equivalent to what he killed from sacrificial animals.' Testing prohibition with specified penalty.",
+      "wisdom": "Ihram is state of peace and sanctity where even cutting hair and nails is forbidden; killing animals contradicts this state. The sacred precincts (Haram) are sanctuary where even animals should be safe."
+    },
+    "sea_game_always_permitted": {
+      "ayah": "5:96",
+      "ruling": "'Lawful to you is game from the sea and its food as provision for you and the travelers, but forbidden to you is game from land as long as you are in the state of ihram.'",
+      "application": "Fishing and sea creatures permitted even during ihram - shows distinction between land and sea hunting"
+    },
+    "trained_hunting_animals": {
+      "ayah": "5:4",
+      "ruling": "'They ask you what is lawful for them. Say: Lawful for you are good things, and what you have taught of hunting animals which you train as Allah has taught you. So eat of what they catch for you, and mention the name of Allah upon it.'",
+      "conditions": [
+        "Animal must be trained (dogs, falcons, hunting birds that have been taught to catch and return)",
+        "Must send it with bismillah (saying Allah's name)",
+        "If the animal eats from the catch, it is not permissible (shows it hunted for itself, not for you)",
+        "If the animal kills by catching and bringing back without eating, it is halal"
+      ]
+    },
+    "hunting_test": {
+      "ayah": "5:94",
+      "ruling": "'O you who believe, Allah will surely test you through something of the game that your hands and spears obtain so that Allah may know who fears Him in the unseen.'",
+      "wisdom": "During Hajj, game would be within easy reach in Makkah area, testing believers' obedience to not hunt despite opportunity and desire"
+    }
+  },
+  "conditions_for_halal_hunting": {
+    "mention_allahs_name": "Must say 'Bismillah, Allahu Akbar' when releasing hunting animal or shooting arrow/spear. If forgotten unintentionally, scholars differ; majority say still permissible.",
+    "proper_hunting_animal": "Dogs, falcons, trained hunting birds that catch and return without eating the prey. Cat scholars differed on.",
+    "catch_not_consumption": "If hunting animal eats from the kill, it becomes impermissible because the animal hunted for itself. Must bring it back uneaten.",
+    "proper_kill_method": "Arrow/spear must pierce and cause bleeding. If animal dies by blunt force (like stone), it is not halal unless you reach it and slaughter it properly before death.",
+    "reach_alive_must_slaughter": "If you reach the hunted animal while still alive, you must slaughter it properly (cut throat, say bismillah). Cannot wait for it to die.",
+    "intention_for_food": "Hunting must be for food, skins, or legitimate benefit - not for sport that wastes life. Killing animals for mere entertainment is prohibited.",
+    "no_wasteful_killing": "Cannot hunt more than you can use - wasting animal life is prohibited as it violates the trust of Allah's creation",
+    "halal_animal": "Cannot hunt animals that are prohibited to eat (pork, predators with fangs, birds of prey with talons - though scholars differ on details)"
+  },
+  "hadith_clarifications": [
+    {
+      "source": "Sahih Bukhari 175, Muslim 1929",
+      "narration": "Adi ibn Hatim asked the Prophet ﷺ: 'I release my trained dog and mention Allah's name.' The Prophet ﷺ said: 'If you release your trained dog and mention Allah's name, eat what it catches. But if it has eaten from it, do not eat, for it has caught it for itself. If you find another dog with it, do not eat, for you mentioned Allah's name on your dog only, not on the other.'",
+      "ruling": "Clear conditions: trained animal, bismillah said, animal doesn't eat, only the animal you sent"
+    },
+    {
+      "source": "Sahih Bukhari 5484",
+      "narration": "The Prophet ﷺ said: 'If you shoot your arrow and it pierces the game, eat it. But if it strikes it with its broadside and kills it, do not eat it.'",
+      "ruling": "Must be killed by sharp piercing that bleeds, not by blunt force trauma"
+    },
+    {
+      "source": "Sahih Muslim 1930",
+      "narration": "The Prophet ﷺ said: 'What is hunted by your dog is for you if you mentioned Allah's name, even if you find only one morsel left.'",
+      "ruling": "As long as some of the catch remains (not entirely consumed), it is halal if other conditions met"
+    },
+    {
+      "source": "Sunan Abu Dawud 2846",
+      "narration": "The Prophet ﷺ said: 'When you shoot your arrow, mention Allah's name. If you find it after a day or two and see no mark on it except your arrow, eat it. But if you find it drowned in water, do not eat it.'",
+      "ruling": "If animal dies by drowning or other non-hunting cause, it becomes maytah (carrion) - not halal"
+    }
+  ],
+  "ihram_specific_rules": {
+    "land_game_forbidden": "Any land animal (deer, rabbits, birds, etc.) cannot be hunted during ihram (5:95)",
+    "sea_game_permitted": "All sea creatures permitted during ihram (5:96) - fishing is allowed",
+    "killing_harmful_creatures_allowed": "Even in ihram, five harmful creatures may be killed: crow, kite, scorpion, rat, and rabid dog (Bukhari 1829)",
+    "compensation_if_violated": "If game killed during ihram: equivalent animal sacrificed, or feeding poor, or fasting days - decided by two just companions (5:95)",
+    "indicates_ihram_violation": "Intentionally hunting during ihram is major sin requiring kaffarah (expiation); unintentionally requires only compensation"
+  },
+  "scholarly_discussions": {
+    "hunting_for_sport": "Majority scholars discourage hunting purely for sport with no intention to use the animal. Maliki school particularly emphasizes hunting must be for food or benefit. Wasteful killing violates the trust (amanah) of being Allah's vicegerent on earth.",
+    "modern_hunting_methods": "Guns are permitted if bismillah is said when pulling trigger, and bullet causes bleeding death (not blunt force). Some scholars discuss: if bullet vaporizes animal, is it halal? Majority say yes if death was from bullet penetration.",
+    "hunting_endangered_species": "Modern fiqh councils have ruled that hunting endangered species is haram as it violates the trust of preservation and can lead to extinction, which is corruption in the earth (fasad fil-ard).",
+    "trained_animal_definition": "Shafi'i school requires animal respond to call, not eat the catch, and catch most of the time. Hanafi school has slightly more lenient criteria. All agree completely untrained animal's catch is not halal.",
+    "fishing_regulations": "Sea game is halal even if found dead, even during ihram, even without slaughter. The Prophet ﷺ said about sea: 'Its water is pure and its dead are halal.' (Tirmidhi 69)"
+  },
+  "revelation_context": {
+    "surah_al_maidah": "Surah 5 (Al-Ma'idah) was among the last revelations, revealed in 10 AH after Hajjat al-Wada' (Farewell Pilgrimage). The hunting legislation was needed because: (1) Hajj was now established and clarity on ihram restrictions needed, (2) Muslim community was hunting for food and needed Islamic guidelines, (3) Pre-Islamic Arabs had no restrictions on hunting and needed divine law to align practice with mercy and tawheed.",
+    "testing_nature": "5:94 explicitly calls hunting during ihram a 'test' - Allah could have made game scarce, but He made it abundant around Haram to test who obeys despite desire and opportunity."
+  },
+  "created_at": "2025-12-29T12:45:00Z",
+  "updated_at": "2025-12-29T12:45:00Z",
+  "status": "complete",
+  "research_notes": "Hunting legislation demonstrates Islamic balance: hunting is permitted as humans need food, but it's regulated to ensure mercy, avoid waste, maintain sanctity of sacred states, and preserve Allah's creation. The requirement to say bismillah connects even hunting to remembrance of Allah, preventing it from becoming a godless sport. The ihram prohibition teaches that certain spiritual states require total peace even with animals. Modern applications include: trophy hunting (discouraged/prohibited if wasteful), hunting regulations to prevent extinction (obligatory as preservation is Islamic duty), and fishing (always permitted but shouldn't be wasteful). Some contemporary scholars note that modern factory farming may be more problematic than hunting if it involves animal cruelty, as at least hunted animals lived natural lives."
+}

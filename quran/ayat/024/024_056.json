@@ -1,0 +1,54 @@
+{
+  "id": "24:56",
+  "surah_number": 24,
+  "ayah_number": 56,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ وَأَطِيعُوا۟ ٱلرَّسُولَ لَعَلَّكُمْ تُرْحَمُونَ",
+    "arabic_simple": "وَأَقِيمُوا۟ ٱلصَّلَوةَ وَءَاتُوا۟ ٱلزَّكَوةَ وَأَطِيعُوا۟ ٱلرَّسُولَ لَعَلَّكُمْ تُرْحَمُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And establish prayer and give zakāh and obey the Messenger - that you may receive mercy.",
+    "en_pickthall": "Establish worship and pay the poor-due and obey the messenger, that haply ye may find mercy.",
+    "en_yusuf_ali": "So establish regular Prayer and give regular Charity; and obey the Messenger; that ye may receive mercy."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 102,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

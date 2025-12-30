@@ -1,0 +1,32 @@
+{
+  "id": "aqeeqah-legislation",
+  "parent_ids": [
+    "visiting-sick"
+  ],
+  "branch_id": "main",
+  "title": "Aqeeqah - Newborn Celebration Rites",
+  "description": "The Prophet ﷺ legislated the Aqeeqah, a sacrifice performed for a newborn child. The ruling is highly recommended (sunnah mu'akkadah) according to majority scholars. Details: (1) Sacrifice on the 7th day after birth - two sheep/goats for a boy, one for a girl (though some scholars say one for both is acceptable). (2) Shaving the baby's head on the 7th day and giving charity equal to the weight of the hair in silver/gold. (3) Naming the child - preferably on the 7th day, though can be done earlier (Prophet named some on the day of birth). Best names: Abdullah, Abdur-Rahman, and names of prophets. (4) Tahneek - softening a date and rubbing it on baby's palate (sunnah). (5) Khitan (circumcision) for boys - part of fitrah. The meat of aqeeqah should be distributed: one-third eaten, one-third gifted, one-third given to poor.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "hadith",
+  "affects": {
+    "topic": "birth_rites",
+    "previous_state": "Basic celebration of birth existed",
+    "new_state": "Complete Islamic newborn rites: aqeeqah sacrifice, head shaving, naming protocol, tahneek"
+  },
+  "source_ids": [
+    "hadith:bukhari:5471",
+    "hadith:muslim:2146",
+    "hadith:abudawud:2837",
+    "hadith:tirmidhi:1522",
+    "hadith:nasai:4212",
+    "hadith:ibnmajah:3163"
+  ],
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "The Prophet ﷺ said: 'Every child is held in pledge for his aqeeqah which is sacrificed for him on the seventh day, and he is named on it and his head is shaved.' (Abu Dawud 2838, Tirmidhi 1522, authenticated by Albani) Narrated from Aisha: 'The Prophet ﷺ performed aqeeqah for al-Hasan and al-Husain (his grandsons), two rams for each.' (Abu Dawud 2841) The Prophet ﷺ said: 'For a boy, two sheep, and for a girl, one sheep.' (Tirmidhi 1513) The Prophet ﷺ performed tahneek for many newborns by chewing a date and rubbing it on the baby's palate. He said: 'Name yourselves with the names of the Prophets, and the most beloved names to Allah are Abdullah and Abdur-Rahman.' (Muslim 2132)",
+  "ayat_ids": []
+}

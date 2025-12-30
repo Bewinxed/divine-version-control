@@ -1,0 +1,59 @@
+{
+  "id": "2:278",
+  "surah_number": 2,
+  "ayah_number": 278,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَذَرُوا۟ مَا بَقِىَ مِنَ ٱلرِّبَوٰٓا۟ إِن كُنتُم مُّؤْمِنِينَ",
+    "arabic_simple": "يَـٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَذَرُوا۟ مَا بَقِىَ مِنَ ٱلرِّبَوٓا۟ إِن كُنتُم مُّؤْمِنِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "O you who have believed, fear Allāh and give up what remains [due to you] of interest, if you should be believers.",
+    "en_pickthall": "O ye who believe! Observe your duty to Allah, and give up what remaineth (due to you) from usury, if ye are (in truth) believers.",
+    "en_yusuf_ali": "O ye who believe! Fear Allah, and give up what remains of your demand for usury, if ye are indeed believers."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 87,
+    "asbab_al_nuzul": "According to Ibn Abbas, the verse of riba was the last to be revealed. These verses were revealed about a dispute between Bani Thaqif and Bani Al-Mughirah over pre-Islamic riba transactions.",
+    "historical_context": "Revealed about dispute between Bani 'Amr bin 'Umayr (Thaqif) and Bani Al-Mughirah (Makhzum) over riba from pre-Islamic times. When both became Muslim, Thaqif demanded riba but Bani Al-Mughirah refused saying 'We do not pay riba in Islam.' Contains the gravest warning in Quran for any sin after disbelief: declaration of war from Allah and His Messenger. According to various reports, revealed 9 days, 7 days, 3 days, or 3 hours before Prophet's death.",
+    "revelation_event": "last-riba-verses",
+    "asbab_source_ids": [
+      "bukhari:ibn-abbas-riba"
+    ],
+    "revelation_date": "Late 10 AH or early 11 AH (632 CE)"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

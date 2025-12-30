@@ -1,0 +1,54 @@
+{
+  "id": "19:87",
+  "surah_number": 19,
+  "ayah_number": 87,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "لَّا يَمْلِكُونَ ٱلشَّفَـٰعَةَ إِلَّا مَنِ ٱتَّخَذَ عِندَ ٱلرَّحْمَـٰنِ عَهْدًا",
+    "arabic_simple": "لَّا يَمْلِكُونَ ٱلشَّفَـعَةَ إِلَّا مَنِ ٱتَّخَذَ عِندَ ٱلرَّحْمَـنِ عَهْدًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "None will have [power of] intercession except he who had taken from the Most Merciful a covenant.",
+    "en_pickthall": "They will have no power of intercession, save him who hath made a covenant with his Lord.",
+    "en_yusuf_ali": "None shall have the power of intercession, but such a one as has received permission (or promise) from (Allah) Most Gracious."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 44,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

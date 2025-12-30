@@ -1,0 +1,54 @@
+{
+  "id": "51:9",
+  "surah_number": 51,
+  "ayah_number": 9,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "يُؤْفَكُ عَنْهُ مَنْ أُفِكَ",
+    "arabic_simple": "يُؤْفَكُ عَنْهُ مَنْ أُفِكَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Deluded away from it [i.e., the Qur’ān] is he who is deluded.",
+    "en_pickthall": "He is made to turn away from it who is (himself) averse.",
+    "en_yusuf_ali": "Through which are deluded (away from the Truth) such as would be deluded."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 67,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

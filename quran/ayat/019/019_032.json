@@ -1,0 +1,54 @@
+{
+  "id": "19:32",
+  "surah_number": 19,
+  "ayah_number": 32,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَبَرًّۢا بِوَٰلِدَتِى وَلَمْ يَجْعَلْنِى جَبَّارًا شَقِيًّا",
+    "arabic_simple": "وَبَرًّۢا بِوَلِدَتِى وَلَمْ يَجْعَلْنِى جَبَّارًا شَقِيًّا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And [made me] dutiful to my mother, and He has not made me a wretched tyrant.",
+    "en_pickthall": "And (hath made me) dutiful toward her who bore me, and hath not made me arrogant, unblest.",
+    "en_yusuf_ali": "\"(He) hath made me kind to my mother, and not overbearing or miserable;"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 44,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

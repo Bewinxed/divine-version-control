@@ -1,0 +1,54 @@
+{
+  "id": "43:31",
+  "surah_number": 43,
+  "ayah_number": 31,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَقَالُوا۟ لَوْلَا نُزِّلَ هَـٰذَا ٱلْقُرْءَانُ عَلَىٰ رَجُلٍ مِّنَ ٱلْقَرْيَتَيْنِ عَظِيمٍ",
+    "arabic_simple": "وَقَالُوا۟ لَوْلَا نُزِّلَ هَـذَا ٱلْقُرْءَانُ عَلَى رَجُلٍ مِّنَ ٱلْقَرْيَتَيْنِ عَظِيمٍ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And they said, \"Why was this Qur’ān not sent down upon a great man from [one of] the two cities?\"",
+    "en_pickthall": "And they say: If only this Qur'an had been revealed to some great man of the two towns?",
+    "en_yusuf_ali": "Also, they say: \"Why is not this Qur'an sent down to some leading man in either of the two (chief) cities?\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 63,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

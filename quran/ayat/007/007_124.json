@@ -1,0 +1,54 @@
+{
+  "id": "7:124",
+  "surah_number": 7,
+  "ayah_number": 124,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "لَأُقَطِّعَنَّ أَيْدِيَكُمْ وَأَرْجُلَكُم مِّنْ خِلَـٰفٍ ثُمَّ لَأُصَلِّبَنَّكُمْ أَجْمَعِينَ",
+    "arabic_simple": "لَأُقَطِّعَنَّ أَيْدِيَكُمْ وَأَرْجُلَكُم مِّنْ خِلَـفٍ ثُمَّ لَأُصَلِّبَنَّكُمْ أَجْمَعِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "I will surely cut off your hands and your feet on opposite sides; then I will surely crucify you all.\"",
+    "en_pickthall": "Surely I shall have your hands and feet cut off upon alternate sides. Then I shall crucify you every one.",
+    "en_yusuf_ali": "\"Be sure I will cut off your hands and your feet on apposite sides, and I will cause you all to die on the cross.\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 39,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

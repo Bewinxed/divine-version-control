@@ -1,0 +1,54 @@
+{
+  "id": "13:9",
+  "surah_number": 13,
+  "ayah_number": 9,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "عَـٰلِمُ ٱلْغَيْبِ وَٱلشَّهَـٰدَةِ ٱلْكَبِيرُ ٱلْمُتَعَالِ",
+    "arabic_simple": "عَـلِمُ ٱلْغَيْبِ وَٱلشَّهَـدَةِ ٱلْكَبِيرُ ٱلْمُتَعَالِ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "[He is] Knower of the unseen and the witnessed, the Grand, the Exalted.",
+    "en_pickthall": "He is the Knower of the Invisible and the Visible, the Great, the High Exalted.",
+    "en_yusuf_ali": "He knoweth the unseen and that which is open: He is the Great, the Most High."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 96,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

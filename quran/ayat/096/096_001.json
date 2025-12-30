@@ -1,0 +1,134 @@
+{
+  "id": "96:1",
+  "surah_number": 96,
+  "ayah_number": 1,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": " ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
+    "arabic_simple": " ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Recite in the name of your Lord who created",
+    "en_pickthall": "Read: In the name of thy Lord Who createth,",
+    "en_yusuf_ali": "Proclaim! (or read!) in the name of thy Lord and Cherisher, Who created-"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 1,
+    "asbab_al_nuzul": "The Prophet Muhammad ﷺ was in spiritual retreat (tahannuth) in Cave Hira when Angel Jibreel appeared and commanded him to read. After being pressed forcibly three times, these verses were revealed.",
+    "asbab_source_ids": ["bukhari:3", "bukhari:4953", "muslim:160"],
+    "historical_context": "First revelation to Prophet Muhammad ﷺ at age 40 in Cave Hira (Jabal an-Nur), Makkah. Angel Jibreel appeared and commanded 'Iqra!' (Read/Recite) three times, each time pressing the Prophet forcibly. The frightened Prophet returned to Khadijah who reassured him and took him to Waraqah ibn Nawfal, who confirmed his prophethood. This marks the beginning of the 23-year period of Quranic revelation and Muhammad's prophetic mission.",
+    "revelation_date": "Ramadan, 610 CE (likely last 10 nights, possibly 21st or 27th)",
+    "revelation_event": "rev-first-iqra"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "This is the first thing that was revealed of the Quran. Allah commanded His Messenger Muhammad ﷺ to read at a time when he did not know how to read. The angel Jibreel came to him and said 'Iqra' (Read), and he replied 'I cannot read.' So the angel pressed him forcibly and then released him, repeating the command three times. This command to read 'in the name of your Lord' establishes that all knowledge must begin with the name of Allah, the Creator of all things. The mention of Allah as 'your Lord who created' reminds mankind of Allah's favor upon them - that He created them from nothing.",
+        "al_tabari": "The meaning of 'Iqra' is 'recite,' commanding the Prophet to recite what would be revealed to him from the Quran. Others said it means 'read,' referring to reading what is written. The phrase 'bi-ismi rabbika' (in the name of your Lord) means that one should begin the recitation by mentioning Allah's name, making Him the foundation of all knowledge and action. Allah specified Himself as 'your Lord' to honor His Messenger, and as 'who created' to remind of His creative power over all creation.",
+        "al_qurtubi": "This ayah was the beginning of prophethood and revelation. The command to read is universal - it applies to the Prophet specifically in receiving revelation, and to all believers in pursuing knowledge. Beginning with Allah's name teaches that knowledge without divine guidance leads astray, while knowledge sought in Allah's name brings blessing and benefit. The attribute 'who created' establishes Allah's lordship through His act of creation, making Him alone worthy of worship and the source of all knowledge."
+      },
+      "linguistic_notes": "The verb 'iqra' (اقرأ) comes from the root q-r-a (ق-ر-أ) meaning to read, recite, or proclaim. It is in the imperative form, a direct divine command. Notably, this word can mean both 'read' (from something written) and 'recite' (from memory or inspiration). The Prophet ﷺ, being unlettered (ummi), would have understood it as 'recite' what was being revealed to him. The preposition 'bi' (ب) in 'bi-ismi' indicates instrumentality or accompaniment - read/recite 'with' or 'by means of' the name of your Lord. 'Rabbika' (your Lord) uses the possessive pronoun 'ka' (your), creating an intimate personal relationship between the Creator and His servant. 'Alladhi khalaqa' (who created) uses the active participle, emphasizing Allah's active, ongoing creative power - He is the Creator, continuously creating.",
+      "key_terms": [
+        {
+          "arabic": "اقرأ",
+          "transliteration": "Iqra",
+          "meaning": "Read, Recite, Proclaim",
+          "significance": "The very first word of divine revelation to Prophet Muhammad ﷺ. Establishes knowledge, literacy, and learning as foundational to Islam. This command to an unlettered prophet demonstrates that knowledge comes from Allah, not merely from human effort."
+        },
+        {
+          "arabic": "بِٱسْمِ",
+          "transliteration": "Bi-ismi",
+          "meaning": "In/with the name",
+          "significance": "Every act, especially seeking knowledge, must begin with Allah's name. This became the foundation for the Basmala (Bismillah) that precedes every surah except one."
+        },
+        {
+          "arabic": "رَبِّكَ",
+          "transliteration": "Rabbika",
+          "meaning": "Your Lord",
+          "significance": "Emphasizes the personal relationship between Allah and His servant. 'Rabb' denotes Lord, Master, Sustainer, Nourisher, and the One who brings things to completion."
+        },
+        {
+          "arabic": "خَلَقَ",
+          "transliteration": "Khalaqa",
+          "meaning": "Created, has created",
+          "significance": "Allah's primary attribute mentioned in the first revelation is His creative power. Creation implies absolute ownership, lordship, and the right to command."
+        }
+      ],
+      "themes": [
+        "first_revelation",
+        "importance_of_knowledge",
+        "reading_and_literacy",
+        "divine_command",
+        "tawheed_ar_rububiyyah",
+        "Allah_as_creator",
+        "beginning_with_Allah_name"
+      ],
+      "related_ayat": [
+        "68:1",
+        "73:1-5",
+        "74:1-5",
+        "55:1-4",
+        "29:45",
+        "2:31",
+        "16:78"
+      ],
+      "scholarly_notes": "This ayah holds unparalleled significance as the very first revelation of the Quran, marking the beginning of Muhammad's prophetic mission and the final revelation to humanity. The choice of 'Iqra' (Read) as the first divine word establishes Islam's emphasis on knowledge, literacy, and learning from its inception. Classical scholars note the profound wisdom in commanding an unlettered prophet to 'read' - demonstrating that true knowledge is divine gift, not merely human acquisition. The juxtaposition of reading with Allah's creative power shows that knowledge of creation leads to knowledge of the Creator. Imam al-Nawawi noted that these five verses contain the foundation of all Islamic knowledge: the command to learn, the acknowledgment of human origins, the recognition of divine generosity, the importance of writing and literacy, and the fact that all human knowledge comes from Allah. The angel Jibreel's forceful pressing of the Prophet (mentioned in hadith) represents the weight and gravity of the prophetic responsibility being placed upon him. This moment in Cave Hira transformed not only the Prophet's life but the course of human history, as these words initiated the revelation that would be preserved and recited by billions for over 1400 years.",
+      "source_ids": [
+        "bukhari:3",
+        "bukhari:4953",
+        "muslim:160",
+        "tafsir:ibn_kathir:96:1",
+        "tafsir:al_tabari:96:1",
+        "tafsir:al_qurtubi:96:1"
+      ]
+    },
+    "core": {
+      "summary": "The first word revealed to Prophet Muhammad ﷺ: a divine command to read/recite in the name of Allah, the Creator, establishing knowledge and learning as fundamental to Islam.",
+      "category": "revelation",
+      "themes": [
+        "first_revelation",
+        "knowledge",
+        "divine_command",
+        "Allah_as_creator"
+      ],
+      "key_message": "All knowledge and action must begin with Allah's name, recognizing Him as the Creator and Lord of all existence."
+    },
+    "commandment": {
+      "has_hukm": true,
+      "commandments": [
+        {
+          "id": "cmd-iqra-001",
+          "ayah_id": "96:1",
+          "type": "mandub",
+          "ruling_area": "knowledge",
+          "command_arabic": "ٱقْرَأْ بِٱسْمِ رَبِّكَ",
+          "description": "Command to read, recite, and seek knowledge in the name of Allah. While the specific command was to the Prophet to receive revelation, it establishes the general principle of seeking knowledge as an Islamic obligation.",
+          "still_applicable": true,
+          "addressed_to": "Prophet Muhammad ﷺ specifically, believers generally"
+        }
+      ],
+      "addressed_to": "Prophet Muhammad ﷺ"
+    }
+  },
+  "naskh": {
+    "status": "muhkam",
+    "abrogates": null,
+    "abrogated_by": null,
+    "notes": "The first revelation cannot be abrogated - it establishes the foundation of all subsequent revelation."
+  },
+  "related_ayat": [
+    "68:1",
+    "73:1-5",
+    "74:1-5",
+    "55:1-4",
+    "29:45"
+  ],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete"
+}

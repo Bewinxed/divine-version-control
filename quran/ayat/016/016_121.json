@@ -1,0 +1,54 @@
+{
+  "id": "16:121",
+  "surah_number": 16,
+  "ayah_number": 121,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "شَاكِرًا لِّأَنْعُمِهِ ۚ ٱجْتَبَىٰهُ وَهَدَىٰهُ إِلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ",
+    "arabic_simple": "شَاكِرًا لِّأَنْعُمِهِ ۚ ٱجْتَبَىهُ وَهَدَىهُ إِلَى صِرَطٍ مُّسْتَقِيمٍ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "[He was] grateful for His favors. He [i.e., Allāh] chose him and guided him to a straight path.",
+    "en_pickthall": "Thankful for His bounties; He chose him and He guided him unto a straight path.",
+    "en_yusuf_ali": "He showed his gratitude for the favours of Allah, who chose him, and guided him to a Straight Way."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 70,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

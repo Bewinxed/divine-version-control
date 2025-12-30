@@ -1,0 +1,54 @@
+{
+  "id": "12:74",
+  "surah_number": 12,
+  "ayah_number": 74,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "قَالُوا۟ فَمَا جَزَٰٓؤُهُۥٓ إِن كُنتُمْ كَـٰذِبِينَ",
+    "arabic_simple": "قَالُوا۟ فَمَا جَزَٓؤُهُٓ إِن كُنتُمْ كَـذِبِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "They [the accusers] said, \"Then what would be its recompense if you should be liars?\"",
+    "en_pickthall": "They said: And what shall be the penalty for it, if ye prove liars?",
+    "en_yusuf_ali": "(The Egyptians) said: \"What then shall be the penalty of this, if ye are (proved) to have lied?\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 53,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "26:82",
+  "surah_number": 26,
+  "ayah_number": 82,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَٱلَّذِىٓ أَطْمَعُ أَن يَغْفِرَ لِى خَطِيٓـَٔتِى يَوْمَ ٱلدِّينِ",
+    "arabic_simple": "وَٱلَّذِىٓ أَطْمَعُ أَن يَغْفِرَ لِى خَطِيٓـَٔتِى يَوْمَ ٱلدِّينِ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And who I aspire that He will forgive me my sin on the Day of Recompense.\"",
+    "en_pickthall": "And Who, I ardently hope, will forgive me my sin on the Day of Judgment.",
+    "en_yusuf_ali": "\"And who, I hope, will forgive me my faults on the day of Judgment."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 47,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

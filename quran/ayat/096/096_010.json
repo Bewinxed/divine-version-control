@@ -1,0 +1,100 @@
+{
+  "id": "96:10",
+  "surah_number": 96,
+  "ayah_number": 10,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "عَبْدًا إِذَا صَلَّىٰٓ",
+    "arabic_simple": "عَبْدًا إِذَا صَلَّىٓ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "A servant when he prays?",
+    "en_pickthall": "A slave when he prayeth?",
+    "en_yusuf_ali": "A votary when he (turns) to pray?"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 1,
+    "asbab_al_nuzul": "Completes the question from verse 9 - Abu Jahl forbids 'a servant when he prays,' referring to the Prophet ﷺ praying at the Kaaba.",
+    "asbab_source_ids": ["bukhari:4958", "muslim:2797"],
+    "historical_context": "The complete question is: 'Have you seen the one who forbids a servant when he prays?' This emphasizes the outrage of preventing worship - the most beloved act to Allah.",
+    "revelation_event": "First revelation",
+    "revelation_date": "610 CE, Ramadan (verses 6-19 revealed after verses 1-5)"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "The verse completes the rhetorical question: forbids a servant when he prays. The word 'abdan (a servant) is general but refers specifically to Muhammad ﷺ. 'When he prays (idha salla)' - during the most sacred act of worship, Abu Jahl dares to intervene and threaten. This makes his transgression even more heinous - he doesn't oppose in general matters, but specifically targets the act of prayer, the connection between servant and Lord.",
+        "al_tabari": "'Abdan means a servant of Allah, and here specifically the Prophet Muhammad. 'Idha salla' - when he performs salah, when he stands in prayer. The enormity is that Abu Jahl would interfere precisely during worship. Prayer is the most private, sacred communion with Allah, and Abu Jahl seeks to prevent even this. This shows the depths of his enmity and transgression.",
+        "al_qurtubi": "The use of 'abd (servant) rather than 'nabi' (prophet) or Muhammad by name is significant - it emphasizes the fundamental relationship: servant to Lord. Anyone forbidding a servant from serving their master is tyrannical, but forbidding Allah's servant from worshiping Allah is the ultimate tyranny. Prayer is a right, indeed an obligation, and no human authority can legitimately prevent it."
+      },
+      "linguistic_notes": "'Abdan (عَبْدًا) means 'a servant,' from the root '-b-d (ع-ب-د) meaning to worship, serve, be enslaved to. In Islamic theology, being Allah's 'abd is the highest honor. Idha (إِذَا) means 'when' or 'whenever,' indicating time. Salla (صَلَّى) is 'he prayed,' from the root s-l-w (ص-ل-و), the verbal noun being salah (prayer). Together verses 9-10 form one complete rhetorical question expressing divine condemnation.",
+      "key_terms": [
+        {
+          "arabic": "عَبْدًا",
+          "transliteration": "'Abdan",
+          "meaning": "A servant, worshiper",
+          "significance": "Emphasizes the servant-Lord relationship. Preventing Allah's servant from worship is supreme tyranny."
+        },
+        {
+          "arabic": "صَلَّى",
+          "transliteration": "Salla",
+          "meaning": "He prayed, performed salah",
+          "significance": "Prayer is the most beloved act to Allah - forbidding it is the gravest opposition to divine will."
+        }
+      ],
+      "themes": [
+        "right_to_worship",
+        "persecution_through_preventing_prayer",
+        "servant_of_Allah",
+        "sanctity_of_prayer",
+        "Abu_Jahl"
+      ],
+      "related_ayat": [
+        "2:114",
+        "22:25",
+        "4:142",
+        "29:45"
+      ],
+      "scholarly_notes": "The completion of this question in verse 10 intensifies the condemnation. Abu Jahl's crime isn't just general hostility but specific interference with worship - the most sacred relationship between creation and Creator. The word choice is precise: 'abd emphasizes servitude to Allah, making any human interference illegitimate. This established a principle that would echo through Islamic history - no authority can legitimately prevent worship of Allah. The verse also vindicates the Prophet and all who pray: you are Allah's servants performing your sacred duty; any who oppose you oppose Allah Himself.",
+      "source_ids": [
+        "bukhari:4958",
+        "muslim:2797",
+        "tafsir:ibn_kathir:96:10",
+        "tafsir:al_tabari:96:10",
+        "tafsir:al_qurtubi:96:10"
+      ]
+    },
+    "core": {
+      "summary": "Completes the question: Have you seen the one who forbids a servant when he prays? Highlighting the outrage of Abu Jahl preventing the Prophet's worship of Allah.",
+      "category": "warning",
+      "themes": [
+        "preventing_prayer",
+        "right_to_worship",
+        "Abu_Jahl",
+        "servant_of_Allah"
+      ],
+      "key_message": "Forbidding worship, especially prayer, is supreme tyranny against both the servant and the Lord being worshiped."
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [
+    "2:114",
+    "22:25",
+    "4:142"
+  ],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "umrah-legislation",
+  "parent_ids": [
+    "hajj-origins"
+  ],
+  "branch_id": "main",
+  "title": "Umrah - The Lesser Pilgrimage",
+  "description": "Allah legislated Umrah as an act of worship that can be performed at any time of the year (except during the specific days of Hajj for those already performing Hajj). The Quran commands: 'And complete the Hajj and Umrah for Allah' (2:196), pairing Umrah with Hajj, though Umrah is not one of the five pillars of Islam. The Prophet ﷺ said: 'Umrah to Umrah is an expiation for what is between them, and Hajj Mabrur (accepted Hajj) has no reward except Paradise' (Bukhari 1773, Muslim 1349). Umrah consists of four essential acts (arkan): entering ihram from the miqat, performing tawaf around the Ka'bah (seven circuits), performing sa'i between Safa and Marwa (seven laps), and shaving the head completely (halq) or shortening the hair (taqsir) - with halq being more virtuous for men while women only shorten. Unlike Hajj which has specific dates (8th-13th Dhul Hijjah), Umrah can be performed throughout the year, though it is disliked during the five days of Hajj itself (8th-12th Dhul Hijjah) for someone already in Makkah. Umrah in Ramadan is particularly meritorious - the Prophet ﷺ said 'Umrah in Ramadan is equivalent to Hajj' or 'Hajj with me' (Bukhari 1782, Muslim 1256). The rites of Umrah are simpler and shorter than Hajj, taking only a few hours to complete, yet carry immense spiritual reward.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "umrah_pilgrimage",
+    "previous_state": "Visiting the Ka'bah existed but Umrah as a specific legislated act with defined rituals needed clarification",
+    "new_state": "Umrah legislated as distinct act of worship - can be performed year-round, consists of ihram, tawaf, sa'i, and halq/taqsir, expiates sins, highly rewarded especially in Ramadan"
+  },
+  "umrah_details": {
+    "ruling": {
+      "obligation": "Scholars differ - Hanafi: sunnah muakkadah (emphasized), Shafi'i, Maliki, Hanbali: wajib (obligatory) once in lifetime for those able. Evidence: Quran 2:196 'complete Hajj and Umrah'",
+      "frequency": "Can be performed multiple times - no limit. Some companions performed Umrah multiple times in one trip.",
+      "timing": "Anytime throughout the year except it is makruh (disliked) on the days of Hajj (8th-12th Dhul Hijjah) for one already in Makkah. Best in Ramadan."
+    },
+    "pillars_arkan": {
+      "ihram": "Entering the state of consecration from the miqat with intention (niyyah) for Umrah and wearing ihram garments. Same as Hajj ihram.",
+      "tawaf": "Seven circuits around the Ka'bah starting from the Black Stone. This is a rukn - without it Umrah is invalid.",
+      "sai": "Seven laps between Safa and Marwa. This is a rukn according to majority - without it Umrah is invalid.",
+      "halq_or_taqsir": "Shaving the entire head (halq) or trimming hair (taqsir). Men are encouraged to shave (more virtuous), women only trim a fingertip's length. This completes Umrah and exits from ihram."
+    },
+    "procedure": {
+      "step_1": "Enter ihram at the miqat - wear ihram garments, make niyyah for Umrah, recite talbiyah: 'Labbayk Allahumma bi-Umrah (Here I am O Allah for Umrah)'",
+      "step_2": "Upon arriving at Masjid al-Haram, enter with right foot and say: 'Bismillah, was-salatu was-salamu ala Rasulillah. Allahumma iftah li abwaba rahmatik (In the name of Allah, and prayers and peace upon the Messenger of Allah. O Allah, open for me the doors of Your mercy)'",
+      "step_3": "Perform Tawaf al-Umrah - seven circuits starting from Black Stone. Men do raml (brisk walking) in first three circuits and idtiba (uncovering right shoulder). Pray two rak'at at Maqam Ibrahim.",
+      "step_4": "Drink Zamzam water and make du'a",
+      "step_5": "Perform sa'i - seven laps from Safa to Marwa. Men hasten between green markers.",
+      "step_6": "Shave head (halq) or shorten hair (taqsir). With this, Umrah is complete and you exit ihram - all prohibitions are lifted."
+    },
+    "umrah_types": {
+      "umrah_mufradah": "Standalone Umrah performed independently, not connected to Hajj. Can be done anytime.",
+      "umrah_tamattu": "Umrah performed during Hajj months (Shawwal, Dhul Qa'dah, Dhul Hijjah) followed by Hajj in the same trip. Person exits ihram completely between Umrah and Hajj. Requires hady (sacrifice).",
+      "multiple_umrahs": "One may perform multiple Umrahs in one trip. Some companions performed Umrah, exited Haram boundaries to Masjid Aisha (al-Tan'im), re-entered ihram, and performed another Umrah."
+    },
+    "timing_virtues": {
+      "ramadan": "The Prophet ﷺ said: 'Umrah in Ramadan is equal to Hajj (in reward)' or in another narration 'Hajj with me' (Bukhari 1782, Muslim 1256). Extremely virtuous.",
+      "anytime": "Can be performed in any month - Muharram, Rajab, Sha'ban, etc. No specific month required unlike Hajj.",
+      "avoid_hajj_days": "Makruh to begin Umrah on 8th-12th Dhul Hijjah when one should be performing Hajj rites if present in Makkah"
+    },
+    "differences_from_hajj": {
+      "dates": "Hajj: specific dates (8th-13th Dhul Hijjah). Umrah: anytime",
+      "obligation": "Hajj: definite pillar of Islam (5th pillar). Umrah: disputed whether fard or sunnah muakkadah",
+      "rites": "Hajj: includes Arafat, Muzdalifah, Mina, stoning, sacrifice. Umrah: only ihram, tawaf, sa'i, halq/taqsir",
+      "duration": "Hajj: minimum 5-6 days. Umrah: can be completed in 2-3 hours",
+      "location": "Hajj: involves locations outside Makkah (Arafat, Muzdalifah, Mina). Umrah: entirely within the Haram",
+      "ihram_exit": "Hajj: two-stage exit (first after stoning/shaving, second after Tawaf al-Ifadah). Umrah: one-stage exit after halq/taqsir"
+    },
+    "rewards": {
+      "expiation": "The Prophet ﷺ said: 'Umrah to Umrah is expiation for what is between them, and Hajj Mabrur has no reward except Paradise' (Bukhari 1773, Muslim 1349)",
+      "like_jihad": "The Prophet ﷺ said to women: 'Perform Hajj and Umrah, for they are jihad for you' (Ahmad, authenticated)",
+      "ramadan_umrah": "Equal to Hajj in reward (Bukhari 1782, Muslim 1256)",
+      "guest_of_allah": "The Prophet ﷺ said: 'The pilgrims performing Hajj and Umrah are the guests of Allah. If they call upon Him, He answers them, and if they ask Him for forgiveness, He forgives them' (Ibn Majah 2893, authenticated)"
+    }
+  },
+  "ayat_ids": [
+    "2:158",
+    "2:196"
+  ],
+  "source_ids": [
+    "quran:2:196",
+    "quran:2:158",
+    "hadith:bukhari:1773",
+    "hadith:bukhari:1782",
+    "hadith:muslim:1349",
+    "hadith:muslim:1256",
+    "hadith:abu_dawud:1988",
+    "hadith:tirmidhi:931",
+    "hadith:ibn_majah:2893",
+    "hadith:ahmad:26214"
+  ],
+  "created_at": "2025-12-29T16:00:00Z",
+  "updated_at": "2025-12-29T16:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:196: 'And complete the Hajj and Umrah for Allah. But if you are prevented, then [offer] what can be obtained with ease of sacrificial animals. And do not shave your heads until the sacrificial animal has reached its place of slaughter.' This verse pairs Hajj and Umrah together, commanding their completion. The verb 'atimmu' (complete) indicates obligation according to Shafi'i, Maliki, and Hanbali schools. Hanafis interpret it as strong recommendation. Quran 2:158: 'Indeed, Safa and Marwa are among the symbols of Allah. So whoever makes Hajj to the House or performs Umrah - there is no blame upon him for walking between them.' This verse mentions Umrah specifically and establishes sa'i as part of both Hajj and Umrah. Hadith (Bukhari 1773, Muslim 1349): 'The five daily prayers, from one Friday to the next, and from one Ramadan to the next are expiation for sins committed between them, so long as major sins are avoided. And Umrah to Umrah is expiation for what is between them, and Hajj Mabrur has no reward except Paradise.' This establishes the expiatory nature of Umrah. Hadith (Bukhari 1782, Muslim 1256): A woman asked about performing Umrah in Ramadan. The Prophet ﷺ said: 'Umrah in Ramadan is equivalent to performing Hajj (in reward)' or in another version 'Hajj with me.' This does NOT mean Umrah fulfills the obligation of Hajj, but equals it in reward. Hadith (Abu Dawud 1988, authenticated): The Prophet ﷺ said: 'Follow up between Hajj and Umrah, for they remove poverty and sins just as the bellows removes impurities from iron.' Hadith (Ibn Majah 2893, graded hasan): 'The pilgrims performing Hajj and Umrah are deputations/guests of Allah. If they call upon Him, He answers, and if they seek His forgiveness, He forgives.' Historical note: The Prophet ﷺ performed Umrah four times in his life (all in Dhul Qa'dah): Umrah al-Hudaybiyah (though prevented), Umrah al-Qada, Umrah from Ji'ranah, and Umrah combined with Hajj al-Wada. His practice establishes the legitimacy and merit of Umrah."
+}

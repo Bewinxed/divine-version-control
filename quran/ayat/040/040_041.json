@@ -1,0 +1,54 @@
+{
+  "id": "40:41",
+  "surah_number": 40,
+  "ayah_number": 41,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "۞ وَيَـٰقَوْمِ مَا لِىٓ أَدْعُوكُمْ إِلَى ٱلنَّجَوٰةِ وَتَدْعُونَنِىٓ إِلَى ٱلنَّارِ",
+    "arabic_simple": "۞ وَيَـقَوْمِ مَا لِىٓ أَدْعُوكُمْ إِلَى ٱلنَّجَوةِ وَتَدْعُونَنِىٓ إِلَى ٱلنَّارِ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And O my people, how is it that I invite you to salvation while you invite me to the Fire?",
+    "en_pickthall": "And, O my people! What aileth me that I call you unto deliverance when ye call me unto the Fire?",
+    "en_yusuf_ali": "\"And O my people! How (strange) it is for me to call you to Salvation while ye call me to the Fire!"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 60,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

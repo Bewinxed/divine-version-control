@@ -1,0 +1,42 @@
+{
+  "id": "wine-prohibition",
+  "topic": "Prohibition of Wine (Khamr)",
+  "topic_arabic": "تحريم الخمر",
+  "description": "The gradual prohibition of intoxicants through four distinct stages of revelation. This represents one of the clearest examples of tadrij (gradual legislation) in Islamic law, demonstrating Allah's wisdom and mercy in easing the believers away from deeply ingrained pre-Islamic practices. Each stage progressively restricted intoxicants until the final, complete prohibition was revealed in Surah al-Ma'idah.",
+  "stages": [
+    {
+      "stage": 1,
+      "ayah_id": "16:67",
+      "ruling_state": "Neutral mention as provision - intoxicants described among Allah's blessings without prohibition",
+      "date_context": "Makki period",
+      "notes": "This verse mentions intoxicating drink (sakar) from dates and grapes alongside good provision (rizq hasan), establishing awareness but no ruling. The Arabic term 'sakar' refers to intoxicating drink. This was before the migration to Madinah when the community was not yet ready for prohibition."
+    },
+    {
+      "stage": 2,
+      "ayah_id": "2:219",
+      "ruling_state": "Acknowledged as containing both sin and benefit, with sin outweighing benefit - implied discouragement but not prohibition",
+      "date_context": "Early Madani period",
+      "notes": "First indication of disapproval. Allah says: 'They ask you about wine and gambling. Say, In them is great sin and [yet, some] benefit for people. But their sin is greater than their benefit.' This created awareness of the harmful nature while not yet making it haram, psychologically preparing the community for eventual prohibition."
+    },
+    {
+      "stage": 3,
+      "ayah_id": "4:43",
+      "ruling_state": "Prohibited during prayer times - partial restriction established",
+      "date_context": "Madani period",
+      "notes": "Temporal prohibition: 'O you who have believed, do not approach prayer while you are intoxicated until you know what you are saying.' This effectively restricted drinking to times between prayers, which given the five daily prayers left minimal opportunity. Some companions began abstaining completely at this stage."
+    },
+    {
+      "stage": 4,
+      "ayah_id": "5:90",
+      "ruling_state": "Complete and absolute prohibition - declared as 'rijs' (filth/abomination) from the work of Satan",
+      "date_context": "Late Madani period (approximately 5-7 AH)",
+      "notes": "Final, definitive prohibition: 'O you who have believed, indeed, intoxicants (khamr), gambling, [sacrificing on] stone alters [to other than Allah], and divining arrows are but defilement from the work of Satan, so avoid them that you may be successful.' (5:90). Verse 5:91 continues explaining the wisdom: Satan wants to cause enmity and hatred through intoxicants and gambling, and to avert people from remembrance of Allah and prayer. When this was revealed, the Sahaba immediately poured out all wine in Madinah, leading to the streets flowing with wine. This ruling is permanent and universal."
+    }
+  ],
+  "final_ruling": "Wine (khamr) and all intoxicants are haram (prohibited absolutely). Any drink that intoxicates in large quantities is forbidden even in small quantities, as established by hadith. The prohibition extends to drinking, buying, selling, carrying, and all related transactions.",
+  "final_ayah_id": "5:90",
+  "ruling_area": "food_drink",
+  "scholarly_notes": "This is the paradigmatic example of tadrij (gradual legislation) in Islamic law. Classical scholars such as Ibn Kathir, al-Qurtubi, and al-Tabari extensively discuss this progression, noting the divine wisdom in gradual implementation. The pre-Islamic Arabs were deeply attached to wine, and sudden prohibition might have caused resistance. The gradual approach allowed hearts to be prepared and habits to change progressively.\n\nImportant scholarly points:\n1. All four stages are preserved in the Quran even though only the final ruling applies - demonstrating the process of divine legislation\n2. The definition of 'khamr' was clarified by the Prophet (ﷺ) to include all intoxicants, not just grape wine\n3. The principle 'ما أسكر كثيره فقليله حرام' (What intoxicates in large quantities is forbidden in small quantities) extends the ruling\n4. There is scholarly consensus (ijma') on the prohibition being permanent and not subject to abrogation\n5. The wisdom includes protecting the intellect (aql), which is one of the five maqasid al-shari'ah (objectives of Islamic law)\n\nHistorical context: When ayah 5:90 was revealed, the narrator Anas ibn Malik reports that he was serving wine to Abu Talha, Abu Dujana, and others. Upon hearing the verse, they immediately commanded him to spill it, and wine flowed through the streets of Madinah (Sahih al-Bukhari and Muslim).",
+  "created_at": "2025-12-29T10:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z"
+}

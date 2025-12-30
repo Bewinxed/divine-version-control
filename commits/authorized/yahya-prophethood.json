@@ -1,0 +1,38 @@
+{
+  "id": "yahya-prophethood",
+  "parent_ids": [
+    "zakariyyah-prayer"
+  ],
+  "branch_id": "injeel-law",
+  "title": "Prophet Yahya Given Wisdom and Prophethood",
+  "description": "Allah granted Prophet Yahya (John the Baptist) ibn Zakariyyah wisdom and prophethood while he was still young. The Quran describes him as one who would confirm 'a Word from Allah' (Isa ibn Maryam), a master who was chaste and abstinent, dutiful to his parents, and not arrogant or disobedient. He was given the Book (scripture/wisdom) with strength and determination, along with purity from Allah and taqwa (God-consciousness). Yahya is mentioned among those who hastened to good deeds and called upon Allah in hope and fear with humility. He prepared the way for the coming of Isa and is honored as a righteous prophet. Peace was granted upon him the day he was born, the day he dies, and the day he will be raised alive.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "aqeedah",
+  "prophet": "Yahya",
+  "revelation_source": "injeel_original",
+  "affects": {
+    "topic": "prophetic_confirmation_of_isa",
+    "previous_state": "Zakariyyah granted Yahya as miraculous child",
+    "new_state": "Yahya given prophethood in youth; would confirm and prepare people for Isa; model of purity and devotion"
+  },
+  "source_ids": [
+    "quran:3:39",
+    "quran:19:12-15",
+    "quran:21:90",
+    "quran:6:85"
+  ],
+  "created_at": "2025-12-29T17:00:00Z",
+  "updated_at": "2025-12-29T17:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 3:39 - 'So the angels called him while he was standing in prayer in the chamber, \"Indeed, Allah gives you good tidings of Yahya, confirming a word from Allah and [who will be] honorable, abstaining [from women], and a prophet from among the righteous.\"'\n\nThe phrase 'confirming a word from Allah' (مُصَدِّقًا بِكَلِمَةٍ مِّنَ اللَّهِ) refers to Isa ibn Maryam, who is called 'Kalimatullah' (Word of Allah). Yahya's mission included validating and preparing people for Isa's prophethood.\n\nQuran 19:12-15 - '[Allah] said, \"O Yahya, take the Scripture with determination.\" And We gave him judgement [while yet] a boy, And affection from Us and purity, and he was fearing of Allah, And dutiful to his parents, and he was not a disobedient tyrant. And peace be upon him the day he was born and the day he dies and the day he is raised alive.'\n\nThe phrase 'while yet a boy' (صَبِيًّا) indicates Yahya was granted wisdom, understanding, and prophethood at a young age - an extraordinary blessing from Allah. His qualities listed: 1) Given the Book with strength, 2) Granted wisdom as a child, 3) Given compassion from Allah, 4) Purity (free from sin), 5) Taqwa (God-consciousness), 6) Dutiful to parents, 7) Not arrogant or rebellious.\n\nQuran 21:90 - 'So We responded to him, and We gave to him Yahya, and amended for him his wife. Indeed, they used to hasten to good deeds and supplicate Us in hope and fear, and they were to Us humbly submissive.' This verse groups Zakariyyah, his wife, and Yahya together as a family of righteous believers.\n\nQuran 6:85 - 'And Zakariyya and Yahya and Isa and Ilyas - and all were of the righteous.' Yahya is listed alongside other great prophets.\n\nThe description 'sayyid' (سَيِّد - master, noble, chief) and 'hasur' (حَصُور - chaste, abstinent) emphasizes his moral excellence and self-restraint. Many scholars understand 'hasur' to mean he abstained from marriage and focused entirely on worship and calling people to Allah.\n\nIslamic perspective: Yahya is honored as a prophet of exceptional purity who lived ascetically, called people to repentance and righteousness, and prepared the way for Isa. His youth when receiving prophethood shows Allah grants wisdom to whom He wills regardless of age. His chastity and devotion are exemplary. The peace granted upon him at birth, death, and resurrection is a special blessing also mentioned for Isa (19:33).",
+  "ayat_ids": [
+    "3:39",
+    "6:85",
+    "19:12",
+    "19:13",
+    "19:14",
+    "19:15",
+    "21:90"
+  ]
+}

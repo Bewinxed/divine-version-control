@@ -1,0 +1,54 @@
+{
+  "id": "75:37",
+  "surah_number": 75,
+  "ayah_number": 37,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "أَلَمْ يَكُ نُطْفَةً مِّن مَّنِىٍّ يُمْنَىٰ",
+    "arabic_simple": "أَلَمْ يَكُ نُطْفَةً مِّن مَّنِىٍّ يُمْنَى",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Had he not been a sperm from semen emitted?",
+    "en_pickthall": "Was he not a drop of fluid which gushed forth?",
+    "en_yusuf_ali": "Was he not a drop of sperm emitted (in lowly form)?"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 31,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "85:12",
+  "surah_number": 85,
+  "ayah_number": 12,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "إِنَّ بَطْشَ رَبِّكَ لَشَدِيدٌ",
+    "arabic_simple": "إِنَّ بَطْشَ رَبِّكَ لَشَدِيدٌ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Indeed, the assault [i.e., vengeance] of your Lord is severe.",
+    "en_pickthall": "Lo! the punishment of thy Lord is stern.",
+    "en_yusuf_ali": "Truly strong is the Grip (and Power) of thy Lord."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 27,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

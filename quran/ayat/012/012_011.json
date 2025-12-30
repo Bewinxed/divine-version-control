@@ -1,0 +1,54 @@
+{
+  "id": "12:11",
+  "surah_number": 12,
+  "ayah_number": 11,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "قَالُوا۟ يَـٰٓأَبَانَا مَا لَكَ لَا تَأْمَ۫نَّا عَلَىٰ يُوسُفَ وَإِنَّا لَهُۥ لَنَـٰصِحُونَ",
+    "arabic_simple": "قَالُوا۟ يَـٓأَبَانَا مَا لَكَ لَا تَأْمَ۫نَّا عَلَى يُوسُفَ وَإِنَّا لَهُ لَنَـصِحُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "They said, \"O our father, why do you not entrust us with Joseph while indeed, we are to him sincere counselors?",
+    "en_pickthall": "They said: O our father! Why wilt thou not trust us with Joseph, when lo! we are good friends to him?",
+    "en_yusuf_ali": "They said: \"O our father! why dost thou not trust us with Joseph,- seeing we are indeed his sincere well-wishers?"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 53,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

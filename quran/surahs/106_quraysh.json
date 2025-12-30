@@ -1,0 +1,28 @@
+{
+  "number": 106,
+  "name_arabic": "قريش",
+  "name_transliteration": "Quraysh",
+  "name_english": "Quraysh",
+  "ayah_count": 4,
+  "revelation_period": "makki",
+  "revelation_order": 29,
+  "juz_start": 31,
+  "juz_end": 31,
+  "themes": [],
+  "summary": "The Surah has been titled after the word Quraish in the very first verse.",
+  "ayah_ids": [
+    "106:1",
+    "106:2",
+    "106:3",
+    "106:4"
+  ],
+  "naskh_stats": {
+    "nasikh_count": 0,
+    "mansukh_count": 0,
+    "disputed_count": 0
+  },
+  "first_commit_id": null,
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

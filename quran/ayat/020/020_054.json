@@ -1,0 +1,54 @@
+{
+  "id": "20:54",
+  "surah_number": 20,
+  "ayah_number": 54,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "كُلُوا۟ وَٱرْعَوْا۟ أَنْعَـٰمَكُمْ ۗ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّأُو۟لِى ٱلنُّهَىٰ",
+    "arabic_simple": "كُلُوا۟ وَٱرْعَوْا۟ أَنْعَـمَكُمْ ۗ إِنَّ فِى ذَلِكَ لَـَٔايَـتٍ لِّأُو۟لِى ٱلنُّهَى",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Eat [therefrom] and pasture your livestock. Indeed in that are signs for those of intelligence.",
+    "en_pickthall": "(Saying): Eat ye and feed your cattle. Lo! herein verily are portents for men of thought.",
+    "en_yusuf_ali": "Eat (for yourselves) and pasture your cattle: verily, in this are Signs for men endued with understanding."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 45,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

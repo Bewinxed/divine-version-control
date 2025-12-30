@@ -1,0 +1,286 @@
+{
+  "id": "rev-conquest-makkah",
+  "ayah_ids": [
+    "110:1", "110:2", "110:3",
+    "48:27", "48:28",
+    "9:13", "9:14", "9:25", "9:26"
+  ],
+
+  "event": "Conquest of Makkah (The Opening)",
+  "event_arabic": "فتح مكة",
+  "alternate_names": ["Fath Makkah", "The Opening of Makkah", "Liberation of Makkah"],
+
+  "date": {
+    "hijri": "10-20 Ramadan, 8 AH",
+    "hijri_exact": "Departed Madinah: 10 Ramadan; Entered Makkah: 18-20 Ramadan",
+    "gregorian": "January 630 CE (or December 629 CE per some sources)",
+    "precision": "month_known"
+  },
+
+  "location": "Makkah (Mecca)",
+  "location_arabic": "مكة المكرمة",
+  "location_details": "The sacred city where Prophet Muhammad ﷺ was born and from which Muslims were exiled. Site of the Ka'bah, the holiest place in Islam.",
+
+  "context": "The bloodless conquest of Makkah was the culmination of 8 years of conflict since the Hijra and the fulfillment of the 'manifest victory' prophesied at Hudaybiyyah. When the Quraysh violated the Treaty of Hudaybiyyah by supporting their allies (Banu Bakr) in attacking Muslim allies (Khuza'ah), the Prophet assembled an unprecedented force of 10,000 Muslims - up from 1,400 at Hudaybiyyah just two years prior. The massive army marched to Makkah in Ramadan. Abu Sufyan, the longtime Quraysh leader and archenemy of Islam, converted just before the conquest. The Prophet entered Makkah with utmost humility, his head bowed so low it nearly touched his camel. He proclaimed a general amnesty, forgiving even those who had persecuted Muslims for decades. Only minimal resistance occurred (12 Quraysh killed, 2 Muslims martyred). The Ka'bah was cleansed of 360 idols as the Prophet recited 'Truth has come and falsehood has vanished.' Surah An-Nasr (110:1-3) was revealed, signaling the completion of the mission and heralding mass conversions. People entered Islam in multitudes. This event marked the end of Arab paganism in its heartland and the triumph of Tawheed.",
+
+  "triggered_by": "Surah An-Nasr (110:1-3) revealed after conquest prophesying mass conversions; also fulfillment of earlier prophecies in Surah Al-Fath 48:27-28 about entering Sacred Mosque and Islam's supremacy over all religions",
+
+  "background_cause": "Quraysh violation of Treaty of Hudaybiyyah when their allies (Banu Bakr) attacked Muslim allies (Khuza'ah) with Quraysh material support, violating the 10-year truce agreed in 6 AH",
+
+  "forces": {
+    "muslims": {
+      "total": 10000,
+      "significance": "Largest Muslim army ever assembled to that point",
+      "composition": "Muhajirin, Ansar, tribes from across Arabia that joined after Hudaybiyyah",
+      "growth": "From 1,400 at Hudaybiyyah (6 AH) to 10,000 just two years later",
+      "commanders": "Prophet Muhammad ﷺ (overall); Khalid ibn Walid, Ali ibn Abi Talib, Sa'd ibn Ubadah led different contingents",
+      "approach": "Four columns entering from different routes",
+      "orders": "Strict prohibition against initiating hostilities; no harm to women, children, elderly, or trees"
+    },
+    "quraysh": {
+      "leadership": "Abu Sufyan ibn Harb (converted before battle)",
+      "position": "Demoralized, massively outnumbered, knew resistance was futile",
+      "response": "Mostly surrendered peacefully; minor resistance from Safwan ibn Umayyah's group",
+      "casualties": "12 killed in brief skirmish led by Khalid ibn Walid's column"
+    }
+  },
+
+  "key_figures": [
+    "Prophet Muhammad ﷺ (entered with extreme humility, head bowed)",
+    "Abu Sufyan ibn Harb (longtime enemy, converted just before conquest)",
+    "Hind bint Utbah (Abu Sufyan's wife, who had Hamza killed at Uhud - pardoned)",
+    "Abbas ibn Abdul-Muttalib (Prophet's uncle, brought Abu Sufyan to convert)",
+    "Khalid ibn Walid (led column; only combat occurred on his route)",
+    "Ali ibn Abi Talib (led another column)",
+    "Sa'd ibn Ubadah (wanted vengeance; Prophet gently corrected him)",
+    "Bilal ibn Rabah (gave first adhan from Ka'bah roof after cleansing)",
+    "Umar ibn al-Khattab",
+    "Abu Bakr al-Siddiq"
+  ],
+
+  "sequence_of_events": {
+    "phase_1_khuza_ah_attack": {
+      "description": "Banu Bakr (Quraysh allies) attacked Khuza'ah (Muslim allies) with secret Quraysh support",
+      "treaty_violation": "Broke Treaty of Hudaybiyyah clause protecting allied tribes",
+      "khuza_ah_appeal": "Sent delegation to Madinah seeking Prophet's protection"
+    },
+    "phase_2_abu_sufyan_panic": {
+      "description": "Abu Sufyan realized error, rushed to Madinah to renew treaty",
+      "prophet_response": "Refused to meet him",
+      "abu_sufyan_attempts": "Tried through Abu Bakr, Umar, Fatimah, Ali - all refused to intercede",
+      "returned_failed": "Went back to Makkah having failed to renew peace"
+    },
+    "phase_3_muslim_mobilization": {
+      "date": "10 Ramadan 8 AH",
+      "secrecy": "Prophet kept destination secret initially",
+      "army_size": "10,000 - unprecedented in Islamic history to that point",
+      "fasting": "During Ramadan but Prophet allowed breaking fast for journey"
+    },
+    "phase_4_abu_sufyan_conversion": {
+      "description": "Abbas (Prophet's uncle) met Abu Sufyan outside Makkah, brought him to Muslim camp",
+      "abu_sufyan_shock": "Saw massive army with thousands of campfires",
+      "abbas_urging": "Told him to accept Islam before too late",
+      "conversion": "Abu Sufyan testified to Oneness of Allah and Muhammad's Prophethood",
+      "prophet_statement": "He who takes refuge in Abu Sufyan's house is safe",
+      "strategic": "Giving Abu Sufyan this honor encouraged peaceful surrender"
+    },
+    "phase_5_entry_into_makkah": {
+      "date": "18-20 Ramadan 8 AH",
+      "routes": "Four columns entering from different directions",
+      "prophet_humility": "Head bowed so low it almost touched camel saddle, reciting Surah Al-Fath",
+      "proclamation": "Safe zones declared: Abu Sufyan's house, anyone's own home, Sacred Mosque",
+      "combat": "Brief skirmish on Khalid ibn Walid's route - 12 Quraysh killed, 2 Muslims martyred",
+      "overall": "Bloodless, peaceful conquest"
+    },
+    "phase_6_general_amnesty": {
+      "prophet_question": "What do you think I will do with you?",
+      "quraysh_response": "You are a noble brother, son of a noble brother",
+      "prophet_declaration": "Go, you are free (dhababtum utulqa - 'released ones')",
+      "reference": "Echoed Prophet Yusuf's words to his brothers (Quran 12:92)",
+      "exceptions": "Only ~4 individuals with specific crimes excluded from amnesty (later most pardoned)",
+      "hind_pardoned": "Even Hind bint Utbah who orchestrated Hamza's mutilation",
+      "significance": "Ultimate demonstration of prophetic mercy and forgiveness"
+    },
+    "phase_7_cleansing_kabah": {
+      "idols": "360 idols inside and around Ka'bah",
+      "prophet_action": "Struck them with staff while reciting 'Truth has come and falsehood has vanished' (17:81)",
+      "destruction": "All idols demolished by Prophet and companions",
+      "paintings": "Even images of Ibrahim and Isma'il removed",
+      "restoration": "Ka'bah returned to pure monotheism for first time since Ibrahim's era",
+      "bilal_adhan": "Bilal gave adhan from Ka'bah roof - former slave now honored caller"
+    },
+    "phase_8_sad_ibn_ubadah_incident": {
+      "statement": "Sa'd said 'Today is day of slaughter!'",
+      "prophet_correction": "Took banner from him, gave to his son, gently corrected: 'Today is day of mercy'",
+      "lesson": "Even in total victory, Islam emphasizes mercy over vengeance"
+    }
+  },
+
+  "general_amnesty_details": {
+    "scope": "Nearly universal forgiveness",
+    "categories_safe": [
+      "Those who stayed in their homes",
+      "Those who took refuge in Abu Sufyan's house",
+      "Those who entered Sacred Mosque",
+      "Those who closed their doors"
+    ],
+    "rare_exceptions": "~4 individuals initially excluded (most later pardoned):",
+    "exception_1": "Ibn Khatal (killed his Muslim slave; later killed)",
+    "exception_2": "Two singing girls who mocked Prophet in songs (one killed, one pardoned)",
+    "exception_3": "Ikrimah ibn Abi Jahl (later pardoned and became great companion)",
+    "notable_pardons": [
+      "Abu Sufyan - former archenemy",
+      "Hind bint Utbah - ordered Hamza's mutilation at Uhud",
+      "Safwan ibn Umayyah - initially fled, later returned and converted",
+      "Ikrimah ibn Abi Jahl - son of Islam's greatest enemy, fled but returned, became martyr at Yarmuk"
+    ]
+  },
+
+  "outcome": {
+    "military": "Bloodless conquest with only 12 Quraysh and 2 Muslim casualties",
+    "political": "Makkah became part of Islamic state; Arab paganism defeated in its heartland",
+    "religious": "Ka'bah restored to pure Tawheed; polytheism eliminated from Sacred Mosque",
+    "social": "Mass conversions - people entered Islam in multitudes",
+    "strategic": "Islam's supremacy established across Arabia",
+    "prophetic": "Fulfilled vision from Hudaybiyyah (48:27) and earlier prophecies"
+  },
+
+  "mass_conversions": {
+    "timing": "After conquest, people entered Islam in groups",
+    "examples": "700 from Yemen; entire tribes embraced Islam",
+    "quran_110_2": "You see people entering Allah's religion in multitudes",
+    "explanation": "Conquest removed obstacles; Arabs respected power and were impressed by mercy",
+    "delegations": "Year 9 AH called 'Year of Delegations' - tribes from across Arabia came to pledge allegiance"
+  },
+
+  "idols_destroyed": {
+    "total": "360 idols",
+    "main_deities": "Hubal, Al-Lat, Al-Uzza, Manat among others",
+    "method": "Struck with staff while reciting Quranic verses",
+    "significance": "End of idol worship in Arabia's holiest site after centuries",
+    "restoration": "Ka'bah returned to Abrahamic monotheism"
+  },
+
+  "rulings_and_lessons": [
+    {
+      "topic": "Victory Through Allah's Help",
+      "ayat": ["110:1"],
+      "teaching": "When Allah's help and victory come, acknowledge it is from Him alone",
+      "application": "Remain humble in victory"
+    },
+    {
+      "topic": "Mass Conversion Sign",
+      "ayat": ["110:2"],
+      "observation": "People entering Allah's religion in multitudes",
+      "context": "After conquest, tribes across Arabia embraced Islam in groups",
+      "fulfillment": "9 AH called 'Year of Delegations'"
+    },
+    {
+      "topic": "Glorify and Seek Forgiveness",
+      "ayat": ["110:3"],
+      "command": "Glorify your Lord's praise and seek His forgiveness - He is Ever-Accepting of repentance",
+      "prophet_response": "After this surah, Prophet increased glorification and seeking forgiveness",
+      "deeper_meaning": "Ibn Abbas said this surah signaled Prophet's approaching death"
+    },
+    {
+      "topic": "Prophecy Fulfilled",
+      "ayat": ["48:27"],
+      "prophecy": "Allah showed Prophet vision of entering Sacred Mosque safely",
+      "fulfillment": "Occurred at conquest and Umrah of 7 AH",
+      "lesson": "Divine promises always materialize"
+    },
+    {
+      "topic": "Islam's Supremacy",
+      "ayat": ["48:28"],
+      "declaration": "Allah sent Messenger with guidance and religion of truth to make it prevail over all religions",
+      "conquest": "Demonstrated Islam's ascendancy in Arabian Peninsula",
+      "ongoing": "Continuous process throughout history"
+    },
+    {
+      "topic": "Mercy in Victory",
+      "teaching": "Despite total power, Prophet chose universal forgiveness",
+      "contrast": "Ancient custom was slaughter of defeated enemies",
+      "prophet_words": "Today is day of mercy, not slaughter",
+      "echo": "Prophet Yusuf's words to brothers who betrayed him",
+      "principle": "Islam establishes mercy even when vengeance is possible"
+    },
+    {
+      "topic": "Humility Despite Success",
+      "prophet_example": "Entered Makkah with head bowed in utmost humility",
+      "contrast": "Conquerors typically entered with pride and pomp",
+      "recitation": "Recited Surah Al-Fath acknowledging Allah's favor",
+      "lesson": "Greater the victory, greater the humility required"
+    },
+    {
+      "topic": "No Compulsion in Religion",
+      "application": "Did not force conversion; gave people safety guarantees",
+      "result": "People converted voluntarily, impressed by mercy and power combined",
+      "principle": "Truth attracts when presented with wisdom and good example"
+    },
+    {
+      "topic": "Return to Abrahamic Monotheism",
+      "action": "Destroyed all idols, restored Ka'bah to pure worship",
+      "quranic_declaration": "Truth has come and falsehood has vanished (17:81)",
+      "completion": "Mission to restore Ibrahim's religion accomplished",
+      "hajj": "Following year (9 AH) Abu Bakr led pilgrims; 10 AH Prophet performed Farewell Pilgrimage"
+    }
+  ],
+
+  "sources": [
+    {
+      "type": "quran",
+      "reference": "Surah An-Nasr 110:1-3",
+      "text": "When Allah's help and victory come, and you see people entering Allah's religion in multitudes, then glorify your Lord's praise and seek His forgiveness - He is Ever-Accepting of repentance.",
+      "url": "https://quran.com/110",
+      "significance": "Revealed after conquest; considered last complete surah revealed; signaled Prophet's mission completion"
+    },
+    {
+      "type": "quran",
+      "reference": "Surah Al-Fath 48:27",
+      "text": "Allah shall fulfill His Messenger's vision in truth: You shall enter Sacred Mosque, if Allah wills, in safety, heads shaved, hair shortened, without fear.",
+      "url": "https://quran.com/48/27",
+      "fulfillment": "Conquest of Makkah"
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari and Muslim",
+      "text": "Prophet entered Makkah with head bowed so low it almost touched his camel's saddle, reciting Surah Al-Fath",
+      "topic": "Prophet's humility in victory"
+    },
+    {
+      "type": "hadith",
+      "reference": "Sirah sources",
+      "text": "Prophet asked: 'What do you think I will do with you?' They said: 'Noble brother, son of noble brother.' He said: 'Go, you are free (dhababtum utulqa).'",
+      "topic": "General amnesty declaration"
+    },
+    {
+      "type": "hadith",
+      "reference": "Multiple collections",
+      "text": "When Prophet entered Ka'bah, there were 360 idols. He struck them with staff saying 'Truth has come and falsehood has vanished; indeed falsehood is ever bound to vanish.'",
+      "topic": "Cleansing Ka'bah of idols"
+    },
+    {
+      "type": "hadith",
+      "reference": "Ibn Abbas",
+      "text": "When Surah An-Nasr was revealed, Ibn Abbas said it signaled the Prophet's approaching death. Umar confirmed this understanding.",
+      "topic": "Deeper meaning of Surah An-Nasr"
+    },
+    {
+      "type": "classical",
+      "reference": "Sirah Ibn Hisham",
+      "text": "Comprehensive account of conquest including routes, Abu Sufyan's conversion, amnesty, and cleansing of Ka'bah"
+    },
+    {
+      "type": "classical",
+      "reference": "Al-Waqidi, Kitab al-Maghazi",
+      "text": "Detailed military account of the conquest"
+    }
+  ],
+
+  "scholarly_notes": "The Conquest of Makkah represents the zenith of the Prophet's worldly mission. What began 8 years earlier with 313 believers at Badr culminated with 10,000 at Makkah - over 30-fold growth. The conquest's bloodless nature (only 14 total casualties) demonstrates Islam's emphasis on peace when possible. The Prophet's general amnesty shocked the world - ancient custom dictated slaughtering defeated enemies, but he pardoned even those who had tortured and killed Muslims for decades. This mercy proved more powerful than the sword - mass conversions followed. Surah An-Nasr's revelation signaled mission completion. Ibn Abbas noted the surah heralded the Prophet's approaching death - when your mission is complete, prepare for return to Allah. The cleansing of the Ka'bah with 360 idols destroyed marked the restoration of Abrahamic monotheism after centuries of corruption. Bilal's adhan from the Ka'bah roof was symbolic - the formerly enslaved Abyssinian now called from Islam's holiest site. The contrast between the Prophet's two entries to Makkah is striking: fleeing as refugee in 1 AH, returning as conqueror in 8 AH, yet entering with utmost humility. This conquest wasn't about personal glory but establishing Tawheed. The 'Year of Delegations' (9 AH) saw tribes from across Arabia coming to Madinah to embrace Islam - Surah 110's prophecy manifested. Modern historians note this as one of history's most merciful conquests, setting precedent for Islamic military ethics: mercy in victory, protection of civilians, restraint of force. The conquest made Makkah the spiritual center of Islam permanently while Madinah remained political capital.",
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete",
+  "verified": true
+}

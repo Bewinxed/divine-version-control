@@ -1,0 +1,54 @@
+{
+  "id": "25:35",
+  "surah_number": 25,
+  "ayah_number": 35,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًا",
+    "arabic_simple": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـبَ وَجَعَلْنَا مَعَهُٓ أَخَاهُ هَـرُونَ وَزِيرًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant.",
+    "en_pickthall": "We verily gave Moses the Scripture and placed with him his brother Aaron as henchman.",
+    "en_yusuf_ali": "(Before this,) We sent Moses The Book, and appointed his brother Aaron with him as minister;"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 42,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "2:53",
+  "surah_number": 2,
+  "ayah_number": 53,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَإِذْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَٱلْفُرْقَانَ لَعَلَّكُمْ تَهْتَدُونَ",
+    "arabic_simple": "وَإِذْ ءَاتَيْنَا مُوسَى ٱلْكِتَـبَ وَٱلْفُرْقَانَ لَعَلَّكُمْ تَهْتَدُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And [recall] when We gave Moses the Scripture and criterion that perhaps you would be guided.",
+    "en_pickthall": "And when We gave unto Moses the Scripture and the criterion (of right and wrong), that ye might be led aright.",
+    "en_yusuf_ali": "And remember We gave Moses the Scripture and the Criterion (Between right and wrong): There was a chance for you to be guided aright."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 87,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T09:52:00.037307",
+  "status": "draft",
+  "commit_id": "ten-commandments"
+}

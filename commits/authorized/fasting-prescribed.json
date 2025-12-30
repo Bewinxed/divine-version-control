@@ -1,0 +1,51 @@
+{
+  "id": "fasting-prescribed",
+  "parent_ids": [
+    "qibla-to-makkah"
+  ],
+  "branch_id": "main",
+  "title": "Fasting in Ramadan Prescribed",
+  "description": "Allah prescribed fasting during the month of Ramadan as an obligation upon believers. This was revealed in Sha'ban 2 AH, shortly after the qibla change to Makkah. The legislation came in stages: (1) Fasting prescribed like for previous nations (2:183), (2) Initial allowance for those who could fast with difficulty to pay fidyah instead (2:184), (3) Ramadan specified and fasting made obligatory for all able-bodied Muslims, abrogating the general fidyah option (2:185), (4) Details of fasting rules clarified - dawn to sunset, permitted at night (2:187). This contains a clear example of naskh within the same revelation - 2:185 abrogates the fidyah option in 2:184 for healthy people, though the elderly and chronically ill retain the fidyah option per Ibn Abbas.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "fasting_ramadan",
+    "previous_state": "Muslims fasted three days per month voluntarily, and observed Ashura (day of fasting adopted from Jews)",
+    "new_state": "Fasting the entire month of Ramadan made obligatory for all able adult Muslims. Sick, travelers, elderly, pregnant/nursing women have exemptions or fidyah."
+  },
+  "abrogates": {
+    "commit_id": "ashura-fasting",
+    "reason": "Ramadan fasting replaced Ashura as the obligatory fast. Ashura became recommended (sunnah) but no longer obligatory."
+  },
+  "naskh_internal": {
+    "description": "Within this commit, 2:185 partially abrogates 2:184",
+    "nasikh_ayah": "2:185",
+    "mansukh_ayah": "2:184",
+    "abrogation_type": "partial",
+    "what_abrogated": "The option for able-bodied people to pay fidyah (ransom) instead of fasting",
+    "what_remains": "Fidyah option remains for elderly, chronically ill, pregnant/nursing women who cannot fast",
+    "scholarly_basis": "Ibn Abbas: 'This ayah (2:184) was not entirely abrogated - it remains for the old man and old woman who are able to fast with difficulty, but choose instead to feed a poor person for every day.' Al-Bukhari and Muslim narrations."
+  },
+  "source_ids": [
+    "quran:2:183",
+    "quran:2:184",
+    "quran:2:185",
+    "quran:2:187",
+    "hadith:bukhari:aisha_ashura_fasting",
+    "hadith:muslim:aisha_ashura_fasting",
+    "tafsir:ibn_kathir:2:183-185"
+  ],
+  "ayat_ids": [
+    "2:183",
+    "2:184",
+    "2:185",
+    "2:187"
+  ],
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "Fasting prescribed in 2 AH, Sha'ban - same month as qibla change. Al-Nawawi: 'The Prophet fasted Ramadan for nine years, because it was enjoined in Sha'ban 2 AH.' This legislation demonstrates gradual revelation (tadarruj) and internal naskh. The four verses work together: 2:183 establishes obligation, 2:184 gives initial flexibility, 2:185 specifies Ramadan and removes general fidyah option for healthy people, 2:187 clarifies timing and rules. The purpose stated is 'la'allakum tattaqun' - to develop taqwa (God-consciousness)."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "wine-prohibition-stage-1",
+  "parent_ids": [
+    "initial-tawheed"
+  ],
+  "branch_id": "main",
+  "title": "Prohibition of Wine (Khamr) - Stage 1",
+  "description": "Neutral mention as provision - intoxicants described among Allah's blessings without prohibition",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "ayat_ids": [
+    "16:67"
+  ],
+  "affects": {
+    "topic": "Prohibition of Wine (Khamr)",
+    "previous_state": "",
+    "new_state": "Neutral mention as provision - intoxicants described among Allah's blessings without prohibition"
+  },
+  "source_ids": [
+    "quran:16:67"
+  ],
+  "ruling_track_id": "wine-prohibition",
+  "stage_number": 1,
+  "created_at": "2025-12-29T09:49:37.004697",
+  "updated_at": "2025-12-29T09:49:37.004711",
+  "status": "complete"
+}

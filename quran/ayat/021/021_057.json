@@ -1,0 +1,54 @@
+{
+  "id": "21:57",
+  "surah_number": 21,
+  "ayah_number": 57,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَتَٱللَّهِ لَأَكِيدَنَّ أَصْنَـٰمَكُم بَعْدَ أَن تُوَلُّوا۟ مُدْبِرِينَ",
+    "arabic_simple": "وَتَٱللَّهِ لَأَكِيدَنَّ أَصْنَـمَكُم بَعْدَ أَن تُوَلُّوا۟ مُدْبِرِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And [I swear] by Allāh, I will surely plan against your idols after you have turned and gone away.\"",
+    "en_pickthall": "And, by Allah, I shall circumvent your idols after ye have gone away and turned your backs.",
+    "en_yusuf_ali": "\"And by Allah, I have a plan for your idols - after ye go away and turn your backs\".."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 73,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

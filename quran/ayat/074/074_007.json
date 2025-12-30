@@ -1,0 +1,61 @@
+{
+  "id": "74:7",
+  "surah_number": 74,
+  "ayah_number": 7,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَلِرَبِّكَ فَٱصْبِرْ",
+    "arabic_simple": "وَلِرَبِّكَ فَٱصْبِرْ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "But for your Lord be patient.",
+    "en_pickthall": "For the sake of thy Lord, be patient!",
+    "en_yusuf_ali": "But, for thy Lord's (Cause), be patient and constant!"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 4,
+    "asbab_al_nuzul": "Final verse of the resumption revelation, commanding patience.",
+    "historical_context": "Command to be patient for the sake of Allah - preparation for the difficulties ahead. After these verses, revelations became intense and continuous until the Prophet's death, never pausing again.",
+    "revelation_event": "rev-fatra-resumption",
+    "asbab_source_ids": [
+      "bukhari:4926",
+      "bukhari:3238",
+      "muslim:161"
+    ],
+    "revelation_date": "610-611 CE (several months to 3 years after first revelation)"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

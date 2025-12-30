@@ -1,0 +1,54 @@
+{
+  "id": "15:20",
+  "surah_number": 15,
+  "ayah_number": 20,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَجَعَلْنَا لَكُمْ فِيهَا مَعَـٰيِشَ وَمَن لَّسْتُمْ لَهُۥ بِرَٰزِقِينَ",
+    "arabic_simple": "وَجَعَلْنَا لَكُمْ فِيهَا مَعَـيِشَ وَمَن لَّسْتُمْ لَهُ بِرَزِقِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And We have made for you therein means of living and [for] those for whom you are not providers.",
+    "en_pickthall": "And we have given unto you livelihoods therein, and unto those for whom ye provide not.",
+    "en_yusuf_ali": "And We have provided therein means of subsistence,- for you and for those for whose sustenance ye are not responsible."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 54,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "dua-etiquette",
+  "parent_ids": [
+    "dhikr-adhkar"
+  ],
+  "branch_id": "main",
+  "title": "Du'a Etiquette - Manners of Supplication",
+  "description": "Allah commands: 'Call upon Me; I will respond to you.' (40:60) 'And when My servants ask you concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.' (2:186) The Prophet ﷺ taught comprehensive etiquette for du'a to increase its acceptance. Internal etiquette: (1) Sincerity (ikhlas) - ask Allah alone with full conviction He will answer. (2) Certainty of response - the Prophet ﷺ said: 'Call upon Allah while being certain of being answered, and know that Allah does not respond to a supplication from a heedless, inattentive heart.' (Tirmidhi 3479) (3) Presence of heart (khushu'). (4) Avoid hasty expectation - answer comes in Allah's perfect timing. (5) Halal earnings - eating haram blocks du'a. External etiquette: (1) Face the qibla when possible. (2) Raise hands - Prophet ﷺ said: 'Allah is Shy and Generous; when a person raises his hands to Him, He is too shy to return them empty.' (Abu Dawud 1488) (3) Begin with praising Allah (Alhamdulillah, SubhanAllah). (4) Send salawat upon the Prophet ﷺ before and after du'a. (5) Call upon Allah by His Beautiful Names (As-ma ul-Husna). (6) Acknowledge sins and ask forgiveness. (7) Be specific in your request. (8) Repeat du'a three times. (9) End with Ameen. (10) Say Alhamdulillah regardless of outcome. Best times for du'a: (1) Last third of the night - Allah descends to lowest heaven asking who is supplicating. (2) Between adhan and iqamah. (3) Last hour of Friday (after Asr). (4) While prostrating in salah. (5) When breaking fast (iftar). (6) Night of Qadr. (7) While traveling. (8) When rain is falling. (9) Time of distress and hardship. Etiquette with accepted du'a: (1) Fulfill vows made. (2) Show gratitude. (3) Continue worship.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "supplication_etiquette",
+    "previous_state": "General prayer and supplication existed",
+    "new_state": "Complete Islamic du'a protocol: internal/external adab, best times, proper form, conditions of acceptance"
+  },
+  "source_ids": [
+    "quran:2:186",
+    "quran:40:60",
+    "quran:7:55-56",
+    "hadith:muslim:2735",
+    "hadith:tirmidhi:3479",
+    "hadith:abudawud:1488",
+    "hadith:bukhari:1145",
+    "hadith:muslim:758"
+  ],
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "Allah says: 'And when My servants ask you, [O Muhammad], concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me. So let them respond to Me [by obedience] and believe in Me that they may be [rightly] guided.' (Quran 2:186) 'And your Lord says: Call upon Me; I will respond to you.' (Quran 40:60) 'Call upon your Lord in humility and privately; indeed, He does not like transgressors. And cause not corruption upon the earth after its reformation. And invoke Him in fear and aspiration. Indeed, the mercy of Allah is near to the doers of good.' (Quran 7:55-56) The Prophet ﷺ said: 'The du'a of every one of you will be answered so long as he is not hasty and says: I made du'a but it was not answered.' (Bukhari 6340, Muslim 2735) He said: 'Call upon Allah while being certain of being answered, and know that Allah does not respond to a supplication from a heedless, inattentive heart.' (Tirmidhi 3479) The Prophet ﷺ said: 'Our Lord descends to the lowest heaven during the last third of every night, saying: Who is supplicating to Me that I may answer him? Who is asking of Me that I may give him? Who is seeking My forgiveness that I may forgive him?' (Bukhari 1145, Muslim 758) The Prophet ﷺ said: 'The servant is closest to his Lord when he is prostrating, so increase your supplication therein.' (Muslim 482) He said: 'The du'a made between the adhan and iqamah is not rejected.' (Abu Dawud 521, Tirmidhi 212) Salman al-Farisi reported that the Prophet ﷺ said: 'Indeed Allah is Shy and Generous; He is too shy when His servant raises his hands to Him to return them empty.' (Abu Dawud 1488, Tirmidhi 3556)",
+  "ayat_ids": [
+    "2:186",
+    "40:60",
+    "7:55-56"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "7:136",
+  "surah_number": 7,
+  "ayah_number": 136,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَٱنتَقَمْنَا مِنْهُمْ فَأَغْرَقْنَـٰهُمْ فِى ٱلْيَمِّ بِأَنَّهُمْ كَذَّبُوا۟ بِـَٔايَـٰتِنَا وَكَانُوا۟ عَنْهَا غَـٰفِلِينَ",
+    "arabic_simple": "فَٱنتَقَمْنَا مِنْهُمْ فَأَغْرَقْنَـهُمْ فِى ٱلْيَمِّ بِأَنَّهُمْ كَذَّبُوا۟ بِـَٔايَـتِنَا وَكَانُوا۟ عَنْهَا غَـفِلِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "So We took retribution from them, and We drowned them in the sea because they denied Our signs and were heedless of them.",
+    "en_pickthall": "Therefore We took retribution from them; therefore We drowned them in the sea: because they denied Our revelations and were heedless of them.",
+    "en_yusuf_ali": "So We exacted retribution from them: We drowned them in the sea, because they rejected Our Signs and failed to take warning from them."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 39,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

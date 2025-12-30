@@ -1,0 +1,148 @@
+{
+  "id": "rev-wives-choice",
+  "ayah_ids": ["33:28", "33:29", "33:30", "33:31", "33:32", "33:33", "33:34"],
+
+  "event": "The Prophet's Wives Given a Choice (Takhyir)",
+  "event_arabic": "تخيير أزواج النبي",
+
+  "date": {
+    "hijri": "5 AH (around the time of Battle of the Trench and Banu Qurayza)",
+    "gregorian": "627 CE",
+    "precision": "year_known"
+  },
+
+  "location": "Madinah",
+
+  "context": "These verses were revealed during a period of extreme economic hardship for the Prophet's household, coinciding with the Battle of the Trench and the conflict with Banu Qurayza. The Prophet's family lived in such austere conditions that sometimes months would pass without a fire being lit in their homes for cooking - they survived on dates and water. His wives, accustomed to different standards and witnessing the wealth coming into the Muslim community through war spoils, began asking for increased household provisions. The Prophet, who had dedicated everything to the cause of Islam and lived more simply than anyone, was troubled by these requests. Allah revealed these verses giving the wives a clear choice: either accept the simple life with the Prophet and earn tremendous reward in the Hereafter, or receive an honorable divorce with generous compensation and freedom to marry others. This was a test of their faith and commitment.",
+
+  "triggered_by": "The Prophet's wives requesting more provisions for household expenses during a period of financial difficulty",
+
+  "key_figures": [
+    "Prophet Muhammad (peace be upon him)",
+    "Aisha bint Abi Bakr (RA) - first to be given the choice, first to choose Allah and His Messenger",
+    "Hafsa bint Umar (RA)",
+    "Sawdah bint Zam'ah (RA)",
+    "Umm Salamah (RA)",
+    "Zaynab bint Jahsh (RA) - had not yet married the Prophet when these verses were revealed according to some accounts",
+    "Abu Bakr (RA) - rebuked his daughter Aisha when he found the wives asking for money",
+    "Umar ibn al-Khattab (RA) - rebuked his daughter Hafsa when he found the wives asking for money"
+  ],
+
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim - Hadith of Jabir bin Abdullah",
+      "text": "When Abu Bakr and Umar visited the Prophet, they saw his wives sitting around him while he was quiet. Abu Bakr said: 'I see that you are quiet, let me say something to make the Prophet laugh.' He mentioned something about women asking their husbands for money. The Prophet smiled. Then Abu Bakr and Umar stood up and rebuked their daughters Aisha and Hafsa."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari and Muslim",
+      "narrator": "Aisha (RA)",
+      "text": "Aisha said: 'The Messenger of Allah gave us the choice, and we chose him, so giving us that choice was not regarded as divorce.'"
+    },
+    {
+      "type": "hadith",
+      "reference": "Tirmidhi - Hasan Sahih grading",
+      "text": "When the verse of choice was revealed, the Prophet disclosed it to Aisha first. She immediately responded: 'Do I have to go and consult my parents in this matter? As for me, I choose Allah and His Messenger and the Home of the Hereafter.' Then all blessed wives said the same - none of them elected worldly affluence over being wives of the Prophet."
+    },
+    {
+      "type": "tafsir",
+      "reference": "Tafsir Maarif ul-Quran",
+      "url": "https://quran.com/33:28/tafsirs/en-tafsir-maarif-ul-quran",
+      "text": "These verses (28-35) were revealed in the period contiguous to the battle of the Trench and the raid on Bani Qurayzah. This shows how economically hard pressed the Prophet was at that time during the conflict between Islam and paganism."
+    }
+  ],
+
+  "quranic_verses": {
+    "33:28": "O Prophet, say to your wives, 'If you should desire the worldly life and its adornment, then come, I will provide for you and give you a gracious release.'",
+    "33:29": "But if you should desire Allah and His Messenger and the home of the Hereafter - then indeed, Allah has prepared for the doers of good among you a great reward.",
+    "33:30": "O wives of the Prophet, whoever of you should commit a clear immorality - for her the punishment would be doubled two fold, and ever is that, for Allah, easy.",
+    "33:31": "And whoever of you devoutly obeys Allah and His Messenger and does righteousness - We will give her her reward twice; and We have prepared for her a noble provision.",
+    "33:32": "O wives of the Prophet, you are not like anyone among women. If you fear Allah, then do not be soft in speech [to men], lest he in whose heart is disease should covet, but speak with appropriate speech.",
+    "33:33": "And abide in your houses and do not display yourselves as [was] the display of the former times of ignorance. And establish prayer and give zakah and obey Allah and His Messenger. Allah intends only to remove from you the impurity [of sin], O people of the [Prophet's] household, and to purify you with [extensive] purification.",
+    "33:34": "And remember what is recited in your houses of the verses of Allah and wisdom. Indeed, Allah is ever Subtle and Acquainted [with all things]."
+  },
+
+  "revelation_circumstances": {
+    "economic_situation": "The Prophet's household lived in extreme poverty. Authentic hadith report that months would pass without fire being lit for cooking - they survived on dates and water.",
+    "muslim_community_wealth": "Meanwhile, wealth was coming into the Muslim community through various means, creating a contrast with the Prophet's household",
+    "wives_request": "The wives began requesting more provisions for daily living expenses",
+    "prophet_distress": "The Prophet was troubled by these requests, having dedicated everything to Islam",
+    "divine_intervention": "Allah revealed these verses to resolve the situation and test the wives' commitment"
+  },
+
+  "the_choice_takhyir": {
+    "definition": "Takhyir in Islamic law means delegating to one's wife the right to choose divorce or remaining in marriage",
+    "option_1": "Choose worldly life and its adornments - receive generous divorce settlement (mut'ah) and gracious release",
+    "option_2": "Choose Allah, His Messenger, and the Hereafter - remain as wives of the Prophet with promise of great reward in Paradise",
+    "binding_nature": "If they chose to remain, they would be accepting the simple lifestyle permanently",
+    "not_divorce": "Aisha clarified that their choosing to remain was not counted as a divorce pronouncement"
+  },
+
+  "wives_responses": {
+    "aisha_first": "The Prophet gave the choice to Aisha first. Without consulting her parents, she immediately chose Allah and His Messenger and the Hereafter.",
+    "aisha_advice": "She advised the other wives: 'Do not choose contrary to what I have chosen.'",
+    "unanimous_choice": "All the wives unanimously chose Allah, His Messenger, and the Home of the Hereafter over worldly life.",
+    "no_hesitation": "None of them elected worldly affluence over being wives of the Prophet.",
+    "wives_at_time": "At the time of revelation, the Prophet had four wives: Sawdah, Aisha, Hafsa, and Umm Salamah. He had not yet married Zaynab bint Jahsh."
+  },
+
+  "special_status_established": {
+    "mothers_of_believers": "The Quran designates the wives as 'Mothers of the Believers' (33:6)",
+    "higher_standards": "Verses 30-31 establish that their good deeds earn double reward, but their sins would incur double punishment",
+    "unique_position": "They are explicitly told 'you are not like anyone among women' (33:32)",
+    "responsibilities": [
+      "Maintain modesty in speech",
+      "Stay in their homes (not required to go out unnecessarily)",
+      "Establish prayer",
+      "Give zakah",
+      "Obey Allah and His Messenger",
+      "Preserve and teach what is revealed in their homes",
+      "Avoid displays of beauty as in times of ignorance"
+    ],
+    "divine_purification": "Allah intended to remove impurity from the People of the Prophet's Household (Ahl al-Bayt) and purify them thoroughly"
+  },
+
+  "legal_rulings_established": [
+    "The concept of takhyir (giving wife choice) in Islamic marriage law",
+    "When wife chooses to remain after being given choice of divorce, it is not counted as a divorce",
+    "Special rulings for the Prophet's wives different from other Muslim women",
+    "Higher accountability for those in positions of religious leadership",
+    "Principle that greater status brings greater responsibility"
+  ],
+
+  "significance": [
+    "Test of the wives' faith and sincerity",
+    "Demonstration that status and honor with Allah surpasses worldly comfort",
+    "Established the special position of the Mothers of the Believers",
+    "Showed that even the Prophet's household faced trials and hardships",
+    "Proved the wives' devotion to Islam over worldly desires",
+    "Set an example for Muslim women throughout history",
+    "Addressed economic tensions in early Muslim community",
+    "Established higher standards for families of religious leaders"
+  ],
+
+  "scholarly_notes": "Classical scholars note that this was a severe test for the wives, as they were being offered complete freedom with financial compensation versus continuing in poverty. Their unanimous choice to remain demonstrated their genuine faith and love for the Prophet and Islam. The fact that Allah gave them this choice - rather than simply commanding patience - shows the Islamic principle of willing submission being more valuable than forced compliance. The verses that follow (30-34) establish special rules for the Prophet's wives, confirming their unique position and corresponding responsibilities. Their choice had eternal significance for themselves and for the Muslim ummah who would look to them as exemplars.",
+
+  "lessons": [
+    "Faith and commitment to Allah should surpass love of worldly comfort",
+    "True nobility lies in choosing the Hereafter over this world",
+    "Economic hardship is a test of faith",
+    "Leadership families must accept greater scrutiny and higher standards",
+    "Patience in difficulty leads to great reward",
+    "Material poverty does not diminish spiritual status",
+    "Sometimes Allah tests us by offering us worldly alternatives to see what we choose",
+    "The Prophet's family shared fully in the struggles of establishing Islam"
+  ],
+
+  "contextual_notes": {
+    "timing": "This occurred during one of the most difficult periods - the Battle of the Trench when 10,000 enemies besieged Madinah",
+    "contrast": "While the community began to experience some wealth, the Prophet's family remained in voluntary poverty",
+    "prophet_practice": "The Prophet would distribute all wealth received, keeping nothing for his own family",
+    "wives_sacrifice": "The wives' choice meant permanently accepting a life of simplicity while others around them had more"
+  },
+
+  "mothers_of_believers_title": "This event solidified their status as Mothers of the Believers (Ummahat al-Mu'minin), a title that came with both honor and heavy responsibility. After the Prophet's death, they were forbidden from remarrying anyone (33:53), showing their permanent elevated status.",
+
+  "created_at": "2025-12-29T00:00:00Z"
+}

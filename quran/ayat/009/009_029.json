@@ -1,0 +1,90 @@
+{
+  "id": "9:29",
+  "surah_number": 9,
+  "ayah_number": 29,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "قَـٰتِلُوا۟ ٱلَّذِينَ لَا يُؤْمِنُونَ بِٱللَّهِ وَلَا بِٱلْيَوْمِ ٱلْـَٔاخِرِ وَلَا يُحَرِّمُونَ مَا حَرَّمَ ٱللَّهُ وَرَسُولُهُۥ وَلَا يَدِينُونَ دِينَ ٱلْحَقِّ مِنَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـٰبَ حَتَّىٰ يُعْطُوا۟ ٱلْجِزْيَةَ عَن يَدٍ وَهُمْ صَـٰغِرُونَ",
+    "arabic_simple": "قَـتِلُوا۟ ٱلَّذِينَ لَا يُؤْمِنُونَ بِٱللَّهِ وَلَا بِٱلْيَوْمِ ٱلْـَٔاخِرِ وَلَا يُحَرِّمُونَ مَا حَرَّمَ ٱللَّهُ وَرَسُولُهُ وَلَا يَدِينُونَ دِينَ ٱلْحَقِّ مِنَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـبَ حَتَّى يُعْطُوا۟ ٱلْجِزْيَةَ عَن يَدٍ وَهُمْ صَـغِرُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Fight against those who do not believe in Allāh or in the Last Day and who do not consider unlawful what Allāh and His Messenger have made unlawful and who do not adopt the religion of truth [i.e., Islām] from those who were given the Scripture - [fight] until they give the jizyah willingly while they are humbled.",
+    "en_pickthall": "Fight against such of those who have been given the Scripture as believe not in Allah nor the Last Day, and forbid not that which Allah hath forbidden by His messenger, and follow not the Religion of Truth, until they pay the tribute readily, being brought low.",
+    "en_yusuf_ali": "Fight those who believe not in Allah nor the Last Day, nor hold that forbidden which hath been forbidden by Allah and His Messenger, nor acknowledge the religion of Truth, (even if they are) of the People of the Book, until they pay the Jizya with willing submission, and feel themselves subdued."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 113,
+    "asbab_al_nuzul": null,
+    "historical_context": "Proclaimed by Ali RA at Hajj, giving polytheists 4 months notice.",
+    "revelation_date": "9 AH",
+    "revelation_event": "Declaration against polytheists"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "This verse was revealed before the expedition to Tabuk to fight the Byzantines (9 AH). It commands Muslims to fight the People of the Book (Jews and Christians) who do not truly believe in Allah and the Last Day, do not forbid what Allah has forbidden, and do not follow the true religion, until they pay jizya (tax) willingly while in a state of submission. The jizya is a tax paid by non-Muslim citizens in an Islamic state in exchange for protection and exemption from military service.",
+        "al_qurtubi": "The verse identifies four characteristics of those to be fought from People of the Book: (1) not believing in Allah, (2) not believing in Last Day, (3) not forbidding what Allah and His Messenger forbade, (4) not following religion of truth (Islam). The jizya is paid 'an yadin' (from hand) meaning directly, willingly, in person. 'Saghirun' (humbled) means they recognize Islamic authority and law, not that they should be personally humiliated or abused.",
+        "historical_context": "This verse was revealed in preparation for the Expedition to Tabuk (9 AH) against the Byzantine Empire, which had reportedly mobilized to attack the Muslim state. It establishes the legal framework for dealing with Christian and Jewish communities that come under Islamic rule - they can maintain their religion but must pay jizya and live under Islamic law. This distinguished them from polytheists who were given choice of Islam or warfare (9:5)."
+      },
+      "linguistic_notes": "Qatilu (قَـٰتِلُوا۟) is command form meaning 'fight.' The verse lists four negatives describing those to be fought: la yu'minuna (لَا يُؤْمِنُونَ) 'do not believe', la yuharrimuna (لَا يُحَرِّمُونَ) 'do not forbid', la yadinuna (لَا يَدِينُونَ) 'do not practice/submit to.' Al-jizyah (ٱلْجِزْيَةَ) is a tax levied on non-Muslim citizens. 'An yadin (عَن يَدٍ) literally 'from hand' means paid directly and personally. Saghirun (صَـٰغِرُونَ) comes from saghar meaning 'small, subdued, humbled' - refers to political submission to Islamic law, not personal degradation.",
+      "key_terms": [
+        {"term": "ahl al-kitab", "meaning": "People of the Book (Jews and Christians)", "arabic": "ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـٰبَ"},
+        {"term": "din al-haqq", "meaning": "religion of truth (Islam)", "arabic": "دِينَ ٱلْحَقِّ"},
+        {"term": "al-jizyah", "meaning": "poll tax paid by non-Muslim citizens for protection", "arabic": "ٱلْجِزْيَةَ"},
+        {"term": "an yadin", "meaning": "from hand, directly, willingly", "arabic": "عَن يَدٍ"},
+        {"term": "saghirun", "meaning": "in submission, humbled (politically, not personally)", "arabic": "صَـٰغِرُونَ"}
+      ],
+      "themes": ["relations_with_people_of_book", "jizya_system", "islamic_governance", "religious_tolerance_with_conditions"],
+      "related_ayat": ["9:5", "2:256", "60:8-9", "5:5", "3:64"],
+      "scholarly_notes": "This verse establishes the jizya system - a framework allowing non-Muslims to maintain their religion under Islamic rule. Key points: (1) DISTINCTION FROM 9:5: Polytheists were given choice of Islam or warfare; People of the Book have third option of jizya and protected status (dhimmi). (2) JIZYA PURPOSE: Compensates for exemption from military service (only Muslims required to fight for the state), funds state protection of minorities, and symbolizes submission to Islamic political authority. (3) AMOUNT: Not specified in Quran; Prophet took 1 dinar annually from each adult male. Poor, women, children, elderly, monks, sick exempted. (4) SAGHIRUN INTERPRETATION: Classical and modern scholars debate this term. Some say it means political submission to Islamic law (state authority). Others historically applied humiliating conditions during collection. Modern scholars like Yusuf al-Qaradawi emphasize it means legal/political submission, not personal degradation - Islam forbids oppressing minorities. (5) HISTORICAL APPLICATION: In early Islamic states, Christians and Jews paid jizya and received protection, freedom of worship, and exemption from military duty. Muslims paid zakat (often higher than jizya). (6) MODERN RELEVANCE: Most Muslim-majority states today don't implement jizya, instead having citizenship taxes that apply to all regardless of religion. The verse established principles for religious minorities in Islamic governance.",
+      "source_ids": ["event:expedition_tabuk"]
+    },
+    "core": {
+      "summary": "Command to fight People of the Book (Jews and Christians) who reject Islam and its laws, until they agree to pay jizya (poll tax) and live under Islamic political authority while maintaining their religion.",
+      "category": "legal_political",
+      "themes": ["interfaith_relations", "governance", "religious_minorities", "jizya_tax"],
+      "key_message": "Islam provides a framework for religious minorities to coexist within an Islamic state - they may keep their faith but must pay jizya and submit to Islamic political authority."
+    },
+    "commandment": {
+      "has_hukm": true,
+      "commandments": [
+        {
+          "id": "cmd-fight-people-of-book-001",
+          "ayah_id": "9:29",
+          "type": "fard_kifayah",
+          "ruling_area": "military_political",
+          "command_arabic": "قَـٰتِلُوا۟ ٱلَّذِينَ لَا يُؤْمِنُونَ بِٱللَّهِ",
+          "description": "Command to fight People of the Book who reject Islam until they agree to jizya arrangement. Distinguished from polytheists who were not given jizya option.",
+          "still_applicable": true,
+          "conditions": "Applies in context of Islamic state governance and conflict with non-Muslim polities. Many modern states have replaced with equal citizenship taxation.",
+          "addressed_to": "muslim_state"
+        },
+        {
+          "id": "cmd-jizya-collection-001",
+          "ayah_id": "9:29",
+          "type": "mandatory",
+          "ruling_area": "taxation_governance",
+          "command_arabic": "حَتَّىٰ يُعْطُوا۟ ٱلْجِزْيَةَ عَن يَدٍ وَهُمْ صَـٰغِرُونَ",
+          "description": "Establishment of jizya tax system - non-Muslim citizens of Islamic state pay tax in exchange for protection, freedom of religion, and exemption from military service.",
+          "still_applicable": true,
+          "conditions": "Adult males who can afford it. Exempt: women, children, elderly, poor, monks, sick. Amount not Quranically specified. Modern application varies by state.",
+          "addressed_to": "muslim_governance"
+        }
+      ],
+      "addressed_to": "muslim_state"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": ["9:5", "2:256", "60:8-9", "5:5"],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "enriched",
+  "commit_id": "jizya-legislation"
+}

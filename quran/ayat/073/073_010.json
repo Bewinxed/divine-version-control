@@ -1,0 +1,54 @@
+{
+  "id": "73:10",
+  "surah_number": 73,
+  "ayah_number": 10,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَٱصْبِرْ عَلَىٰ مَا يَقُولُونَ وَٱهْجُرْهُمْ هَجْرًا جَمِيلًا",
+    "arabic_simple": "وَٱصْبِرْ عَلَى مَا يَقُولُونَ وَٱهْجُرْهُمْ هَجْرًا جَمِيلًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And be patient over what they say and avoid them with gracious avoidance.",
+    "en_pickthall": "And bear with patience what they utter, and part from them with a fair leave-taking.",
+    "en_yusuf_ali": "And have patience with what they say, and leave them with noble (dignity)."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 3,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

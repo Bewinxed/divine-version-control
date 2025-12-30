@@ -1,0 +1,54 @@
+{
+  "id": "72:15",
+  "surah_number": 72,
+  "ayah_number": 15,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَأَمَّا ٱلْقَـٰسِطُونَ فَكَانُوا۟ لِجَهَنَّمَ حَطَبًا",
+    "arabic_simple": "وَأَمَّا ٱلْقَـسِطُونَ فَكَانُوا۟ لِجَهَنَّمَ حَطَبًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "But as for the unjust, they will be, for Hell, firewood.'",
+    "en_pickthall": "And as for those who are unjust, they are firewood for hell.",
+    "en_yusuf_ali": "'But those who swerve,- they are (but) fuel for Hell-fire'-"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 40,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

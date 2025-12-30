@@ -1,0 +1,54 @@
+{
+  "id": "54:24",
+  "surah_number": 54,
+  "ayah_number": 24,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَقَالُوٓا۟ أَبَشَرًا مِّنَّا وَٰحِدًا نَّتَّبِعُهُۥٓ إِنَّآ إِذًا لَّفِى ضَلَـٰلٍ وَسُعُرٍ",
+    "arabic_simple": "فَقَالُوٓا۟ أَبَشَرًا مِّنَّا وَحِدًا نَّتَّبِعُهُٓ إِنَّآ إِذًا لَّفِى ضَلَـلٍ وَسُعُرٍ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And said, \"Is it one human being among us that we should follow? Indeed, we would then be in error and madness.",
+    "en_pickthall": "For they said; Is it a mortal man, alone among us, that we are to follow? Then indeed we should fall into error and madness.",
+    "en_yusuf_ali": "For they said: \"What! a man! a Solitary one from among ourselves! shall we follow such a one? Truly should we then be straying in mind, and mad!"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 37,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

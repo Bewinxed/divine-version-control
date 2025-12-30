@@ -1,0 +1,54 @@
+{
+  "id": "7:14",
+  "surah_number": 7,
+  "ayah_number": 14,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "قَالَ أَنظِرْنِىٓ إِلَىٰ يَوْمِ يُبْعَثُونَ",
+    "arabic_simple": "قَالَ أَنظِرْنِىٓ إِلَى يَوْمِ يُبْعَثُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "[Satan] said, \"Reprieve me until the Day they are resurrected.\"",
+    "en_pickthall": "He said: Reprieve me till the day when they are raised (from the dead).",
+    "en_yusuf_ali": "He said: \"Give me respite till the day they are raised up.\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 39,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

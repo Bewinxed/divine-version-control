@@ -1,0 +1,35 @@
+{
+  "id": "ethnic-exclusivity",
+  "parent_ids": ["talmudic-additions"],
+  "branch_id": "judaism-tahreef",
+
+  "title": "TAHREEF: Ethnic Exclusivity Doctrine",
+  "description": "The corruption of the Abrahamic covenant from a conditional spiritual agreement to an unconditional racial privilege. While Allah did choose the Children of Israel for a time, this was conditional upon obedience and faith - not an inherent ethnic superiority. The Quran refutes this emphatically: 'Never will the Jews or Christians be satisfied with you until you follow their way. Say: Indeed, Allah's guidance is the only guidance' (2:120). The covenant was revocable based on behavior, as proven by Allah's punishment of Bani Israel when they disobeyed. The claim 'We are the children of Allah and His beloved' is refuted: 'Then why does He punish you for your sins?' (5:18). Entry to Paradise is not by lineage but by deeds: 'Whoever submits himself to Allah while being a doer of good will have his reward' (2:112).",
+
+  "authorized": false,
+  "change_type": "tahreef",
+  "category": "aqeedah",
+
+  "tahreef_type": "tahreef_manawi",
+  "human_source": "Rabbinical tradition, ethnocentric interpretation",
+  "approximate_date": "Post-exilic period (~500 BCE onwards)",
+
+  "affects": {
+    "topic": "covenant_nature",
+    "previous_state": "(Original) Covenant with Ibrahim and descendants is conditional on faith and obedience",
+    "new_state": "(Tahreef) Covenant is unconditional ethnic birthright; Jews are chosen regardless of deeds"
+  },
+
+  "source_ids": [
+    "quran:2:111-112",
+    "quran:2:80",
+    "quran:2:120",
+    "quran:5:18",
+    "quran:62:6-8"
+  ],
+
+  "created_at": "2025-12-29T10:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:111 - 'They say: None shall enter Paradise unless he be a Jew or Christian.' Quran 2:112 refutes this: 'Nay, whoever submits his face to Allah while being a doer of good...' Quran 62:6-8 challenges Jews to wish for death if they truly believe they are Allah's chosen to the exclusion of others - they cannot. This is tahreef manawi (corruption of meaning) - taking conditional covenant and interpreting it as unconditional racial privilege."
+}

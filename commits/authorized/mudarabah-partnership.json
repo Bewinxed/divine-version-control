@@ -1,0 +1,38 @@
+{
+  "id": "mudarabah-partnership",
+  "parent_ids": [],
+  "branch_id": "main",
+
+  "title": "Mudarabah Partnership System (Profit-Sharing Investment)",
+  "description": "The Shariah established mudarabah (also called qirad) - a profit-sharing partnership where one party (rabb al-mal, the investor/silent partner) provides 100% of the capital while another party (mudarib, the entrepreneur/working partner) provides 100% of the labor and management. Profits are shared according to a pre-agreed ratio (e.g., 70-30, 60-40), but losses are borne entirely by the capital provider unless caused by the mudarib's negligence or misconduct. The mudarib receives compensation only through profit share, not a fixed wage. This partnership type was practiced by the early Muslims, including the Prophet Muhammad ﷺ himself before prophethood when he managed Khadijah's trade caravan in a mudarabah arrangement. The contract must specify: (1) the profit-sharing ratio (not amount), (2) the nature of business (unless unrestricted mudarabah), (3) the capital amount. The mudarib has authority to conduct business within agreed parameters but cannot mix capital with personal funds or guarantee capital return. The investor cannot interfere in management unless terms are violated. Mudarabah can be restricted (muqayyadah) to specific trade/location, or unrestricted (mutlaqah) giving full discretion. This contract combines capital and labor equitably while maintaining risk-sharing - the cornerstone of Islamic finance distinguishing it from interest-based lending where lender bears no business risk.",
+
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+
+  "prophet": "Muhammad",
+  "revelation_source": "sunnah",
+
+  "affects": {
+    "topic": "profit_sharing_partnership",
+    "previous_state": "General partnership (sharikah) and trade existed, but no specific framework for capital-labor partnerships with risk-sharing mechanism",
+    "new_state": "Mudarabah system established: investor provides capital, entrepreneur provides labor/expertise; profits shared by pre-agreed ratio; losses borne by investor (unless mudarib negligent); creates equity-based financing alternative to riba (interest); mudarib acts as trustee (amin) with fiduciary duty"
+  },
+
+  "ayat_ids": ["73:20", "62:10", "4:29"],
+
+  "source_ids": [
+    "quran:73:20",
+    "quran:62:10",
+    "quran:4:29",
+    "hadith:ibn_majah:2280",
+    "hadith:daraqutni:3:5",
+    "classical:muwatta:31:89"
+  ],
+
+  "created_at": "2025-12-29T14:15:00Z",
+  "updated_at": "2025-12-29T14:15:00Z",
+  "status": "complete",
+
+  "research_notes": "QURANIC BASIS: 73:20 'others traveling through the land seeking Allah's bounty' - indicates permissibility of traveling for trade with others' capital. 62:10 'When prayer is concluded, disperse in the land and seek Allah's bounty' - encourages commercial activity. 4:29 'Do not consume one another's wealth unjustly, but trade by mutual consent' - establishes general principle of consensual commerce. PROPHETIC PRACTICE: The Prophet ﷺ himself engaged in mudarabah before prophethood, managing Khadijah's commercial caravan to Syria as mudarib. She provided capital, he provided labor/expertise, and they shared profits. This is well-established in sirah. Companions widely practiced mudarabah: Abbas ibn Abd al-Muttalib used mudarabah with specific conditions; Umar's sons; and others. HADITH: While no sahih hadith explicitly describes mudarabah contract in detail, the practice was so widespread among Companions with the Prophet's knowledge (taqrir, implicit approval) that it constitutes accepted Sunnah. Ibn Majah 2280 and other sources record Companions using mudarabah. Scholarly consensus (ijma' al-Sahabah) validates it. STRUCTURE: (1) PARTIES: Rabb al-mal (investor, capital provider), Mudarib (entrepreneur, manager). (2) CAPITAL: Must be specified amount of money (gold, silver, currency), not goods. Must be available for use. (3) PROFIT RATIO: Must be specified as percentage/fraction (1/3, 40%, etc.), not fixed amount. Both must share profits. (4) LOSS: Borne entirely by investor unless mudarib violated terms, was negligent, or committed misconduct. Mudarib's loss is his time/effort. (5) MANAGEMENT: Mudarib has full authority within scope. Cannot guarantee capital or profit. Acts as trustee (amin), not employee. TYPES: (1) Mudarabah Mutlaqah (unrestricted): Mudarib has full discretion in trade type, location, methods. (2) Mudarabah Muqayyadah (restricted): Investor specifies type of business, location, or methods. CONDITIONS FOR VALIDITY: Capital must be known amount; profit ratio must be specified and reasonable; business must be halal; mudarib cannot guarantee capital; contract cannot have fixed maturity (though parties can agree to liquidate). TERMINATION: By mutual consent, achieving objective, death of either party, or capital loss. MODERN APPLICATION: Foundation of Islamic banking - Islamic banks use mudarabah for investment accounts (bank is mudarib, depositors are investors). Venture capital and private equity in Islamic finance use mudarabah structures. Differs from conventional lending because: (1) lender shares risk, (2) return tied to profit not guaranteed interest, (3) relationship is partnership not creditor-debtor."
+}

@@ -1,0 +1,131 @@
+{
+  "id": "night-prayer",
+  "topic": "Night Prayer (Qiyam al-Layl) Obligation",
+  "topic_arabic": "قيام الليل",
+
+  "description": "The evolution of the night prayer (tahajjud/qiyam al-layl) requirement from obligatory with specific lengthy durations to recommended with flexible duration. This progression occurred within Surah Al-Muzzammil itself, with the beginning verses revealed in early Makkah and the final verse (73:20) revealed approximately one year later, demonstrating Allah's mercy in easing the burden on believers.",
+
+  "stages": [
+    {
+      "stage": 1,
+      "ayah_id": "73:1-4",
+      "ruling_state": "Obligatory night prayer - half the night, or less than that, or more than that",
+      "date_context": "Early Makkan period (approximately year 1-2 of prophethood)",
+      "legal_basis": "Direct command in Quran - 'Qum al-layla illa qaleelan'",
+      "notes": "The opening verses of Surah Al-Muzzammil commanded the Prophet ﷺ (and by extension, believers) to stand in prayer for half the night, or a little less (one-third), or a little more (two-thirds). This was an obligatory act of worship requiring substantial time and effort. The Prophet and early companions maintained this rigorous practice."
+    },
+    {
+      "stage": 2,
+      "ayah_id": "73:20",
+      "ruling_state": "Relaxed to voluntary/recommended - 'recite what is easy from it'",
+      "date_context": "Approximately one year after Stage 1, still in Makkah",
+      "legal_basis": "Explicit Quranic relaxation in the same surah",
+      "notes": "The final verse of the same surah, revealed later, acknowledged that maintaining the lengthy night prayer was difficult. It reduced the requirement to 'recite what is easy of the Quran' and made it voluntary rather than obligatory. The verse explicitly mentions Allah's knowledge that some were sick, traveling, or engaged in jihad, showing divine mercy and accommodation of human circumstances."
+    }
+  ],
+
+  "final_ruling": "Night prayer (qiyam al-layl/tahajjud) is highly recommended (mustahabb/sunnah mu'akkadah) but not obligatory (fard) except for the Prophet ﷺ specifically in some opinions. The duration is flexible - whatever is easy.",
+  "final_ayah_id": "73:20",
+
+  "ruling_area": "salah",
+
+  "key_verses": {
+    "73:1-2": {
+      "text": "O you who wraps himself [in clothing], Arise [to pray] the night, except for a little",
+      "role": "Initial command to engage in night prayer - addressing the Prophet but understood to include believers"
+    },
+    "73:3-4": {
+      "text": "Half of it - or subtract from it a little. Or add to it, and recite the Quran with measured recitation.",
+      "role": "Specifies the duration: approximately half the night, or one-third to two-thirds"
+    },
+    "73:20": {
+      "text": "Indeed, your Lord knows, [O Muhammad], that you stand [in prayer] almost two thirds of the night or half of it or a third of it, and [so do] a group of those with you. And Allah determines [the extent of] the night and the day. He has known that you [Muslims] will not be able to do it and has turned to you in forgiveness, so recite what is easy from the Qur'an. He has known that there will be among you those who are ill and others traveling throughout the land seeking [something] of the bounty of Allah and others fighting for the cause of Allah. So recite what is easy from it...",
+      "role": "NASIKH - The abrogating verse that relaxes the requirement, showing Allah's mercy and knowledge of human limitation"
+    }
+  },
+
+  "historical_context": {
+    "initial_revelation": "In the early Makkan period, the small community of believers was commanded to rigorous night worship to strengthen their faith and prepare them for the trials ahead.",
+    "practice_period": "The Prophet ﷺ and companions maintained this practice diligently, some standing so long their feet would swell.",
+    "relaxation_context": "About a year later, as the community faced various challenges (illness, travel, preparing for migration, etc.), Allah revealed the relaxation, showing that the initial rigor was a temporary training period.",
+    "significance": "Demonstrates the principle of tadrij (gradualism) even in removing obligations, and shows Allah's knowledge of human capacity."
+  },
+
+  "scholarly_opinions": {
+    "majority_view": "The obligation was abrogated for all Muslims, making qiyam al-layl sunnah mu'akkadah (highly recommended but not obligatory). This is the position of the majority of scholars including the four imams.",
+
+    "special_case_of_prophet": "Some scholars hold that night prayer remained obligatory specifically for the Prophet ﷺ based on verse 17:79 'And from [part of] the night, pray with it as additional [worship] for you,' though others interpret this as recommendation too.",
+
+    "whether_believers_included": {
+      "position_1": "The initial obligation applied to all believers, then was abrogated for all (majority)",
+      "position_2": "The obligation was only for the Prophet ﷺ, companions followed voluntarily",
+      "evidence_for_position_1": "73:20 explicitly mentions 'you [Muslims]' indicating it applied to the community"
+    }
+  },
+
+  "wisdom_and_lessons": [
+    "Divine mercy: Allah knows human capacity and doesn't burden beyond it",
+    "Progressive legislation: Temporary rigor for spiritual training, then permanent ease",
+    "Accommodation of circumstances: Sick, travelers, and those in jihad are explicitly mentioned",
+    "Spiritual discipline: The period of obligation established the value and practice of qiyam",
+    "Balanced religion: Islam is meant to be practical and sustainable, not exhausting",
+    "Excellence through choice: By making it voluntary, those who do it earn greater reward through sincere choice"
+  ],
+
+  "hadith_evidence": [
+    {
+      "collection": "Sahih Bukhari",
+      "number": "4345",
+      "narrator": "Ibn Abbas",
+      "summary": "Explains that the ummah stood in prayer like in 73:2 for a year until their feet swelled, then Allah revealed 73:20 as relief"
+    },
+    {
+      "collection": "Sahih Muslim",
+      "number": "746",
+      "narrator": "Aisha",
+      "summary": "The Prophet would pray eleven rakahs at night, standing, bowing, and prostrating at length"
+    },
+    {
+      "collection": "Sahih Bukhari",
+      "number": "1141",
+      "narrator": "Al-Mughira",
+      "summary": "The Prophet would stand in prayer until his feet became swollen. When asked why, he said 'Should I not be a grateful servant?'"
+    },
+    {
+      "collection": "Sahih Bukhari",
+      "number": "1147",
+      "narrator": "Aisha",
+      "summary": "The Prophet ﷺ never prayed more than eleven rakahs in Ramadan or otherwise, showing moderation"
+    }
+  ],
+
+  "scholarly_notes": "This is among the clearest examples of naskh al-hukm (abrogation of ruling while text remains). Both the mansukh (73:2-4) and nasikh (73:20) verses exist in the Quran. The wisdom is evident: initial spiritual rigor for formation of the early community, then permanent ease for the growing ummah. Ibn Abbas's report that the obligation lasted about a year is well-authenticated. The verse 73:20 is notable for its length and explicit acknowledgment of various human circumstances, making it one of the most merciful verses in the Quran.",
+
+  "technical_classification": {
+    "naskh_type": "naskh_al_hukm",
+    "mansukh": "73:2-4 (obligation of lengthy night prayer)",
+    "nasikh": "73:20 (relaxation to easy amount, voluntary)",
+    "certainty": "Definite - strong consensus",
+    "unique_feature": "Both mansukh and nasikh in the same surah"
+  },
+
+  "related_concepts": [
+    "Tadrij (gradual legislation): Allah eases believers into and out of obligations",
+    "Divine mercy (Rahmah): Allah doesn't burden a soul beyond its capacity (2:286)",
+    "Testing and training: Initial rigor prepared early Muslims for trials ahead",
+    "Sunnah mu'akkadah: Though no longer obligatory, it remains highly emphasized"
+  ],
+
+  "modern_application": "Muslims are strongly encouraged to pray tahajjud (night prayer), especially in the last third of the night, but it is not obligatory. Even a small amount is valuable. The Prophet ﷺ said the best prayer after the obligatory prayers is the night prayer. Quality and sincerity matter more than quantity. Many scholars recommend starting small (even two rakahs) and building gradually, embodying the principle of this abrogation: ease and sustainability over exhausting rigor.",
+
+  "practical_guidance": {
+    "recommended_amount": "At minimum, two rakahs; commonly 8-11 rakahs as was the Prophet's practice",
+    "best_time": "Last third of the night, when Allah descends to the lowest heaven",
+    "if_unable": "Even reciting some Quran before Fajr prayer is beneficial",
+    "consistency": "Regular practice, even if small, is better than sporadic lengthy prayer",
+    "for_beginners": "Start with what is easy, as the nasikh verse instructs"
+  },
+
+  "created_at": "2025-12-29T10:45:00Z",
+  "updated_at": "2025-12-29T10:45:00Z"
+}

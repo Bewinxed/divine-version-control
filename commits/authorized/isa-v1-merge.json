@@ -1,0 +1,34 @@
+{
+  "id": "isa-v1-merge",
+  "parent_ids": ["isa-ascension"],
+  "branch_id": "main",
+
+  "title": "Merge: Isa's Mission Complete (Raised to Allah)",
+  "description": "Isa's earthly mission concludes as Allah raises him to the heavens. The injeel-law branch merges into main. Isa came confirming the Torah while relaxing some of its burdens, emphasizing inner sincerity over external ritualism, and proclaiming pure Tawheed. His core message - worship Allah alone, the spirit of law over letter, and compassion - is preserved in the divine record. However, his ascension marks a critical fork point: while Isa himself was raised alive to Allah (as documented in isa-ascension commit), his followers would soon diverge. Within decades, the unauthorized christianity-tahreef branch will emerge through Paul's corruption, inventing doctrines Isa never taught: his divinity, the Trinity, crucifixion-based atonement, and complete law-abrogation. The main branch continues with the TRUTH about Isa, awaiting the final prophet Muhammad ﷺ who will correct these corruptions.",
+
+  "authorized": true,
+  "change_type": "addition",
+  "category": "narrative",
+
+  "prophet": "Isa",
+  "revelation_source": "injeel_original",
+
+  "affects": {
+    "topic": "prophetic_succession",
+    "previous_state": "Injeel law active on separate branch; Isa's mission on earth",
+    "new_state": "Isa raised to Allah; injeel-law merged; main branch awaits final prophet; christianity-tahreef fork begins"
+  },
+
+  "source_ids": [
+    "quran:3:55",
+    "quran:4:157-158",
+    "quran:5:46",
+    "quran:61:6",
+    "quran:57:27"
+  ],
+
+  "created_at": "2025-12-29T15:00:00Z",
+  "updated_at": "2025-12-29T15:00:00Z",
+  "status": "complete",
+  "research_notes": "This merge represents both the completion of Isa's authorized mission AND the beginning of major tahreef. Quran 5:46 - 'We sent Isa son of Maryam, confirming the Torah. We gave him the Injeel containing guidance and light, confirming the Torah.' Quran 3:55 - 'Allah said, O Isa, I will take you and raise you to Myself and purify you from those who disbelieve. I will make those who follow you superior to those who disbelieve until the Day of Resurrection.' Quran 61:6 - 'Isa son of Maryam said, O Children of Israel, I am the messenger of Allah to you confirming the Torah and bringing good tidings of a messenger to come after me, whose name is Ahmad.' Quran 57:27 - 'We placed compassion and mercy in the hearts of those who followed him.' However, the Quran also documents the corruption that followed: Quran 5:77 - 'Say, O People of the Scripture, do not exceed limits in your religion beyond the truth and do not follow the inclinations of a people who had gone astray before and misled many and have strayed from the soundness of the way.' After Isa's ascension, Paul and others would create the christianity-tahreef branch with Trinity (4:171, 5:73), crucifixion narrative (4:157), divine sonship (9:30), and complete law abrogation - none of which Isa taught. The TRUE teachings of Isa remain on main, awaiting Muhammad's ﷺ final correction and synthesis."
+}

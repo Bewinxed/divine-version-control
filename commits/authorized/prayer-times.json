@@ -1,0 +1,37 @@
+{
+  "id": "prayer-times",
+  "parent_ids": [
+    "muhammad-v1-merge"
+  ],
+  "branch_id": "main",
+  "title": "Establishment of Prayer Times",
+  "description": "Allah established the specific times for the five daily prayers through revelation in the Quran, indicating prayer at the decline of the sun (Dhuhr and Asr), the darkness of night (Maghrib and Isha), dawn prayer (Fajr), and at the two ends of the day. While the exact number of five prayers was specified during the Night Journey (Isra and Miraj) as recorded in authentic hadith, the Quran confirms the times for these prayers. The Prophet ﷺ demonstrated the practical implementation of these prayer times throughout his life.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "prayer_times",
+    "previous_state": "Prayer established but specific times not detailed in earlier scriptures",
+    "new_state": "Five daily prayers at specified times: Fajr (dawn), Dhuhr (noon decline), Asr (afternoon), Maghrib (sunset), Isha (night darkness)"
+  },
+  "ayat_ids": [
+    "17:78",
+    "17:79",
+    "11:114",
+    "20:130"
+  ],
+  "source_ids": [
+    "quran:17:78",
+    "quran:17:79",
+    "quran:11:114",
+    "quran:20:130",
+    "hadith:bukhari:3887",
+    "hadith:bukhari:7517"
+  ],
+  "created_at": "2025-12-29T10:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 17:78 mentions prayer from sun's decline (duluk) to darkness of night (ghasaq), plus dawn recitation (Fajr). Quran 11:114 refers to prayer at two ends of the day and approach of night. Quran 20:130 mentions glorification before sunrise and sunset, and in hours of the night. The specific number of five prayers was prescribed during Mi'raj (Night Journey) as authenticated in Sahih Bukhari (3887, 7517) and Sahih Muslim, where prayers were reduced from 50 to 5, with each prayer counting as 10 in reward. Classical scholars like Ibn Abbas interpreted these verses as referring to the five daily prayers."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "40:63",
+  "surah_number": 40,
+  "ayah_number": 63,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "كَذَٰلِكَ يُؤْفَكُ ٱلَّذِينَ كَانُوا۟ بِـَٔايَـٰتِ ٱللَّهِ يَجْحَدُونَ",
+    "arabic_simple": "كَذَلِكَ يُؤْفَكُ ٱلَّذِينَ كَانُوا۟ بِـَٔايَـتِ ٱللَّهِ يَجْحَدُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Thus were those [before you] deluded who were rejecting the signs of Allāh.",
+    "en_pickthall": "Thus are they perverted who deny the revelations of Allah.",
+    "en_yusuf_ali": "Thus are deluded those who are wont to reject the Signs of Allah."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 60,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

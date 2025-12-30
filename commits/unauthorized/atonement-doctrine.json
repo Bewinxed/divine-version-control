@@ -1,0 +1,34 @@
+{
+  "id": "atonement-doctrine",
+  "parent_ids": ["crucifixion-narrative"],
+  "branch_id": "christianity-tahreef",
+
+  "title": "TAHREEF: Substitutionary Atonement Doctrine",
+  "description": "The doctrine that Isa's death serves as a substitutionary sacrifice for humanity's sins - that God requires blood to forgive, and one person can bear the burden of another's sins. This fundamentally contradicts Quranic teaching on individual responsibility and Allah's direct mercy. The Quran is explicit: 'No bearer of burdens will bear the burden of another' (6:164, 17:15, 35:18, 39:7, 53:38). Allah forgives sins directly through sincere repentance (tawbah) - He needs no intermediary sacrifice. The concept that a just God would punish an innocent person (Isa) for the crimes of others contradicts divine justice. Furthermore, as the Quran states, Isa was not crucified at all (4:157). This entire theological edifice - original sin requiring blood atonement - is a human innovation built on the false crucifixion narrative.",
+
+  "authorized": false,
+  "change_type": "tahreef",
+  "category": "aqeedah",
+
+  "tahreef_type": "addition",
+  "human_source": "Pauline theology, developed in Epistles (Romans, Hebrews, etc.)",
+  "approximate_date": "~50-100 CE (Pauline epistles)",
+
+  "affects": {
+    "topic": "forgiveness_mechanism",
+    "previous_state": "(Prophetic teaching) Allah forgives through repentance; individual responsibility",
+    "new_state": "(Tahreef) Salvation through Isa's sacrificial death; vicarious atonement"
+  },
+
+  "source_ids": [
+    "quran:6:164",
+    "quran:53:38",
+    "quran:17:15",
+    "quran:39:53"
+  ],
+
+  "created_at": "2025-12-29T10:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 6:164: 'No bearer of burdens will bear the burden of another.' This is repeated in 17:15, 35:18, 39:7, 53:38 - a fundamental principle. Quran 39:53: 'Say: O My servants who have transgressed against themselves: despair not of the mercy of Allah. Indeed Allah forgives all sins.' Direct forgiveness from Allah through repentance - no intermediary sacrifice needed. The atonement doctrine makes Allah unable to forgive directly, requiring blood payment. This contradicts His attribute of al-Ghaffar (the Oft-Forgiving) and al-Rahman (the Most Merciful). Paul's theology (Romans 3:25, Hebrews 9:22 'without shedding of blood there is no forgiveness') is the source of this tahreef."
+}

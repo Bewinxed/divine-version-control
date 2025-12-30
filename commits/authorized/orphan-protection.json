@@ -1,0 +1,340 @@
+{
+  "id": "orphan-protection",
+  "title": "Protection of Orphans - Hifz al-Yatama",
+  "category": "fiqh/ethics",
+  "type": "addition",
+  "prophet": "muhammad",
+  "revelation_source": "quran",
+  "chronology": {
+    "primary_period": "medinan",
+    "meccan_mentions": "Also emphasized in Meccan period",
+    "note": "Extensive legislation in Medinan period, moral exhortation in Meccan"
+  },
+  "parent_commits": ["inheritance-legislation"],
+  "description": "Comprehensive Islamic legislation protecting orphans' rights, property, and welfare. Includes strict prohibitions on consuming orphan wealth, detailed inheritance rules, requirements for guardianship, and strong encouragement for their care and kind treatment.",
+  "summary": "Islam established unprecedented legal protections for orphans, treating exploitation of orphan property as one of the gravest sins. The legislation covers guardianship obligations, property management, marriage rights, and social welfare, reflecting the Prophet's ﷺ own status as an orphan and his special concern for this vulnerable class.",
+  "legal_rulings": {
+    "property_protection": [
+      "Absolute prohibition on consuming orphan wealth unjustly",
+      "Guardian must manage orphan property with utmost care",
+      "Must not mix orphan property with own property in harmful way",
+      "Rich guardian must not take any compensation from orphan wealth",
+      "Poor guardian may take only reasonable compensation for management",
+      "Guardian must invest/grow orphan property responsibly",
+      "Full accounting required upon orphan reaching maturity",
+      "Property must be returned when orphan reaches rushd (maturity + sound judgment)"
+    ],
+    "guardianship_rules": [
+      "Test the orphan's judgment before handing over property",
+      "Do not hand over property if they lack sound judgment even after physical maturity",
+      "Witness the handover of property to avoid later disputes",
+      "Appoint trustworthy guardians (usually family members)",
+      "Guardian must act in orphan's best interest, not self-interest"
+    ],
+    "inheritance_rights": [
+      "Orphaned children inherit from deceased parent according to fixed shares",
+      "Female orphans entitled to inheritance (explicitly mentioned against pre-Islamic practice)",
+      "Orphans present at division of inheritance should be given something (recommended)",
+      "No one may take orphan's inheritance share",
+      "Special protections for orphan girls' marriage rights and dowry"
+    ],
+    "social_obligations": [
+      "Feed and clothe orphans appropriately",
+      "Speak kindly to them, do not oppress or humiliate them",
+      "Include them in family meals and activities",
+      "Do not remind them of their orphan status in hurtful way",
+      "Encourage community members to sponsor orphans",
+      "Treat them with the same kindness as one's own children"
+    ],
+    "marriage_protections": [
+      "Guardian cannot marry orphan girl for her wealth and then treat her poorly",
+      "Must give orphan girl full dowry if marrying her",
+      "If guardian fears injustice in marrying her, must marry her to someone else",
+      "Orphan girl must not be married below her status or without fair mahr"
+    ],
+    "prohibitions": [
+      "Consuming orphan wealth unlawfully",
+      "Delaying return of property after maturity",
+      "Mixing orphan property with own in exploitative manner",
+      "Marrying orphan girl to acquire her wealth unjustly",
+      "Oppressing or humiliating orphans",
+      "Pushing away orphans who seek help"
+    ],
+    "legal_consequences": [
+      "Consuming orphan wealth = filling belly with Fire",
+      "Will be resurrected on Day of Judgment with flames coming from belly",
+      "One of the seven destructive sins",
+      "Obligation to return wealth plus any value lost",
+      "Severe divine punishment"
+    ]
+  },
+  "evidence": {
+    "quran": [
+      {
+        "surah": 4,
+        "ayah": "2",
+        "arabic": "وَآتُوا الْيَتَامَىٰ أَمْوَالَهُمْ ۖ وَلَا تَتَبَدَّلُوا الْخَبِيثَ بِالطَّيِّبِ ۖ وَلَا تَأْكُلُوا أَمْوَالَهُمْ إِلَىٰ أَمْوَالِكُمْ ۚ إِنَّهُ كَانَ حُوبًا كَبِيرًا",
+        "translation": "And give to the orphans their properties and do not substitute the defective [of your own] for the good [of theirs]. And do not consume their properties into your own. Indeed, that is ever a great sin.",
+        "context": "Medinan - Surah al-Nisa, the chapter on women and vulnerable groups",
+        "significance": "Direct prohibition with emphatic declaration of gravity (great sin)"
+      },
+      {
+        "surah": 4,
+        "ayah": "3",
+        "arabic": "وَإِنْ خِفْتُمْ أَلَّا تُقْسِطُوا فِي الْيَتَامَىٰ فَانكِحُوا مَا طَابَ لَكُم مِّنَ النِّسَاءِ",
+        "translation": "And if you fear that you will not deal justly with the orphan girls, then marry those that please you of [other] women...",
+        "context": "Medinan - marriage and orphan girls' rights",
+        "significance": "Protection of orphan girls from exploitative marriages by guardians"
+      },
+      {
+        "surah": 4,
+        "ayah": "6",
+        "arabic": "وَابْتَلُوا الْيَتَامَىٰ حَتَّىٰ إِذَا بَلَغُوا النِّكَاحَ فَإِنْ آنَسْتُم مِّنْهُمْ رُشْدًا فَادْفَعُوا إِلَيْهِمْ أَمْوَالَهُمْ ۖ وَلَا تَأْكُلُوهَا إِسْرَافًا وَبِدَارًا أَن يَكْبَرُوا",
+        "translation": "And test the orphans [in their abilities] until they reach marriageable age. Then if you perceive in them sound judgement, release their property to them. And do not consume it excessively and quickly, [anticipating] that they will grow up.",
+        "context": "Medinan - detailed guardianship rules",
+        "significance": "Practical legislation on testing maturity and returning property"
+      },
+      {
+        "surah": 4,
+        "ayah": "10",
+        "arabic": "إِنَّ الَّذِينَ يَأْكُلُونَ أَمْوَالَ الْيَتَامَىٰ ظُلْمًا إِنَّمَا يَأْكُلُونَ فِي بُطُونِهِمْ نَارًا ۖ وَسَيَصْلَوْنَ سَعِيرًا",
+        "translation": "Indeed, those who devour the property of orphans unjustly are only consuming into their bellies fire. And they will be burned in a Blaze.",
+        "context": "Medinan - severe warning",
+        "significance": "Vivid description of punishment - among the strongest warnings in the Quran"
+      },
+      {
+        "surah": 6,
+        "ayah": "152",
+        "arabic": "وَلَا تَقْرَبُوا مَالَ الْيَتِيمِ إِلَّا بِالَّتِي هِيَ أَحْسَنُ حَتَّىٰ يَبْلُغَ أَشُدَّهُ",
+        "translation": "And do not approach the orphan's property except in the way that is best until he reaches maturity.",
+        "context": "Meccan - among the fundamental commandments",
+        "significance": "Not just 'avoid harm' but 'approach only with what is best' - highest standard"
+      },
+      {
+        "surah": 17,
+        "ayah": "34",
+        "arabic": "وَلَا تَقْرَبُوا مَالَ الْيَتِيمِ إِلَّا بِالَّتِي هِيَ أَحْسَنُ حَتَّىٰ يَبْلُغَ أَشُدَّهُ",
+        "translation": "And do not approach the property of an orphan, except in the way that is best, until he reaches maturity.",
+        "context": "Meccan - repeated for emphasis",
+        "significance": "Repetition in both Meccan and Medinan surahs shows universal importance"
+      },
+      {
+        "surah": 2,
+        "ayah": "220",
+        "arabic": "وَيَسْأَلُونَكَ عَنِ الْيَتَامَىٰ ۖ قُلْ إِصْلَاحٌ لَّهُمْ خَيْرٌ ۖ وَإِن تُخَالِطُوهُمْ فَإِخْوَانُكُمْ",
+        "translation": "And they ask you about orphans. Say, 'Improvement for them is best. And if you mix your affairs with theirs - they are your brothers.'",
+        "context": "Medinan - response to companions' questions",
+        "significance": "Allows mixing affairs with orphans if done for their benefit, calls them 'your brothers'"
+      },
+      {
+        "surah": 93,
+        "ayah": "9",
+        "arabic": "فَأَمَّا الْيَتِيمَ فَلَا تَقْهَرْ",
+        "translation": "So as for the orphan, do not oppress [him].",
+        "context": "Meccan - Surah al-Duha, addressing the Prophet ﷺ himself an orphan",
+        "significance": "Divine command stemming from the Prophet's own experience as an orphan"
+      },
+      {
+        "surah": 89,
+        "ayah": "17",
+        "arabic": "كَلَّا ۖ بَل لَّا تُكْرِمُونَ الْيَتِيمَ",
+        "translation": "No! But you do not honor the orphan.",
+        "context": "Meccan - condemnation of Meccan society",
+        "significance": "Honoring orphans is a marker of righteous society"
+      },
+      {
+        "surah": 107,
+        "ayah": "2",
+        "arabic": "فَذَٰلِكَ الَّذِي يَدُعُّ الْيَتِيمَ",
+        "translation": "For that is the one who drives away the orphan.",
+        "context": "Meccan - defining characteristics of one who denies religion",
+        "significance": "Mistreating orphans is sign of rejecting faith itself"
+      },
+      {
+        "surah": 90,
+        "ayah": "12-16",
+        "arabic": "وَمَا أَدْرَاكَ مَا الْعَقَبَةُ * فَكُّ رَقَبَةٍ * أَوْ إِطْعَامٌ فِي يَوْمٍ ذِي مَسْغَبَةٍ * يَتِيمًا ذَا مَقْرَبَةٍ",
+        "translation": "And what can make you know what is [breaking through] the difficult pass? It is the freeing of a slave, or feeding on a day of severe hunger, an orphan of near relationship...",
+        "context": "Meccan - pathways to righteousness",
+        "significance": "Feeding orphans listed among the highest deeds"
+      }
+    ],
+    "hadith": [
+      {
+        "source": "Sahih Bukhari",
+        "book": "78",
+        "number": "38",
+        "narrator": "Sahl ibn Sa'd",
+        "text": "The Prophet ﷺ said, 'I and the one who sponsors an orphan will be in Paradise like this' - and he gestured with his index and middle fingers, holding them together.",
+        "grading": "Sahih",
+        "significance": "Highest reward - companionship of the Prophet ﷺ in Paradise"
+      },
+      {
+        "source": "Sahih Muslim",
+        "book": "42",
+        "number": "7130",
+        "narrator": "Abu Hurairah",
+        "text": "The Prophet ﷺ said, 'The best house among the Muslims is a house in which an orphan is well treated, and the worst house among the Muslims is a house in which an orphan is ill-treated.'",
+        "grading": "Sahih",
+        "significance": "Treatment of orphans is the measure of a household's righteousness"
+      },
+      {
+        "source": "Sunan Abu Dawud",
+        "book": "42",
+        "number": "5150",
+        "narrator": "Abu Hurairah",
+        "text": "A man complained to the Prophet ﷺ about the hardness of his heart. The Prophet ﷺ said, 'If you wish to soften your heart, feed the poor and pat the head of the orphan.'",
+        "grading": "Hasan",
+        "significance": "Physical affection and care for orphans spiritually beneficial to the caregiver"
+      },
+      {
+        "source": "Musnad Ahmad",
+        "number": "7556",
+        "narrator": "Ibn Abbas",
+        "text": "The Prophet ﷺ said, 'Whoever takes in an orphan to live among Muslims and feeds him from his food and gives him drink from his drink, Allah will surely admit him into Paradise unless he commits an unforgivable sin.'",
+        "grading": "Sahih",
+        "significance": "Guaranteed Paradise for caring for orphans"
+      },
+      {
+        "source": "Sunan al-Tirmidhi",
+        "number": "1375",
+        "narrator": "Ubaidullah ibn Mas'ud",
+        "text": "Regarding the verse 'And whoever is poor, let him take according to what is reasonable' [4:6], the Prophet ﷺ explained this refers to the guardian of an orphan. If he is poor, he may take reasonable compensation for his management of the orphan's property.",
+        "grading": "Sahih",
+        "significance": "Clarifies that poor guardian may take fair wage, not charity"
+      }
+    ],
+    "scholarly_notes": [
+      {
+        "source": "Ibn Kathir",
+        "reference": "Tafsir Ibn Kathir 4:2-10",
+        "note": "These verses were revealed because some guardians in the early Muslim community were exploiting orphan property. Allah revealed the strongest possible warnings - comparing consumption of orphan wealth to consuming fire itself. The scholars say this metaphorical fire will become literal fire in the Hereafter."
+      },
+      {
+        "source": "Al-Qurtubi",
+        "reference": "Tafsir al-Qurtubi 4:6",
+        "note": "The requirement to 'test' the orphan before returning property means the guardian must assess both physical maturity (bulugh) and mental maturity (rushd). Rushd includes sound judgment in managing money, understanding trade, and making wise decisions. If someone reaches 18 or 20 but still squanders money foolishly, the guardian must continue managing the property."
+      },
+      {
+        "source": "Al-Nawawi",
+        "reference": "Sharh Sahih Muslim - Kitab al-Birr",
+        "note": "The kafil al-yatim (sponsor of orphan) mentioned in the hadith includes both one who cares for an orphan with no family connection out of pure charity, and one who faithfully fulfills guardianship duties for a related orphan. Both receive this tremendous reward of being with the Prophet ﷺ in Paradise."
+      },
+      {
+        "source": "Ibn Hajar",
+        "reference": "Fath al-Bari 10/436",
+        "note": "The Prophet ﷺ himself was an orphan - his father died before his birth, his mother died when he was six. This personal experience informed the deep concern Islam shows for orphans. Allah chose to make His final Prophet an orphan to forever sanctify and protect this vulnerable class."
+      }
+    ]
+  },
+  "historical_context": {
+    "pre_islamic_arabia": [
+      "Orphans were often exploited and dispossessed of inheritance",
+      "Orphan girls especially vulnerable - could be married without dowry or consent",
+      "Tribal system sometimes protected orphans, but often failed them",
+      "No systematic legal protection",
+      "Might makes right - powerful could seize orphan property"
+    ],
+    "prophets_own_story": [
+      "Muhammad ﷺ born posthumously - father died before birth",
+      "Mother Aminah died when he was 6 years old",
+      "Grandfather Abdul-Muttalib cared for him, died when he was 8",
+      "Uncle Abu Talib became guardian, though not wealthy",
+      "Experienced both care and uncertainty of orphanhood",
+      "This experience shaped Islamic orphan protection laws"
+    ],
+    "quranic_response": "Allah reminded the Prophet ﷺ in Surah al-Duha (93:6): 'Did He not find you an orphan and give [you] refuge?' - connecting divine care of the Prophet to obligation to care for orphans"
+  },
+  "fiqh_details": {
+    "definition_of_orphan": {
+      "linguistic": "Yatim - one who has lost a parent (usually father in fiqh context)",
+      "legal": "A child who has lost their father and not yet reached puberty/maturity",
+      "end_of_orphan_status": "Ends at puberty for boys; at puberty and sound judgment for property return"
+    },
+    "guardianship_hierarchy": [
+      "Father's appointed executor (if stipulated)",
+      "Paternal grandfather",
+      "Paternal uncle",
+      "Other male relatives in order of inheritance priority",
+      "Islamic judge appoints trustworthy person if no family"
+    ],
+    "property_management": {
+      "investment_obligation": "Guardian should invest orphan wealth in halal ways to grow it, not let it stagnate",
+      "mixing_of_property": "Allowed if beneficial to orphan (e.g., investing together, shared meals), forbidden if exploitative",
+      "accounting": "Guardian must keep records and be ready to account for every dirham",
+      "compensation_for_guardian": [
+        "Wealthy guardian: takes nothing",
+        "Poor guardian: may take 'ma'ruf' (reasonable/customary) payment for actual work",
+        "What is ma'ruf: varies by time/place, but must be fair market rate for management, not exploitative"
+      ]
+    },
+    "schools_positions": {
+      "hanafi": "Orphan's property returned at age 25 if earlier testing showed lack of rushd",
+      "maliki": "Property returned at puberty + rushd; if no rushd, guardian continues indefinitely with judicial oversight",
+      "shafi'i": "Must return at puberty + rushd; if rushd not achieved, court manages ongoing supervision",
+      "hanbali": "Similar to Shafi'i; emphasize importance of testing before and after puberty"
+    },
+    "modern_applications": [
+      "Orphan sponsorship programs (kafala)",
+      "Islamic finance management of orphan trusts",
+      "Foster care vs. adoption (Islam permits kafala but not changing lineage)",
+      "Institutional care vs. family placement (preference for families)",
+      "Zakat and sadaqah designated for orphan welfare"
+    ]
+  },
+  "relationship_to_previous_law": {
+    "mosaic_law": {
+      "connection": "Torah commands care for orphans (Exodus 22:22-24, Deuteronomy 24:17-21)",
+      "islamic_perspective": "Islam confirms and expands these protections with detailed legal framework",
+      "nature": "confirmation and addition"
+    },
+    "universal_principle": "Care for orphans is part of natural human compassion and all prophets emphasized it",
+    "islamic_innovation": "Detailed property management rules, specific inheritance shares, integration with broader Islamic law of contracts and guardianship"
+  },
+  "spiritual_dimensions": {
+    "why_emphasized": [
+      "Orphans represent the most vulnerable in society",
+      "Test of individual and societal compassion",
+      "Allah Himself is the ultimate Guardian of orphans",
+      "Treatment of orphans indicates health of Islamic values in a community",
+      "Connects to broader Islamic concern for the weak and oppressed"
+    ],
+    "theological_significance": "Allah's special care for the orphaned Prophet ﷺ demonstrates divine mercy. Believers express gratitude for Allah's mercy by showing mercy to orphans. The orphan is a trust (amanah) from Allah.",
+    "spiritual_benefits": [
+      "Softens the heart",
+      "Increases provision (baraka)",
+      "Companionship of Prophet ﷺ in Paradise",
+      "Expiation for sins",
+      "Protection from hardness of heart"
+    ]
+  },
+  "social_impact": {
+    "individual_level": [
+      "Muslims encouraged to sponsor orphans individually",
+      "Include orphans in family life as 'brothers/sisters'",
+      "Preference for family-based care over institutions"
+    ],
+    "community_level": [
+      "Mosques and Islamic centers run orphan sponsorship programs",
+      "Zakat and waqf funds directed to orphan welfare",
+      "Community oversight of orphan treatment",
+      "Orphan sponsorship (kafala) as distinct from Western adoption"
+    ],
+    "legal_framework": "Forms basis of Islamic family law regarding guardianship, juvenile property rights, and vulnerable persons protection"
+  },
+  "related_commits": [
+    "inheritance-legislation",
+    "parent-rights",
+    "kinship-ties"
+  ],
+  "branch": "main",
+  "tags": ["muhammad-v1", "fiqh", "family-law", "social-justice", "meccan", "medinan"],
+  "research_notes": {
+    "confidence": "absolute",
+    "primary_sources": "Extensive Quranic legislation (Surah al-Nisa especially) and mutawatir hadith",
+    "scholarly_consensus": "Ijma' on prohibition of exploiting orphans and obligation of proper care",
+    "historical_note": "This legislation was revolutionary in 7th century Arabia and remains comprehensive today",
+    "key_insight": "The Prophet's ﷺ own orphan experience is not incidental - it was divine preparation for legislation that would protect orphans for all time. Surah al-Duha makes this explicit connection.",
+    "terminology_note": "Yatim technically means one who lost their father (most common), but can also refer to one who lost mother or both parents. The legal protections apply to paternal orphans primarily due to father's role as financial provider in Islamic law."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "20:98",
+  "surah_number": 20,
+  "ayah_number": 98,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "إِنَّمَآ إِلَـٰهُكُمُ ٱللَّهُ ٱلَّذِى لَآ إِلَـٰهَ إِلَّا هُوَ ۚ وَسِعَ كُلَّ شَىْءٍ عِلْمًا",
+    "arabic_simple": "إِنَّمَآ إِلَـهُكُمُ ٱللَّهُ ٱلَّذِى لَآ إِلَـهَ إِلَّا هُوَ ۚ وَسِعَ كُلَّ شَىْءٍ عِلْمًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Your god is only Allāh, except for whom there is no deity. He has encompassed all things in knowledge.\"",
+    "en_pickthall": "Your Allah is only Allah, than Whom there is no other Allah. He embraceth all things in His knowledge.",
+    "en_yusuf_ali": "But the god of you all is the One Allah: there is no god but He: all things He comprehends in His knowledge."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 45,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

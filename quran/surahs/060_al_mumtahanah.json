@@ -1,0 +1,37 @@
+{
+  "number": 60,
+  "name_arabic": "الممتحنة",
+  "name_transliteration": "Al-Mumtahanah",
+  "name_english": "She that is to be examined",
+  "ayah_count": 13,
+  "revelation_period": "madani",
+  "revelation_order": 91,
+  "juz_start": 28,
+  "juz_end": 28,
+  "themes": [],
+  "summary": "In verse 10 of this Surah it has been enjoined that the women who emigrate to dar al-Islam (the Islamic State) and claim to be Muslims, should be examined hence the title Al-Mumtahinah. The word is pronounced both as mumtahinah and as mumtahanah, the meaning according to the first pronunciation being 'the Surah which examines', and according to the second, 'the woman who is examined.'",
+  "ayah_ids": [
+    "60:1",
+    "60:2",
+    "60:3",
+    "60:4",
+    "60:5",
+    "60:6",
+    "60:7",
+    "60:8",
+    "60:9",
+    "60:10",
+    "60:11",
+    "60:12",
+    "60:13"
+  ],
+  "naskh_stats": {
+    "nasikh_count": 0,
+    "mansukh_count": 0,
+    "disputed_count": 0
+  },
+  "first_commit_id": null,
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

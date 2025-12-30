@@ -1,0 +1,75 @@
+{
+  "id": "tawaf-legislation",
+  "parent_ids": [
+    "hajj-origins",
+    "kaaba-construction"
+  ],
+  "branch_id": "main",
+  "title": "Tawaf - Circumambulation of the Ka'bah",
+  "description": "Allah legislated tawaf (circumambulation) as a central act of worship during Hajj and Umrah. Pilgrims circle the Ka'bah seven times counter-clockwise, beginning and ending at the Black Stone (al-Hajar al-Aswad). This ritual traces back to Prophet Ibrahim who was commanded to purify the House 'for those who perform tawaf' (2:125). The tawaf represents unity in worship - Muslims from all nations circling the House of Allah in the same direction, in the same manner, demonstrating complete submission. Three types of tawaf exist: Tawaf al-Qudum (arrival tawaf for Hajj), Tawaf al-Ifadah (the obligatory tawaf on Eid day or after, which is a rukn/pillar of Hajj), and Tawaf al-Wada (farewell tawaf before leaving Makkah). During tawaf, pilgrims maintain a state of ritual purity, may recite Quran and make du'a, and demonstrate reverence for the Sacred House. The space called Hijr Ismail (the semi-circular area adjacent to the Ka'bah) is included within the tawaf circuit - going inside it invalidates the circuit. Men are encouraged to perform raml (brisk walking) in the first three circuits of certain tawafs and to uncover their right shoulder (idtiba). The tawaf embodies the Muslim's spiritual journey - constantly returning to Allah, the center of existence.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "hajj_umrah_tawaf",
+    "previous_state": "Tawaf existed from Ibrahimic origins but was corrupted during jahiliyyah (naked tawaf, idol worship around Ka'bah)",
+    "new_state": "Tawaf purified and legislated - seven circuits counter-clockwise starting from Black Stone, with ritual purity, proper dress, and monotheistic focus"
+  },
+  "tawaf_details": {
+    "procedure": {
+      "starting_point": "Begin at the Black Stone (al-Hajar al-Aswad), raising hands and saying 'Bismillahi Allahu Akbar' or 'Allahu Akbar'. Touch and kiss the stone if possible without causing harm or crowding, otherwise point to it.",
+      "direction": "Circle counter-clockwise (keeping Ka'bah on your left) seven complete circuits",
+      "hijr_ismail": "Must go around the outside of Hijr Ismail (the semi-circular wall). Passing between it and the Ka'bah or entering it invalidates that circuit.",
+      "ending": "Complete seven circuits, ending at the Black Stone. Then pray two rak'at behind Maqam Ibrahim (if possible) or anywhere in the Haram.",
+      "drinking_zamzam": "After the two rak'at, drink from Zamzam water"
+    },
+    "types_of_tawaf": {
+      "tawaf_al_qudum": "Arrival/welcome tawaf - sunnah for those performing Hajj al-Ifrad or Qiran upon arriving in Makkah. Not part of Umrah.",
+      "tawaf_al_ifadah": "The essential tawaf (rukn) of Hajj, performed on 10th Dhul Hijjah (Eid day) or during the days of Tashriq after leaving Mina. Also called Tawaf al-Ziyarah. Without this, Hajj is incomplete.",
+      "tawaf_al_wada": "Farewell tawaf - the last action before leaving Makkah. Obligatory for Hajj pilgrims (not for Umrah alone). Menstruating women are exempted.",
+      "tawaf_umrah": "The tawaf performed for Umrah, which is a rukn (pillar) of Umrah",
+      "tawaf_nafl": "Voluntary tawaf - permissible anytime for additional reward"
+    },
+    "conditions": {
+      "purity": "Ritual purity (wudu) is required. Most scholars say tawaf without wudu is invalid.",
+      "covering_awrah": "Proper Islamic covering of the body",
+      "inside_masjid": "Tawaf must be inside the Masjid al-Haram boundaries, though upper floors are valid if needed due to crowding",
+      "seven_circuits": "Complete seven circuits - fewer is invalid",
+      "sequence": "Circuits must be consecutive without long interruption"
+    },
+    "recommended_acts": {
+      "raml": "Men walk briskly with short steps in first three circuits of Tawaf al-Qudum and Tawaf al-Umrah (not in Tawaf al-Ifadah or al-Wada)",
+      "idtiba": "Men uncover right shoulder during tawaf (placing the rida under right armpit and over left shoulder) for Tawaf al-Qudum and Tawaf al-Umrah",
+      "istilam": "Touching the Black Stone and Yemeni Corner (Rukn Yamani) if possible without harm or crowding",
+      "dhikr_dua": "Reciting dhikr, Quran, and making du'a throughout the circuits",
+      "yemeni_corner": "Touch the Rukn al-Yamani (Yemeni corner) without kissing it. Between it and the Black Stone recite: 'Rabbana atina fid-dunya hasanatan wa fil-akhirati hasanatan wa qina adhaban-nar' (Our Lord, give us good in this world and good in the Hereafter, and save us from the punishment of the Fire)"
+    }
+  },
+  "ayat_ids": [
+    "2:125",
+    "2:158",
+    "22:26",
+    "22:29"
+  ],
+  "source_ids": [
+    "quran:2:125",
+    "quran:2:158",
+    "quran:22:26",
+    "quran:22:29",
+    "hadith:bukhari:1613",
+    "hadith:bukhari:1632",
+    "hadith:bukhari:1633",
+    "hadith:bukhari:1641",
+    "hadith:muslim:1218",
+    "hadith:muslim:1272",
+    "hadith:muslim:1273",
+    "hadith:tirmidhi:859",
+    "hadith:abu_dawud:1868"
+  ],
+  "created_at": "2025-12-29T15:10:00Z",
+  "updated_at": "2025-12-29T15:10:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:125: 'And [mention] when We made the House a place of return for the people and [a place of] security. And take, [O believers], from the standing place of Ibrahim a place of prayer. And We charged Ibrahim and Ismail, [saying], \"Purify My House for those who perform tawaf and those who are staying [there] for worship and those who bow and prostrate [in prayer].\"' This establishes tawaf as an ancient rite going back to Ibrahim. Quran 22:29: 'Then let them end their untidiness and fulfill their vows and perform tawaf around the ancient House.' This commands tawaf as part of Hajj completion. Quran 2:158: Though primarily about sa'i, this verse indicates these rituals are among 'sha'air Allah' (symbols/rites of Allah). Hadith (Muslim 1218): Jabir's description of the Prophet's Hajj details how he performed tawaf - starting at the Black Stone, doing raml in first three circuits, touching the Yemeni corner, and saying the du'a between the corner and the Black Stone. Hadith (Bukhari 1613): 'Umar kissed the Black Stone and said: 'I know that you are a stone and can neither benefit nor harm. Had I not seen the Prophet kissing you, I would never have kissed you.' This demonstrates that these acts are pure worship, not stone-worship. Hadith (Muslim 1272): The Prophet ﷺ said 'Tawaf around the House is similar to salah except that you may speak during it. So whoever speaks during it should only speak good.' This shows the sanctity of tawaf. Hadith (Tirmidhi 859, authenticated): 'Whoever performs tawaf around this House seven times and prays two rak'at, it will be as if he has freed a slave.' The spiritual significance cannot be overstated - tawaf is a physical manifestation of the soul's orbit around its Creator."
+}

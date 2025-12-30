@@ -1,0 +1,71 @@
+{
+  "id": "ihram-legislation",
+  "parent_ids": [
+    "hajj-origins"
+  ],
+  "branch_id": "main",
+  "title": "Ihram - Sacred State of Pilgrimage",
+  "description": "Allah legislated the state of ihram as the consecrated condition required for performing Hajj and Umrah. Ihram begins at designated locations called miqat (boundaries), beyond which pilgrims must not pass without entering this sacred state. The male pilgrim wears two unstitched white cloths (izar and rida), symbolizing equality before Allah regardless of wealth or status. Women maintain modest dress without face covering. Upon entering ihram, specific prohibitions take effect: hunting or harming game animals, cutting hair or nails, using perfume or scented products, engaging in sexual relations or marriage contracts, wearing stitched garments (for men), and covering the head (for men) or face (for women). These restrictions elevate the pilgrim's consciousness of the sacred journey and create a state of submission and humility. The Prophet ﷺ said: 'Whoever performs Hajj and does not commit any obscenity or transgression will return [free from sin] as on the day his mother bore him.' Ihram represents physical and spiritual purification, detachment from worldly luxuries, and complete focus on worship.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "hajj_umrah_prerequisites",
+    "previous_state": "Pilgrims entered Makkah without specific sacred restrictions (though some jahiliyyah practices existed)",
+    "new_state": "Pilgrims must enter ihram at miqat stations with specific clothing and prohibitions - no hunting, perfume, hair cutting, sexual relations, or fighting"
+  },
+  "ihram_details": {
+    "miqat_stations": {
+      "dhul_hulayfah": "Miqat for people of Madinah and those coming from that direction (about 450 km from Makkah)",
+      "juhfah": "Miqat for people of Syria, Egypt, and those from that direction (about 204 km from Makkah)",
+      "qarn_al_manazil": "Miqat for people of Najd and those from that direction (about 94 km from Makkah)",
+      "yalamlam": "Miqat for people of Yemen and those from that direction (about 120 km from Makkah)",
+      "dhat_irq": "Miqat for people of Iraq and those from that direction (about 94 km from Makkah)",
+      "general_rule": "These miqat stations are for their respective people and for whoever passes through them intending Hajj or Umrah. Those living within these boundaries enter ihram from their location."
+    },
+    "clothing": {
+      "men": "Two white unstitched cloths - izar (lower garment) and rida (upper garment). No headcover. Footwear that exposes heels and toes (sandals) allowed.",
+      "women": "Normal modest Islamic clothing without face veil (niqab) or gloves. The face and hands remain uncovered."
+    },
+    "prohibitions": {
+      "hunting": "Hunting or killing game animals is forbidden (5:95-96). If violated, expiation required.",
+      "hair_nails": "Cutting hair or trimming nails is prohibited until exiting ihram",
+      "perfume": "Applying or wearing perfume/scented products forbidden",
+      "sexual_relations": "Sexual intercourse and its precursors (foreplay, kissing with desire) completely forbidden",
+      "marriage": "Contracting marriage or proposing marriage is invalid during ihram",
+      "fighting_arguing": "Disputing, fighting, and foul speech should be avoided (2:197)",
+      "head_covering_men": "Men cannot cover their heads with fitted items",
+      "face_covering_women": "Women cannot wear niqab (but can drape cloth without it touching face)",
+      "stitched_garments_men": "Men cannot wear tailored/stitched clothing"
+    },
+    "talbiyah": "Upon entering ihram, the pilgrim recites the talbiyah: 'Labbayk Allahumma labbayk, labbayka la shareeka laka labbayk. Innal hamda wan-ni'mata laka wal-mulk, la shareeka lak' (Here I am O Allah, here I am. Here I am, You have no partner, here I am. Surely all praise, grace, and dominion are Yours, and You have no partner)."
+  },
+  "ayat_ids": [
+    "2:196",
+    "2:197",
+    "5:1",
+    "5:2",
+    "5:95",
+    "5:96"
+  ],
+  "source_ids": [
+    "quran:2:196",
+    "quran:2:197",
+    "quran:5:1-2",
+    "quran:5:95-96",
+    "hadith:bukhari:1544",
+    "hadith:bukhari:1599",
+    "hadith:bukhari:1790",
+    "hadith:muslim:1177",
+    "hadith:muslim:1181",
+    "hadith:muslim:1213",
+    "hadith:tirmidhi:830",
+    "hadith:abu_dawud:1819"
+  ],
+  "created_at": "2025-12-29T15:00:00Z",
+  "updated_at": "2025-12-29T15:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:196: 'And complete the Hajj and Umrah for Allah. But if you are prevented, then [offer] what can be obtained with ease of sacrificial animals. And do not shave your heads until the sacrificial animal has reached its place of slaughter.' Quran 2:197: 'Hajj is [during] well-known months, so whoever has made Hajj obligatory upon himself therein [by entering the state of ihram], there is [to be for him] no sexual relations and no disobedience and no disputing during Hajj.' Quran 5:1-2: 'O you who have believed, fulfill [all] contracts... O you who have believed, do not violate the rites of Allah or [the sanctity of] the sacred month or [neglect the marking of] the sacrificial animals and garlanding [them] or [violate the safety of] those coming to the Sacred House seeking bounty from their Lord and [His] pleasure.' Quran 5:95-96: 'O you who have believed, do not kill game while you are in the state of ihram. And whoever of you kills it intentionally - the penalty is an equivalent from sacrificial animals... Lawful to you is game from the sea and its food as provision for you and the travelers, but forbidden to you is game from the land as long as you are in the state of ihram.' Hadith (Bukhari 1599): The Prophet ﷺ defined the five miqat stations and said 'these are the mawaqit for those living at these very places, and besides them for those who come through these places with the intention of performing Hajj and Umrah; and whoever is living within these boundaries should assume ihram from where he starts, and the people of Makkah can assume ihram from Makkah.' Hadith (Muslim 1177): 'Whoever performs Hajj for the sake of Allah and does not utter any obscene speech or do any evil deed, will go back (free of sin) as his mother bore him.' Hadith (Bukhari 1544): Man asked: 'O Messenger of Allah, what (kind of) clothes should a muhrim wear?' The Prophet replied: 'He should not wear a shirt, turban, trousers, a hooded cloak, or Khuffs (leather socks) unless he cannot find sandals, in which case he should cut the Khuffs below the ankles.' The state of ihram transforms the pilgrim's consciousness, making them constantly aware of the sacred nature of their journey and the need for self-restraint."
+}

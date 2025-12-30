@@ -1,0 +1,54 @@
+{
+  "id": "25:39",
+  "surah_number": 25,
+  "ayah_number": 39,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَكُلًّا ضَرَبْنَا لَهُ ٱلْأَمْثَـٰلَ ۖ وَكُلًّا تَبَّرْنَا تَتْبِيرًا",
+    "arabic_simple": "وَكُلًّا ضَرَبْنَا لَهُ ٱلْأَمْثَـلَ ۖ وَكُلًّا تَبَّرْنَا تَتْبِيرًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And for each We presented examples [as warnings], and each We destroyed with [total] destruction.",
+    "en_pickthall": "Each (of them) We warned by examples, and each (of them) We brought to utter ruin.",
+    "en_yusuf_ali": "To each one We set forth Parables and examples; and each one We broke to utter annihilation (for their sins)."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 42,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

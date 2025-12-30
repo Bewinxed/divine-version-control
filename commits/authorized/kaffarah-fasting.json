@@ -1,0 +1,265 @@
+{
+  "id": "kaffarah-fasting",
+  "parent_ids": ["fasting-prescribed"],
+  "type": "addition",
+  "category": "worship",
+  "subcategory": "fasting",
+  "prophet": "muhammad",
+  "branch": "main",
+  "chronology": {
+    "phase": "medinan",
+    "year_ah": 4,
+    "year_ce": 625,
+    "order": 42
+  },
+  "title": "Kaffarah - Expiatory Fasting for Major Violations",
+  "title_arabic": "كفارة الصيام",
+  "description": "Legislation on obligatory expiatory fasting for specific violations: 60 consecutive days for intentionally breaking Ramadan fast with sexual intercourse, for zihar (forbidden comparison of wife to mother), and for accidental killing of a believer. Also includes the oath expiation (kaffarah al-yamin) which involves fasting three days if unable to feed/clothe ten poor people. These are mandatory penances that combine punishment with purification.",
+  "legislation": {
+    "added": [
+      {
+        "law": "Breaking Ramadan fast intentionally with intercourse requires major kaffarah",
+        "law_arabic": "كفارة الجماع في نهار رمضان عمداً",
+        "details": "The kaffarah is: (1) Free a believing slave, if unable then (2) Fast two consecutive months (60 days), if unable then (3) Feed sixty poor people. Must be done in this order (tartib).",
+        "scope": "universal",
+        "binding": "obligatory_expiation",
+        "hierarchy": "sequential_options"
+      },
+      {
+        "law": "The 60 consecutive days of fasting must not be interrupted",
+        "law_arabic": "شهرين متتابعين",
+        "details": "The two months (60 days) must be fasted consecutively. If the sequence is broken without valid excuse (such as illness, menstruation, forced travel), one must start over from the beginning.",
+        "scope": "universal",
+        "binding": "condition_for_validity"
+      },
+      {
+        "law": "Kaffarah for zihar (prohibited comparison) requires fasting if unable to free slave",
+        "law_arabic": "كفارة الظهار",
+        "details": "If a man says his wife is to him like his mother's back (zihar), before resuming relations he must: (1) Free a believing slave, if unable then (2) Fast two consecutive months, if unable then (3) Feed sixty poor people. The couple may not have relations until kaffarah is completed.",
+        "scope": "married_men",
+        "binding": "obligatory_expiation"
+      },
+      {
+        "law": "Kaffarah for accidental killing of a believer includes fasting option",
+        "law_arabic": "كفارة القتل الخطأ",
+        "details": "For accidentally killing a believer: (1) Free a believing slave, if unable or not available then (2) Fast two consecutive months. Also required: blood money (diyah) to the family unless they forgive it.",
+        "scope": "universal",
+        "binding": "obligatory_expiation"
+      },
+      {
+        "law": "Kaffarah for broken oaths includes fasting three days if unable to feed/clothe",
+        "law_arabic": "كفارة اليمين",
+        "details": "For breaking a sworn oath: (1) Feed ten poor people one meal each, or (2) Clothe ten poor people, or (3) Free a slave. If unable to do any of these, then fast three days. These three days can be consecutive or separate.",
+        "scope": "universal",
+        "binding": "obligatory_expiation"
+      },
+      {
+        "law": "Simply eating or drinking intentionally in Ramadan requires only making up the day",
+        "law_arabic": "الأكل والشرب عمداً في رمضان يوجب القضاء فقط",
+        "details": "According to the majority, intentionally eating or drinking (not intercourse) requires making up the day (qada) but not kaffarah. Only intentional sexual intercourse requires the major kaffarah.",
+        "scope": "universal",
+        "binding": "scholarly_majority"
+      },
+      {
+        "law": "A woman who engages in intercourse willingly also owes kaffarah",
+        "law_arabic": "المرأة الراضية بالجماع عليها الكفارة",
+        "details": "If the woman consented to intercourse during Ramadan fasting, she also owes kaffarah. If she was forced, she owes nothing.",
+        "scope": "women",
+        "binding": "obligatory_if_consenting"
+      },
+      {
+        "law": "Breaking consecutive fasting due to valid excuse does not require restarting",
+        "law_arabic": "العذر الشرعي لا يقطع التتابع",
+        "details": "If the sequence is interrupted by valid excuse (illness, menstruation, forced travel, Ramadan, Eid days), one continues where they left off without restarting from day one.",
+        "scope": "universal",
+        "binding": "exemption"
+      },
+      {
+        "law": "One cannot fast during menstruation, so women continue count after menstruation ends",
+        "law_arabic": "الحائض تستأنف بعد الطهر",
+        "details": "When a woman fasting kaffarah gets her period, she stops fasting (as required), then continues the count after her period ends. Menstruation does not break the sequence.",
+        "scope": "women",
+        "binding": "clarification"
+      },
+      {
+        "law": "Kaffarah cannot be fasted on prohibited days (Eid and Tashriq days)",
+        "law_arabic": "لا تصام الكفارة في أيام العيد وأيام التشريق",
+        "details": "The days of Eid al-Fitr, Eid al-Adha, and the three days of Tashriq (11th, 12th, 13th Dhul Hijjah) are prohibited for any fasting including kaffarah. If they fall during the 60 days, one pauses and resumes after.",
+        "scope": "universal",
+        "binding": "prohibition"
+      }
+    ],
+    "modified": [],
+    "abrogated": [],
+    "confirmed": [
+      {
+        "law": "Sexual relations prohibited during fasting",
+        "law_arabic": "تحريم الجماع في نهار الصيام",
+        "parent_commit": "fasting-nullifiers",
+        "note": "Kaffarah represents the severe consequence of intentionally violating this prohibition"
+      }
+    ]
+  },
+  "primary_sources": [
+    {
+      "type": "quran",
+      "surah": 58,
+      "ayah": 3,
+      "text_arabic": "وَالَّذِينَ يُظَاهِرُونَ مِن نِّسَائِهِمْ ثُمَّ يَعُودُونَ لِمَا قَالُوا فَتَحْرِيرُ رَقَبَةٍ مِّن قَبْلِ أَن يَتَمَاسَّا ۚ ذَٰلِكُمْ تُوعَظُونَ بِهِ ۚ وَاللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ",
+      "text_english": "And those who pronounce thihar from their wives and then [wish to] go back on what they said - then [there must be] the freeing of a slave before they touch one another. That is what you are admonished thereby; and Allah is Acquainted with what you do.",
+      "relevance": "Establishes freeing a slave as kaffarah for zihar",
+      "url": "https://quran.com/58/3"
+    },
+    {
+      "type": "quran",
+      "surah": 58,
+      "ayah": 4,
+      "text_arabic": "فَمَن لَّمْ يَجِدْ فَصِيَامُ شَهْرَيْنِ مُتَتَابِعَيْنِ مِن قَبْلِ أَن يَتَمَاسَّا ۖ فَمَن لَّمْ يَسْتَطِعْ فَإِطْعَامُ سِتِّينَ مِسْكِينًا ۚ ذَٰلِكَ لِتُؤْمِنُوا بِاللَّهِ وَرَسُولِهِ ۚ وَتِلْكَ حُدُودُ اللَّهِ ۗ وَلِلْكَافِرِينَ عَذَابٌ أَلِيمٌ",
+      "text_english": "And he who does not find [a slave] - then a fast for two months consecutively before they touch one another; and he who is unable - then the feeding of sixty poor persons. That is for you to believe [completely] in Allah and His Messenger; and those are the limits [set by] Allah. And for the disbelievers is a painful punishment.",
+      "relevance": "Primary verse establishing two consecutive months fasting as kaffarah option",
+      "url": "https://quran.com/58/4"
+    },
+    {
+      "type": "quran",
+      "surah": 4,
+      "ayah": 92,
+      "text_arabic": "وَمَن قَتَلَ مُؤْمِنًا خَطَأً فَتَحْرِيرُ رَقَبَةٍ مُّؤْمِنَةٍ وَدِيَةٌ مُّسَلَّمَةٌ إِلَىٰ أَهْلِهِ إِلَّا أَن يَصَّدَّقُوا ۚ فَإِن كَانَ مِن قَوْمٍ عَدُوٍّ لَّكُمْ وَهُوَ مُؤْمِنٌ فَتَحْرِيرُ رَقَبَةٍ مُّؤْمِنَةٍ ۖ وَإِن كَانَ مِن قَوْمٍ بَيْنَكُمْ وَبَيْنَهُم مِّيثَاقٌ فَدِيَةٌ مُّسَلَّمَةٌ إِلَىٰ أَهْلِهِ وَتَحْرِيرُ رَقَبَةٍ مُّؤْمِنَةٍ ۖ فَمَن لَّمْ يَجِدْ فَصِيَامُ شَهْرَيْنِ مُتَتَابِعَيْنِ تَوْبَةً مِّنَ اللَّهِ ۗ وَكَانَ اللَّهُ عَلِيمًا حَكِيمًا",
+      "text_english": "And whoever kills a believer by mistake - then the freeing of a believing slave and a compensation payment presented to the deceased's family [is required] unless they give [up their right as] charity... And whoever does not find [a slave to free] - then [instead], a fast for two months consecutively, [seeking] repentance from Allah. And Allah is ever Knowing and Wise.",
+      "relevance": "Establishes kaffarah for accidental killing",
+      "url": "https://quran.com/4/92"
+    },
+    {
+      "type": "quran",
+      "surah": 5,
+      "ayah": 89,
+      "text_arabic": "لَا يُؤَاخِذُكُمُ اللَّهُ بِاللَّغْوِ فِي أَيْمَانِكُمْ وَلَٰكِن يُؤَاخِذُكُم بِمَا عَقَّدتُّمُ الْأَيْمَانَ ۖ فَكَفَّارَتُهُ إِطْعَامُ عَشَرَةِ مَسَاكِينَ مِنْ أَوْسَطِ مَا تُطْعِمُونَ أَهْلِيكُمْ أَوْ كِسْوَتُهُمْ أَوْ تَحْرِيرُ رَقَبَةٍ ۖ فَمَن لَّمْ يَجِدْ فَصِيَامُ ثَلَاثَةِ أَيَّامٍ ۚ ذَٰلِكَ كَفَّارَةُ أَيْمَانِكُمْ إِذَا حَلَفْتُمْ ۚ وَاحْفَظُوا أَيْمَانَكُمْ ۚ كَذَٰلِكَ يُبَيِّنُ اللَّهُ لَكُمْ آيَاتِهِ لَعَلَّكُمْ تَشْكُرُونَ",
+      "text_english": "Allah will not impose blame upon you for what is meaningless in your oaths, but He will impose blame upon you for [breaking] what you intended of oaths. So its expiation is the feeding of ten needy people from the average of that which you feed your [own] families or clothing them or the freeing of a slave. But whoever cannot find [or afford it] - then a fast of three days [is required]. That is the expiation for oaths when you have sworn. But guard your oaths. Thus does Allah make clear to you His verses that you may be grateful.",
+      "relevance": "Establishes kaffarah for breaking oaths, including three days fasting option",
+      "url": "https://quran.com/5/89"
+    }
+  ],
+  "secondary_sources": [
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 30,
+      "number": 1936,
+      "narrator": "Abu Huraira",
+      "text_arabic": "جَاءَ رَجُلٌ إِلَى النَّبِيِّ صلى الله عليه وسلم فَقَالَ: هَلَكْتُ يَا رَسُولَ اللَّهِ. قَالَ: وَمَا أَهْلَكَكَ؟ قَالَ: وَقَعْتُ عَلَى امْرَأَتِي فِي رَمَضَانَ. قَالَ: هَلْ تَجِدُ مَا تُعْتِقُ رَقَبَةً؟ قَالَ: لاَ. قَالَ: فَهَلْ تَسْتَطِيعُ أَنْ تَصُومَ شَهْرَيْنِ مُتَتَابِعَيْنِ؟ قَالَ: لاَ. قَالَ: فَهَلْ تَجِدُ مَا تُطْعِمُ سِتِّينَ مِسْكِينًا؟ قَالَ: لاَ",
+      "text_english": "A man came to the Prophet and said: 'I am doomed, O Messenger of Allah!' He said: 'What has doomed you?' He said: 'I had intercourse with my wife during Ramadan (while fasting).' He said: 'Can you free a slave?' He said: 'No.' He said: 'Can you fast for two consecutive months?' He said: 'No.' He said: 'Can you feed sixty poor people?' He said: 'No.'",
+      "grade": "sahih",
+      "relevance": "Primary hadith establishing the kaffarah for breaking fast with intercourse",
+      "url": "https://sunnah.com/bukhari:1936"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 30,
+      "number": 1937,
+      "narrator": "Abu Huraira",
+      "text_arabic": "فَأُتِيَ النَّبِيُّ صلى الله عليه وسلم بِعَرَقٍ فِيهِ تَمْرٌ - وَالْعَرَقُ الْمِكْتَلُ - قَالَ: تَصَدَّقْ بِهَذَا. قَالَ: أَعَلَى أَفْقَرَ مِنَّا؟ فَمَا بَيْنَ لاَبَتَيْهَا أَهْلُ بَيْتٍ أَحْوَجُ إِلَيْهِ مِنَّا. فَضَحِكَ النَّبِيُّ صلى الله عليه وسلم حَتَّى بَدَتْ أَنْيَابُهُ ثُمَّ قَالَ: اذْهَبْ فَأَطْعِمْهُ أَهْلَكَ",
+      "text_english": "The Prophet was brought a basket of dates and said: 'Give this in charity.' The man said: 'To someone poorer than us? There is no household between its two mountains more in need of it than us!' The Prophet laughed until his canine teeth showed, then said: 'Go and feed it to your family.'",
+      "grade": "sahih",
+      "relevance": "Shows the Prophet's mercy in applying the kaffarah and that feeding one's own poor family can fulfill it in extreme cases",
+      "url": "https://sunnah.com/bukhari:1937"
+    },
+    {
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "book": 13,
+      "number": 2393,
+      "narrator": "Abu Huraira",
+      "text_arabic": "سَأَلَ رَجُلٌ النَّبِيَّ صلى الله عليه وسلم: أَرَأَيْتَ إِنْ أَصَبْتُهَا فِي يَوْمٍ آخَرَ؟ قَالَ: فَعَلَيْكَ مِثْلُ ذَلِكَ",
+      "text_english": "A man asked the Prophet: 'What if I do it (intercourse while fasting) on another day?' He said: 'Then upon you is the same [expiation].'",
+      "grade": "hasan",
+      "relevance": "Clarifies that kaffarah is required for each separate day of violation",
+      "url": "https://sunnah.com/abudawud:2393"
+    },
+    {
+      "type": "hadith",
+      "collection": "sunan_al-daraqutni",
+      "book": 2,
+      "number": 2254,
+      "narrator": "Abu Huraira",
+      "text_arabic": "أَنَّ رَجُلاً أَفْطَرَ فِي رَمَضَانَ، فَأَمَرَهُ النَّبِيُّ صلى الله عليه وسلم أَنْ يُكَفِّرَ بِعِتْقِ رَقَبَةٍ أَوْ صِيَامِ شَهْرَيْنِ مُتَتَابِعَيْنِ أَوْ إِطْعَامِ سِتِّينَ مِسْكِينًا",
+      "text_english": "A man broke his fast in Ramadan, so the Prophet commanded him to expiate by freeing a slave, or fasting two consecutive months, or feeding sixty poor people.",
+      "grade": "sahih",
+      "relevance": "Confirms the three-tiered kaffarah structure",
+      "url": null
+    },
+    {
+      "type": "hadith",
+      "collection": "sunan_ibn_majah",
+      "book": 9,
+      "number": 2043,
+      "narrator": "Khawlah bint Malik",
+      "text_arabic": "أَنَّ زَوْجَهَا ظَاهَرَ مِنْهَا فَجَاءَتْ إِلَى النَّبِيِّ صلى الله عليه وسلم تَشْكُو ذَلِكَ... فَأَنْزَلَ اللَّهُ تَعَالَى: {قَدْ سَمِعَ اللَّهُ قَوْلَ الَّتِي تُجَادِلُكَ فِي زَوْجِهَا}... فَأَمَرَهُ أَنْ يُكَفِّرَ",
+      "text_english": "Her husband pronounced zihar upon her, so she came to the Prophet complaining about it... Then Allah revealed: 'Indeed Allah has heard the speech of the one who argues with you concerning her husband...' So he commanded him to expiate.",
+      "grade": "sahih",
+      "relevance": "Context of the revelation of zihar kaffarah legislation",
+      "url": "https://sunnah.com/ibnmajah:2043"
+    }
+  ],
+  "scholarly_notes": [
+    {
+      "scholar": "Imam Al-Nawawi",
+      "work": "Al-Majmu'",
+      "note": "The kaffarah for breaking Ramadan fast with intercourse is specific to that violation. Simply eating or drinking intentionally requires only making up the day (qada) according to the majority, not the major kaffarah. The wisdom is that sexual intercourse is a greater violation of the sanctity of the fast and requires stronger deterrent.",
+      "relevance": "Why intercourse specifically requires major kaffarah"
+    },
+    {
+      "scholar": "Ibn Qudamah",
+      "work": "Al-Mughni",
+      "note": "The kaffarah must be done in order (tartib): first try to free a slave, if unable then fast two months, if unable then feed sixty people. One cannot skip to an easier option if capable of a prior one. The two consecutive months must be truly consecutive - breaking the sequence without excuse requires starting over.",
+      "relevance": "Sequential nature and consecutiveness requirement"
+    },
+    {
+      "scholar": "Ibn Hajar al-Asqalani",
+      "work": "Fath al-Bari",
+      "note": "The scholars differed on whether the woman who consents to intercourse during Ramadan fasting also owes kaffarah. The stronger opinion is that she does, based on the principle that she committed the same violation. If forced, she owes nothing. The kaffarah is individual - each person owes their own.",
+      "relevance": "Woman's obligation for kaffarah"
+    },
+    {
+      "scholar": "Sheikh Ibn Baz",
+      "work": "Fatawa on Fasting",
+      "note": "In the modern era where slavery has been abolished, one who owes kaffarah moves directly to the second option: fasting two consecutive months. If genuinely unable due to chronic illness or old age, then feeding sixty poor people. The feeding can be done all at once or distributed over time.",
+      "relevance": "Modern application without slavery"
+    },
+    {
+      "scholar": "Imam Al-Shafi'i",
+      "work": "Al-Umm",
+      "note": "Valid excuses that don't break the consecutiveness include: illness that prevents fasting, menstruation and post-natal bleeding for women, Ramadan and Eid days (which are prohibited for voluntary fasting), and forced travel or situation. Voluntary travel or breaking the sequence by choice requires starting over from day one.",
+      "relevance": "What constitutes valid excuse for breaking sequence"
+    }
+  ],
+  "theological_significance": {
+    "summary": "Kaffarah represents both punishment and purification - it is designed to be difficult enough to deter violations but merciful enough to offer a path to expiation. The sequential structure (slave, fasting, feeding) ensures that even the poor have a means to expiate through personal sacrifice (fasting). The requirement of consecutiveness for the two months emphasizes sustained commitment to repentance. The severity of kaffarah for Ramadan intercourse reflects the gravity of deliberately violating the sanctity of the fast during the blessed month.",
+    "principles": [
+      "Divine justice combines deterrence with mercy",
+      "Expiation requires real sacrifice proportionate to the sin",
+      "Multiple options ensure everyone has means to expiate",
+      "Sustained effort (consecutive months) demonstrates sincere repentance",
+      "Different violations have calibrated expiations"
+    ],
+    "legal_wisdoms": [
+      "Sequential structure prevents choosing easy option when capable of more",
+      "Freeing slave (when applicable) benefits another person and society",
+      "Fasting purifies the soul through direct worship and self-denial",
+      "Feeding poor combines expiation with charity",
+      "Consecutive requirement prevents procrastination and ensures seriousness"
+    ]
+  },
+  "related_commits": [
+    "fasting-prescribed",
+    "fasting-nullifiers",
+    "marriage-legislation",
+    "criminal-law-hudud"
+  ],
+  "metadata": {
+    "created": "2025-12-29",
+    "author": "COMMIT_RESEARCHER",
+    "confidence": "high",
+    "sources_count": 9,
+    "scholarly_consensus": "strong"
+  }
+}

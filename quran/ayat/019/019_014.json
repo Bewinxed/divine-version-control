@@ -1,0 +1,54 @@
+{
+  "id": "19:14",
+  "surah_number": 19,
+  "ayah_number": 14,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَبَرًّۢا بِوَٰلِدَيْهِ وَلَمْ يَكُن جَبَّارًا عَصِيًّا",
+    "arabic_simple": "وَبَرًّۢا بِوَلِدَيْهِ وَلَمْ يَكُن جَبَّارًا عَصِيًّا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And dutiful to his parents, and he was not a disobedient tyrant.",
+    "en_pickthall": "And dutiful toward his parents. And he was not arrogant, rebellious.",
+    "en_yusuf_ali": "And kind to his parents, and he was not overbearing or rebellious."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 44,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

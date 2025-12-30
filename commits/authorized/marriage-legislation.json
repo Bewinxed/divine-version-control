@@ -1,0 +1,65 @@
+{
+  "id": "marriage-legislation",
+  "parent_ids": [],
+  "branch_id": "main",
+
+  "title": "Institution of Islamic Marriage Law (Nikāḥ)",
+  "description": "Allah established comprehensive marriage legislation in multiple Quranic revelations, regulating the marriage contract, conditions, prohibitions, and rights. The Quran reformed pre-Islamic marriage practices, establishing consent, mahr (dower), and witness requirements. Key provisions include: limiting polygamy to maximum four wives with strict justice requirement (4:3); mandating mahr as the woman's right (4:4, 4:24); prohibiting marriage to polytheist men and women (2:221) while permitting marriage to People of the Book (5:5); detailing prohibited degrees of kinship (4:22-24); encouraging marriage for the unmarried (24:32); and regulating marriage to enslaved persons (4:25). The legislation transformed marriage from a purely tribal/commercial transaction into a sacred covenant (mīthāq ghalīẓ) with mutual rights and responsibilities rooted in mawaddah (affection) and raḥmah (mercy) - 30:21.",
+
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+
+  "affects": {
+    "topic": "marriage_law",
+    "previous_state": "Pre-Islamic marriage practices varied: temporary marriages (mut'ah initially permitted), unlimited polygamy, marriage by capture, marriages without consent or mahr, forced marriages of orphans for their wealth, marriage to father's widows. Women had minimal rights in marriage contracts.",
+    "new_state": "Comprehensive divine marriage system: marriage requires consent of both parties, payment of mahr to the bride, presence of witnesses; polygamy limited to maximum four with justice requirement; specific prohibited degrees established; marriage to polytheists forbidden (except People of the Book for men); orphans protected from forced marriages; marriage presented as sacred covenant with mutual rights. Women granted right to consent, receive mahr, and be treated with kindness."
+  },
+
+  "ayat_ids": [
+    "2:221",
+    "4:3",
+    "4:4",
+    "4:19",
+    "4:22",
+    "4:23",
+    "4:24",
+    "4:25",
+    "5:5",
+    "24:32",
+    "24:33",
+    "30:21"
+  ],
+
+  "source_ids": [
+    "quran:2:221",
+    "quran:4:3",
+    "quran:4:4",
+    "quran:4:19",
+    "quran:4:22",
+    "quran:4:23",
+    "quran:4:24",
+    "quran:4:25",
+    "quran:5:5",
+    "quran:24:32",
+    "quran:24:33",
+    "quran:30:21",
+    "hadith:bukhari:5135",
+    "hadith:muslim:1421",
+    "hadith:bukhari:6968",
+    "hadith:abu_dawud:2085",
+    "hadith:tirmidhi:1101",
+    "tafsir:ibn_kathir:4:3",
+    "tafsir:ibn_kathir:2:221",
+    "tafsir:qurtubi:4:3"
+  ],
+
+  "created_at": "2025-12-29T10:30:00Z",
+  "updated_at": "2025-12-29T10:30:00Z",
+  "status": "complete",
+
+  "research_notes": "Islamic marriage law represents a revolutionary transformation of jahiliyyah practices. The Quran addresses marriage in multiple surahs, each tackling specific aspects:\n\n**POLYGAMY REGULATION (4:3):** Pre-Islamic Arabs practiced unlimited polygamy. Allah limited it to four wives maximum with the strict condition: 'But if you fear that you will not be just, then [marry only] one' - establishing justice as prerequisite. The verse was revealed in context of orphans after the Battle of Uhud, showing concern for widows and orphans. Ibn Kathir notes the justice requirement is so strict that 4:129 states 'You will never be able to be equal between wives' - leading many scholars to recommend monogamy.\n\n**MAHR (DOWER) - 4:4, 4:24:** Pre-Islamic mahr went to the bride's father. Allah established mahr as the bride's exclusive right: 'And give the women [upon marriage] their bridal gifts graciously' (4:4). The mahr becomes her property and cannot be taken back except by her free will (4:4). No maximum limit established - can be any amount agreed upon. Minimum: anything of value. The Prophet ﷺ approved a marriage with mahr of iron ring (Bukhari 5135) and another with teaching Quran (Bukhari 5087).\n\n**CONSENT REQUIREMENT:** The hadith establishes unequivocally: 'A previously married woman should not be given in marriage except after consulting her, and a virgin should not be given in marriage except after her permission' (Bukhari 5136, Muslim 1419). The Prophet ﷺ annulled forced marriages (Abu Dawud 2096). This contradicted jahiliyyah practice of fathers marrying daughters without consent.\n\n**WITNESS REQUIREMENT:** While not explicitly mentioned in Quran for marriage contract itself, the hadith establishes: 'There is no marriage except with a guardian and two witnesses' (Tirmidhi 1101 - hasan). This prevents secret marriages and protects women's rights.\n\n**PROHIBITED DEGREES (4:22-24):** Verse 4:22 specifically forbids marriage to father's widows (common in jahiliyyah). Verses 4:23-24 detail blood relations, milk relations, and in-law relations that are forbidden - establishing clear boundaries. The list is comprehensive: mothers, daughters, sisters, paternal/maternal aunts, nieces, milk mothers/sisters, mothers-in-law, stepdaughters, daughters-in-law, and two sisters simultaneously.\n\n**MARRIAGE TO POLYTHEISTS (2:221, 5:5):** Verse 2:221 categorically forbids marriage to mushrik men and women: 'And do not marry polytheistic women until they believe... And do not marry polytheistic men [to your women] until they believe.' This verse is Madani. Verse 5:5 (also Madani, revealed after Treaty of Hudaybiyyah) permits Muslim men to marry chaste women from People of the Book (Jews/Christians) - showing these are not considered mushrikeen in this context. However, Muslim women cannot marry non-Muslim men regardless (ijma' - scholarly consensus).\n\n**MARRIAGE TO ENSLAVED PERSONS (4:25):** For those who cannot afford to marry free believing women, permission given to marry 'believing girls from among those whom your right hands possess' (enslaved believers). The verse establishes equal humanity - they are believing women, and the marriage requires guardian's permission and proper mahr.\n\n**ENCOURAGING MARRIAGE (24:32-33):** 'And marry the unmarried among you...' - establishing marriage as a recommended practice. Verse 24:33 advises those unable to marry to 'keep themselves chaste until Allah enriches them' - making chastity obligatory until marriage is possible.\n\n**SPIRITUAL DIMENSION (30:21):** Marriage presented not merely as legal contract but as divine sign: 'And of His signs is that He created for you from yourselves mates that you may find tranquility in them; and He placed between you affection and mercy.' The terms mawaddah (deep affection) and rahmah (mercy) elevate marriage to spiritual partnership.\n\n**TREATMENT OF WIVES (4:19):** 'And live with them in kindness' - establishing right to kind treatment. Pre-Islamic practices of inheriting wives as property, forced marriages, and abuse are categorically rejected. The Prophet ﷺ said: 'The best of you are those who are best to their wives' (Tirmidhi 1162).\n\n**TEMPORARY MARRIAGE (MUT'AH):** Initially permitted during times of travel/hardship, then permanently abrogated. Ali ibn Abi Talib narrates: 'The Messenger of Allah ﷺ forbade temporary marriage and the meat of domestic donkeys at the time of Khaybar' (Bukhari 5115, Muslim 1407). This is permanent prohibition - ijma' of all madhahib except Shia who maintain it remained permissible.\n\nThis comprehensive legislation established marriage as a sacred institution protecting both parties, especially women who had minimal rights in jahiliyyah. The marriage contract (nikah) became a binding covenant with witnesses, consent, mahr, and mutual rights - a complete transformation of Arabian society."
+}

@@ -1,0 +1,76 @@
+{
+  "id": "9:2",
+  "surah_number": 9,
+  "ayah_number": 2,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَسِيحُوا۟ فِى ٱلْأَرْضِ أَرْبَعَةَ أَشْهُرٍ وَٱعْلَمُوٓا۟ أَنَّكُمْ غَيْرُ مُعْجِزِى ٱللَّهِ ۙ وَأَنَّ ٱللَّهَ مُخْزِى ٱلْكَـٰفِرِينَ",
+    "arabic_simple": "فَسِيحُوا۟ فِى ٱلْأَرْضِ أَرْبَعَةَ أَشْهُرٍ وَٱعْلَمُوٓا۟ أَنَّكُمْ غَيْرُ مُعْجِزِى ٱللَّهِ ۙ وَأَنَّ ٱللَّهَ مُخْزِى ٱلْكَـفِرِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "So travel freely, [O disbelievers], throughout the land [during] four months but know that you cannot cause failure to Allāh and that Allāh will disgrace the disbelievers.",
+    "en_pickthall": "Travel freely in the land four months, and know that ye cannot escape Allah and that Allah will confound the disbelievers (in His Guidance).",
+    "en_yusuf_ali": "Go ye, then, for four months, backwards and forwards, (as ye will), throughout the land, but know ye that ye cannot frustrate Allah (by your falsehood) but that Allah will cover with shame those who reject Him."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 113,
+    "asbab_al_nuzul": null,
+    "historical_context": "Proclaimed by Ali RA at Hajj, giving polytheists 4 months notice.",
+    "revelation_date": "9 AH",
+    "revelation_event": "Declaration against polytheists"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "This verse grants the polytheists who violated treaties a grace period of four months to travel freely in the land, during which they have safe passage. After this period expires, they must either accept Islam or face the consequences announced in verse 5. The four months are: Shawwal, Dhul-Qi'dah, Dhul-Hijjah, and Muharram.",
+        "al_tabari": "The verse warns that despite this freedom of movement, they cannot escape Allah's power and plan. The humiliation (khizy) mentioned refers to both worldly defeat and the disgrace of the Hereafter for persisting in disbelief.",
+        "scholarly_context": "The four-month grace period demonstrates Islamic principles of fair warning and giving people time to reconsider. It was not an immediate declaration of war but a final opportunity for peaceful resolution."
+      },
+      "linguistic_notes": "Seehu (سيحوا) means 'travel freely, go about.' The phrase 'ghayru mu'jizi Allah' (غَيْرُ مُعْجِزِى ٱللَّهِ) literally means 'you are not those who can frustrate/escape Allah' - emphasizing divine omnipotence. Mukhzi (مُخْزِى) means 'one who brings disgrace/humiliation.'",
+      "key_terms": [
+        {"term": "arba'ata ashhur", "meaning": "four months - the grace period given", "arabic": "أَرْبَعَةَ أَشْهُرٍ"},
+        {"term": "mu'jizi Allah", "meaning": "frustrating/escaping Allah's power", "arabic": "مُعْجِزِى ٱللَّهِ"},
+        {"term": "mukhzi al-kafireen", "meaning": "one who disgraces the disbelievers", "arabic": "مُخْزِى ٱلْكَـٰفِرِينَ"}
+      ],
+      "themes": ["divine_justice", "grace_period", "inevitable_consequences", "divine_omnipotence"],
+      "related_ayat": ["9:1", "9:3", "9:5", "9:36", "8:59"],
+      "scholarly_notes": "The four-month period is identified as Shawwal, Dhul-Qi'dah, Dhul-Hijjah, and Muharram (totaling 120 days). This announcement was made on the Day of Sacrifice (10th Dhul-Hijjah, 9 AH). Some scholars note this grace period only applied to those who had broken treaties with indefinite terms; those with specific treaty terms that they honored were to be respected until their term ended (9:4). The verse combines warning with a final opportunity for repentance.",
+      "source_ids": ["event:conquest_makkah"]
+    },
+    "core": {
+      "summary": "Polytheists who violated treaties are given four months of safe passage to travel freely, but are warned they cannot escape Allah's power and will face disgrace if they persist in disbelief.",
+      "category": "legal_political",
+      "themes": ["grace_period", "divine_warning", "accountability"],
+      "key_message": "Even in declaring war, Islam provides fair warning and opportunity for peace. However, escaping divine justice is impossible."
+    },
+    "commandment": {
+      "has_hukm": true,
+      "commandments": [
+        {
+          "id": "cmd-grace-period-001",
+          "ayah_id": "9:2",
+          "type": "mandatory",
+          "ruling_area": "international_relations",
+          "command_arabic": "فَسِيحُوا۟ فِى ٱلْأَرْضِ أَرْبَعَةَ أَشْهُرٍ",
+          "description": "Granting treaty violators a grace period of four months for safe passage before consequences. Establishes principle of fair warning and giving opponents time to reconsider.",
+          "still_applicable": true,
+          "conditions": "Applies when treaties are dissolved; demonstrates Islamic ethics of warfare requiring clear notice",
+          "addressed_to": "muslim_leadership"
+        }
+      ],
+      "addressed_to": "muslim_state"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": ["9:1", "9:3", "9:5"],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "enriched"
+}

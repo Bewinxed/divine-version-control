@@ -1,0 +1,54 @@
+{
+  "id": "9:78",
+  "surah_number": 9,
+  "ayah_number": 78,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "أَلَمْ يَعْلَمُوٓا۟ أَنَّ ٱللَّهَ يَعْلَمُ سِرَّهُمْ وَنَجْوَىٰهُمْ وَأَنَّ ٱللَّهَ عَلَّـٰمُ ٱلْغُيُوبِ",
+    "arabic_simple": "أَلَمْ يَعْلَمُوٓا۟ أَنَّ ٱللَّهَ يَعْلَمُ سِرَّهُمْ وَنَجْوَىهُمْ وَأَنَّ ٱللَّهَ عَلَّـمُ ٱلْغُيُوبِ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Did they not know that Allāh knows their secrets and their private conversations and that Allāh is the Knower of the unseen?",
+    "en_pickthall": "Know they not that Allah knoweth both their secret and the thought that they confide, and that Allah is the Knower of Things Hidden?",
+    "en_yusuf_ali": "Know they not that Allah doth know their secret (thoughts) and their secret counsels, and that Allah knoweth well all things unseen?"
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 113,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

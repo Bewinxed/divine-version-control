@@ -1,0 +1,54 @@
+{
+  "id": "69:11",
+  "surah_number": 69,
+  "ayah_number": 11,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "إِنَّا لَمَّا طَغَا ٱلْمَآءُ حَمَلْنَـٰكُمْ فِى ٱلْجَارِيَةِ",
+    "arabic_simple": "إِنَّا لَمَّا طَغَا ٱلْمَآءُ حَمَلْنَـكُمْ فِى ٱلْجَارِيَةِ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Indeed, when the water overflowed, We carried you [i.e., your ancestors] in the sailing ship",
+    "en_pickthall": "Lo! when the waters rose, We carried you upon the ship",
+    "en_yusuf_ali": "We, when the water (of Noah's Flood) overflowed beyond its limits, carried you (mankind), in the floating (Ark),"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 78,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

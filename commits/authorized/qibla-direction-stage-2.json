@@ -1,0 +1,36 @@
+{
+  "id": "qibla-direction-stage-2",
+  "parent_ids": [
+    "qibla-direction-stage-1"
+  ],
+  "branch_id": "main",
+  "title": "Direction of Prayer (Qibla) - Stage 2",
+  "description": "Face the Ka'bah (Masjid al-Haram) in Makkah - FINAL",
+  "authorized": true,
+  "change_type": "abrogation",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "ayat_ids": [
+    "2:142",
+    "2:143",
+    "2:144"
+  ],
+  "affects": {
+    "topic": "Direction of Prayer (Qibla)",
+    "previous_state": "Face Jerusalem (Bayt al-Maqdis)",
+    "new_state": "Face the Ka'bah (Masjid al-Haram) in Makkah - FINAL"
+  },
+  "source_ids": [
+    "quran:2:142-144"
+  ],
+  "ruling_track_id": "qibla-direction",
+  "stage_number": 2,
+  "created_at": "2025-12-29T09:49:36.995891",
+  "updated_at": "2025-12-29T09:49:36.995911",
+  "status": "complete",
+  "abrogates": {
+    "commit_id": "qibla-direction-stage-1",
+    "reason": "Final ruling supersedes previous stages"
+  }
+}

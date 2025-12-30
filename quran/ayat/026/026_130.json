@@ -1,0 +1,54 @@
+{
+  "id": "26:130",
+  "surah_number": 26,
+  "ayah_number": 130,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَإِذَا بَطَشْتُم بَطَشْتُمْ جَبَّارِينَ",
+    "arabic_simple": "وَإِذَا بَطَشْتُم بَطَشْتُمْ جَبَّارِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And when you strike, you strike as tyrants.",
+    "en_pickthall": "And if ye seize by force, seize ye as tyrants?",
+    "en_yusuf_ali": "\"And when ye exert your strong hand, do ye do it like men of absolute power?"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 47,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "80:21",
+  "surah_number": 80,
+  "ayah_number": 21,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "ثُمَّ أَمَاتَهُۥ فَأَقْبَرَهُۥ",
+    "arabic_simple": "ثُمَّ أَمَاتَهُ فَأَقْبَرَهُ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Then He causes his death and provides a grave for him.",
+    "en_pickthall": "Then causeth him to die, and burieth him;",
+    "en_yusuf_ali": "Then He causeth him to die, and putteth him in his grave;"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 24,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

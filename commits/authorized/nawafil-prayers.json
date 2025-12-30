@@ -1,0 +1,46 @@
+{
+  "id": "nawafil-prayers",
+  "parent_ids": [
+    "salah-pillars"
+  ],
+  "branch_id": "main",
+  "title": "Voluntary Prayers (Nawafil) Legislated",
+  "description": "Allah legislated numerous voluntary prayers (nawafil, singular: nafilah) as recommended acts that bring reward and draw the worshipper closer to Allah, in addition to the five obligatory prayers. The Quran explicitly commands the night prayer (Tahajjud/Qiyam al-Layl) in Surah al-Muzzammil (73:1-4, 20) and Surah al-Isra (17:79), praising those who stand in prayer at night. The Prophet ﷺ established various voluntary prayers through his consistent practice: (1) Tahajjud/Qiyam al-Layl - night prayer, especially in last third of night, (2) Sunnah Rawatib - regular prayers before/after obligatory prayers, (3) Duha prayer - mid-morning prayer, (4) Witr - odd-numbered prayer after Isha, (5) Tarawih - night prayers in Ramadan, (6) Salat al-Tawbah, Istikhara, Hajah, and other occasional prayers. These voluntary prayers expiate sins, elevate ranks, and bring one closer to Allah.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "voluntary_prayers_nawafil",
+    "previous_state": "Only the five obligatory prayers established",
+    "new_state": "Multiple categories of voluntary prayers legislated: night prayer (tahajjud), regular sunnah prayers (rawatib), Duha, Witr, Tarawih, and occasional prayers. These increase reward, expiate sins, and compensate for deficiencies in obligatory prayers."
+  },
+  "source_ids": [
+    "quran:73:1-4",
+    "quran:73:20",
+    "quran:17:79",
+    "quran:51:17-18",
+    "hadith:bukhari:1129",
+    "hadith:bukhari:1981",
+    "hadith:muslim:725",
+    "hadith:muslim:730",
+    "hadith:abudawud:1297",
+    "hadith:tirmidhi:435",
+    "tafsir:ibn_kathir:73:1-4"
+  ],
+  "ayat_ids": [
+    "73:1",
+    "73:2",
+    "73:3",
+    "73:4",
+    "73:20",
+    "17:79",
+    "51:17",
+    "51:18"
+  ],
+  "created_at": "2025-12-29T13:50:00Z",
+  "updated_at": "2025-12-29T13:50:00Z",
+  "status": "complete",
+  "research_notes": "Quran 73:1-4 (Surah al-Muzzammil - one of the earliest revelations in Makkah): 'O you wrapped in garments, stand [to pray] at night, except for a little - half of it or subtract from it a little, or add to it, and recite the Quran with measured recitation.' This was initially obligatory on the Prophet, then relaxed in verse 73:20. Quran 17:79: 'And from [part of] the night, pray with it (Quran) as additional [worship] for you (نَافِلَةً لَكَ); it is expected that your Lord will resurrect you to a praised station.' The word 'nafilah' appears here meaning additional/voluntary. Quran 51:17-18: 'They used to sleep but little of the night, and in the hours before dawn they would ask forgiveness' - describing the righteous. TYPES OF NAWAFIL: (1) TAHAJJUD/QIYAM: Night prayer, best in last third of night. Prophet said: 'Our Lord descends to the lowest heaven in the last third of night saying: Who is calling upon Me that I may answer him? Who is asking from Me that I may give him? Who is seeking forgiveness that I may forgive him?' (Bukhari 1145, Muslim 758). Aishah: The Prophet prayed 11 rak'ahs at night (Bukhari 1147). (2) RAWATIB (Regular Sunnah): 12 rak'ahs total: 2 before Fajr (highly emphasized), 4 before Dhuhr + 2 after, 2 after Maghrib, 2 after Isha (hadith in Tirmidhi 414, Ibn Majah 1140). Prophet said: 'Whoever prays 12 rak'ahs in a day, a house will be built for him in Paradise' (Muslim 728). (3) DUHA: 2-8 rak'ahs mid-morning. Prophet: 'Every morning charity is due from every joint: every tasbih is charity, every tahmid is charity, every tahlil is charity, every takbir is charity, commanding good is charity, forbidding evil is charity, and two rak'ahs of Duha suffice for all of that' (Muslim 720). (4) WITR: Odd-numbered prayer after Isha, minimum 1 rak'ah, can be 3, 5, 7, 9, 11. Prophet: 'Witr is a duty upon every Muslim' (Abu Dawud 1420) - scholars say 'duty' here means highly recommended, not obligatory. Prayed last thing before sleeping or before Fajr. (5) TARAWIH: Special night prayers in Ramadan. Prophet prayed it in congregation a few nights, then discontinued fearing it would become obligatory. Umar re-established it in congregation during his khilafah (Bukhari 2012). 8, 11, or 20 rak'ahs per scholarly opinions. These voluntary prayers compensate deficiencies in obligatory prayers (Abu Dawud 864): On Day of Judgment, if obligatory prayers are incomplete, Allah orders angels to check if person has voluntary prayers to complete the deficit."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "55:41",
+  "surah_number": 55,
+  "ayah_number": 41,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "يُعْرَفُ ٱلْمُجْرِمُونَ بِسِيمَـٰهُمْ فَيُؤْخَذُ بِٱلنَّوَٰصِى وَٱلْأَقْدَامِ",
+    "arabic_simple": "يُعْرَفُ ٱلْمُجْرِمُونَ بِسِيمَـهُمْ فَيُؤْخَذُ بِٱلنَّوَصِى وَٱلْأَقْدَامِ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "The criminals will be known by their marks, and they will be seized by the forelocks and the feet.",
+    "en_pickthall": "The guilty will be known by their marks, and will be taken by the forelocks and the feet.",
+    "en_yusuf_ali": "(For) the sinners will be known by their marks: and they will be seized by their forelocks and their feet."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 97,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "25:71",
+  "surah_number": 25,
+  "ayah_number": 71,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَمَن تَابَ وَعَمِلَ صَـٰلِحًا فَإِنَّهُۥ يَتُوبُ إِلَى ٱللَّهِ مَتَابًا",
+    "arabic_simple": "وَمَن تَابَ وَعَمِلَ صَـلِحًا فَإِنَّهُ يَتُوبُ إِلَى ٱللَّهِ مَتَابًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And he who repents and does righteousness does indeed turn to Allāh with [accepted] repentance.",
+    "en_pickthall": "And whosoever repenteth and doeth good, he verily repenteth toward Allah with true repentance -",
+    "en_yusuf_ali": "And whoever repents and does good has truly turned to Allah with an (acceptable) conversion;-"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 42,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

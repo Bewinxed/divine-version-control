@@ -1,0 +1,54 @@
+{
+  "id": "20:7",
+  "surah_number": 20,
+  "ayah_number": 7,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَإِن تَجْهَرْ بِٱلْقَوْلِ فَإِنَّهُۥ يَعْلَمُ ٱلسِّرَّ وَأَخْفَى",
+    "arabic_simple": "وَإِن تَجْهَرْ بِٱلْقَوْلِ فَإِنَّهُ يَعْلَمُ ٱلسِّرَّ وَأَخْفَى",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And if you speak aloud - then indeed, He knows the secret and what is [even] more hidden.",
+    "en_pickthall": "And if thou speakest aloud, then lo! He knoweth the secret (thought) and (that which is yet) more hidden.",
+    "en_yusuf_ali": "If thou pronounce the word aloud, (it is no matter): for verily He knoweth what is secret and what is yet more hidden."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 45,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

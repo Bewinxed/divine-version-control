@@ -1,0 +1,101 @@
+{
+  "id": "muzdalifah-mina",
+  "parent_ids": [
+    "arafat-standing"
+  ],
+  "branch_id": "main",
+  "title": "Rites at Muzdalifah and Mina",
+  "description": "Allah legislated specific rites at Muzdalifah and Mina as integral parts of Hajj. After leaving Arafat at sunset on the 9th of Dhul Hijjah, pilgrims proceed to Muzdalifah, an area between Arafat and Mina, where they spend the night under the open sky, pray Maghrib and Isha combined, and collect pebbles for the stoning ritual. The Quran commands remembrance of Allah at al-Mash'ar al-Haram (the sacred monument in Muzdalifah) - 2:198. Pilgrims depart Muzdalifah after Fajr on the 10th (though the weak may leave after midnight). They then proceed to Mina for the Days of Tashriq (10th, 11th, 12th, and 13th of Dhul Hijjah). At Mina, the central rite is rami al-jamarat (stoning the pillars), symbolically rejecting Satan who tempted Ibrahim three times to disobey Allah's command to sacrifice his son. On the 10th (Yawm al-Nahr/Eid), pilgrims stone only the largest pillar (Jamrat al-Aqaba) with seven pebbles. On the 11th, 12th, and 13th (the Days of Tashriq), they stone all three pillars (small, medium, large) with seven pebbles each, totaling 21 pebbles per day. The Prophet ﷺ emphasized that these rites were established for the remembrance of Allah. Pilgrims may leave after the 12th (early departure) or stay until the 13th (completing the days), with staying being more virtuous.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "hajj_muzdalifah_mina_rites",
+    "previous_state": "Muzdalifah and Mina locations existed in Ibrahimic tradition but some jahiliyyah practices (Quraysh not going to Arafat, etc.) corrupted the sequence",
+    "new_state": "Legislated sequence: Night at Muzdalifah after Arafat, dhikr at al-Mash'ar al-Haram, then Days of Tashriq at Mina with stoning the jamarat, remembrance, and supplications"
+  },
+  "muzdalifah_details": {
+    "location": "Open area between Arafat and Mina, about 9 km from Makkah",
+    "arrival": "After departing Arafat at sunset on 9th Dhul Hijjah, travel to Muzdalifah",
+    "prayer": {
+      "maghrib_isha": "Pray Maghrib (3 rak'at) and Isha (2 rak'at shortened) together at Isha time with one adhan and two iqamas upon arrival at Muzdalifah",
+      "fajr": "Pray Fajr early in its time on the 10th"
+    },
+    "overnight_stay": {
+      "obligation": "Spending at least part of the night at Muzdalifah is wajib (obligatory) according to majority. The Prophet ﷺ gave permission to the weak, women, and elderly to leave after midnight.",
+      "sleeping_arrangement": "Sleep under the open sky - no tents. This demonstrates equality and humility."
+    },
+    "dhikr_at_mashir": {
+      "mashaar_al_haram": "The sacred monument/area in Muzdalifah. Stand there after Fajr facing the qibla, making du'a, dhikr, and takbeer until just before sunrise.",
+      "quranic_command": "Quran 2:198: 'But when you depart from Arafat, remember Allah at al-Mash'ar al-Haram. And remember Him, as He has guided you.'"
+    },
+    "collecting_pebbles": {
+      "number": "Collect pebbles for stoning - 49 or 70 (if staying all days of tashriq). Can also collect from Mina.",
+      "size": "Size of chickpeas or dates - not too large (causes harm) nor too small (ineffective)",
+      "type": "Simple stones/pebbles - need not be from Muzdalifah specifically, though the Prophet ﷺ collected his there"
+    },
+    "departure": {
+      "time": "After praying Fajr and making dhikr at al-Mash'ar al-Haram, depart for Mina just before sunrise",
+      "exemption": "Weak, elderly, women, children may depart after midnight",
+      "talbiyah": "Continue saying talbiyah until beginning to stone Jamrat al-Aqaba"
+    }
+  },
+  "mina_details": {
+    "location": "Valley between Makkah and Muzdalifah, approximately 5 km from Makkah",
+    "duration": "Days of Tashriq - 10th, 11th, 12th, and 13th of Dhul Hijjah (minimum 2 days if departing early)",
+    "day_of_eid_10th": {
+      "stoning": "Stone only Jamrat al-Aqaba (the largest pillar) with seven pebbles, saying 'Bismillah Allahu Akbar' with each throw",
+      "time": "After sunrise on 10th. The Prophet ﷺ stoned after sunrise. Weak/women may stone after midnight.",
+      "no_dua_after": "Do not stand and make du'a after stoning on the 10th (unlike the 11th and 12th)",
+      "sequence_of_eid": "Stone, sacrifice, shave/trim, then return to Makkah for Tawaf al-Ifadah"
+    },
+    "days_of_tashriq_11th_12th_13th": {
+      "stoning_sequence": "Stone all three pillars in order: 1) Jamrat al-Ula (smallest), 2) Jamrat al-Wusta (middle), 3) Jamrat al-Aqaba (largest). Seven pebbles to each pillar.",
+      "time": "After zawwal (noon) until before Fajr of the next day. Preferred to stone after Dhuhr.",
+      "manner": "At each of the first two pillars (small and middle), stone seven pebbles, then step aside, face the qibla, raise hands and make lengthy du'a. At the largest pillar (Aqaba), stone and leave without standing for du'a.",
+      "early_departure": "Pilgrims may leave Mina after stoning on the 12th before sunset (called al-taajjul - hastening). This is permissible but staying until the 13th is more virtuous.",
+      "completing_days": "Staying through the 13th and stoning that day is more complete and virtuous"
+    },
+    "significance_of_stoning": {
+      "symbolic": "Represents Ibrahim's rejection of Satan's temptation to disobey Allah when commanded to sacrifice his son. Satan appeared to Ibrahim at three locations (the three pillars), and Ibrahim pelted him with stones at each location.",
+      "not_devil_worship": "The stoning is NOT of Satan himself, but symbolic remembrance. Ibn Abbas said: 'Satan appeared to Ibrahim at the pillars, so he pelted him. This has become a Sunnah.' The pillars themselves are not Satan.",
+      "remembrance": "The Prophet ﷺ said: 'The tawaf around the House, sa'i between Safa and Marwa, and the stoning of the pillars were only legislated for the establishment of the remembrance of Allah.' (Abu Dawud 1888, Tirmidhi 902)"
+    },
+    "staying_at_mina": {
+      "overnight": "Spending the nights of the 11th and 12th (and 13th if staying) at Mina is wajib according to the majority",
+      "exemptions": "Those providing water to pilgrims (siqayah duty) and shepherds are exempted from overnight stay"
+    },
+    "dhikr_tashriq": {
+      "takbeer": "The takbeer of tashriq: 'Allahu Akbar, Allahu Akbar, la ilaha illallahu wallahu Akbar, Allahu Akbar wa lillahil hamd' recited after every fard prayer from Fajr of 9th Dhul Hijjah until Asr of 13th",
+      "remembrance": "These days are days of eating, drinking, and remembrance of Allah (Muslim 1141). Not days of fasting."
+    }
+  },
+  "ayat_ids": [
+    "2:198",
+    "2:200",
+    "2:203",
+    "22:28"
+  ],
+  "source_ids": [
+    "quran:2:198",
+    "quran:2:200",
+    "quran:2:203",
+    "quran:22:28",
+    "hadith:bukhari:1678",
+    "hadith:bukhari:1696",
+    "hadith:bukhari:1748",
+    "hadith:muslim:1218",
+    "hadith:muslim:1297",
+    "hadith:muslim:1141",
+    "hadith:abu_dawud:1888",
+    "hadith:abu_dawud:1971",
+    "hadith:tirmidhi:902",
+    "hadith:ibn_majah:3033"
+  ],
+  "created_at": "2025-12-29T15:40:00Z",
+  "updated_at": "2025-12-29T15:40:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:198: 'There is no blame upon you for seeking bounty from your Lord. But when you depart from Arafat, remember Allah at al-Mash'ar al-Haram (Muzdalifah). And remember Him, as He has guided you, for indeed, you were before that among those astray.' Quran 2:200: 'And when you have completed your rites, remember Allah like your [previous] remembrance of your fathers or with [much] greater remembrance.' Quran 2:203: 'And remember Allah during [specific] numbered days (the Days of Tashriq). Then whoever hastens [his departure] in two days - there is no sin upon him; and whoever delays [until the third] - there is no sin upon him - for him who fears Allah. And fear Allah and know that unto Him you will be gathered.' This verse permits leaving after 12th or staying through 13th. Quran 22:28: 'That they may witness benefits for them and mention the name of Allah on known days (Days of Tashriq) over what He has provided for them of [sacrificial] animals.' Hadith (Muslim 1218 - Jabir's Hajj narration): Describes the Prophet's complete Hajj including Muzdalifah and Mina - he prayed Maghrib and Isha combined at Muzdalifah, slept there, prayed Fajr early, made dhikr at al-Mash'ar al-Haram, then departed to Mina before sunrise, stoned Jamrat al-Aqaba, sacrificed, shaved, then stoned all three pillars on the 11th and 12th after zawwal. Hadith (Bukhari 1748): The Prophet ﷺ stoned the pillars after the sun had passed its zenith (after Dhuhr time) on the days of tashriq. Hadith (Abu Dawud 1888, Tirmidhi 902, authenticated): 'The tawaf around the Ka'bah, the sa'i between Safa and Marwa, and the stoning of the pillars have been made obligatory only for the establishment of Allah's remembrance.' Hadith (Muslim 1141): The Prophet ﷺ said: 'The days of tashriq are days of eating and drinking and remembering Allah.' Hadith (Bukhari 1678): Ibn Abbas said about the stoning: 'This is how your father Ibrahim did it.' Historical context: These rites date back to Ibrahim - Muzdalifah is where he spent the night returning from Arafat, and the three pillars at Mina are where Satan tempted him three times. The Prophet ﷺ preserved and purified these ancient rites."
+}

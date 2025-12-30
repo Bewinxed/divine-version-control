@@ -1,0 +1,39 @@
+{
+  "id": "dhikr-adhkar",
+  "parent_ids": [
+    "food-etiquette"
+  ],
+  "branch_id": "main",
+  "title": "Dhikr and Adhkar - Remembrance of Allah",
+  "description": "Allah commanded the remembrance of Him (dhikr) frequently and at all times. The Quran states: 'O you who believe, remember Allah with much remembrance, and glorify Him morning and evening.' (33:41-42) And: 'Those who remember Allah standing, sitting, and lying on their sides.' (3:191) The Prophet ﷺ taught specific adhkar (remembrances) for different times and occasions. Daily adhkar include: (1) Morning adhkar (after Fajr until sunrise): Ayat al-Kursi, last two ayat of Surat al-Baqarah, Surat al-Ikhlas/Falaq/Nas (3x each), Tasbih/Tahmeed/Takbeer (33x each or 100x), and various supplications. (2) Evening adhkar (after Asr until Maghrib): Similar to morning. (3) After each fard prayer: SubhanAllah 33x, Alhamdulillah 33x, Allahu Akbar 34x, then Ayat al-Kursi and Mu'awwidhaat. (4) Before sleep: Ayat al-Kursi, last two ayat of Baqarah, Ikhlas/Falaq/Nas, and specific du'as. (5) General dhikr: 'La ilaha illa Allah' (best dhikr), 'SubhanAllah wa bihamdihi' (100x daily - sins forgiven), 'SubhanAllahi wa bihamdihi SubhanAllahil Adheem' (light on tongue, heavy on scales), constant istighfar. The Prophet ﷺ said: 'The comparison between one who remembers Allah and one who does not is like the living and the dead.' Forms of dhikr include: Tasbih (SubhanAllah - Glory be to Allah), Tahmeed (Alhamdulillah - Praise be to Allah), Takbeer (Allahu Akbar - Allah is Greatest), Tahleel (La ilaha illa Allah - None worthy of worship except Allah), Hawqalah (La hawla wa la quwwata illa billah - No power nor strength except with Allah).",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "remembrance_of_allah",
+    "previous_state": "General glorification of Allah existed",
+    "new_state": "Comprehensive dhikr system: morning/evening adhkar, post-prayer adhkar, sleep adhkar, general dhikr forms"
+  },
+  "source_ids": [
+    "quran:33:41-42",
+    "quran:13:28",
+    "quran:2:152",
+    "quran:3:191",
+    "hadith:bukhari:6407",
+    "hadith:muslim:2691",
+    "hadith:tirmidhi:3377",
+    "hadith:abudawud:1503"
+  ],
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "Allah says: 'O you who have believed, remember Allah with much remembrance, and exalt Him morning and afternoon.' (Quran 33:41-42) 'Those who have believed and whose hearts are assured by the remembrance of Allah. Unquestionably, by the remembrance of Allah hearts are assured.' (Quran 13:28) 'So remember Me; I will remember you.' (Quran 2:152) The Prophet ﷺ said: 'Whoever says SubhanAllah wa bihamdihi (Glory and praise be to Allah) 100 times a day, his sins will be forgiven even if they are like the foam of the sea.' (Bukhari 6405, Muslim 2691) He said: 'There are two statements that are light on the tongue, heavy on the scales, and beloved to the Most Merciful: SubhanAllahi wa bihamdihi, SubhanAllahil Adheem.' (Bukhari 6406, Muslim 2694) The Prophet ﷺ said: 'The best dhikr is La ilaha illa Allah.' (Tirmidhi 3383) After each fard prayer, the Prophet ﷺ would say SubhanAllah 33 times, Alhamdulillah 33 times, and Allahu Akbar 34 times (Muslim 597). He taught Fatimah to say these before sleep (Bukhari 5362). Comprehensive adhkar collections are found in 'Hisnul Muslim' (Fortress of the Muslim) compiled from authentic hadith.",
+  "ayat_ids": [
+    "33:41-42",
+    "13:28",
+    "2:152",
+    "3:191"
+  ]
+}

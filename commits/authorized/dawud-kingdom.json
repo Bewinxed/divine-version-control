@@ -1,0 +1,54 @@
+{
+  "id": "dawud-kingdom",
+  "parent_ids": [
+    "musa-v1-merge"
+  ],
+  "branch_id": "mosaic-law",
+  "title": "Prophet Dawud - Kingdom, Zabur, and Wisdom",
+  "description": "Allah granted Dawud (David) prophethood, kingship, the Zabur (Psalms), wisdom in judgment, and miraculous abilities. He was given a beautiful voice for reciting praises of Allah, causing mountains and birds to glorify with him. Allah made iron soft in his hands, enabling him to craft armor and chainmail. He judged between people with divine wisdom, as illustrated in the case of the two disputants. Dawud's kingdom combined both spiritual leadership (prophethood) and temporal authority (kingship), establishing a model of righteous governance. He continued the Mosaic law tradition while being granted unique gifts. His son Sulayman would inherit both his prophethood and kingdom.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Dawud",
+  "revelation_source": "torah_original",
+  "affects": {
+    "topic": "prophetic_kingship_and_zabur",
+    "previous_state": "Mosaic law without established prophetic kingdom",
+    "new_state": "Combination of prophethood and kingship; revelation of Zabur; wisdom in judgment; miraculous abilities with iron and nature"
+  },
+  "source_ids": [
+    "quran:4:163",
+    "quran:17:55",
+    "quran:21:78-80",
+    "quran:27:15-16",
+    "quran:34:10-11",
+    "quran:38:17-26",
+    "quran:2:251"
+  ],
+  "created_at": "2025-12-29T10:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 4:163: 'We have revealed to you as We revealed to Nuh and the prophets after him. And we revealed to Ibrahim, Ismail, Ishaq, Ya'qub, the Descendants, Isa, Ayyub, Yunus, Harun, and Sulayman, and to Dawud We gave the Zabur.' Quran 17:55: 'We gave to Dawud the Zabur.' Quran 21:78-80: Judgment about the field and sheep, wisdom given to Sulayman, Dawud taught making armor. Quran 34:10-11: 'We certainly gave Dawud from Us bounty: \"O mountains, repeat [Our] praises with him, and the birds.\" And We made pliable for him iron, [commanding him], \"Make full coats of mail and calculate [precisely] the links.\"' Quran 38:17-26: Story of two disputants climbing into his prayer chamber to test his judgment; Dawud realized it was a test, sought forgiveness. Quran 2:251: Dawud killed Jalut (Goliath), then Allah gave him kingship and wisdom. Zabur = Psalms, book of worship and praise. Combined spiritual and temporal authority. Model of righteous judge-king.",
+  "ayat_ids": [
+    "2:251",
+    "4:163",
+    "17:55",
+    "21:78",
+    "21:79",
+    "21:80",
+    "27:15",
+    "27:16",
+    "34:10",
+    "34:11",
+    "38:17",
+    "38:18",
+    "38:19",
+    "38:20",
+    "38:21",
+    "38:22",
+    "38:23",
+    "38:24",
+    "38:25",
+    "38:26"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "hajj-sacrifice",
+  "parent_ids": [
+    "sacrifice-instituted"
+  ],
+  "branch_id": "main",
+  "title": "Hajj Sacrifice - The Hady and Qurbani",
+  "description": "Allah legislated the sacrifice of animals (hady) as an integral part of Hajj, commemorating Prophet Ibrahim's willingness to sacrifice his son Ismail in obedience to Allah's command, which Allah replaced with a ram. The Quran declares: 'For every nation We have appointed a rite of sacrifice (mansak) that they may mention the name of Allah over what He has provided for them of [sacrificial] animals' (22:34). During Hajj, different types of sacrifices apply depending on the type of Hajj performed. Those performing Hajj al-Tamattu or Hajj al-Qiran must offer a hady (sacrificial animal) - this is obligatory. Those performing Hajj al-Ifrad are not required to sacrifice, though it is recommended. The sacrifice is performed on the Day of Nahr (10th Dhul Hijjah) or during the Days of Tashriq (11th-13th) at Mina or anywhere within the boundaries of the Haram. The animal must meet specific conditions: be of the proper age, free from defects, and from the livestock animals (camels, cattle, sheep, goats). The meat is distributed with the pilgrim eating some, giving some as gifts, and distributing to the poor. Allah clarifies: 'Their meat will not reach Allah, nor will their blood, but what reaches Him is piety from you' (22:37). The sacrifice symbolizes submission to Allah, gratitude for His provision, and care for the poor.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "hajj_sacrifice_qurbani",
+    "previous_state": "Sacrifice existed from Ibrahim's time but during jahiliyyah was corrupted with slaughter for idols, blood poured on stones, etc.",
+    "new_state": "Hajj sacrifice legislated properly - hady obligatory for Tamattu and Qiran, performed on 10th-13th Dhul Hijjah, mentioning Allah's name alone, meat distributed to feed the poor, commemorating Ibrahim's sacrifice"
+  },
+  "sacrifice_details": {
+    "types_of_sacrifice": {
+      "hady_tamattu_qiran": "Obligatory sacrifice for those performing Hajj al-Tamattu (Umrah then Hajj separately) or Hajj al-Qiran (Umrah and Hajj combined). Quran 2:196: 'And whoever performs Umrah followed by Hajj must offer whatever is easy of sacrificial animal.'",
+      "hady_ifrad": "Not obligatory for those performing Hajj al-Ifrad (Hajj alone), but recommended",
+      "hadyu_al_qiran": "For Hajj al-Qiran specifically - offering for combining Hajj and Umrah in one ihram",
+      "dam_penalty": "Penalty sacrifice required if pilgrim violates ihram prohibitions or misses obligatory rites",
+      "udhiyah_general": "The general Eid al-Adha sacrifice that all Muslims (pilgrims and non-pilgrims) are encouraged to offer"
+    },
+    "timing": {
+      "primary_day": "Day of Nahr (10th Dhul Hijjah) - Eid al-Adha",
+      "extended_period": "Days of Tashriq (11th, 12th, 13th Dhul Hijjah) - sacrifice valid during these days as well",
+      "sequence_on_10th": "On Eid day, the recommended sequence is: stone Jamrat al-Aqaba, then sacrifice, then shave/trim, then Tawaf al-Ifadah"
+    },
+    "location": {
+      "mina": "Preferred location is Mina where the Prophet ﷺ sacrificed",
+      "haram_boundaries": "Valid anywhere within the boundaries of the Haram (sacred sanctuary of Makkah)",
+      "not_outside_haram": "Sacrifice must be within Haram boundaries to be valid as hady"
+    },
+    "animal_requirements": {
+      "types": "Camels, cattle (cows/bulls), sheep, or goats - from al-an'am (livestock). No other animals valid.",
+      "shares": "One camel or cow suffices for seven people. One sheep/goat for one person.",
+      "age_requirements": {
+        "camel": "At least 5 years old",
+        "cattle": "At least 2 years old",
+        "sheep": "At least 1 year old",
+        "goat": "At least 1 year old (some scholars say 6 months if it appears as mature)"
+      },
+      "health_requirements": "Must be free from four defects: obvious sickness, obvious lameness, obvious eye defect (one-eyed or blind), and obvious emaciation. The Prophet ﷺ said: 'Four are not permissible for sacrifice' and mentioned these defects.",
+      "preferred_qualities": "Healthy, well-fed, beautiful - the better the quality, the better before Allah"
+    },
+    "method_of_slaughter": {
+      "tasmiyah": "Must say 'Bismillah Allahu Akbar' (In the name of Allah, Allah is the Greatest) at the time of slaughter",
+      "islamic_slaughter": "Sharp knife cutting the throat, windpipe, and blood vessels swiftly to minimize suffering",
+      "camels": "Can be slaughtered by nahr (stabbing in the hollow of the neck while standing) or dhabh (normal slaughter while lying)",
+      "who_slaughters": "The pilgrim may slaughter personally or appoint someone to do it on their behalf. The Prophet ﷺ slaughtered 63 camels personally and had Ali (RA) slaughter the remaining 37 to complete 100."
+    },
+    "distribution": {
+      "division": "Recommended to divide into three parts: one-third for personal consumption, one-third as gifts to friends/relatives, one-third as charity to the poor. However, can eat from it or give all as charity.",
+      "eating": "The pilgrim is permitted and encouraged to eat from their hady sacrifice. Quran 22:28: 'that they may witness benefits for them and mention the name of Allah on known days over what He has provided for them of [sacrificial] animals. So eat of them and feed the distressed and the needy.'",
+      "giving": "Feed others - both the well-off (as gifts) and the poor (as charity)",
+      "selling_prohibited": "Cannot sell any part of the sacrificial animal - its meat, skin, or fat. Must give skin as charity or keep it."
+    },
+    "inability_to_sacrifice": {
+      "fasting": "If unable to find or afford the hady, must fast ten days - three during Hajj (preferably before Arafat) and seven after returning home. Quran 2:196: 'But whoever cannot find [or afford it] - then a fast of three days during Hajj and seven when you have returned [home]. Those are ten complete [days].'",
+      "people_of_makkah": "Residents of Makkah performing Hajj al-Ifrad are not required to offer hady (not combining Umrah and Hajj)"
+    },
+    "spiritual_meaning": {
+      "submission": "Represents complete submission to Allah, following Ibrahim's example of willingness to sacrifice even his beloved son",
+      "gratitude": "Gratitude for Allah's provision and bounties",
+      "taqwa": "Quran 22:37: 'Their meat will not reach Allah, nor will their blood, but what reaches Him is piety (taqwa) from you. Thus have We subjected them to you that you may glorify Allah for that [to] which He has guided you; and give good tidings to the doers of good.'",
+      "feeding_poor": "Manifestation of social solidarity and care for the less fortunate",
+      "celebration": "Days of celebration, eating, drinking, and remembering Allah"
+    }
+  },
+  "ayat_ids": [
+    "2:196",
+    "5:2",
+    "22:28",
+    "22:32",
+    "22:34",
+    "22:36",
+    "22:37",
+    "108:2"
+  ],
+  "source_ids": [
+    "quran:2:196",
+    "quran:5:2",
+    "quran:22:28",
+    "quran:22:32",
+    "quran:22:34",
+    "quran:22:36-37",
+    "quran:108:2",
+    "hadith:bukhari:1707",
+    "hadith:bukhari:1709",
+    "hadith:bukhari:5546",
+    "hadith:muslim:1218",
+    "hadith:muslim:1960",
+    "hadith:muslim:1963",
+    "hadith:abu_dawud:2802",
+    "hadith:tirmidhi:1497",
+    "hadith:ibn_majah:3144"
+  ],
+  "created_at": "2025-12-29T15:50:00Z",
+  "updated_at": "2025-12-29T15:50:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:196: 'And complete the Hajj and Umrah for Allah. But if you are prevented, then [offer] what can be obtained with ease of sacrificial animals. And do not shave your heads until the sacrificial animal has reached its place of slaughter. And whoever of you is ill or has an ailment of the head [making shaving necessary must offer] a ransom of fasting [three days] or charity or sacrifice. And when you are secure, then whoever performs Umrah [during the Hajj months] followed by Hajj [offers] what can be obtained with ease of sacrificial animals. And whoever cannot find [or afford such an animal] - then a fast of three days during Hajj and of seven when you have returned [home]. Those are ten complete [days].' This verse establishes the obligation of hady for Tamattu and Qiran. Quran 22:34: 'And for every nation We have appointed a rite [of sacrifice] that they may mention the name of Allah over what He has provided for them of [sacrificial] animals. For your god is one God, so to Him submit. And give good tidings to the humble [before their Lord].' Quran 22:36: 'And the camels and cattle We have appointed for you as among the symbols of Allah; for you therein is good. So mention the name of Allah upon them when lined up [for sacrifice]; and when they are [lifeless] on their sides, then eat from them and feed the needy and the beggar.' Quran 22:37: 'Their meat will not reach Allah, nor will their blood, but what reaches Him is piety from you. Thus have We subjected them to you that you may glorify Allah for that [to] which He has guided you; and give good tidings to the doers of good.' This verse corrects the jahiliyyah practice of smearing blood on idols/stones and clarifies that Allah wants taqwa, not meat or blood. Quran 108:2: 'So pray to your Lord and sacrifice [to Him alone].' Hadith (Muslim 1218 - Jabir's Hajj narration): The Prophet ﷺ slaughtered 63 camels with his own hand, then gave the remainder (37) to Ali who slaughtered them, completing 100 camels. He commanded that a piece from every camel be put in a pot, and they ate from the meat and drank the broth. Hadith (Bukhari 5546, Muslim 1963): The Prophet ﷺ said: 'Four (types of animals with four defects) should not be slaughtered for sacrifice: the one-eyed whose defect is obvious, the sick whose sickness is obvious, the lame whose lameness is obvious, and the emaciated that has no marrow in its bones.' Hadith (Abu Dawud 2802, authenticated): 'Sacrifice is obligatory for every household every year' - though scholars differ if this is obligation or strong recommendation. Historical significance: Commemorates Ibrahim's sacrifice - when commanded to sacrifice his son (whom Allah protected by sending the ram as substitute), representing ultimate submission to Allah's will. The sacrifice connects the pilgrim to this Abrahamic tradition of complete devotion."
+}

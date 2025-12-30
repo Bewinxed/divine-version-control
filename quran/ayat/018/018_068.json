@@ -1,0 +1,54 @@
+{
+  "id": "18:68",
+  "surah_number": 18,
+  "ayah_number": 68,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَكَيْفَ تَصْبِرُ عَلَىٰ مَا لَمْ تُحِطْ بِهِۦ خُبْرًا",
+    "arabic_simple": "وَكَيْفَ تَصْبِرُ عَلَى مَا لَمْ تُحِطْ بِهِۦ خُبْرًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And how can you have patience for what you do not encompass in knowledge?\"",
+    "en_pickthall": "How canst thou bear with that whereof thou canst not compass any knowledge?",
+    "en_yusuf_ali": "\"And how canst thou have patience about things about which thy understanding is not complete?\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 69,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

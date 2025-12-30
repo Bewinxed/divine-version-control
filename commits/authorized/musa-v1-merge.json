@@ -1,0 +1,34 @@
+{
+  "id": "musa-v1-merge",
+  "parent_ids": ["temple-sacrifice-system"],
+  "branch_id": "main",
+
+  "title": "Merge: Mosaic Law Complete",
+  "description": "Musa's prophetic era concludes with the completion of the Torah. The comprehensive Mosaic legal system is now established: the Ten Commandments, Sabbath observance, kosher dietary laws, Temple worship, sacrificial system, and detailed civil legislation for Bani Israel. The mosaic-law branch merges into main. This represents the most detailed Shariah before Islam - a complete divine law code for the Israelites. Musa spoke with Allah directly (Kalimullah - the one spoken to by Allah), received the written revelation, and established a theocratic covenant. This foundation will be confirmed and refined by Isa, then ultimately superseded and corrected by the final revelation through Muhammad ﷺ.",
+
+  "authorized": true,
+  "change_type": "addition",
+  "category": "narrative",
+
+  "prophet": "Musa",
+  "revelation_source": "torah_original",
+
+  "affects": {
+    "topic": "prophetic_succession",
+    "previous_state": "Mosaic law active on separate branch",
+    "new_state": "Mosaic covenant established; main branch ready for Isa's era"
+  },
+
+  "source_ids": [
+    "quran:5:44",
+    "quran:7:145",
+    "quran:2:53",
+    "quran:6:154",
+    "quran:32:23"
+  ],
+
+  "created_at": "2025-12-29T15:00:00Z",
+  "updated_at": "2025-12-29T15:00:00Z",
+  "status": "complete",
+  "research_notes": "This merge represents the completion and establishment of Mosaic law. Quran 5:44 - 'Indeed, We sent down the Torah, in which was guidance and light. The prophets who submitted judged by it for the Jews, as did the rabbis and scholars.' Quran 7:145 - 'And We wrote for him [Musa] on the tablets something of all things - instruction and explanation for all things.' Quran 2:53 - 'And when We gave Musa the Scripture and criterion that perhaps you would be guided.' Quran 6:154 - 'Then We gave Musa the Scripture, making complete Our favor upon the one who did good and as a detailed explanation of all things.' The mosaic-law branch established comprehensive divine legislation including worship (Sabbath, Temple, sacrifice), dietary laws (kosher), criminal law, civil law, and the foundational Ten Commandments. While much of this would later be amended or abrogated, the core monotheism and moral principles would be confirmed by all subsequent prophets. After this merge, Judaism as a distinct tradition would begin to diverge (judaism-tahreef branch) through human additions and corruptions, especially after rejecting Isa."
+}

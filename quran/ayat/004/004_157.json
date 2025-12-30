@@ -1,0 +1,86 @@
+{
+  "id": "4:157",
+  "surah_number": 4,
+  "ayah_number": 157,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَـٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+    "arabic_simple": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَـكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And [for] their saying, \"Indeed, we have killed the Messiah, Jesus the son of Mary, the messenger of Allāh.\" And they did not kill him, nor did they crucify him; but [another] was made to resemble him to them. And indeed, those who differ over it are in doubt about it. They have no knowledge of it except the following of assumption. And they did not kill him, for certain.",
+    "en_pickthall": "And because of their saying: We slew the Messiah, Jesus son of Mary, Allah's messenger - they slew him not nor crucified him, but it appeared so unto them; and lo! those who disagree concerning it are in doubt thereof; they have no knowledge thereof save pursuit of a conjecture; they slew him not for certain.",
+    "en_yusuf_ali": "That they said (in boast), \"We killed Christ Jesus the son of Mary, the Messenger of Allah\";- but they killed him not, nor crucified him, but so it was made to appear to them, and those who differ therein are full of doubts, with no (certain) knowledge, but only conjecture to follow, for of a surety they killed him not:-"
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 92,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "This verse is one of the most critical corrections of Christian tahreef (textual corruption). Allah refutes the Jewish claim that they killed Jesus (Isa) the Messiah, son of Mary, the Messenger of Allah. Note that even in their boast, they acknowledged he was 'the Messenger of Allah' - though they rejected his message. Allah categorically denies their claim with four emphatic statements: 'They did not kill him, nor did they crucify him, but it was made to appear so to them.' The majority of mufassirun say someone else was made to resemble Jesus and was crucified in his place - scholars mention Judas or another disciple. 'Those who differ over it are in doubt' - even those who claim certainty about the crucifixion have no real knowledge, only conjecture and assumption. The final emphasis 'they did not kill him, for certain' (yaqinan) removes all doubt. The following verse (4:158) completes this: 'Rather, Allah raised him to Himself.' This establishes the Islamic belief that Jesus was not crucified or killed, but was raised alive to Allah."
+      },
+      "linguistic_notes": "Al-Masih (الْمَسِيحَ) means the Messiah/Christ. Qatalahu (قَتَلُوهُ) means they killed him. Salabuhu (صَلَبُوهُ) means they crucified him. Shubbiha lahum (شُبِّهَ لَهُمْ) literally means 'it was made to appear to them' or 'made to resemble to them.' Zann (الظَّنِّ) means conjecture/assumption (as opposed to certain knowledge). Yaqinan (يَقِينًا) means with certainty - emphasizing absolute negation.",
+      "key_terms": [
+        "isa",
+        "masih",
+        "salb",
+        "shubbiha",
+        "tahreef",
+        "rafa"
+      ],
+      "themes": [
+        "prophethood_of_jesus",
+        "crucifixion_denial",
+        "tahreef_correction",
+        "aqeedah",
+        "raising_of_jesus"
+      ],
+      "related_ayat": [
+        "4:158",
+        "3:55",
+        "19:33"
+      ],
+      "scholarly_notes": "This verse is CRITICAL for the divine version control project as it represents Allah's direct correction of Christian tahreef. The crucifixion narrative is central to Christian theology (original sin, redemption, trinity), but Allah categorically denies it occurred. This is not metaphorical - the Quran clearly states Jesus was neither killed nor crucified, someone else was substituted. The phrase 'it was made to appear to them' indicates Allah caused the substitution. The emphasis on their uncertainty ('in doubt,' 'no knowledge,' 'only conjecture') highlights that even eyewitnesses were deceived. This verse, combined with 4:158 ('Allah raised him'), establishes that Jesus (peace be upon him) was raised alive and will return before the Day of Judgment. The crucifixion belief represents the fork point where Christianity (christianity-tahreef branch) diverged from the divine truth (main branch). Early Islamic scholars documented various theories about who was substituted, but all agreed on the core fact: Jesus was not crucified."
+    },
+    "source_ids": [
+      "tafsir:ibn_kathir:4:157",
+      "tafsir:tabari:4:157",
+      "hadith:bukhari:3448",
+      "hadith:muslim:2940"
+    ]
+  },
+  "core": {
+    "summary": "Jews boasted of killing Jesus the Messiah, but they neither killed nor crucified him - it only appeared so to them. Those who differ about it are in doubt, with no knowledge, only conjecture. Certainly, they did not kill him.",
+    "category": "aqeedah",
+    "themes": [
+      "prophethood_of_jesus",
+      "crucifixion_denial",
+      "tahreef_correction",
+      "divine_deception"
+    ],
+    "key_message": "Allah categorically denies the crucifixion of Jesus - a fundamental correction of Christian theology and proof that their scriptures were corrupted on this central doctrine."
+  },
+  "commandment": {
+    "has_hukm": true,
+    "commandments": [
+      {
+        "id": "cmd-belief-no-crucifixion-001",
+        "ayah_id": "4:157",
+        "type": "aqeedah_required",
+        "ruling_area": "aqeedah",
+        "command_arabic": "وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِنْ شُبِّهَ لَهُمْ",
+        "description": "Required belief: Jesus (Isa) was neither killed nor crucified, but it was made to appear so. Someone else was substituted. Denial of Christian crucifixion narrative is part of Islamic aqeedah.",
+        "still_applicable": true
+      }
+    ],
+    "addressed_to": "all_muslims"
+  }
+}

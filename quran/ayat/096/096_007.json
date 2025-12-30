@@ -1,0 +1,94 @@
+{
+  "id": "96:7",
+  "surah_number": 96,
+  "ayah_number": 7,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "أَن رَّءَاهُ ٱسْتَغْنَىٰٓ",
+    "arabic_simple": "أَن رَّءَاهُ ٱسْتَغْنَىٓ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Because he sees himself self-sufficient.",
+    "en_pickthall": "That he thinketh himself independent!",
+    "en_yusuf_ali": "In that he looketh upon himself as self-sufficient."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 1,
+    "asbab_al_nuzul": "Part of the passage about Abu Jahl and general human transgression from wealth and power.",
+    "historical_context": "Explains why man transgresses - because he sees himself as self-sufficient. This delusion of independence from Allah is the root cause of rebellion, pride, and opposition to prophetic guidance.",
+    "revelation_event": "First revelation",
+    "revelation_date": "610 CE, Ramadan (verses 6-19 revealed after verses 1-5)"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "This verse explains the cause mentioned in the previous verse. Why does man transgress? 'Because he sees himself as self-sufficient' (istaghna). When humans acquire wealth, power, health, or status, they often develop a false sense of independence from Allah. They forget that all blessings come from Him and can be taken away at any moment. This self-perceived sufficiency breeds arrogance, ingratitude, and rebellion. The verse uses 'ra'ahu' (he sees himself) - indicating this is a perception, an illusion, not reality. No one is truly self-sufficient except Allah.",
+        "al_tabari": "The meaning is: man transgresses when he sees himself as having no need, when he thinks he is independent and self-sufficient. This happens through wealth, power, followers, or worldly success. He forgets his origin (the clinging clot), forgets his weakness, forgets his dependence on Allah for every breath and heartbeat. This false perception of self-sufficiency is the root of kufr (disbelief) and opposition to prophets. Every tyrant in history shared this delusion - Pharaoh, Nimrod, Abu Jahl, and all who followed their path.",
+        "al_qurtubi": "Istaghna means to consider oneself wealthy, independent, in need of nothing. The verb form (tenth form) indicates considering oneself to possess this quality. The profound wisdom here is that true neediness leads to seeking Allah, while perceived self-sufficiency leads away from Him. The poor and humble often turn to Allah readily, while the rich and powerful resist submission. This is why the Prophet said: 'Most of the people of Paradise are the poor.' Wealth itself is not condemned - but the attitude it produces (thinking oneself self-sufficient) is the danger."
+      },
+      "linguistic_notes": "An (أَن) means 'because' or 'that,' introducing the reason. Ra'ahu (رَأَهُ) means 'he sees him/it' - here reflexive: 'he sees himself.' Istaghna (ٱسْتَغْنَى) is from the tenth form (istaf'ala) of gh-n-y (غ-ن-ى), meaning to consider oneself rich/wealthy, to deem oneself self-sufficient or independent. The tenth form often indicates considering something or seeking to attain it. Ghina means wealth or self-sufficiency, and only Allah is truly al-Ghani (the Self-Sufficient). The human claim to ghina is always false, an illusion based on temporary worldly possessions.",
+      "key_terms": [
+        {
+          "arabic": "ٱسْتَغْنَى",
+          "transliteration": "Istaghna",
+          "meaning": "Considers himself self-sufficient, sees himself as wealthy and independent",
+          "significance": "Identifies the psychological root of human transgression - the illusion of independence from Allah. This false perception leads to arrogance, ingratitude, and rejection of divine guidance."
+        }
+      ],
+      "themes": [
+        "self_sufficiency_delusion",
+        "wealth_and_arrogance",
+        "root_of_transgression",
+        "human_weakness_forgotten",
+        "dependence_on_Allah"
+      ],
+      "related_ayat": [
+        "89:15-16",
+        "90:5-7",
+        "102:1-2",
+        "31:12",
+        "35:15",
+        "47:38"
+      ],
+      "scholarly_notes": "This verse provides a profound psychological and spiritual diagnosis: perceived self-sufficiency is the root of human rebellion against Allah. The pattern repeats throughout history: Pharaoh said 'I am your supreme lord' (79:24), Qarun (Korah) boasted 'I was given it only because of knowledge I have' (28:78), Abu Jahl used his wealth and status to oppose the Prophet. The irony is devastating - humanity, created from a clinging clot (verse 2), taught what they didn't know (verse 5), entirely dependent on Allah for existence, breath, sustenance, and knowledge, somehow develops delusions of self-sufficiency based on temporary material possessions. Al-Ghazali noted that wealth is among the greatest tests because it creates distance from the felt need for Allah. The poor person prays with desperation; the rich person must consciously choose humility. This is why the Prophet ﷺ sought refuge from the trials of wealth, and why Surah al-Ma'un (107) condemns those whose wealth makes them neglect prayer and charity.",
+      "source_ids": [
+        "tafsir:ibn_kathir:96:7",
+        "tafsir:al_tabari:96:7",
+        "tafsir:al_qurtubi:96:7"
+      ]
+    },
+    "core": {
+      "summary": "Man transgresses because he sees himself as self-sufficient and independent - a dangerous illusion created by wealth, power, or worldly success that makes people forget their total dependence on Allah.",
+      "category": "warning",
+      "themes": [
+        "self_sufficiency",
+        "wealth_delusion",
+        "root_of_arrogance",
+        "dependence_on_Allah"
+      ],
+      "key_message": "The delusion of self-sufficiency is the root cause of human transgression - forgetting our complete dependence on Allah leads to arrogance and rebellion."
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [
+    "89:15-16",
+    "31:12",
+    "35:15",
+    "47:38"
+  ],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "ghusl-legislation",
+  "parent_ids": [
+    "wudu-legislation"
+  ],
+  "branch_id": "main",
+  "title": "Ghusl (Full Ritual Bath) Legislation",
+  "description": "Allah prescribed ghusl (full ritual bathing) to remove major ritual impurity (janabah) before prayer and certain acts of worship. This legislation is found in Quran 5:6 and 4:43. Ghusl becomes obligatory after: (1) sexual intercourse (even without emission), (2) emission of semen with desire (in sleep or awake), (3) menstruation ending, (4) post-partum bleeding (nifas) ending, (5) death (ghusl performed on deceased). The essential elements are: intention for purification, water reaching every part of the body including hair roots. The Prophet ﷺ demonstrated the complete method including beginning with wudu, then pouring water over the head three times, then washing the entire body.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "ghusl_major_ablution",
+    "previous_state": "Ritual bathing existed in previous scriptures (Torah mandates washing after sexual relations, menstruation - Leviticus 15), but Islamic method and conditions specified anew",
+    "new_state": "Ghusl obligatory after janabah (sexual impurity), menstruation, and post-partum bleeding. Minimum requirement: intention and water covering entire body. Recommended: performing wudu first, then bathing completely with water reaching hair roots and all body parts."
+  },
+  "source_ids": [
+    "quran:5:6",
+    "quran:4:43",
+    "quran:2:222",
+    "hadith:bukhari:248",
+    "hadith:bukhari:316",
+    "hadith:muslim:316",
+    "hadith:muslim:349",
+    "hadith:abudawud:250",
+    "tafsir:ibn_kathir:5:6"
+  ],
+  "ayat_ids": [
+    "5:6",
+    "4:43",
+    "2:222"
+  ],
+  "created_at": "2025-12-29T13:20:00Z",
+  "updated_at": "2025-12-29T13:20:00Z",
+  "status": "complete",
+  "research_notes": "Quran 5:6 states: 'And if you are in a state of janabah, then purify yourselves (فَاطَّهَّرُوا)' - meaning ghusl. Quran 4:43: 'Do not approach prayer while you are in a state of janabah until you have washed (تَغْتَسِلُوا)' except when traveling (referring to tayammum concession). Quran 2:222 addresses menstruation: 'Do not approach them until they are pure (يَطْهُرْنَ)' and when they purify themselves (تَطَهَّرْنَ) - scholars say this means ghusl after menstruation ends. Bukhari (248) from Aishah: 'When the Prophet performed ghusl from janabah, he would wash his hands, perform wudu like for prayer, then run his fingers through his hair, pour water over his head three times, then pour water over his entire body.' Muslim (316) defines janabah from the Prophet: 'Water is only necessary when there is emission (of semen)' - Khalas: When khitan (circumcised parts) meet khitan, even without emission, ghusl is obligatory (Muslim 349). This was not initially known to some companions until clarified. Women's ghusl after menstruation: Bukhari (316) Aishah describes using musk-scented cloth for extra purification. The minimum obligatory ghusl is simply ensuring water reaches every part of the body with intention of purification. Everything else (starting with wudu, repeating 3x, sequence) is sunnah/recommended. One in a state of janabah cannot: pray, touch Quran (disputed), perform tawaf, stay in mosque (unless just passing through or doing wudu)."
+}

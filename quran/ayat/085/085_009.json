@@ -1,0 +1,54 @@
+{
+  "id": "85:9",
+  "surah_number": 85,
+  "ayah_number": 9,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "ٱلَّذِى لَهُۥ مُلْكُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَٱللَّهُ عَلَىٰ كُلِّ شَىْءٍ شَهِيدٌ",
+    "arabic_simple": "ٱلَّذِى لَهُ مُلْكُ ٱلسَّمَـوَتِ وَٱلْأَرْضِ ۚ وَٱللَّهُ عَلَى كُلِّ شَىْءٍ شَهِيدٌ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "To whom belongs the dominion of the heavens and the earth. And Allāh, over all things, is Witness.",
+    "en_pickthall": "Him unto Whom belongeth the Sovereignty of the heavens and the earth; and Allah is of all things the Witness.",
+    "en_yusuf_ali": "Him to Whom belongs the dominion of the heavens and the earth! And Allah is Witness to all things."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 27,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

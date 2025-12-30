@@ -1,0 +1,36 @@
+{
+  "id": "dhul-kifl-righteousness",
+  "parent_ids": [
+    "ayyub-patience"
+  ],
+  "branch_id": "main",
+  "title": "Prophet Dhul-Kifl - The Righteous Who Fulfilled His Covenant",
+  "description": "Allah mentions Dhul-Kifl among the patient and righteous prophets. He is specifically noted for fulfilling his covenant and responsibility (kifl means portion/responsibility). Listed alongside other prophets of patience and righteousness, demonstrating steadfastness in worship and commitment to divine mission. Though details of his mission are limited in the Quran, his inclusion among the prophets confirms the continuity of divine guidance and the importance of fulfilling one's covenant with Allah.",
+  "authorized": true,
+  "change_type": "confirmation",
+  "category": "narrative",
+  "prophet": "Dhul-Kifl",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "covenant_fulfillment_and_righteousness",
+    "previous_state": "Pattern of patient prophets established",
+    "new_state": "Emphasis on fulfilling covenant (kafalah) and steadfast righteousness"
+  },
+  "confirms": {
+    "commit_id": "initial-tawheed",
+    "notes": "Dhul-Kifl mentioned among righteous prophets who called to monotheism"
+  },
+  "source_ids": [
+    "quran:21:85-86",
+    "quran:38:48"
+  ],
+  "created_at": "2025-12-29T10:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 21:85-86: 'And [mention] Ismail, Idris, and Dhul-Kifl; all were of the patient. And We admitted them into Our mercy. Indeed, they were of the righteous.' Quran 38:48: 'And remember Ismail, Al-Yasa, and Dhul-Kifl, and all are among the outstanding.' Name means 'possessor of the portion/responsibility.' Classical mufassirun differ on his identity - some say he fulfilled a pledge to perform certain acts of worship, others that he judged among people with justice. Certainty: he was a prophet, patient, righteous, and fulfilled his covenant. Listed among the excellent servants.",
+  "ayat_ids": [
+    "21:85",
+    "21:86",
+    "38:48"
+  ]
+}

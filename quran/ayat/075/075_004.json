@@ -1,0 +1,54 @@
+{
+  "id": "75:4",
+  "surah_number": 75,
+  "ayah_number": 4,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "بَلَىٰ قَـٰدِرِينَ عَلَىٰٓ أَن نُّسَوِّىَ بَنَانَهُۥ",
+    "arabic_simple": "بَلَى قَـدِرِينَ عَلَىٓ أَن نُّسَوِّىَ بَنَانَهُ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Yes. [We are] Able [even] to proportion his fingertips.",
+    "en_pickthall": "Yea, verily. We are Able to restore his very fingers!",
+    "en_yusuf_ali": "Nay, We are able to put together in perfect order the very tips of his fingers."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 31,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

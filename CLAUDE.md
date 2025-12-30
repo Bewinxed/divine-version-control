@@ -3,6 +3,15 @@
 
 This project models the history of Abrahamic religious law as a **git repository** from the Islamic theological perspective. We're tracking divine legislation across prophets - additions, amendments, abrogations, merges, and yes, unauthorized forks (tahreef).
 
+## ⚠️ CRITICAL: No Guessing
+
+**This is religious content. There can be NO guessing, NO defaults, NO assumptions.**
+
+- Scripts do ONLY: HTTP fetches, file I/O, structural validation
+- Scripts do NOT: Set defaults, interpret content, make theological decisions
+- ALL content decisions (categories, rulings, naskh status, etc.) must come from agent research
+- Any field not directly from an authoritative API is set to `null` for agent to fill
+
 ## The Git Model
 
 This is not a metaphor - we're literally modeling revelation history using git semantics.
@@ -227,24 +236,59 @@ After a merge to main:
 
 This is why Judaism and Christianity, from Islamic view, have elements of truth (pre-fork commits) mixed with falsehood (post-fork tahreef commits).
 
-## Agent Roles
+## Token-Efficient Workflow
 
-| Agent | Role |
-|-------|------|
-| ORCHESTRATOR | Coordinates work, manages queue |
-| COMMIT_RESEARCHER | Documents individual changes (commits) |
-| BRANCH_MAPPER | Maps branch structure and merges |
-| SOURCE_FETCHER | Archives primary sources |
-| VALIDATOR | Verifies accuracy and links |
-| GIT_GENERATOR | Builds actual git repo from data |
+### Scripts First (No Tokens)
+Run automation scripts before spawning agents:
+
+```bash
+# Full pipeline
+./scripts/run_all.sh
+
+# Or individual scripts:
+python3 scripts/fetch_quran_data.py      # Bulk fetch all 6,236 ayat
+python3 scripts/fetch_hadith.py          # Bulk fetch common hadith
+python3 scripts/validate_project.py      # Check consistency
+python3 scripts/link_ayat_to_commits.py  # Cross-link references
+python3 scripts/update_branch_commits.py # Sync branch commit lists
+python3 scripts/generate_git_repo.py     # Generate actual git repo
+```
+
+### Batch Agent Tasks
+Instead of one Task() per commit, batch multiple:
+```
+Task("Create 10 commits on mosaic-law branch: [sabbath, kosher-laws, ...]. Output to commits/authorized/")
+```
+
+### Agent Prompts (Optimized)
+All agents reference `agents/CORE.md` + `schema.ts`. Agent files are slim (~300 tokens each vs ~2,000 before).
+
+| Agent | Role | Tokens |
+|-------|------|--------|
+| ORCHESTRATOR | Coordinates, delegates to scripts/agents | ~350 |
+| COMMIT_RESEARCHER | Documents commits | ~300 |
+| BRANCH_MAPPER | Maps branches | ~300 |
+| NASKH_RESEARCHER | Abrogation relationships | ~350 |
+| AYAH_PROCESSOR | Enriches ayat (3 levels) | ~350 |
+| COMMANDMENT_EXTRACTOR | Extracts legal rulings | ~300 |
+| REVELATION_RESEARCHER | Asbab al-nuzul events | ~250 |
+| SURAH_MAPPER | Surah metadata | ~250 |
+| SOURCE_FETCHER | Archives sources | ~250 |
+| VALIDATOR | Checks consistency | ~250 |
+| GIT_GENERATOR | Builds git repo | ~200 |
+
+### Enrichment Workflow (Split Token/Script Work)
+1. Script generates template: `python3 scripts/enrich_ayat_batch.py --generate 2`
+2. Agent fills in research (uses tokens only for thinking)
+3. Script applies enrichments: `python3 scripts/enrich_ayat_batch.py --apply file.jsonl`
 
 ## Getting Started
 
-1. Read this file completely
-2. Check `task_queue.json` for pending work
-3. Start with high-priority commits and branches
-4. Build up the graph incrementally
-5. Generate the git repo when ready
+1. Run `./scripts/run_all.sh` to set up base data
+2. Check `scripts/validate_project.py` output for gaps
+3. Batch agent tasks by category (5-10 commits per Task)
+4. Run validation after each batch
+5. Generate git repo when complete
 
 ## Sources
 

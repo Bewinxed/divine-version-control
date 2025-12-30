@@ -1,0 +1,54 @@
+{
+  "id": "15:54",
+  "surah_number": 15,
+  "ayah_number": 54,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "قَالَ أَبَشَّرْتُمُونِى عَلَىٰٓ أَن مَّسَّنِىَ ٱلْكِبَرُ فَبِمَ تُبَشِّرُونَ",
+    "arabic_simple": "قَالَ أَبَشَّرْتُمُونِى عَلَىٓ أَن مَّسَّنِىَ ٱلْكِبَرُ فَبِمَ تُبَشِّرُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "He said, \"Have you given me good tidings although old age has come upon me? Then of what [wonder] do you inform?\"",
+    "en_pickthall": "He said: Bring ye me good tidings (of a son) when old age hath overtaken me? Of what then can ye bring good tidings?",
+    "en_yusuf_ali": "He said: \"Do ye give me glad tidings that old age has seized me? Of what, then, is your good news?\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 54,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

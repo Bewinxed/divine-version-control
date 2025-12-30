@@ -1,0 +1,141 @@
+{
+  "id": "rev-blind-man-incident",
+  "ayah_ids": ["80:1", "80:2", "80:3", "80:4", "80:5", "80:6", "80:7", "80:8", "80:9", "80:10"],
+
+  "event": "The Blind Man Incident (Abdullah ibn Umm Maktum)",
+  "event_arabic": "حادثة الرجل الأعمى (عبد الله بن أم مكتوم)",
+
+  "date": {
+    "hijri": "Early Makkan period",
+    "gregorian": "Approximately 613-615 CE",
+    "precision": "period_estimate"
+  },
+
+  "location": "Makkah",
+
+  "context": "The Prophet Muhammad was deeply engaged in conversation with important leaders of Quraysh, including his uncle al-Abbas ibn Abd al-Muttalib, Umayyah ibn Khalaf al-Jumahi, and Safwan ibn Umayyah, who were at that time disbelievers. He was earnestly inviting them to Islam, hoping that their conversion would lead to wider acceptance of the faith among the Quraysh. During this critical moment, Abdullah ibn Umm Maktum, a blind companion who had already accepted Islam, approached the Prophet requesting to be taught some verses of the Quran. He insisted and interrupted repeatedly, unaware of the delicate negotiations happening. The Prophet, focused on the potential conversion of the Quraysh leaders, showed displeasure by frowning and turning away from the blind man. Allah immediately revealed the first verses of Surah Abasa, admonishing the Prophet for this action and teaching profound lessons about the true value of people and the priorities of da'wah (calling to Islam).",
+
+  "triggered_by": "The Prophet's turning away from a sincere believer while giving attention to disbelieving nobility",
+
+  "key_figures": [
+    "Prophet Muhammad (peace be upon him)",
+    "Abdullah ibn Umm Maktum (RA) - blind companion seeking knowledge",
+    "Al-Abbas ibn Abd al-Muttalib - Prophet's uncle (at that time not yet Muslim)",
+    "Umayyah ibn Khalaf al-Jumahi - Quraysh leader and disbeliever",
+    "Safwan ibn Umayyah - Quraysh leader and disbeliever"
+  ],
+
+  "sources": [
+    {
+      "type": "tafsir",
+      "reference": "Tafsir Ibn Kathir - Surah Abasa",
+      "text": "Abdullah ibn Umm Maktum requested the Prophet to teach him a verse of the Quran and insisted on immediate enlightenment. The Prophet was occupied with the non-believing leaders of Makkah in the hope that they would embrace Islam. The Prophet disliked the intrusion and showed his displeasure by turning aside from Abdullah ibn Umm Maktum."
+    },
+    {
+      "type": "tafsir",
+      "reference": "Tafsir Maarif ul-Quran - Surah Abasa",
+      "url": "https://quran.com/en/80:1/tafsirs/en-tafsir-maarif-ul-quran",
+      "text": "Abdullah Ibn Umm Maktum was a blind man and companion of the Holy Prophet. It once happened that the Holy Prophet was engaged in a talk with the leaders of Quraish about some matters of belief when Abdullah Ibn Umm Maktum arrived there."
+    },
+    {
+      "type": "biographical",
+      "reference": "Sirah sources",
+      "text": "Abdullah ibn Umm Maktum was blind from birth. His mother was called Umm Maktum (Mother of the concealed one) referring to his blindness. He was a cousin of Khadijah bint Khuwaylid, the Prophet's first wife. He was among the first converts to Islam."
+    },
+    {
+      "type": "historical",
+      "reference": "Islamic history",
+      "text": "Muhammad sent Abdullah ibn Umm Maktum and Mus'ab ibn Umair to Medina for teaching Quran to the inhabitants before the Hijra took place. He and Bilal Ibn Rabah were chosen as muezzins in Medina by Muhammad."
+    }
+  ],
+
+  "quranic_verses": {
+    "80:1": "He frowned and turned away",
+    "80:2": "Because there came to him the blind man, [interrupting].",
+    "80:3": "But what would make you perceive, [O Muhammad], that perhaps he might be purified",
+    "80:4": "Or be reminded and the remembrance would benefit him?",
+    "80:5": "As for he who thinks himself without need,",
+    "80:6": "To him you give attention.",
+    "80:7": "And not upon you [is any blame] if he will not be purified.",
+    "80:8": "But as for he who came to you striving [for knowledge]",
+    "80:9": "While he fears [Allah],",
+    "80:10": "From him you are distracted."
+  },
+
+  "revelation_circumstances": {
+    "prophet_intention": "The Prophet was hoping to convert influential Quraysh leaders whose acceptance of Islam could lead to mass conversions and reduce persecution",
+    "abdullah_request": "Abdullah ibn Umm Maktum, eager to learn, repeatedly asked: 'O Messenger of Allah! Teach me of that which Allah has taught you.'",
+    "prophet_reaction": "The Prophet frowned and turned his attention away, continuing with the Quraysh leaders",
+    "divine_intervention": "Allah revealed Surah Abasa immediately, correcting the Prophet's priorities"
+  },
+
+  "divine_admonishment": {
+    "nature": "Gentle but firm correction of the Prophet's action",
+    "key_message": "Sincere believers seeking knowledge deserve attention over influential disbelievers",
+    "priority_lesson": "Spiritual worth is measured by piety and sincerity, not worldly status or influence",
+    "blame_removal": "Verse 80:7 notes the Prophet bears no blame if the wealthy don't purify themselves"
+  },
+
+  "prophet_response": {
+    "immediate_change": "From that day, the Prophet never ceased to be generous to Abdullah ibn Umm Maktum",
+    "special_greeting": "The Prophet often greeted him saying: 'Welcome unto him on whose account my Sustainer has rebuked me.'",
+    "honoring": "The Prophet would ask him about his affairs, fulfill his needs, and take him into his council whenever he approached",
+    "appointments": "The Prophet appointed Abdullah as acting governor of Madinah multiple times during military expeditions"
+  },
+
+  "abdullah_ibn_umm_maktum_biography": {
+    "full_name": "Abdullah ibn Umm Maktum ibn Qays",
+    "lineage": "Cousin of Khadijah bint Khuwaylid",
+    "condition": "Blind from birth",
+    "conversion": "Among the first converts to Islam",
+    "migration": "Made hijra to Madinah",
+    "roles": [
+      "Muezzin of Madinah (along with Bilal)",
+      "Teacher of Quran sent to Madinah before the Hijra",
+      "Acting governor of Madinah (appointed by the Prophet during expeditions)"
+    ],
+    "death": "636 CE, martyred at the Battle of Qadisiyyah",
+    "final_act": "Despite his blindness, he insisted on participating in battle, saying 'Give me the standard; I am blind and cannot run away.' He fought holding the banner until he was martyred."
+  },
+
+  "legal_rulings_established": [
+    "Spiritual worth is not determined by worldly status",
+    "Sincere seekers of knowledge should be given priority",
+    "The blind and disabled have full right to religious education and attention",
+    "Influential people should not be given preference over sincere believers simply due to their status"
+  ],
+
+  "significance": [
+    "Demonstrates that even prophets are human and can make errors in judgment",
+    "Shows the Quran's role in providing immediate divine guidance and correction",
+    "Establishes the Islamic principle of equality - no preference based on wealth or status",
+    "Honors people with disabilities and affirms their worth in Islam",
+    "Teaches proper priorities in da'wah - sincerity over influence",
+    "Reveals Allah's protection of the rights of the weak and overlooked",
+    "The Quran itself immortalized this lesson for all generations"
+  ],
+
+  "scholarly_notes": "This incident is universally accepted by classical and contemporary scholars. The Quran's direct address in second and third person ('he frowned' vs 'to him you give attention') shows the literary precision in conveying rebuke while maintaining respect for prophethood. Some scholars note that the Prophet's intention was noble - converting influential leaders - but Allah taught that sincerity and existing faith deserve priority. This surah was revealed early in Makkah when the Prophet faced intense opposition, making the lesson even more profound: success in da'wah is not measured by converting the powerful but by nurturing the sincere.",
+
+  "lessons": [
+    "Embrace empathy and avoid superficial judgments based on appearance or status",
+    "Prioritize sincerity over worldly influence in spreading Islam",
+    "Value every interaction as potentially significant",
+    "Practice self-reflection and accept correction graciously",
+    "True worth is measured by piety and God-consciousness, not social status",
+    "People with disabilities deserve full inclusion and respect",
+    "Success in da'wah is measured by sincerity, not by converting influential people",
+    "Allah values the heart's sincerity over outward appearances"
+  ],
+
+  "ethical_principles": {
+    "equality": "All people are equal before Allah regardless of physical ability or social status",
+    "accessibility": "Islamic knowledge must be accessible to all, including those with disabilities",
+    "humility": "Even the best of people need reminders and corrections",
+    "divine_values": "Allah's values often differ from worldly values and should take precedence"
+  },
+
+  "impact_on_ummah": "This incident established a foundational principle in Islamic civilization: the value of every individual based on their taqwa (God-consciousness) rather than their social standing. It became a key text for Islamic teachings on disability rights, social justice, and proper conduct in da'wah. Abdullah ibn Umm Maktum became a symbol of how Islam honors those whom society might overlook.",
+
+  "created_at": "2025-12-29T00:00:00Z"
+}

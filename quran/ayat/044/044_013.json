@@ -1,0 +1,54 @@
+{
+  "id": "44:13",
+  "surah_number": 44,
+  "ayah_number": 13,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "أَنَّىٰ لَهُمُ ٱلذِّكْرَىٰ وَقَدْ جَآءَهُمْ رَسُولٌ مُّبِينٌ",
+    "arabic_simple": "أَنَّى لَهُمُ ٱلذِّكْرَى وَقَدْ جَآءَهُمْ رَسُولٌ مُّبِينٌ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "How will there be for them a reminder [at that time]? And there had come to them a clear Messenger.",
+    "en_pickthall": "How can there be remembrance for them, when a messenger making plain (the Truth) had already come unto them,",
+    "en_yusuf_ali": "How shall the message be (effectual) for them, seeing that an Messenger explaining things clearly has (already) come to them,-"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 64,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "19:12",
+  "surah_number": 19,
+  "ayah_number": 12,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "يَـٰيَحْيَىٰ خُذِ ٱلْكِتَـٰبَ بِقُوَّةٍ ۖ وَءَاتَيْنَـٰهُ ٱلْحُكْمَ صَبِيًّا",
+    "arabic_simple": "يَـيَحْيَى خُذِ ٱلْكِتَـبَ بِقُوَّةٍ ۖ وَءَاتَيْنَـهُ ٱلْحُكْمَ صَبِيًّا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "[Allāh said], \"O John, take the Scripture [i.e., adhere to it] with determination.\" And We gave him judgement [while yet] a boy",
+    "en_pickthall": "(And it was said unto his son): O John! Hold fast the Scripture. And we gave him wisdom when a child,",
+    "en_yusuf_ali": "(To his son came the command): \"O Yahya! take hold of the Book with might\": and We gave him Wisdom even as a youth,"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 44,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

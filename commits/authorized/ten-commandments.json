@@ -1,33 +1,34 @@
 {
   "id": "ten-commandments",
-  "parent_ids": ["musa-v1-merge"],
+  "parent_ids": [
+    "musa-v1-merge"
+  ],
   "branch_id": "mosaic-law",
-
   "title": "The Ten Commandments (Tablets)",
   "description": "Allah wrote the commandments on tablets and gave them to Musa on Mount Sinai. These included the command to worship Allah alone, honor parents, prohibition of murder, theft, adultery, false witness, and coveting. The Quran mentions these tablets (alwah) and references many of these commandments, confirming their divine origin while the Islamic version centers entirely on tawheed without the anthropomorphisms found in corrupted texts.",
-
   "authorized": true,
   "change_type": "addition",
   "category": "fiqh",
-
   "prophet": "Musa",
   "revelation_source": "torah_original",
-
   "affects": {
     "topic": "fundamental_law",
     "previous_state": "Ibrahimic principles without codified law",
     "new_state": "Comprehensive commandments codified on tablets"
   },
-
   "source_ids": [
     "quran:7:145",
     "quran:7:150",
     "quran:7:154",
     "quran:6:151-153"
   ],
-
   "created_at": "2024-01-15T10:00:00Z",
-  "updated_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2025-12-29T09:52:00.036773",
   "status": "complete",
-  "research_notes": "Quran 7:145 - 'We wrote for him on the tablets something of all things, instruction and explanation for all things.' Quran 6:151-153 provides the Islamic version of these commandments."
+  "research_notes": "Quran 7:145 - 'We wrote for him on the tablets something of all things, instruction and explanation for all things.' Quran 6:151-153 provides the Islamic version of these commandments.",
+  "ayat_ids": [
+    "2:53",
+    "2:63",
+    "7:145"
+  ]
 }

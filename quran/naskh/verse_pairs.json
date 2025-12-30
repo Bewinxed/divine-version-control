@@ -1,0 +1,338 @@
+{
+  "last_updated": "2025-12-29T10:00:00Z",
+  "description": "Comprehensive index of all known verse-to-verse abrogation (naskh) relationships based on classical Islamic scholarship",
+  "methodology": "Based on classical works including Al-Suyuti's Al-Itqan fi Ulum al-Quran, Ibn al-Jawzi's Al-Nasikh wal-Mansukh, Abu Ja'far al-Nahhas, and major tafsir works. Conservative approach: only documenting cases with strong scholarly evidence.",
+
+  "pairs": [
+    {
+      "id": "naskh-001",
+      "nasikh_ayah": "2:234",
+      "mansukh_ayah": "2:240",
+      "naskh_type": "hukm",
+      "certainty": "definite",
+      "topic": "Widow waiting period (iddah)",
+      "topic_arabic": "عدة المتوفى عنها زوجها",
+      "scholarly_view": "Strong consensus that 2:234 (four months and ten days) abrogates 2:240 (one year). The later verse established the definitive waiting period for widows.",
+      "dissenting_views": [
+        "Ibn Abbas initially held that 2:240 refers to provision/lodging only, not iddah duration",
+        "Some scholars say both verses can coexist: 2:240 refers to optional lodging provision"
+      ],
+      "explanation": "2:240 was revealed first, establishing one year. 2:234 was revealed later in the same surah, shortening the period to four months and ten days. This is confirmed by hadith from Umm Salamah and others.",
+      "source_ids": [
+        "tafsir:ibn_kathir:2:234",
+        "tafsir:ibn_kathir:2:240",
+        "suyuti:itqan:naskh:001"
+      ]
+    },
+
+    {
+      "id": "naskh-002",
+      "nasikh_ayah": "2:185",
+      "mansukh_ayah": "2:184",
+      "naskh_type": "hukm",
+      "certainty": "definite",
+      "topic": "Fasting obligation",
+      "topic_arabic": "وجوب الصيام",
+      "scholarly_view": "Unanimous consensus. 2:184 initially gave an option to feed a poor person instead of fasting. 2:185 made fasting obligatory for those who are present and able, removing the choice.",
+      "dissenting_views": [],
+      "explanation": "The first verse (2:184) allowed a choice between fasting or feeding (fidyah). The next verse (2:185) made fasting obligatory: 'whoever is present [at home] during the month, let him fast.' The option remains only for the elderly/unable.",
+      "source_ids": [
+        "tafsir:ibn_kathir:2:184",
+        "tafsir:tabari:2:185",
+        "bukhari:4507"
+      ]
+    },
+
+    {
+      "id": "naskh-003",
+      "nasikh_ayah": "4:11-12",
+      "mansukh_ayah": "2:180",
+      "naskh_type": "hukm",
+      "certainty": "definite",
+      "topic": "Bequest vs inheritance",
+      "topic_arabic": "الوصية والمواريث",
+      "scholarly_view": "Consensus that the detailed inheritance shares (4:11-12) abrogated the obligation to make bequests to parents and relatives mentioned in 2:180. Hadith confirms: 'No bequest to an inheritor.'",
+      "dissenting_views": [
+        "Some say 2:180 still applies to non-inheriting relatives",
+        "Minority view that it's specification (takhsis) not abrogation"
+      ],
+      "explanation": "Initially, dying persons were obligated to make bequests (wasiyyah) to parents and relatives. The fixed inheritance shares revealed later removed this obligation for those who would inherit. Prophet ﷺ said: 'Allah has given each heir his right, so no bequest to an inheritor.'",
+      "source_ids": [
+        "tafsir:ibn_kathir:2:180",
+        "tafsir:qurtubi:4:11",
+        "tirmidhi:2120",
+        "abu_dawud:2870"
+      ]
+    },
+
+    {
+      "id": "naskh-004",
+      "nasikh_ayah": "8:66",
+      "mansukh_ayah": "8:65",
+      "naskh_type": "hukm",
+      "certainty": "definite",
+      "topic": "Battle ratios",
+      "topic_arabic": "نسبة القتال",
+      "scholarly_view": "Consensus. 8:65 required Muslims to stand firm against 10 times their number. The very next verse (8:66) reduced this to standing against twice their number, showing Allah's mercy and knowledge of their weakness.",
+      "dissenting_views": [],
+      "explanation": "8:65 commanded 20 believers to overcome 200, or 100 to overcome 1000. Immediately after, 8:66 reduced the requirement to 100 overcoming 200, or 1000 overcoming 2000. The text itself indicates the relief: 'Allah has lightened [the hardship] for you.'",
+      "source_ids": [
+        "tafsir:ibn_kathir:8:65",
+        "tafsir:tabari:8:66",
+        "muslim:1742"
+      ]
+    },
+
+    {
+      "id": "naskh-005",
+      "nasikh_ayah": "58:13",
+      "mansukh_ayah": "58:12",
+      "naskh_type": "hukm",
+      "certainty": "definite",
+      "topic": "Charity before private consultation with Prophet",
+      "topic_arabic": "الصدقة قبل النجوى",
+      "scholarly_view": "Unanimous consensus. 58:12 commanded giving charity before private conversation with the Prophet ﷺ. 58:13 immediately after pardoned those unable and removed the requirement. Reported that only Ali ibn Abi Talib acted on 58:12 before its abrogation.",
+      "dissenting_views": [],
+      "explanation": "This is the clearest example of immediate abrogation. One verse commanded sadaqah before najwa, the very next verse removed it. Ibn Abbas reported the command lasted only briefly, perhaps hours or days. It served to test sincerity and reduce frivolous consultations.",
+      "source_ids": [
+        "tafsir:ibn_kathir:58:12",
+        "tafsir:qurtubi:58:13",
+        "tirmidhi:3304",
+        "hakim:3294"
+      ]
+    },
+
+    {
+      "id": "naskh-006",
+      "nasikh_ayah": "73:20",
+      "mansukh_ayah": "73:2-4",
+      "naskh_type": "hukm",
+      "certainty": "definite",
+      "topic": "Night prayer obligation",
+      "topic_arabic": "قيام الليل",
+      "scholarly_view": "Strong consensus. 73:2-4 obligated the Prophet and believers to pray for half, or a third, or two-thirds of the night. 73:20 (last verse of same surah, revealed later) relaxed this: 'recite what is easy of it' and acknowledged difficulty.",
+      "dissenting_views": [
+        "Some say the obligation was only on the Prophet, not all believers",
+        "Some say 73:20 just clarifies, doesn't abrogate"
+      ],
+      "explanation": "The beginning of Surah Al-Muzzammil commanded rigorous night prayer. The last verse (73:20), revealed about a year later, acknowledged that this was difficult and relaxed the requirement to whatever is easy, making it recommended (mustahabb) rather than obligatory (wajib).",
+      "source_ids": [
+        "tafsir:ibn_kathir:73:2",
+        "tafsir:ibn_kathir:73:20",
+        "muslim:746",
+        "bukhari:4345"
+      ]
+    },
+
+    {
+      "id": "naskh-007",
+      "nasikh_ayah": "24:2",
+      "mansukh_ayah": "4:15-16",
+      "naskh_type": "hukm",
+      "certainty": "probable",
+      "topic": "Punishment for adultery/fornication",
+      "topic_arabic": "حد الزنا",
+      "scholarly_view": "Majority opinion that 24:2 (100 lashes for fornicators) abrogates 4:15-16 which prescribed confinement for women and admonishment for men. The specific punishment supersedes the general one.",
+      "dissenting_views": [
+        "Some scholars say 4:15-16 was for a different category of offense",
+        "Others say the hadith about stoning abrogates both for married persons"
+      ],
+      "explanation": "4:15-16 prescribed house arrest for women and verbal admonishment for men who committed fahishah. 24:2 later established the clear punishment of 100 lashes. Combined with the hadith on stoning for married offenders, this established the full hadd punishment system.",
+      "source_ids": [
+        "tafsir:ibn_kathir:4:15",
+        "tafsir:qurtubi:24:2",
+        "muslim:1690",
+        "bukhari:6830"
+      ]
+    },
+
+    {
+      "id": "naskh-008",
+      "nasikh_ayah": "2:142-144",
+      "mansukh_ayah": null,
+      "naskh_type": "hukm",
+      "certainty": "definite",
+      "topic": "Qibla direction",
+      "topic_arabic": "تحويل القبلة",
+      "scholarly_view": "This abrogates the previous practice (established by prophetic action and Jewish law) of facing Jerusalem. Now the qibla is Ka'bah. This is practice-based naskh, not verse-to-verse.",
+      "dissenting_views": [],
+      "explanation": "The Prophet ﷺ initially faced Jerusalem in prayer (Bayt al-Maqdis) for about 16-17 months in Madinah. 2:144 changed the qibla to the Ka'bah in Makkah. This is included here as it abrogates a ruling, though the previous ruling wasn't in Quranic verse form.",
+      "source_ids": [
+        "tafsir:ibn_kathir:2:144",
+        "bukhari:4486",
+        "muslim:525"
+      ],
+      "notes": "Not verse-to-verse naskh, but abrogation of prophetic practice based on previous revelation/law."
+    },
+
+    {
+      "id": "naskh-009-disputed",
+      "nasikh_ayah": "9:5",
+      "mansukh_ayah": "2:256",
+      "naskh_type": "hukm",
+      "certainty": "disputed",
+      "topic": "Compulsion in religion vs. sword verse",
+      "topic_arabic": "الإكراه في الدين - آية السيف",
+      "scholarly_view": "HIGHLY DISPUTED. Some classical scholars claimed 9:5 (the 'sword verse') abrogates peaceful verses like 2:256. Majority of contemporary scholars reject this, saying 2:256 is muhkam (not abrogated) and addresses belief, while 9:5 addresses military conduct.",
+      "dissenting_views": [
+        "Ibn Hazm and some early scholars claimed 9:5 abrogates over 100 verses",
+        "Majority of classical and modern scholars: verses address different contexts",
+        "Ibn Taymiyyah: no abrogation, verses apply to different situations",
+        "Al-Tabari: 2:256 is about jizya-paying People of the Book, not abrogated"
+      ],
+      "explanation": "This is the most controversial claimed naskh. 2:256 states 'no compulsion in religion.' 9:5 commands fighting idolaters during the sacred months. Context is critical: 9:5 addresses specific polytheists who violated treaties, not all non-Muslims, and doesn't address belief compulsion.",
+      "source_ids": [
+        "tafsir:ibn_kathir:9:5",
+        "tafsir:tabari:2:256",
+        "tafsir:ibn_taymiyyah:jihad"
+      ],
+      "notes": "Included as disputed. Modern scholarly consensus leans toward NO abrogation."
+    },
+
+    {
+      "id": "naskh-010-disputed",
+      "nasikh_ayah": "9:29",
+      "mansukh_ayah": "22:39-40",
+      "naskh_type": "hukm",
+      "certainty": "disputed",
+      "topic": "Fighting permission vs. fighting obligation",
+      "topic_arabic": "الإذن بالقتال - الأمر بالقتال",
+      "scholarly_view": "Some scholars see this as progressive legislation: 22:39-40 gave permission to fight, 9:29 commanded it. Others see them as addressing different situations (defensive vs. offensive contexts).",
+      "dissenting_views": [
+        "Many scholars say this is not naskh but specification (takhsis)",
+        "Different verses address different contexts and enemies",
+        "Progressive revelation doesn't always mean abrogation"
+      ],
+      "explanation": "22:39-40 was the first permission to fight (after years of patience). Later verses commanded fighting in various contexts. Whether this is abrogation or specification/contextualization is debated.",
+      "source_ids": [
+        "tafsir:ibn_kathir:22:39",
+        "tafsir:qurtubi:9:29"
+      ],
+      "notes": "Better understood as part of a ruling track (fighting permission evolution) than simple verse-to-verse naskh."
+    },
+
+    {
+      "id": "naskh-011",
+      "nasikh_ayah": "2:180",
+      "mansukh_ayah": null,
+      "naskh_type": "hukm",
+      "certainty": "probable",
+      "topic": "Pre-Islamic inheritance customs",
+      "topic_arabic": "عادات الميراث الجاهلية",
+      "scholarly_view": "2:180 itself abrogated pre-Islamic customs where inheritance went only to adult males. Though not verse-to-verse naskh, it's worth noting as it changed existing practice.",
+      "dissenting_views": [],
+      "explanation": "Before Islam, only adult male warriors inherited. 2:180 commanded bequests to parents and relatives regardless of gender or age. Then 4:11-12 specified exact shares including women and children.",
+      "source_ids": [
+        "tafsir:ibn_kathir:2:180"
+      ],
+      "notes": "Abrogation of custom, not Quranic verse."
+    },
+
+    {
+      "id": "naskh-012",
+      "nasikh_ayah": "33:52",
+      "mansukh_ayah": "33:50",
+      "naskh_type": "hukm",
+      "certainty": "probable",
+      "topic": "Prophet's marriages",
+      "topic_arabic": "زواج النبي",
+      "scholarly_view": "Majority view that 33:52 restricted the Prophet ﷺ from marrying additional wives after his existing ones, abrogating the broader permission in 33:50.",
+      "dissenting_views": [
+        "Some say 33:52 was later abrogated by another verse (disputed)",
+        "Others say it was a temporary restriction that was lifted",
+        "Aisha reported it was abrogated but this is disputed"
+      ],
+      "explanation": "33:50 outlined categories of women lawful for the Prophet. 33:52 then restricted him from additional marriages: 'You are not allowed to take wives after this.' The exact nature and permanence of this restriction is debated.",
+      "source_ids": [
+        "tafsir:ibn_kathir:33:52",
+        "bukhari:4788",
+        "muslim:1473"
+      ]
+    },
+
+    {
+      "id": "naskh-013",
+      "nasikh_ayah": "9:36",
+      "mansukh_ayah": "9:37",
+      "naskh_type": "hukm",
+      "certainty": "probable",
+      "topic": "Sacred months fighting",
+      "topic_arabic": "القتال في الأشهر الحرم",
+      "scholarly_view": "Some scholars hold that later verses allowing fighting in the sacred months abrogate the original prohibition mentioned in 9:36 and elsewhere.",
+      "dissenting_views": [
+        "Many say the sanctity of sacred months remains except in self-defense",
+        "Others say only initiated hostilities by enemies allow fighting in sacred months",
+        "Not clear-cut abrogation according to many"
+      ],
+      "explanation": "9:36 establishes four sacred months. The question is whether 9:5 and other fighting verses abrogate their sanctity. Scholarly opinion is divided.",
+      "source_ids": [
+        "tafsir:qurtubi:9:36",
+        "tafsir:ibn_kathir:9:5"
+      ],
+      "notes": "Disputed case. Many scholars prefer contextual understanding over abrogation."
+    },
+
+    {
+      "id": "naskh-014",
+      "nasikh_ayah": "2:106",
+      "mansukh_ayah": null,
+      "naskh_type": null,
+      "certainty": "definite",
+      "topic": "The verse about abrogation itself",
+      "topic_arabic": "آية النسخ",
+      "scholarly_view": "This is the foundational verse establishing the principle of naskh: 'We do not abrogate a verse or cause it to be forgotten except that We bring forth one better than it or similar to it.'",
+      "dissenting_views": [],
+      "explanation": "2:106 doesn't abrogate another verse; rather, it explains Allah's right and wisdom in abrogating verses. It's the theological foundation for naskh in the Quran.",
+      "source_ids": [
+        "tafsir:ibn_kathir:2:106",
+        "tafsir:tabari:2:106",
+        "suyuti:itqan:naskh:foundation"
+      ],
+      "notes": "Not a naskh pair, but the verse explaining naskh. Included for completeness."
+    },
+
+    {
+      "id": "naskh-015",
+      "nasikh_ayah": "4:43",
+      "mansukh_ayah": null,
+      "naskh_type": "hukm",
+      "certainty": "probable",
+      "topic": "Tayammum (dry ablution) introduction",
+      "topic_arabic": "التيمم",
+      "scholarly_view": "4:43 introduced tayammum as an alternative when water is unavailable. Some scholars note this adds to/modifies the original wudu requirement, though it's more addition than abrogation.",
+      "dissenting_views": [],
+      "explanation": "Not abrogation in the traditional sense, but a modification/addition to purification law. Included for comprehensiveness.",
+      "source_ids": [
+        "tafsir:ibn_kathir:4:43",
+        "bukhari:335"
+      ],
+      "notes": "More accurately an addition/specification than abrogation."
+    }
+  ],
+
+  "summary": {
+    "total_pairs": 15,
+    "definite_cases": 6,
+    "probable_cases": 5,
+    "disputed_cases": 2,
+    "note_cases": 2,
+    "by_type": {
+      "hukm": 14,
+      "tilawa": 0,
+      "both": 0
+    }
+  },
+
+  "scholarly_notes": "Classical scholars like Al-Suyuti, Ibn al-Jawzi, and al-Nahhas compiled extensive lists of claimed naskh cases, sometimes numbering over 200 verses. Modern scholarship has become more conservative, with scholars like Shah Waliullah identifying only about 5 definite cases. The trend is toward interpreting apparent contradictions through contextualization, specification (takhsis), and clarification (tafsiil) rather than abrogation. The cases listed here represent the strongest consensus cases plus major disputed ones that appear in classical literature.",
+
+  "methodology_notes": "This index follows these principles: 1) Naskh requires clear chronological succession (later verse abrogates earlier); 2) Apparent contradictions should first be reconciled through interpretation before claiming naskh; 3) Disputed cases are clearly marked; 4) Minority and dissenting opinions are documented; 5) Primary sources (Quran, sahih hadith, classical tafsir) are prioritized.",
+
+  "classical_sources": [
+    "Al-Nasikh wal-Mansukh by Ibn al-Jawzi (d. 597 AH)",
+    "Al-Nasikh wal-Mansukh by Abu Ja'far al-Nahhas (d. 338 AH)",
+    "Al-Itqan fi Ulum al-Quran by Jalal al-Din al-Suyuti (d. 911 AH)",
+    "Tafsir al-Quran al-Azim by Ibn Kathir (d. 774 AH)",
+    "Jami' al-Bayan by al-Tabari (d. 310 AH)",
+    "Al-Jami' li-Ahkam al-Quran by al-Qurtubi (d. 671 AH)"
+  ]
+}

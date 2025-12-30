@@ -1,0 +1,54 @@
+{
+  "id": "56:83",
+  "surah_number": 56,
+  "ayah_number": 83,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَلَوْلَآ إِذَا بَلَغَتِ ٱلْحُلْقُومَ",
+    "arabic_simple": "فَلَوْلَآ إِذَا بَلَغَتِ ٱلْحُلْقُومَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Then why, when it [i.e., the soul at death] reaches the throat",
+    "en_pickthall": "Why, then, when (the soul) cometh up to the throat (of the dying)",
+    "en_yusuf_ali": "Then why do ye not (intervene) when (the soul of the dying man) reaches the throat,-"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 46,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

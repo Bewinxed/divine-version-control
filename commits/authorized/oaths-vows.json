@@ -1,0 +1,454 @@
+{
+  "id": "oaths-vows",
+  "title": "Legislation on Oaths and Vows - Ahkam al-Ayman wal-Nudhur",
+  "category": "fiqh/ethics",
+  "type": "addition",
+  "prophet": "muhammad",
+  "revelation_source": "quran_and_hadith",
+  "chronology": {
+    "primary_period": "medinan",
+    "meccan_foundations": "Basic prohibition of false oaths established early",
+    "medinan_details": "Detailed expiation rules and vow legislation in Medina"
+  },
+  "parent_commits": ["testimony-witnesses"],
+  "description": "Islamic legislation governing the making of oaths (yamin/qasam) and vows (nadhr), including conditions for validity, binding nature, permissibility of breaking oaths, expiation (kaffara) for broken oaths, and rules for fulfilling or annulling vows. Distinguishes between different types of oaths and vows with corresponding rulings.",
+  "summary": "Islam regulated the serious matter of oaths and vows, which invoke Allah's name. The legislation makes valid oaths binding but allows expiation for breaking them when benefit requires it, prohibits vowing to do haram or abstain from wajib, requires fulfillment of permissible vows, and strongly discourages casual oath-taking. The system balances honoring Allah's name with practical flexibility and preventing harm.",
+  "legal_rulings": {
+    "types_of_oaths": {
+      "yamin_ghamus": {
+        "name": "False oath (al-yamin al-ghamus)",
+        "definition": "Deliberately swearing to a lie, or swearing about the past/present contrary to known fact",
+        "ruling": "Major sin, no expiation removes it (only tawbah)",
+        "consequence": "One of the greatest sins, causes hellfire",
+        "name_meaning": "Ghamus = 'that which plunges' - plunges into hellfire",
+        "example": "Swearing by Allah that you did not steal when you know you did"
+      },
+      "yamin_laghw": {
+        "name": "Unintentional/meaningless oath (al-yamin al-laghw)",
+        "definition": "Oath uttered without intention, or customary expression not meant as actual oath",
+        "ruling": "Not binding, no expiation required",
+        "quranic_basis": "Allah will not hold you accountable for what is unintentional in your oaths (2:225, 5:89)",
+        "example": "Saying 'No, by Allah!' or 'Yes, by Allah!' in casual conversation without intending an oath"
+      },
+      "yamin_mun'aqida": {
+        "name": "Binding oath (al-yamin al-mun'aqida)",
+        "definition": "Deliberate oath about future action, made with intention",
+        "ruling": "Binding, but may be broken with expiation if better choice emerges",
+        "quranic_basis": "Allah will hold you accountable for what you have bound in your oaths (5:89)",
+        "example": "Swearing 'By Allah, I will visit my sick friend tomorrow'"
+      }
+    },
+    "oath_taking_rules": {
+      "valid_forms": [
+        "Swearing by Allah",
+        "Swearing by Allah's names or attributes (al-Rahman, al-Aleem, etc.)",
+        "Acceptable formulas: 'Wallahi', 'Billahi', 'Tallahi'"
+      ],
+      "invalid_forms": [
+        "Swearing by the Prophet ﷺ (not permissible)",
+        "Swearing by one's father, mother, or any creation",
+        "Swearing by the Kaaba, Quran (as objects), graves, saints",
+        "Swearing by 'my honor', 'my life', etc."
+      ],
+      "ruling_on_invalid_oaths": {
+        "status": "Sinful to swear by other than Allah",
+        "binding": "Not considered a valid oath in Islamic law, no expiation needed if broken",
+        "hadith_basis": "Whoever swears by other than Allah has committed shirk (minor shirk per scholars)"
+      },
+      "conditions_for_validity": [
+        "Must swear by Allah alone (or His names/attributes)",
+        "Must have intention that this is an oath",
+        "Must be about something permissible",
+        "Must be made by someone with capacity (adult, sane, free in some matters)"
+      ]
+    },
+    "breaking_oaths": {
+      "permissibility": "Allowed if breaking the oath is better than keeping it",
+      "quranic_allowance": "Allah has already ordained for you the expiation of your oaths (66:2)",
+      "prophetic_teaching": "If you swear an oath and then see something better than it, do what is better and offer expiation for your oath",
+      "wisdom": "Prevents being trapped in an oath that causes harm",
+      "not_encouraged": "Should not take oaths lightly intending to break them"
+    },
+    "expiation_for_broken_oaths": {
+      "kaffarat_yamin": {
+        "quranic_basis": "Surah al-Maidah 5:89",
+        "options_in_order": [
+          {
+            "first": "Feed ten poor persons from average food you feed your family",
+            "amount": "One mudd (approx 510-750g) per person, or one meal per person",
+            "quality": "Average quality, not lowest"
+          },
+          {
+            "second": "Clothe ten poor persons",
+            "specification": "Garment sufficient to pray in (covers awrah)"
+          },
+          {
+            "third": "Free a believing slave",
+            "modern_note": "No longer applicable as institution ended"
+          },
+          {
+            "fourth": "Fast three days if unable to do the above",
+            "specification": "Consecutively according to strongest opinion",
+            "only_if": "Cannot afford feeding, clothing, or freeing"
+          }
+        ],
+        "sequence": "Must be done in order - fasting only if truly unable to feed/clothe"
+      },
+      "when_expiation_required": {
+        "required": "Only for breaking a binding oath (yamin mun'aqida)",
+        "not_required": [
+          "Unintentional oaths (laghw)",
+          "False oaths (ghamus - requires tawbah instead)",
+          "Invalid oaths (swearing by other than Allah)"
+        ]
+      },
+      "timing": "Expiation should be done before or after breaking oath; scholars differ on before vs. after, majority say after"
+    },
+    "vows_nadhr": {
+      "definition": "Voluntary obligation one imposes upon oneself to do an act of worship",
+      "types": {
+        "nadhr_tabarrur": {
+          "name": "Unconditional vow",
+          "definition": "Vowing to do something for Allah's sake without condition",
+          "example": "I vow to fast three days for Allah's sake",
+          "ruling": "Must be fulfilled"
+        },
+        "nadhr_mujazat": {
+          "name": "Conditional vow",
+          "definition": "Vowing to do something if a desired outcome occurs",
+          "example": "If Allah heals me, I vow to give charity",
+          "ruling": "Must be fulfilled if condition occurs"
+        },
+        "nadhr_lajaj_wa_ghadab": {
+          "name": "Vow made in anger or to prevent something",
+          "definition": "Not truly intending worship, but using vow-language to emphasize",
+          "example": "If I speak to so-and-so, I vow to fast one month (said in anger)",
+          "ruling": "Treated like an oath, kaffarat yamin applies"
+        }
+      },
+      "validity_conditions": [
+        "Must be an act of worship (salah, fasting, charity, etc.)",
+        "Must be permissible (mubah) or better",
+        "Cannot vow to do something haram",
+        "Cannot vow to stop doing something wajib or sunnah",
+        "Must be something within one's capability"
+      ],
+      "invalid_vows": {
+        "vow_to_sin": {
+          "ruling": "Not binding, must not be fulfilled",
+          "example": "Vowing to drink alcohol - absolutely forbidden to fulfill",
+          "expiation": "Some scholars say kaffarat yamin required, others say nothing required"
+        },
+        "vow_to_abandon_obligation": {
+          "ruling": "Not binding, must not be fulfilled",
+          "example": "Vowing to stop praying - absolutely forbidden to fulfill",
+          "expiation": "Similar to vow to sin"
+        }
+      },
+      "prophetic_discouragement": {
+        "hadith": "Prophet ﷺ forbade vows and said they do not bring about anything, but they extract something from the miserly",
+        "meaning": "Vows don't change destiny; people make them thinking they'll force Allah's hand, which is wrong",
+        "better_approach": "Make dua and trust Allah without imposing obligations on yourself",
+        "not_haram": "Making vows is not forbidden, but discouraged (makruh) according to majority"
+      }
+    },
+    "specific_rulings": {
+      "oath_to_do_good": {
+        "scenario": "Swearing to do something beneficial (charity, visit sick, etc.)",
+        "ruling": "Fulfilling is better, but can break with expiation if circumstances change"
+      },
+      "oath_to_avoid_permissible": {
+        "scenario": "Swearing to stop something mubah (e.g., 'I will never eat honey')",
+        "ruling": "Can break with expiation; not praiseworthy to restrict what Allah made halal",
+        "prophetic_example": "Prophet ﷺ swore off honey, then Allah revealed he should not prohibit what Allah made lawful (66:1)"
+      },
+      "oath_to_boycott_someone": {
+        "scenario": "Swearing not to speak to a person",
+        "ruling": "If boycott is for valid Islamic reason, maintaining it can be good; if it cuts ties unjustly, breaking it and reconciling is better with expiation",
+        "limit": "Cannot boycott fellow Muslim for more than three days except for serious religious reason"
+      },
+      "repeated_oaths": {
+        "scenario": "Swearing multiple times about the same matter",
+        "ruling": "If separate occasions, each counts; if in one setting, scholars differ - one vs. multiple expiations needed"
+      },
+      "forced_oath": {
+        "scenario": "Compelled to swear under duress",
+        "ruling": "Not binding, no sin in breaking, no expiation required",
+        "mental_reservations": "May use tawriyah (double meaning) to avoid outright lie"
+      }
+    },
+    "prohibitions": [
+      "Swearing by other than Allah (shirk, forbidden)",
+      "False oaths deliberately (major sin)",
+      "Excessive oath-taking (makruh at minimum, can be haram)",
+      "Taking oaths in business habitually (discourages trust)",
+      "Vowing to do haram or abandon wajib",
+      "Forcing others to take oaths unnecessarily"
+    ],
+    "obligations": [
+      "Fulfill valid oaths unless breaking them is better",
+      "Make expiation promptly when breaking a binding oath",
+      "Fulfill valid vows",
+      "Avoid casual use of Allah's name in oaths",
+      "Be truthful in all oaths",
+      "Make tawbah if you swear falsely"
+    ]
+  },
+  "evidence": {
+    "quran": [
+      {
+        "surah": 2,
+        "ayah": "224-225",
+        "arabic": "وَلَا تَجْعَلُوا اللَّهَ عُرْضَةً لِّأَيْمَانِكُمْ أَن تَبَرُّوا وَتَتَّقُوا وَتُصْلِحُوا بَيْنَ النَّاسِ ۗ وَاللَّهُ سَمِيعٌ عَلِيمٌ * لَا يُؤَاخِذُكُمُ اللَّهُ بِاللَّغْوِ فِي أَيْمَانِكُمْ وَلَٰكِن يُؤَاخِذُكُم بِمَا كَسَبَتْ قُلُوبُكُمْ",
+        "translation": "And do not make [your oath by] Allah an excuse against being righteous and fearing Allah and making peace among people. And Allah is Hearing and Knowing. Allah will not impose blame upon you for what is unintentional in your oaths, but He will impose blame upon you for what your hearts have earned.",
+        "context": "Medinan - don't let oaths prevent good deeds",
+        "significance": "Unintentional oaths not held against you; don't use oaths as excuse to avoid good"
+      },
+      {
+        "surah": 5,
+        "ayah": "89",
+        "arabic": "لَا يُؤَاخِذُكُمُ اللَّهُ بِاللَّغْوِ فِي أَيْمَانِكُمْ وَلَٰكِن يُؤَاخِذُكُم بِمَا عَقَّدتُّمُ الْأَيْمَانَ ۖ فَكَفَّارَتُهُ إِطْعَامُ عَشَرَةِ مَسَاكِينَ مِنْ أَوْسَطِ مَا تُطْعِمُونَ أَهْلِيكُمْ أَوْ كِسْوَتُهُمْ أَوْ تَحْرِيرُ رَقَبَةٍ ۖ فَمَن لَّمْ يَجِدْ فَصِيَامُ ثَلَاثَةِ أَيَّامٍ",
+        "translation": "Allah will not impose blame upon you for what is meaningless in your oaths, but He will impose blame upon you for [breaking] what you intended of oaths. So its expiation is the feeding of ten needy people from the average of that which you feed your [own] families or clothing them or the freeing of a slave. But whoever cannot find [that] - then a fast of three days.",
+        "context": "Medinan - comprehensive oath expiation",
+        "significance": "Detailed expiation options for binding oaths"
+      },
+      {
+        "surah": 16,
+        "ayah": "91",
+        "arabic": "وَأَوْفُوا بِعَهْدِ اللَّهِ إِذَا عَاهَدتُّمْ وَلَا تَنقُضُوا الْأَيْمَانَ بَعْدَ تَوْكِيدِهَا وَقَدْ جَعَلْتُمُ اللَّهَ عَلَيْكُمْ كَفِيلًا",
+        "translation": "And fulfill the covenant of Allah when you have taken it, [O believers], and do not break oaths after their confirmation while you have made Allah a witness over you.",
+        "context": "Meccan - sanctity of oaths and covenants",
+        "significance": "Oaths are serious - Allah is witness; should not be broken lightly"
+      },
+      {
+        "surah": 66,
+        "ayah": "2",
+        "arabic": "قَدْ فَرَضَ اللَّهُ لَكُمْ تَحِلَّةَ أَيْمَانِكُمْ ۚ وَاللَّهُ مَوْلَاكُمْ ۖ وَهُوَ الْعَلِيمُ الْحَكِيمُ",
+        "translation": "Allah has already ordained for you [Muslims] the dissolution of your oaths. And Allah is your protector, and He is the Knowing, the Wise.",
+        "context": "Medinan - Allah has allowed expiation for oaths",
+        "significance": "Allah permits breaking oaths when necessary via expiation"
+      },
+      {
+        "surah": 22,
+        "ayah": "29",
+        "arabic": "ثُمَّ لْيَقْضُوا تَفَثَهُمْ وَلْيُوفُوا نُذُورَهُمْ",
+        "translation": "Then let them end their untidiness and fulfill their vows.",
+        "context": "Meccan/Medinan - hajj rituals, mentioning vows",
+        "significance": "Command to fulfill vows (nudhur)"
+      },
+      {
+        "surah": 76,
+        "ayah": "7",
+        "arabic": "يُوفُونَ بِالنَّذْرِ وَيَخَافُونَ يَوْمًا كَانَ شَرُّهُ مُسْتَطِيرًا",
+        "translation": "They fulfill their vows and fear a Day whose evil will be widespread.",
+        "context": "Meccan - description of the righteous",
+        "significance": "Fulfilling vows is characteristic of the righteous"
+      }
+    ],
+    "hadith": [
+      {
+        "source": "Sahih Bukhari",
+        "book": "83",
+        "number": "5",
+        "narrator": "Abdur-Rahman ibn Samura",
+        "text": "The Prophet ﷺ said to me, 'O Abdur-Rahman, do not seek authority, for if you are given it without asking, you will be helped, but if you are given it by asking, you will be left to yourself. And if you take an oath to do something and then see something else better than it, do what is better and make expiation for your oath.'",
+        "grading": "Sahih",
+        "significance": "Prophet explicitly permits breaking oath if better course emerges, with expiation"
+      },
+      {
+        "source": "Sahih Muslim",
+        "book": "27",
+        "number": "4194",
+        "narrator": "Abu Hurairah",
+        "text": "The Prophet ﷺ said, 'Whoever swears an oath and says \"Insha'Allah\" (if Allah wills), he can choose to fulfill it or not, and there is no expiation on him.'",
+        "grading": "Sahih",
+        "significance": "Adding 'Insha'Allah' to oath makes it conditional on Allah's will, removes binding nature"
+      },
+      {
+        "source": "Sahih Bukhari",
+        "book": "78",
+        "number": "641",
+        "narrator": "Ibn Umar",
+        "text": "The Prophet ﷺ said, 'Whoever swears by other than Allah has committed shirk.'",
+        "grading": "Sahih (some scholars grade it as hasan)",
+        "significance": "Swearing by other than Allah is form of shirk (minor shirk according to scholars' explanation)"
+      },
+      {
+        "source": "Sahih Bukhari",
+        "book": "83",
+        "number": "7",
+        "narrator": "Abu Hurairah",
+        "text": "The Prophet ﷺ said, 'There are three types of people to whom Allah will neither speak on the Day of Resurrection, nor look at them, nor purify them, and they will have a painful punishment: ...' He mentioned among them: 'A man who sells his goods by swearing false oaths.'",
+        "grading": "Sahih",
+        "significance": "False oaths in business especially condemned - no purification on Day of Judgment"
+      },
+      {
+        "source": "Sahih Muslim",
+        "book": "27",
+        "number": "4183",
+        "narrator": "Abu Hurairah",
+        "text": "The Prophet ﷺ said, 'Whoever swears an oath and says in his oath \"by al-Lat and al-Uzza,\" let him say \"La ilaha illa Allah.\" And whoever says to his companion \"Come, let me gamble with you,\" let him give charity.'",
+        "grading": "Sahih",
+        "significance": "If one slips into oath by false gods (from jahiliyyah habit), must immediately correct with tawheed statement"
+      },
+      {
+        "source": "Sahih Muslim",
+        "book": "27",
+        "number": "4189",
+        "narrator": "Abdullah ibn Mas'ud",
+        "text": "The Prophet ﷺ said, 'Whoever swears an oath to deprive someone of their right will meet Allah while He is angry with him.'",
+        "grading": "Sahih",
+        "significance": "False oaths to acquire others' rights brings divine anger"
+      },
+      {
+        "source": "Sahih Muslim",
+        "book": "26",
+        "number": "4206",
+        "narrator": "Ibn Abbas",
+        "text": "The Prophet ﷺ forbade vowing and said, 'It does not bring about anything good, and it is only a means of getting something from the miserly.'",
+        "grading": "Sahih",
+        "significance": "Vows discouraged - don't change destiny, just extract from those reluctant to give freely"
+      },
+      {
+        "source": "Sahih Bukhari",
+        "book": "83",
+        "number": "22",
+        "narrator": "Aisha",
+        "text": "Regarding Allah's statement 'Allah will not call you to account for what is unintentional in your oaths' [2:225], Aisha said it refers to a man's saying 'No, by Allah' or 'Yes, by Allah' (without intending an actual oath).",
+        "grading": "Sahih",
+        "significance": "Clarifies unintentional oaths are casual expressions without true oath intention"
+      },
+      {
+        "source": "Sunan Abu Dawud",
+        "book": "22",
+        "number": "3253",
+        "narrator": "Samurah ibn Jundub",
+        "text": "The Prophet ﷺ commanded us to make expiation for oaths we could not fulfill.",
+        "grading": "Sahih",
+        "significance": "Expiation is the solution when oath becomes impossible or harmful to keep"
+      },
+      {
+        "source": "Sahih Bukhari",
+        "book": "65",
+        "number": "4911",
+        "narrator": "Aisha",
+        "text": "The Prophet ﷺ used to like to start with the right in all matters - putting on shoes, combing hair, and in purification. A revelation came down regarding the Prophet when he swore he would not go to his wives for a month. He stayed away for 29 days, then entered upon them. They said, 'You swore to stay away for a month.' He said, 'The month is 29 days.'",
+        "grading": "Sahih",
+        "context": "Shows Prophet's care to fulfill oaths precisely, and flexibility in interpretation"
+      },
+      {
+        "source": "Sunan al-Nasa'i",
+        "number": "3805",
+        "narrator": "Uqbah ibn Amir",
+        "text": "The Prophet ﷺ said, 'The expiation for an oath is to feed ten poor people or clothe them, or free a slave. Whoever cannot do these should fast for three days. That is the expiation for your oaths when you have sworn. And preserve your oaths.'",
+        "grading": "Sahih",
+        "significance": "Summarizes expiation options and concludes with reminder to preserve (honor) oaths"
+      }
+    ],
+    "scholarly_notes": [
+      {
+        "source": "Ibn Kathir",
+        "reference": "Tafsir Ibn Kathir 2:224-225",
+        "note": "The verse 'Do not make Allah an excuse (urda) against being righteous' means: do not use your oath in Allah's name as a barrier preventing you from doing good deeds. If you swore not to reconcile with someone, and reconciliation is better, then break the oath and reconcile with expiation. Allah's name should not be used to prevent righteousness."
+      },
+      {
+        "source": "Al-Qurtubi",
+        "reference": "Tafsir al-Qurtubi 6/242",
+        "note": "The scholars agreed that 'laghw' (meaningless oaths) refers to oaths uttered without intention - customary expressions in speech. There is no sin and no expiation. But binding oaths (mun'aqida) are those made with firm intention about future actions. These are binding and require expiation if broken. False oaths (ghamus) are the worst - major sin with no expiation possible, only sincere tawbah."
+      },
+      {
+        "source": "Ibn Hajar al-Asqalani",
+        "reference": "Fath al-Bari 11/531",
+        "note": "The Prophet's ﷺ instruction to 'do what is better and make expiation' demonstrates Islam's practicality. One should not remain trapped in an oath that leads to harm or prevents greater good. The existence of kaffara (expiation) shows Allah has given a way out. However, this should not encourage taking oaths lightly."
+      },
+      {
+        "source": "Al-Nawawi",
+        "reference": "Sharh Sahih Muslim - Kitab al-Aiman",
+        "note": "Swearing by other than Allah is a form of shirk according to the hadith. The scholars explained this as shirk asghar (minor shirk) because it involves magnifying other than Allah to the level of taking oaths by them. It does not expel one from Islam but is a serious sin. This includes swearing by the Prophet, the Kaaba, one's father, honor, etc."
+      },
+      {
+        "source": "Ibn Taymiyyah",
+        "reference": "Majmu' al-Fatawa 35/186",
+        "note": "Vows (nudhur) are discouraged because they reflect a transactional mindset with Allah - 'If You give me X, I will do Y for You.' This is inappropriate; we should worship Allah unconditionally and make dua trusting His wisdom. However, if one makes a valid vow, it becomes binding like a self-imposed obligation and must be fulfilled."
+      },
+      {
+        "source": "Al-Shawkani",
+        "reference": "Nayl al-Awtar 8/264",
+        "note": "The expiation options are sequential for those who can afford the earlier ones: feeding or clothing ten poor people, then freeing a slave (no longer applicable), then fasting three days only if truly unable to feed or clothe. One cannot choose fasting while able to feed/clothe. The fasting must be consecutive according to the stronger opinion."
+      }
+    ]
+  },
+  "historical_context": {
+    "pre_islamic_arabia": {
+      "oath_practices": "Arabs took oaths very seriously, often by idols, ancestors, honor",
+      "binding_nature": "Oaths were considered absolutely binding, no expiation concept",
+      "vows": "Vows to gods/idols were common",
+      "islamic_change": "Restricted oaths to Allah alone, provided expiation mechanism, balanced strictness with flexibility"
+    },
+    "prophets_practice": {
+      "examples": [
+        "Prophet ﷺ swore not to eat honey after incident with wives, then Allah revealed 66:1-2 allowing expiation",
+        "He stayed away from wives for a month due to oath, fulfilled it precisely (29 days)",
+        "He taught Companions to make expiation rather than remain trapped in harmful oaths",
+        "He strongly condemned false oaths, especially in business"
+      ]
+    }
+  },
+  "fiqh_details": {
+    "schools_positions": {
+      "consensus": "All four madhahib agree on prohibition of swearing by other than Allah, validity of expiation, and obligation to fulfill valid vows",
+      "differences": [
+        "Whether three fasts must be consecutive (Shafi'i, Hanbali yes; Hanafi, Maliki allow separate)",
+        "Amount of food for each poor person (ranges from one mudd to half sa')",
+        "Whether nadhr lajaj (vow in anger) is treated as oath or actual vow",
+        "Details of what constitutes 'clothing' in expiation"
+      ]
+    },
+    "contemporary_applications": {
+      "business_oaths": "Strongly discouraged; modern contract law provides alternatives",
+      "court_testimony": "Islamic courts may require oath; must be truthful",
+      "casual_speech": "Muslims should avoid excessive 'wallahi' in speech",
+      "vows": "Contemporary scholars continue to discourage making vows; dua is better",
+      "expiation": "Feeding ten people: calculate cost of decent meal × 10 and give to poor, or feed them directly"
+    }
+  },
+  "relationship_to_previous_law": {
+    "mosaic_law": {
+      "connection": "Torah prohibits false oaths (Third Commandment: 'Do not take the name of the Lord in vain')",
+      "similarities": "Both emphasize sanctity of oaths and prohibition of falsehood",
+      "differences": "Islam provided detailed expiation mechanism and explicitly restricted oaths to Allah alone"
+    },
+    "universal_principle": "All divine revelations emphasized truthfulness in oaths and honoring commitments"
+  },
+  "theological_significance": {
+    "divine_name": "Oath invokes Allah's name - treating His name lightly or falsely is grave disrespect",
+    "test_of_truthfulness": "Oaths test one's commitment to truth even under pressure",
+    "balance": "Islam balances sanctity of oaths with mercy (expiation option)",
+    "connection_to_tawheed": "Restricting oaths to Allah alone reinforces tawheed - only He is worthy of this magnification"
+  },
+  "practical_guidance": {
+    "avoid_excessive_oaths": "Do not habitually swear in speech; let your word be trustworthy without oaths",
+    "if_you_must_swear": "Swear only by Allah and His names, with firm intention",
+    "if_oath_becomes_harmful": "Make expiation and do what is better",
+    "expiation_priority": "Feed or clothe ten poor people if you can; fast three days only if unable",
+    "vows": "Avoid making vows; instead make dua and do good deeds without binding yourself",
+    "if_vowed": "Fulfill permissible vows; do not fulfill vows to sin or abandon obligation",
+    "in_anger": "Avoid making oaths or vows when angry - wait until calm"
+  },
+  "related_commits": [
+    "testimony-witnesses",
+    "marriage-legislation",
+    "divorce-legislation"
+  ],
+  "branch": "main",
+  "tags": ["muhammad-v1", "fiqh", "ethics", "medinan"],
+  "research_notes": {
+    "confidence": "absolute",
+    "primary_sources": "Explicit Quranic legislation (2:224-225, 5:89, 66:2) and mutawatir hadith",
+    "scholarly_consensus": "Ijma' on fundamentals; minor differences in expiation details",
+    "key_insight": "Islam's oath legislation balances two principles: (1) sanctity of Allah's name requires honoring oaths, (2) mercy and practicality require a way out when oaths become harmful. The expiation mechanism is the ingenious solution.",
+    "practical_importance": "This legislation affects daily life - Muslims should avoid casual oath-taking and understand expiation rules",
+    "modern_relevance": "In age of contracts and legal systems, understanding Islamic oath rules helps navigate testimony, promises, and commitments",
+    "linguistic_note": "Yamin (oath) literally means 'right hand' - from practice of raising right hand or clasping right hands when swearing. Nadhr (vow) means to dedicate/devote."
+  }
+}

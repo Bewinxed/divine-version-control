@@ -1,0 +1,54 @@
+{
+  "id": "71:12",
+  "surah_number": 71,
+  "ayah_number": 12,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَيُمْدِدْكُم بِأَمْوَٰلٍ وَبَنِينَ وَيَجْعَل لَّكُمْ جَنَّـٰتٍ وَيَجْعَل لَّكُمْ أَنْهَـٰرًا",
+    "arabic_simple": "وَيُمْدِدْكُم بِأَمْوَلٍ وَبَنِينَ وَيَجْعَل لَّكُمْ جَنَّـتٍ وَيَجْعَل لَّكُمْ أَنْهَـرًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And give you increase in wealth and children and provide for you gardens and provide for you rivers.",
+    "en_pickthall": "And will help you with wealth and sons, and will assign unto you Gardens and will assign unto you rivers.",
+    "en_yusuf_ali": "\"'Give you increase in wealth and sons; and bestow on you gardens and bestow on you rivers (of flowing water)."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 71,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

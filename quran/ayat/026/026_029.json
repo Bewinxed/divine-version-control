@@ -1,0 +1,54 @@
+{
+  "id": "26:29",
+  "surah_number": 26,
+  "ayah_number": 29,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "قَالَ لَئِنِ ٱتَّخَذْتَ إِلَـٰهًا غَيْرِى لَأَجْعَلَنَّكَ مِنَ ٱلْمَسْجُونِينَ",
+    "arabic_simple": "قَالَ لَئِنِ ٱتَّخَذْتَ إِلَـهًا غَيْرِى لَأَجْعَلَنَّكَ مِنَ ٱلْمَسْجُونِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "[Pharaoh] said, \"If you take a god other than me, I will surely place you among those imprisoned.\"",
+    "en_pickthall": "(Pharaoh) said: If thou choosest a god other than me, I assuredly shall place thee among the prisoners.",
+    "en_yusuf_ali": "(Pharaoh) said: \"If thou dost put forward any god other than me, I will certainly put thee in prison!\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 47,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

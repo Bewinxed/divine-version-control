@@ -1,0 +1,31 @@
+{
+  "id": "riba-prohibition-stage-1",
+  "parent_ids": [
+    "initial-tawheed"
+  ],
+  "branch_id": "main",
+  "title": "Prohibition of Riba (Usury/Interest) - Stage 1",
+  "description": "Initial moral discouragement of riba - revealed in Makkan period, describing that wealth increased through riba does not increase with Allah, unlike charity (zakat) which multiplies with Him. This is a subtle introduction without explicit prohibition, focusing on spiritual worthlessness of usurious wealth.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "ayat_ids": [
+    "30:39"
+  ],
+  "affects": {
+    "topic": "riba_prohibition",
+    "previous_state": "No mention of riba (interest/usury) in Islamic revelation yet",
+    "new_state": "Moral discouragement - riba declared spiritually worthless and does not increase with Allah, unlike charity"
+  },
+  "source_ids": [
+    "quran:30:39"
+  ],
+  "ruling_track_id": "riba-prohibition",
+  "stage_number": 1,
+  "created_at": "2025-12-29T12:30:00Z",
+  "updated_at": "2025-12-29T12:30:00Z",
+  "status": "complete",
+  "research_notes": "Surah Ar-Rum (30) is Makkan, revealed before Hijrah. This verse (30:39) establishes the foundational Islamic principle that riba has no spiritual value, contrasting it with charity. Ibn Kathir: 'Whatever you give to people in the form of riba, so that it may increase in people's wealth, it does not increase with Allah. But what you give in zakat, seeking Allah's pleasure - those are the ones who will get a multiple increase.' This stage plants the seed of riba's undesirability without legal prohibition yet."
+}

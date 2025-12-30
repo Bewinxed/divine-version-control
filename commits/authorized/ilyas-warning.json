@@ -1,0 +1,44 @@
+{
+  "id": "ilyas-warning",
+  "parent_ids": [
+    "sulayman-kingdom"
+  ],
+  "branch_id": "mosaic-law",
+  "title": "Prophet Ilyas Warns Against Baal Worship",
+  "description": "Allah sent Prophet Ilyas (Elijah) to the people of Bani Israel who had fallen into worshipping Baal - a false deity. Ilyas called them back to the worship of Allah alone, reminding them of the Rabb (Lord) of their forefathers. He warned them to abandon their idolatry and return to pure monotheism. The Quran mentions him among the righteous messengers and counts him among those who were guided. Most of his people rejected his message and persisted in their false worship, except for a sincere minority who remained faithful.",
+  "authorized": true,
+  "change_type": "confirmation",
+  "category": "aqeedah",
+  "prophet": "Ilyas",
+  "revelation_source": "torah_original",
+  "confirms": {
+    "commit_id": "initial-tawheed",
+    "notes": "Ilyas reaffirmed pure tawheed and called his people away from shirk (associating partners with Allah)"
+  },
+  "affects": {
+    "topic": "monotheism_restoration",
+    "previous_state": "Bani Israel had fallen into Baal worship (shirk)",
+    "new_state": "Ilyas called them back to worshipping Allah alone, the Lord of their fathers"
+  },
+  "source_ids": [
+    "quran:37:123-132",
+    "quran:6:85"
+  ],
+  "created_at": "2025-12-29T16:15:00Z",
+  "updated_at": "2025-12-29T16:15:00Z",
+  "status": "complete",
+  "research_notes": "Quran 37:123-132 - 'And indeed, Ilyas was from among the messengers, When he said to his people, \"Will you not fear Allah? Do you call upon Baal and leave the best of creators - Allah, your Lord and the Lord of your first forefathers?\" But they denied him, so indeed, they will be brought [for punishment], Except the chosen servants of Allah. And We left for him [favorable mention] among later generations: \"Peace upon Ilyas.\" Indeed, We thus reward the doers of good. Indeed, he was of Our believing servants.'\n\nQuran 6:85 - 'And Zakariyya and Yahya and Isa and Ilyas - and all were of the righteous.'\n\nThe name 'Baal' means 'lord' or 'master' in Semitic languages and was a common deity worshipped by Canaanites and adopted by some Israelites during periods of spiritual decline. Ilyas's mission was to restore pure monotheism.\n\nHistorical context: This occurred during a period when the northern kingdom of Israel had syncretized worship of Allah with pagan practices, particularly the worship of Baal promoted by rulers influenced by neighboring nations.\n\nIslamic perspective: Ilyas is honored as a prophet who stood firm against idolatry, even when his people largely rejected him. His story is a reminder that prophets were often sent to call people back to tawheed when they strayed.",
+  "ayat_ids": [
+    "6:85",
+    "37:123",
+    "37:124",
+    "37:125",
+    "37:126",
+    "37:127",
+    "37:128",
+    "37:129",
+    "37:130",
+    "37:131",
+    "37:132"
+  ]
+}

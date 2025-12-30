@@ -1,0 +1,54 @@
+{
+  "id": "43:69",
+  "surah_number": 43,
+  "ayah_number": 69,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "ٱلَّذِينَ ءَامَنُوا۟ بِـَٔايَـٰتِنَا وَكَانُوا۟ مُسْلِمِينَ",
+    "arabic_simple": "ٱلَّذِينَ ءَامَنُوا۟ بِـَٔايَـتِنَا وَكَانُوا۟ مُسْلِمِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "[You] who believed in Our verses and were Muslims.",
+    "en_pickthall": "(Ye) who believed Our revelations and were self-surrendered,",
+    "en_yusuf_ali": "(Being) those who have believed in Our Signs and bowed (their wills to Ours) in Islam."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 63,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

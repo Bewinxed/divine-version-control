@@ -1,0 +1,54 @@
+{
+  "id": "7:4",
+  "surah_number": 7,
+  "ayah_number": 4,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَكَم مِّن قَرْيَةٍ أَهْلَكْنَـٰهَا فَجَآءَهَا بَأْسُنَا بَيَـٰتًا أَوْ هُمْ قَآئِلُونَ",
+    "arabic_simple": "وَكَم مِّن قَرْيَةٍ أَهْلَكْنَـهَا فَجَآءَهَا بَأْسُنَا بَيَـتًا أَوْ هُمْ قَآئِلُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And how many cities have We destroyed, and Our punishment came to them at night or while they were sleeping at noon.",
+    "en_pickthall": "How many a township have We destroyed! As a raid by night, or while they slept at noon, Our terror came unto them.",
+    "en_yusuf_ali": "How many towns have We destroyed (for their sins)? Our punishment took them on a sudden by night or while they slept for their afternoon rest."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 39,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

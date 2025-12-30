@@ -1,0 +1,54 @@
+{
+  "id": "17:91",
+  "surah_number": 17,
+  "ayah_number": 91,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "أَوْ تَكُونَ لَكَ جَنَّةٌ مِّن نَّخِيلٍ وَعِنَبٍ فَتُفَجِّرَ ٱلْأَنْهَـٰرَ خِلَـٰلَهَا تَفْجِيرًا",
+    "arabic_simple": "أَوْ تَكُونَ لَكَ جَنَّةٌ مِّن نَّخِيلٍ وَعِنَبٍ فَتُفَجِّرَ ٱلْأَنْهَـرَ خِلَـلَهَا تَفْجِيرًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Or [until] you have a garden of palm trees and grapes and make rivers gush forth within them in force [and abundance]",
+    "en_pickthall": "Or thou have a garden of date-palms and grapes, and cause rivers to gush forth therein abundantly;",
+    "en_yusuf_ali": "\"Or (until) thou have a garden of date trees and vines, and cause rivers to gush forth in their midst, carrying abundant water;"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 50,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

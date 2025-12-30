@@ -1,0 +1,54 @@
+{
+  "id": "75:6",
+  "surah_number": 75,
+  "ayah_number": 6,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "يَسْـَٔلُ أَيَّانَ يَوْمُ ٱلْقِيَـٰمَةِ",
+    "arabic_simple": "يَسْـَٔلُ أَيَّانَ يَوْمُ ٱلْقِيَـمَةِ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "He asks, \"When is the Day of Resurrection?\"",
+    "en_pickthall": "He asketh: When will be this Day of Resurrection?",
+    "en_yusuf_ali": "He questions: \"When is the Day of Resurrection?\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 31,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "2:1",
+  "surah_number": 2,
+  "ayah_number": 1,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": " الٓمٓ",
+    "arabic_simple": " الٓمٓ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Alif, Lām, Meem.",
+    "en_pickthall": "Alif. Lam. Mim.",
+    "en_yusuf_ali": "A. L. M."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 87,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "These are called huruf muqatta'at (disconnected letters) - the names of letters of the Arabic alphabet that occur at the beginning of several surahs of the Qur'an. At the time of the Qur'anic revelation the use of such letters was a well-known literary device, used by both poets and orators. The scholars said, 'There is no doubt that Allah did not reveal these letters for jest and play.' Some ignorant people said that some of the Qur'an does not mean anything (meaning, such as these letters) thus committing a major mistake. On the contrary, these letters carry a specific meaning. If we find an authentic narration leading to the Prophet that explains these letters, we will embrace the Prophet's statement. Otherwise, we will stop where we were made to stop and will proclaim, 'We believe in it; all of it (clear and unclear verses) is from our Lord' (3:7). The wisdom behind mentioning these letters in the beginning of the Surahs, regardless of the exact meanings of these letters, is that they testify to the miracle of the Qur'an. Indeed, the servants are unable to produce something like the Qur'an, although it is comprised of the same letters with which they speak to each other. If one removes the repetitive letters, then the number of letters mentioned at the beginning of the Surahs is fourteen: Alif, Lam, Mim, Sad, Ra, Kaf, Ha, Ya, 'Ayn, Ta, Sin, Ha, Qaf, Nun."
+      },
+      "linguistic_notes": "Alif Lam Mim (الم) are three disconnected Arabic letters. These are called huruf muqatta'at. Alif is the first letter of the Arabic alphabet, Lam is the 23rd, and Mim is the 24th. Various scholars have proposed different meanings: some say they represent names of Allah, others say they are oaths, still others say only Allah knows their true meaning. The consensus is that they serve as a challenge to humanity - the Quran is composed of the same letters you use, yet you cannot produce anything like it.",
+      "key_terms": [
+        {
+          "arabic": "حروف مقطعات",
+          "transliteration": "Huruf Muqatta'at",
+          "meaning": "Disconnected letters - mysterious letters at the beginning of certain surahs whose exact meaning is known only to Allah"
+        },
+        {
+          "arabic": "الم",
+          "transliteration": "Alif Lam Mim",
+          "meaning": "Three Arabic letters whose specific meaning is debated among scholars"
+        }
+      ],
+      "themes": ["quran_miracle", "divine_mystery", "challenge_to_humanity"],
+      "related_ayat": ["2:2", "3:1", "29:1", "30:1", "31:1", "32:1"],
+      "scholarly_notes": "The muqatta'at appear at the beginning of 29 surahs in the Quran. Alif Lam Mim specifically appears at the start of 6 surahs: Al-Baqarah, Al-Imran, Al-Ankabut, Ar-Rum, Luqman, and As-Sajdah. These letters serve multiple purposes: (1) They draw attention to the miraculous nature of the Quran, (2) They demonstrate that although the Quran uses ordinary Arabic letters, humans cannot replicate it, (3) They represent part of the mutashabihat (ambiguous verses) that test faith - believers accept them even without knowing their exact meaning. The scholars of tafsir take the position of tafwid - delegating knowledge of their precise meaning to Allah while affirming they have purpose and wisdom.",
+      "source_ids": ["tafsir:ibn_kathir:2:1"]
+    },
+    "core": {
+      "summary": "The opening disconnected letters (Alif Lam Mim) that begin Surah Al-Baqarah, representing one of the Quranic mysteries known fully only to Allah.",
+      "category": "quran_structure",
+      "themes": ["quran_miracle", "divine_mystery"],
+      "key_message": "These mysterious letters demonstrate the miraculous nature of the Quran - it uses ordinary Arabic letters yet remains inimitable, challenging humanity to produce anything like it."
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": ["2:2", "3:1", "29:1", "30:1", "31:1", "32:1"],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T12:30:00Z",
+  "status": "complete"
+}

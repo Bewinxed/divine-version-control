@@ -1,0 +1,54 @@
+{
+  "id": "23:40",
+  "surah_number": 23,
+  "ayah_number": 40,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "قَالَ عَمَّا قَلِيلٍ لَّيُصْبِحُنَّ نَـٰدِمِينَ",
+    "arabic_simple": "قَالَ عَمَّا قَلِيلٍ لَّيُصْبِحُنَّ نَـدِمِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "[Allāh] said, \"After a little, they will surely become regretful.\"",
+    "en_pickthall": "He said: In a little while they surely will become repentant.",
+    "en_yusuf_ali": "(Allah) said: \"In but a little while, they are sure to be sorry!\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 74,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

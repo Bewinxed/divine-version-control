@@ -1,0 +1,54 @@
+{
+  "id": "25:43",
+  "surah_number": 25,
+  "ayah_number": 43,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "أَرَءَيْتَ مَنِ ٱتَّخَذَ إِلَـٰهَهُۥ هَوَىٰهُ أَفَأَنتَ تَكُونُ عَلَيْهِ وَكِيلًا",
+    "arabic_simple": "أَرَءَيْتَ مَنِ ٱتَّخَذَ إِلَـهَهُ هَوَىهُ أَفَأَنتَ تَكُونُ عَلَيْهِ وَكِيلًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Have you seen the one who takes as his god his own desire? Then would you be responsible for him?",
+    "en_pickthall": "Hast thou seen him who chooseth for his god his own lust? Wouldst thou then be guardian over him?",
+    "en_yusuf_ali": "Seest thou such a one as taketh for his god his own passion (or impulse)? Couldst thou be a disposer of affairs for him?"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 42,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

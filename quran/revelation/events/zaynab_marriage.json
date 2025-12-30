@@ -1,0 +1,120 @@
+{
+  "id": "rev-zaynab-marriage",
+  "ayah_ids": ["33:37", "33:38"],
+
+  "event": "Marriage of the Prophet to Zaynab bint Jahsh",
+  "event_arabic": "زواج النبي من زينب بنت جحش",
+
+  "date": {
+    "hijri": "5 AH, Dhul Qa'dah",
+    "gregorian": "March 627 CE",
+    "precision": "month_known"
+  },
+
+  "location": "Madinah",
+
+  "context": "Zaynab bint Jahsh was initially married to Zayd ibn Harithah, the Prophet's adopted son and freed slave. The marriage was arranged by the Prophet to break down pre-Islamic social barriers between classes. However, the marriage faced difficulties and eventually Zayd divorced Zaynab. After her waiting period (iddah), Allah commanded the Prophet to marry Zaynab. This marriage served a crucial legislative purpose: to abolish the pre-Islamic practice that treated adopted sons as biological sons, particularly regarding marriage prohibitions. In pre-Islamic Arabia, it was considered incestuous for a man to marry his adopted son's former wife. This divine command and the Prophet's compliance shattered that false belief and established the correct Islamic ruling on adoption.",
+
+  "triggered_by": "Divine command to abolish the practice of treating adopted sons as biological sons in terms of marriage restrictions",
+
+  "key_figures": [
+    "Prophet Muhammad (peace be upon him)",
+    "Zaynab bint Jahsh (RA) - cousin of the Prophet, daughter of Jahsh",
+    "Zayd ibn Harithah (RA) - freed slave and adopted son of the Prophet, Zaynab's former husband",
+    "Hypocrites who criticized the marriage"
+  ],
+
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 1428b",
+      "collection": "The Book of Marriage",
+      "url": "https://sunnah.com/muslim:1428b",
+      "text": "When the waiting period of Zaynab was over, Allah's Messenger said to Zayd to make a mention to her about him. Zayd went on until he came to her and she was fermenting her flour. He said: 'As I saw her I felt in my heart an idea of her greatness so much so that I could not see towards her simply for the fact that Allah's Messenger had made a mention of her. So I turned my back towards her, and I turned upon my heels, and said: Zaynab, Allah's Messenger has sent me with a message to you.' She said: 'I do not do anything until I solicit the will of my Lord.'"
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari - Tafsir of 33:37",
+      "text": "The verse 'But you did hide in your mind that which Allah was about to make manifest' (33:37) was revealed concerning Zaynab bint Jahsh and Zayd bin Haritha."
+    },
+    {
+      "type": "hadith",
+      "reference": "Authentic narration",
+      "text": "Zaynab used to boast to the wives of the Prophet: 'Your families married you (to him) while Allah married me (to him) from above the Seven Heavens.'"
+    },
+    {
+      "type": "quran",
+      "reference": "33:37-38",
+      "text": "The verses commanding the marriage and establishing the ruling on adoption."
+    },
+    {
+      "type": "tafsir",
+      "reference": "Tafsir Ibn Kathir",
+      "url": "https://quran.com/en/33:37/tafsirs/en-tafisr-ibn-kathir",
+      "text": "Explains the context and legislative purpose of the marriage."
+    }
+  ],
+
+  "quranic_verses": {
+    "33:37": "And [remember, O Muhammad], when you said to the one on whom Allah bestowed favor and you bestowed favor, 'Keep your wife and fear Allah,' while you concealed within yourself that which Allah is to disclose. And you feared the people, while Allah has more right that you fear Him. So when Zayd had no longer any need for her, We married her to you in order that there not be upon the believers any discomfort concerning the wives of their adopted sons when they no longer have need of them. And ever is the command of Allah accomplished.",
+    "33:38": "There is not to be upon the Prophet any discomfort concerning that which Allah has imposed upon him. [This is] the established way of Allah with those [prophets] who have passed on before - and ever is the command of Allah a destiny decreed."
+  },
+
+  "revelation_circumstances": {
+    "reason_for_initial_marriage": "The Prophet arranged the marriage between his cousin Zaynab (from a noble Qurayshi family) and his freed slave Zayd to break down class barriers in the new Islamic society.",
+    "marriage_difficulties": "Despite the noble intention, the marriage faced incompatibility issues. Zaynab's noble lineage and Zayd's former slave status created social tensions that the couple could not overcome.",
+    "divine_intervention": "Allah informed the Prophet that he would eventually marry Zaynab after Zayd divorced her, but the Prophet hesitated due to fear of public criticism.",
+    "marriage_arrangement": "Unlike the Prophet's other marriages which were arranged by families, this marriage was arranged directly by Allah, as stated in the verse 'We married her to you.'"
+  },
+
+  "misconceptions_addressed": {
+    "fabricated_story": "Some orientalists and critics have spread a fabricated story that the Prophet saw Zaynab and was attracted to her beauty, leading to problems in her marriage with Zayd. This story has NO authentic chain of narration.",
+    "scholarly_refutation": "Muslim scholars have unanimously rejected this fabrication due to: (1) Complete absence from any authentic hadith, (2) Lack of any chain of narration, (3) First recording 300+ years after the event, (4) Contradiction with the Prophet's character and the Quranic context.",
+    "authentic_context": "The Prophet himself arranged the initial marriage between Zaynab and Zayd. The subsequent marriage to Zaynab was by divine command for a legislative purpose, not personal desire."
+  },
+
+  "legal_rulings_established": [
+    "Adopted children (in Islamic law) do not have the same status as biological children regarding lineage",
+    "It is permissible to marry the former wife of one's adopted son after divorce and completion of waiting period",
+    "Adoption does not create blood relationships or mahram status",
+    "The practice of calling adopted sons by the adoptive father's name was abolished",
+    "Adopted children should be called by their biological father's names"
+  ],
+
+  "social_reform": {
+    "pre_islamic_practice": "Adopted sons were considered exactly like biological sons in all aspects including inheritance, lineage, and marriage restrictions.",
+    "islamic_ruling": "While Islam encourages caring for orphans and adopted children, it establishes that adoption does not create biological kinship. Adopted children retain their biological family names and different inheritance/marriage rules apply.",
+    "prophetic_example": "The Prophet's marriage demonstrated this ruling practically, removing any doubt or hesitation among believers about this issue."
+  },
+
+  "significance": [
+    "Abolished a major pre-Islamic custom regarding adoption",
+    "Established clear Islamic rulings on adoption and family relationships",
+    "Demonstrated that prophetic actions, even personal ones, can carry legislative purposes",
+    "Showed that social reform sometimes requires prophetic example to be accepted",
+    "Zaynab's special status as the only wife whose marriage was arranged by Allah in the Quran",
+    "Taught the lesson of fearing Allah over fearing people's criticism"
+  ],
+
+  "zaynab_virtues": {
+    "piety": "Known for her intense worship and God-consciousness",
+    "generosity": "The Prophet said she had 'the longest hand' meaning she was most generous in charity among his wives",
+    "pride_in_marriage": "She would say to co-wives that their families married them while Allah married her from above the seven heavens",
+    "character": "Despite initial reluctance to marry Zayd due to social status difference, she obeyed when it was presented as the Prophet's wish"
+  },
+
+  "scholarly_notes": "This marriage is one of the most misunderstood events in the Prophet's life due to fabricated stories spread without authentic chains. Classical scholars like Ibn Kathir, al-Qurtubi, and modern scholars have thoroughly refuted the false narratives. The authentic context shows this was purely a legislative marriage by divine command to establish important Islamic rulings on adoption. The Quran's direct mention of this marriage (unlike the Prophet's other marriages) indicates its exceptional legislative significance.",
+
+  "lessons": [
+    "Islamic law takes precedence over cultural customs and social norms",
+    "Breaking down class and social barriers in society",
+    "Importance of following divine commands even when socially difficult",
+    "Adoption should not obscure true lineage and family relationships",
+    "Caring for orphans and adopted children while maintaining proper Islamic guidelines",
+    "Prophets are human and have natural concerns, but ultimately submit to Allah's commands"
+  ],
+
+  "hypocrites_response": "Hypocrites and enemies of Islam used this marriage to criticize the Prophet, which prompted Allah to respond in verses 33:38-39 defending the Prophet and stating there is no blame on him for following Allah's command.",
+
+  "created_at": "2025-12-29T00:00:00Z"
+}

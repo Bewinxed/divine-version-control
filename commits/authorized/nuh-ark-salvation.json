@@ -1,0 +1,59 @@
+{
+  "id": "nuh-ark-salvation",
+  "parent_ids": [
+    "nuh-preaching"
+  ],
+  "branch_id": "nuh-law",
+  "title": "The Ark and the Great Flood - Divine Judgment",
+  "description": "After 950 years of preaching with minimal acceptance, Allah commanded Nuh to build an Ark (السفينة - as-safeenah) under divine instruction. The disbelievers mocked him as he built it far from water. Allah revealed to him that no more of his people would believe (Quran 11:36). Nuh was commanded to load pairs of every species, his family (except those destined to disbelieve), and the believers. The great flood came as divine punishment for the persistent rejection of tawheed. The waters rose, covering even the mountains. Nuh's own son refused to board and drowned despite his father's plea. The Ark landed on Mount Judi. This event represents Allah's pattern: saving the believers and destroying the persistent rejecters. It established the principle that lineage does not save one - only faith and obedience.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "narrative",
+  "prophet": "Nuh",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "divine_judgment_pattern",
+    "previous_state": "No precedent of mass destruction for rejection",
+    "new_state": "Established pattern: prolonged warning, then decisive judgment, salvation for believers"
+  },
+  "source_ids": [
+    "quran:11:36-48",
+    "quran:23:27",
+    "quran:54:9-15",
+    "quran:7:64",
+    "quran:21:76-77",
+    "quran:29:15",
+    "quran:69:11-12"
+  ],
+  "created_at": "2025-12-29T14:30:00Z",
+  "updated_at": "2025-12-29T14:30:00Z",
+  "status": "complete",
+  "research_notes": "Quran 11:37 - 'Construct the Ark under Our Eyes and Our inspiration and do not address Me concerning those who have wronged; indeed, they are to be drowned.' Quran 11:40 - 'Load in it of every kind two mates and your family, except those about whom the word has preceded, and whoever has believed.' Quran 11:42-43 describes Nuh calling his son to board, but the son refused saying 'I will take refuge on a mountain.' Allah responded: 'There is no protector today from the decree of Allah, except for whom He gives mercy.' The son drowned. Quran 11:44 - 'The Ark came to rest on Judi.' Quran 54:13-14 - 'We carried him on a [construction of] planks and nails, sailing under Our observation as reward for he who had been denied.' This establishes that faith, not lineage, determines salvation.",
+  "ayat_ids": [
+    "11:36",
+    "11:37",
+    "11:38",
+    "11:39",
+    "11:40",
+    "11:41",
+    "11:42",
+    "11:43",
+    "11:44",
+    "11:45",
+    "11:46",
+    "11:47",
+    "11:48",
+    "23:27",
+    "54:9",
+    "54:10",
+    "54:11",
+    "54:12",
+    "54:13",
+    "54:14",
+    "54:15",
+    "7:64",
+    "29:15",
+    "69:11",
+    "69:12"
+  ]
+}

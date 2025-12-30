@@ -1,0 +1,35 @@
+{
+  "id": "textual-alterations-torah",
+  "parent_ids": ["prophet-slander"],
+  "branch_id": "judaism-tahreef",
+
+  "title": "TAHREEF: Textual Alterations to Torah",
+  "description": "The physical alteration, addition, and removal of words from the original Torah revealed to Musa. The Quran explicitly condemns this: 'Do you covet that they would believe for you while a party of them used to hear the words of Allah and then distort it after they had understood it, while they knew?' (2:75). 'They distort words from their proper places and have forgotten a portion of what they were reminded' (5:13). 'Among the Jews are those who distort words from their proper places' (4:46). This includes changing descriptions of the coming prophet, altering legal rulings, and adding narratives that slander the prophets. Examples include removal of clear prophecies of Muhammad, alterations to laws, and insertion of blasphemous stories about prophets committing major sins. The Quran confirms that the original Torah contained truth and guidance, but it was corrupted by human hands.",
+
+  "authorized": false,
+  "change_type": "tahreef",
+  "category": "narrative",
+
+  "tahreef_type": "tahreef_lafzi",
+  "human_source": "Scribes and religious authorities over centuries",
+  "approximate_date": "Post-exilic period onwards (~500 BCE - ongoing)",
+
+  "affects": {
+    "topic": "scripture_preservation",
+    "previous_state": "(Original) Torah as revealed to Musa contained pure guidance, prophecies, and law",
+    "new_state": "(Tahreef) Torah text altered - words changed, passages added/removed, prophecies edited"
+  },
+
+  "source_ids": [
+    "quran:2:75",
+    "quran:2:79",
+    "quran:4:46",
+    "quran:5:13",
+    "quran:5:41"
+  ],
+
+  "created_at": "2025-12-29T10:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:79 - 'Woe to those who write the scripture with their own hands, then say: This is from Allah, in order to exchange it for a small price.' This is tahreef lafzi (textual corruption) - physical changing of words. Distinguished from tahreef manawi (meaning corruption). Quran 5:13 lists two forms: yuharrifuna (they distort words) and nasu (they forgot/abandoned a portion). The original Torah (Tawrat) was true revelation, but what remains has been altered. Quran 3:3 confirms Allah sent down the Torah and Injeel 'before, as guidance for the people' - past tense, affirming the original. Quran 5:43 - 'How do they come to you for judgment while they have the Torah, in which is the judgment of Allah? Then they turn away after that.' Even corrupted, remnants of truth remain."
+}

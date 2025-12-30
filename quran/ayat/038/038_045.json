@@ -1,0 +1,54 @@
+{
+  "id": "38:45",
+  "surah_number": 38,
+  "ayah_number": 45,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَٱذْكُرْ عِبَـٰدَنَآ إِبْرَٰهِيمَ وَإِسْحَـٰقَ وَيَعْقُوبَ أُو۟لِى ٱلْأَيْدِى وَٱلْأَبْصَـٰرِ",
+    "arabic_simple": "وَٱذْكُرْ عِبَـدَنَآ إِبْرَهِيمَ وَإِسْحَـقَ وَيَعْقُوبَ أُو۟لِى ٱلْأَيْدِى وَٱلْأَبْصَـرِ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And remember Our servants, Abraham, Isaac and Jacob - those of strength and [religious] vision.",
+    "en_pickthall": "And make mention of Our bondmen, Abraham, Isaac and Jacob, men of parts and vision.",
+    "en_yusuf_ali": "And commemorate Our Servants Abraham, Isaac, and Jacob, possessors of Power and Vision."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 38,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

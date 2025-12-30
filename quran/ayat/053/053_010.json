@@ -1,0 +1,54 @@
+{
+  "id": "53:10",
+  "surah_number": 53,
+  "ayah_number": 10,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَأَوْحَىٰٓ إِلَىٰ عَبْدِهِۦ مَآ أَوْحَىٰ",
+    "arabic_simple": "فَأَوْحَىٓ إِلَى عَبْدِهِۦ مَآ أَوْحَى",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And he revealed to His Servant what he revealed [i.e., conveyed].",
+    "en_pickthall": "And He revealed unto His slave that which He revealed.",
+    "en_yusuf_ali": "So did (Allah) convey the inspiration to His Servant- (conveyed) what He (meant) to convey."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 23,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

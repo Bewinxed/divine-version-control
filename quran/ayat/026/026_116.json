@@ -1,0 +1,54 @@
+{
+  "id": "26:116",
+  "surah_number": 26,
+  "ayah_number": 116,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "قَالُوا۟ لَئِن لَّمْ تَنتَهِ يَـٰنُوحُ لَتَكُونَنَّ مِنَ ٱلْمَرْجُومِينَ",
+    "arabic_simple": "قَالُوا۟ لَئِن لَّمْ تَنتَهِ يَـنُوحُ لَتَكُونَنَّ مِنَ ٱلْمَرْجُومِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "They said, \"If you do not desist, O Noah, you will surely be of those who are stoned.\"",
+    "en_pickthall": "They said: If thou cease not, O Noah, thou wilt surely be among those stoned (to death).",
+    "en_yusuf_ali": "They said: \"If thou desist not, O Noah! thou shalt be stoned (to death).\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 47,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

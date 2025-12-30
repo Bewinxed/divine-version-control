@@ -1,24 +1,21 @@
 {
   "id": "sabbath",
-  "parent_ids": ["ten-commandments"],
+  "parent_ids": [
+    "ten-commandments"
+  ],
   "branch_id": "mosaic-law",
-
   "title": "Institution of the Sabbath",
   "description": "Allah commanded Bani Israel to observe the Sabbath (Saturday/Sabt) as a sacred day of rest. Work was strictly prohibited as a test of obedience. Some among Bani Israel violated this commandment, and Allah punished them - the famous story of those who were transformed for fishing on the Sabbath (Quran 7:163-166). The Sabbath was specific to Bani Israel, later superseded by Friday (Jumu'ah) for the Muslim ummah.",
-
   "authorized": true,
   "change_type": "addition",
   "category": "worship",
-
   "prophet": "Musa",
   "revelation_source": "torah_original",
-
   "affects": {
     "topic": "weekly_worship",
     "previous_state": "No designated weekly rest day",
     "new_state": "Saturday is sacred rest day for Bani Israel, work prohibited"
   },
-
   "source_ids": [
     "quran:2:65",
     "quran:4:47",
@@ -26,9 +23,14 @@
     "quran:7:163",
     "quran:16:124"
   ],
-
   "created_at": "2024-01-15T10:00:00Z",
-  "updated_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2025-12-29T09:52:00.042604",
   "status": "complete",
-  "research_notes": "The Sabbath was a specific test for Bani Israel. Quran 16:124 indicates it was appointed for those who differed about it. Muslims have Friday instead (Quran 62:9)."
+  "research_notes": "The Sabbath was a specific test for Bani Israel. Quran 16:124 indicates it was appointed for those who differed about it. Muslims have Friday instead (Quran 62:9).",
+  "ayat_ids": [
+    "2:65",
+    "4:47",
+    "4:154",
+    "16:124"
+  ]
 }

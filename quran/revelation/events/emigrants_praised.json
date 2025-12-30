@@ -1,0 +1,165 @@
+{
+  "id": "rev-muhajirun-praised",
+  "title": "Quranic Verses Praising the Muhajirun (Emigrants)",
+  "description": "Verses revealed in praise of the Muhajirun - those who emigrated from Makkah to Madinah for the sake of Allah, leaving behind their homes, wealth, and families.",
+
+  "muhajirun": {
+    "name": "Al-Muhajirun",
+    "name_arabic": "المهاجرون",
+    "definition": "The emigrants - Muslims who left Makkah and migrated to Madinah to preserve their faith",
+    "significance": "They sacrificed their homes, wealth, property, and families for Islam. They arrived in Madinah with nothing and were supported by the Ansar."
+  },
+
+  "revelation_events": [
+    {
+      "event_id": "muhajirun-in-hashr",
+      "ayah_ids": ["59:8-9"],
+
+      "event": "The Poor Emigrants",
+      "event_arabic": "الفقراء المهاجرين",
+
+      "date": {
+        "hijri": "4 AH (after expulsion of Banu Nadir)",
+        "precision": "year_known"
+      },
+
+      "context": "Surah Al-Hashr was revealed after the expulsion of Banu Nadir. The verses praise the Muhajirun who had been driven from their homes and possessions, describing their sincerity and truthfulness.",
+
+      "ayah_text": {
+        "arabic": "لِلْفُقَرَآءِ ٱلْمُهَٰجِرِينَ ٱلَّذِينَ أُخْرِجُوا۟ مِن دِيَٰرِهِمْ وَأَمْوَٰلِهِمْ يَبْتَغُونَ فَضْلًۭا مِّنَ ٱللَّهِ وَرِضْوَٰنًۭا وَيَنصُرُونَ ٱللَّهَ وَرَسُولَهُۥٓ ۚ أُو۟لَٰٓئِكَ هُمُ ٱلصَّٰدِقُونَ",
+        "transliteration": "Lilfuqara-i almuhajireena allatheena okhrijoo min diyarihim waamwalihim yabtaghoona fadlan mina Allahi waridwanan wayansuroona Allaha warasoolahu ola-ika humu alssadiqoona",
+        "translation_sahih": "For the poor emigrants who were expelled from their homes and their properties, seeking bounty from Allah and [His] approval and supporting Allah and His Messenger, [there is also a share]. Those are the truthful."
+      },
+
+      "key_figures": ["The Muhajirun collectively"],
+
+      "sources": [
+        {
+          "type": "tafsir",
+          "reference": "Tafsir Ibn Kathir - Surah Al-Hashr 59:8",
+          "text": "'Such are indeed the truthful' refers to those who were truthful in statement and deed, and they are the chiefs of the Muhajirin.",
+          "url": "https://quran.com/59:8/tafsirs"
+        }
+      ],
+
+      "significance": "Allah testifies to their truthfulness (as-sadiqun), the highest praise. They left everything for Allah's sake and supported His religion.",
+
+      "scholarly_notes": "The verse emphasizes that they were expelled (ukhriju) - they didn't leave willingly for worldly gain but were forced out because of their faith. Yet they sought only Allah's favor and pleasure."
+    },
+
+    {
+      "event_id": "muhajirun-in-anfal",
+      "ayah_ids": ["8:72-75"],
+
+      "event": "Those Who Emigrated and Fought",
+      "event_arabic": "الذين آمنوا وهاجروا وجاهدوا",
+
+      "date": {
+        "hijri": "2 AH (after Badr)",
+        "precision": "year_known"
+      },
+
+      "context": "Revealed after the Battle of Badr, these verses distinguish between different categories of believers based on their emigration and fighting in Allah's cause.",
+
+      "ayah_text": {
+        "arabic": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَهَاجَرُوا۟ وَجَٰهَدُوا۟ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ فِى سَبِيلِ ٱللَّهِ وَٱلَّذِينَ ءَاوَوا۟ وَّنَصَرُوٓا۟ أُو۟لَٰٓئِكَ بَعْضُهُمْ أَوْلِيَآءُ بَعْضٍۢ",
+        "transliteration": "Inna allatheena amanoo wahajaroo wajahadoo bi-amwalihim waanfusihim fee sabeeli Allahi waallatheena awaw wanasaroo ola-ika baAAduhum awliyao baAAdin",
+        "translation_sahih": "Indeed, those who have believed and emigrated and fought with their wealth and lives in the cause of Allah and those who gave shelter and aided - they are allies of one another."
+      },
+
+      "key_figures": ["Muhajirun who fought at Badr", "Ansar who supported them"],
+
+      "sources": [
+        {
+          "type": "tafsir",
+          "reference": "Tafsir Ibn Kathir - Surah Al-Anfal 8:72",
+          "url": "https://quran.com/al-anfal/72/tafsirs"
+        }
+      ],
+
+      "significance": "Establishes the bond of allegiance (walaya) between Muhajirun and Ansar based on faith, emigration, and jihad.",
+
+      "scholarly_notes": "The verse links three actions: believing, emigrating, and fighting with wealth and lives. These Ayat indicate that the Muhajirin are better in grade than the Ansar, and there is a consensus on this ruling among the scholars."
+    },
+
+    {
+      "event_id": "first-muhajirun",
+      "ayah_ids": ["9:100"],
+
+      "event": "The First and Foremost",
+      "event_arabic": "السابقون الأولون",
+
+      "date": {
+        "hijri": "9 AH",
+        "precision": "year_known"
+      },
+
+      "context": "One of the final revelations, praising the first and foremost among the Muhajirun and Ansar.",
+
+      "ayah_text": {
+        "arabic": "وَٱلسَّٰبِقُونَ ٱلْأَوَّلُونَ مِنَ ٱلْمُهَٰجِرِينَ وَٱلْأَنصَارِ وَٱلَّذِينَ ٱتَّبَعُوهُم بِإِحْسَٰنٍۢ رَّضِىَ ٱللَّهُ عَنْهُمْ وَرَضُوا۟ عَنْهُ وَأَعَدَّ لَهُمْ جَنَّٰتٍۢ تَجْرِى تَحْتَهَا ٱلْأَنْهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدًۭا ۚ ذَٰلِكَ ٱلْفَوْزُ ٱلْعَظِيمُ",
+        "transliteration": "Waalssabiqoona al-awwaloona mina almuhajireena waal-ansari waallatheena ittabaAAoohum bi-ihsanin radiya Allahu AAanhum waradoo AAanhu waaAAadda lahum jannatin tajree tahtaha al-anharu khalideena feeha abadan thalika alfawzu alAAatheemu",
+        "translation_sahih": "And the first forerunners [in the faith] among the Muhajireen and the Ansar and those who followed them with good conduct - Allah is well pleased with them and they are well pleased with Him. And He has prepared for them gardens beneath which rivers flow, wherein they will abide forever. That is the great attainment."
+      },
+
+      "key_figures": ["The first/foremost Muhajirun", "The first/foremost Ansar"],
+
+      "sources": [
+        {
+          "type": "tafsir",
+          "reference": "Tafsir Ibn Kathir - Surah At-Tawbah 9:100",
+          "text": "Allah, the Most Great, stated that He is pleased foremost with the Muhajirin, the Ansar and those who followed their lead with excellence.",
+          "url": "https://quran.com/9:100/tafsirs"
+        }
+      ],
+
+      "significance": "Allah declares He is pleased with them and they are pleased with Him - the highest state of mutual satisfaction. This is an eternal declaration of Allah's pleasure with the first Muhajirun.",
+
+      "scholarly_notes": "Scholars differ on who exactly are 'the first forerunners.' Some say those who prayed toward both qiblahs (Jerusalem then Makkah), some say those at Badr, some say those at Bay'at ar-Ridwan (Hudaybiyyah). All agree the earliest Muhajirun are definitely included."
+    },
+
+    {
+      "event_id": "muhajirun-spending-before-conquest",
+      "ayah_ids": ["57:10"],
+
+      "event": "Those Who Spent Before the Conquest",
+      "event_arabic": "الذين أنفقوا من قبل الفتح",
+
+      "context": "This verse distinguishes between those who spent and fought before the conquest of Makkah versus those who did so after, with the former having a higher rank.",
+
+      "ayah_text": {
+        "arabic": "وَمَا لَكُمْ أَلَّا تُنفِقُوا۟ فِى سَبِيلِ ٱللَّهِ وَلِلَّهِ مِيرَٰثُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ لَا يَسْتَوِى مِنكُم مَّنْ أَنفَقَ مِن قَبْلِ ٱلْفَتْحِ وَقَٰتَلَ ۚ أُو۟لَٰٓئِكَ أَعْظَمُ دَرَجَةًۭ مِّنَ ٱلَّذِينَ أَنفَقُوا۟ مِنۢ بَعْدُ وَقَٰتَلُوا۟ ۚ وَكُلًّۭا وَعَدَ ٱللَّهُ ٱلْحُسْنَىٰ ۚ",
+        "transliteration": "Wama lakum alla tunfiqoo fee sabeeli Allahi walillahi meerathu alssamawati waal-ardi la yastawee minkum man anfaqa min qabli alfathi waqatala ola-ika aAAthamu darajatan mina allatheena anfaqoo min baAAdu waqataloo wakullan waAAada Allahu alhusna",
+        "translation_sahih": "And why do you not spend in the cause of Allah while to Allah belongs the heritage of the heavens and the earth? Not equal among you are those who spent and fought before the conquest [of Makkah]. Those are greater in degree than they who spent and fought afterwards. But to all Allah has promised the best [reward]."
+      },
+
+      "significance": "The early Muhajirun who spent and fought before the conquest of Makkah have a higher rank because they did so when Islam was weak and the sacrifice was greater.",
+
+      "scholarly_notes": "The 'conquest' (fath) refers to either the Treaty of Hudaybiyyah (6 AH) or the Conquest of Makkah (8 AH). Either way, it distinguishes the earlier Muhajirun."
+    }
+  ],
+
+  "who_were_the_muhajirun": {
+    "definition": "Muslims who migrated from Makkah to Madinah between the beginning of Hijra and the Conquest of Makkah",
+    "sacrifice": "They left behind homes, property, businesses, and family members",
+    "characteristics": [
+      "Believed when Islam was weak and persecution was severe",
+      "Emigrated solely for Allah's sake, not for worldly gain",
+      "Supported the Prophet with their wealth and lives",
+      "Fought in the early battles when Muslims were vastly outnumbered",
+      "Arrived in Madinah as refugees with little or nothing"
+    ],
+    "relationship_with_ansar": "The Ansar welcomed them, shared their homes and wealth, and preferred them over themselves even in times of scarcity"
+  },
+
+  "scholarly_sources": [
+    "Tafsir Ibn Kathir - Surah Al-Hashr, Al-Anfal, At-Tawbah",
+    "Tafsir al-Tabari",
+    "Sahih al-Bukhari - Book of Merits of the Ansar",
+    "Classical works on the virtues of the Sahabah"
+  ],
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "status": "complete",
+  "verified": true
+}

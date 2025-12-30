@@ -1,0 +1,54 @@
+{
+  "id": "51:47",
+  "surah_number": 51,
+  "ayah_number": 47,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَٱلسَّمَآءَ بَنَيْنَـٰهَا بِأَيْي۟دٍ وَإِنَّا لَمُوسِعُونَ",
+    "arabic_simple": "وَٱلسَّمَآءَ بَنَيْنَـهَا بِأَيْي۟دٍ وَإِنَّا لَمُوسِعُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And the heaven We constructed with strength, and indeed, We are [its] expander.",
+    "en_pickthall": "We have built the heaven with might, and We it is Who make the vast extent (thereof).",
+    "en_yusuf_ali": "With power and skill did We construct the Firmament: for it is We Who create the vastness of space."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 67,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

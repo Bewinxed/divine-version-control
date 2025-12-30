@@ -1,0 +1,32 @@
+{
+  "id": "jizya-legislation",
+  "parent_ids": ["fighting-permission-stage-5"],
+  "branch_id": "main",
+
+  "title": "Jizya Tax System for People of the Book",
+  "description": "Allah established the jizya system - a legal framework for People of the Book (Jews and Christians) living under Islamic governance. The ruling commands fighting against People of the Book who: (1) do not truly believe in Allah and the Last Day, (2) do not forbid what Allah and His Messenger have forbidden, (3) do not follow the religion of truth (Islam) - until they agree to pay jizya willingly while in a state of political submission (saghirun). This created a distinct category for People of the Book, different from polytheists. While polytheists were given the choice of Islam or conflict (9:5), People of the Book received a third option: maintain their religion but pay jizya tax and live under Islamic law. The jizya served multiple purposes: compensation for exemption from military service (only Muslims required to defend the state), funding for state protection of minorities, and recognition of Islamic political authority. The amount was not specified in the Quran; the Prophet set it at approximately 1 dinar annually per adult male, with exemptions for women, children, elderly, poor, monks, and the sick. This verse was revealed in 9 AH before the Tabuk Expedition against the Byzantine Empire.",
+
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+
+  "affects": {
+    "topic": "governance_people_of_book",
+    "previous_state": "No specific ruling on status of People of the Book under Islamic governance; general fighting rules applied",
+    "new_state": "People of the Book may maintain their religion under Islamic rule by paying jizya tax and submitting to Islamic political/legal authority; creates dhimmi (protected minority) status; distinguishes them from polytheists who must accept Islam"
+  },
+
+  "ayat_ids": ["9:29"],
+
+  "source_ids": [
+    "quran:9:29"
+  ],
+
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "Revealed 9 AH in preparation for Tabuk Expedition against Byzantine Empire. DISTINCTION FROM 9:5: Verse 9:5 addressed polytheists/mushrikun (choice: Islam or warfare after treaty expiration). Verse 9:29 addresses People of the Book (choice: Islam, warfare, OR jizya with protected status). This created the dhimmi system - protected religious minorities. JIZYA DETAILS: (1) AMOUNT: Not Quranically specified. Prophet took ~1 dinar/year per adult male - often LESS than zakat Muslims paid. (2) EXEMPTIONS: Women, children, elderly, poor, sick, monks all exempt. (3) 'AN YADIN: 'from hand' = paid directly, personally, willingly. (4) SAGHIRUN: Debated term. Classical interpretation: political submission to Islamic law/authority. Some historical applications included humiliating conditions, but modern scholars like Yusuf al-Qaradawi emphasize it means legal/political submission only - Islam forbids oppressing minorities. (5) PROTECTION: In exchange, dhimmis received state protection, religious freedom, exemption from military service, and full rights in Islamic courts. (6) MODERN APPLICATION: Most Muslim-majority states today don't implement jizya, instead having equal citizenship taxation. The verse established principles for religious pluralism in Islamic governance - minorities can maintain distinct religious identity while participating in Islamic polity."
+}

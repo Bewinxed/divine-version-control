@@ -1,0 +1,205 @@
+{
+  "id": "rev-ali-verses",
+  "title": "Revelation Events Related to Ali ibn Abi Talib",
+  "description": "Quranic verses that various Islamic traditions associate with Ali ibn Abi Talib. Note: Interpretations vary significantly between Sunni and Shia perspectives.",
+
+  "companion": {
+    "name": "Ali ibn Abi Talib",
+    "name_arabic": "علي بن أبي طالب",
+    "full_name": "Ali ibn Abi Talib ibn Abd al-Muttalib",
+    "titles": ["Amir al-Mu'minin (Commander of the Faithful)", "Abu al-Hasan", "Asadullah (Lion of Allah)", "Karramallahu Wajhah (May Allah Honor His Face)"],
+    "significance": "Fourth Caliph in Sunni Islam, first Imam in Shia Islam. Cousin and son-in-law of Prophet Muhammad (PBUH), married to Fatimah (RA). Among the earliest converts to Islam and fought in all major battles except Tabuk."
+  },
+
+  "note_on_perspectives": "Islamic traditions differ significantly regarding verses about Ali. Shia sources cite numerous verses as referring to Ali specifically, while Sunni scholars generally interpret these verses more broadly as applying to all believers or to the companions collectively. This document presents both perspectives for academic completeness.",
+
+  "revelation_events": [
+    {
+      "event_id": "verse-of-walaya",
+      "ayah_ids": ["5:55"],
+
+      "event": "The Verse of Walaya (Guardianship)",
+      "event_arabic": "آية الولاية",
+
+      "date": {
+        "precision": "disputed"
+      },
+
+      "context": "Known in Shia Islam as the verse of walaya (or wilaya). Many historical reports, both Sunni and Shia, link the verse's revelation to Ali giving his ring in charity to a beggar while in the state of ruku (bowing) during prayer.",
+
+      "ayah_text": {
+        "arabic": "إِنَّمَا وَلِيُّكُمُ ٱللَّهُ وَرَسُولُهُۥ وَٱلَّذِينَ ءَامَنُوا۟ ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤْتُونَ ٱلزَّكَوٰةَ وَهُمْ رَٰكِعُونَ",
+        "transliteration": "Innama waliyyukumu Allahu warasooluhu waallatheena amanoo allatheena yuqeemoona alssalata wayu/toona alzzakata wahum rakiAAoon",
+        "translation_sahih": "Your ally is none but Allah and [therefore] His Messenger and those who have believed - those who establish prayer and give zakah, and they bow [in worship].",
+        "translation_study_quran": "Your protector (wali) is only (innama) God, and His Messenger, and those who believe, who perform the prayer and give alms (zakat) while (waw) bowing down."
+      },
+
+      "key_figures": ["Ali ibn Abi Talib", "A beggar"],
+
+      "triggered_by": "According to the narration, Ali giving his ring to a beggar while bowing in prayer",
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Narrated by Abu Dharr al-Ghifari",
+          "text": "One day I said my prayers in the company of the Holy Prophet; a beggar came to the masjid and begged for alms, but nobody gave him anything. Ali was in a state of ruku in the prayer. He pointed out his ring to the beggar, who approached him and removed the ring from his finger.",
+          "note": "Chain authenticity disputed among scholars"
+        },
+        {
+          "type": "scholarly",
+          "reference": "Various classical commentators",
+          "text": "Ali regularly represented Muhammad in missions which are commonly linked to Quranic injunctions. For instance, the verse of walaya (5:55) is a reference to when Ali gave his ring to a beggar, while praying in the mosque."
+        }
+      ],
+
+      "shia_perspective": "For Shia Muslims, this specific context is central, identifying Ali with a unique station of 'Wilayah' and leadership after the Prophet. They interpret the word 'wali' as guardian/leader and the singular construction as referring specifically to Ali.",
+
+      "sunni_perspective": "For Sunni Muslims, even when the report is accepted, it is often seen as an exemplary case that demonstrates the ideal qualities mentioned in the verse, with the ruling remaining general for all believers. The word 'wali' is interpreted as friend/ally, and the plural 'allatheena amanoo' (those who believe) indicates a general application.",
+
+      "linguistic_notes": "The Arabic conjunction 'waw' can mean 'while' (as in the Shia translation) or 'and' (as in the Sunni translation). This grammatical difference affects the interpretation significantly.",
+
+      "scholarly_notes": "While the authenticity of some individual narrations has been a subject of scholarly discussion, the event itself is widely cited in both Sunni and Shia sources, though with different levels of acceptance and interpretation."
+    },
+
+    {
+      "event_id": "purification-verse",
+      "ayah_ids": ["33:33"],
+
+      "event": "Verse of Purification (Ahl al-Bayt)",
+      "event_arabic": "آية التطهير",
+
+      "date": {
+        "precision": "disputed"
+      },
+
+      "context": "Known as the Verse of Purification. There is scholarly debate about who is included in 'Ahl al-Bayt' (People of the House). Shia tradition emphasizes the inclusion of Ali, Fatimah, Hasan, and Husayn alongside the Prophet. Some Sunni traditions support this through the Hadith of the Cloak (Hadith al-Kisa).",
+
+      "ayah_text": {
+        "arabic": "إِنَّمَا يُرِيدُ ٱللَّهُ لِيُذْهِبَ عَنكُمُ ٱلرِّجْسَ أَهْلَ ٱلْبَيْتِ وَيُطَهِّرَكُمْ تَطْهِيرًۭا",
+        "transliteration": "Innama yureedu Allahu liyuthhiba AAankumu alrrijsa ahla albayti wayutahhirakum tatheeran",
+        "translation_sahih": "Allah intends only to remove from you the impurity [of sin], O people of the [Prophet's] household, and to purify you with [extensive] purification."
+      },
+
+      "key_figures": ["Prophet Muhammad ﷺ", "Ali ibn Abi Talib", "Fatimah", "Hasan", "Husayn"],
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Hadith of the Cloak (Hadith al-Kisa)",
+          "collection": "Sahih Muslim, Tirmidhi, and others",
+          "text": "Umm Salamah narrates that the Prophet gathered Ali, Fatimah, Hasan, and Husayn under his cloak and said: 'O Allah, these are my Ahl al-Bayt, so remove impurity from them and purify them thoroughly.'",
+          "grading": "Sahih in Muslim"
+        }
+      ],
+
+      "shia_perspective": "Shia scholars unanimously hold this verse refers specifically to the five people of the cloak (Prophet Muhammad, Ali, Fatimah, Hasan, and Husayn), indicating their sinlessness and high spiritual station.",
+
+      "sunni_perspective": "Sunni scholars have varying views. Some include the five people of the cloak. Others interpret 'Ahl al-Bayt' more broadly to include all the Prophet's wives (as the verse appears in the context of addressing them) and possibly other close family members. Most agree the five mentioned in Hadith al-Kisa are definitely included.",
+
+      "scholarly_notes": "The context of the verse is within Surah Al-Ahzab addressing the Prophet's wives, which leads to interpretive differences about the exact referent of 'Ahl al-Bayt.'"
+    },
+
+    {
+      "event_id": "feeding-the-poor",
+      "ayah_ids": ["76:5-22"],
+
+      "event": "Feeding the Poor, Orphan, and Captive",
+      "event_arabic": "إطعام المسكين واليتيم والأسير",
+
+      "date": {
+        "precision": "disputed"
+      },
+
+      "context": "According to some classical commentators, these verses of Surah Al-Insan (Ad-Dahr) were revealed about Ali, Fatimah, Hasan, and Husayn when they gave away their food for three consecutive days despite being hungry themselves.",
+
+      "ayah_text": {
+        "arabic": "وَيُطْعِمُونَ ٱلطَّعَامَ عَلَىٰ حُبِّهِۦ مِسْكِينًۭا وَيَتِيمًۭا وَأَسِيرًا ۝ إِنَّمَا نُطْعِمُكُمْ لِوَجْهِ ٱللَّهِ لَا نُرِيدُ مِنكُمْ جَزَآءًۭ وَلَا شُكُورًا",
+        "transliteration": "WayutAAimoona alttaAAama AAala hubbihi miskeenan wayateeman waaseeran. Innama nutAAimukum liwajhi Allahi la nureedu minkum jazaan wala shukooran",
+        "translation_sahih": "And they give food in spite of love for it to the needy, the orphan, and the captive, [Saying], 'We feed you only for the countenance of Allah. We wish not from you reward or gratitude.'"
+      },
+
+      "sources": [
+        {
+          "type": "tafsir",
+          "reference": "Various classical tafsirs",
+          "text": "Some classical commentators mention this was revealed about the family of Ali when they fasted and gave their iftar (breaking fast meal) to those in need for three consecutive nights."
+        }
+      ],
+
+      "shia_perspective": "This is considered strong evidence of the piety and generosity of Ali and his family.",
+
+      "sunni_perspective": "While the story is mentioned in some sources, Sunni scholars often treat it as one possible context among others, with the verses having general application to all who feed the needy selflessly.",
+
+      "scholarly_notes": "The chain of narration for this specific incident is debated among hadith scholars."
+    },
+
+    {
+      "event_id": "mubahala-verse",
+      "ayah_ids": ["3:61"],
+
+      "event": "The Mubahala (Mutual Invocation)",
+      "event_arabic": "آية المباهلة",
+
+      "date": {
+        "hijri": "9-10 AH",
+        "precision": "year_known"
+      },
+
+      "location": "Madinah, with Christians from Najran",
+
+      "context": "When the Christian delegation from Najran came to debate the nature of Jesus, the Prophet was commanded to call for mubahala (mutual prayer for curse upon the liars). The Prophet came with Ali, Fatimah, Hasan, and Husayn. This is reported in both Sunni and Shia sources.",
+
+      "ayah_text": {
+        "arabic": "فَمَنْ حَآجَّكَ فِيهِ مِنۢ بَعْدِ مَا جَآءَكَ مِنَ ٱلْعِلْمِ فَقُلْ تَعَالَوْا۟ نَدْعُ أَبْنَآءَنَا وَأَبْنَآءَكُمْ وَنِسَآءَنَا وَنِسَآءَكُمْ وَأَنفُسَنَا وَأَنفُسَكُمْ ثُمَّ نَبْتَهِلْ فَنَجْعَل لَّعْنَتَ ٱللَّهِ عَلَى ٱلْكَٰذِبِينَ",
+        "transliteration": "Faman hajjaka feehi min baAAdi ma jaaka mina alAAilmi faqul taAAalaw nadAAu abnaana waabnaakum wanisaana wanisaakum waanfusana waanfusakum thumma nabtahil fanajAAal laAAnata Allahi AAala alkathibeena",
+        "translation_sahih": "Then whoever argues with you about it after [this] knowledge has come to you - say, 'Come, let us call our sons and your sons, our women and your women, ourselves and yourselves, then supplicate earnestly [together] and invoke the curse of Allah upon the liars [among us].'"
+      },
+
+      "key_figures": ["Prophet Muhammad ﷺ", "Ali ibn Abi Talib", "Fatimah", "Hasan", "Husayn", "Christians of Najran"],
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Sahih Muslim and other collections",
+          "text": "When the verse of mubahala was revealed, the Prophet called Ali, Fatimah, Hasan, and Husayn and said: 'O Allah, these are my family (ahli).'",
+          "grading": "Sahih"
+        },
+        {
+          "type": "tafsir",
+          "reference": "Tafsir Ibn Kathir and others",
+          "text": "The Prophet came out wearing a black cloak covering Ali, Fatimah, Hasan, and Husayn when he went for mubahala."
+        }
+      ],
+
+      "significance": "Both Sunni and Shia sources agree on the identity of those the Prophet brought: Ali ('our souls/ourselves'), Fatimah ('our women'), and Hasan and Husayn ('our sons'). The phrase 'ourselves' (anfusana) referring to Ali is particularly significant, indicating the close spiritual connection between the Prophet and Ali.",
+
+      "scholarly_notes": "This event is well-documented in Sunni and Shia sources alike. The Christians, seeing the Prophet come with these specific individuals, declined to proceed with the mubahala, recognizing their spiritual status."
+    }
+  ],
+
+  "general_verses_including_ali": [
+    "Ali is included in all verses praising the early believers (as-sabiqun al-awwalun)",
+    "9:100 - The foremost among the Muhajirun and Ansar",
+    "48:18 - Bay'at ar-Ridwan at Hudaybiyyah",
+    "8:74 - Those who emigrated and fought in the cause of Allah",
+    "3:169-175 - Verses praising those who fought at Uhud (Ali was wounded protecting the Prophet)",
+    "All verses praising the companions of Badr (Ali fought at Badr and killed many polytheist leaders)"
+  ],
+
+  "note_on_other_claimed_verses": "Shia sources cite many additional verses as referring to Ali, including verses about those who 'give sincere advice,' 'race toward good,' 'spend in charity,' and others. Sunni scholarship generally interprets these verses as having broad application to all believers or specific groups of companions, not exclusively to Ali. This document focuses on verses with the strongest historical transmission in both traditions.",
+
+  "scholarly_sources": [
+    "Sahih Muslim - Hadith of Mubahala and Hadith of the Cloak",
+    "Sunan al-Tirmidhi",
+    "Tafsir Ibn Kathir",
+    "Tafsir al-Tabari",
+    "Al-Wahidi's Asbab al-Nuzul",
+    "Shia hadith collections (for Shia perspective)",
+    "Contemporary academic works on Ali in the Quran"
+  ],
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "status": "complete",
+  "verified": true,
+  "note": "This document presents multiple scholarly perspectives. Readers should consult qualified scholars for detailed understanding of sectarian interpretations."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "7:178",
+  "surah_number": 7,
+  "ayah_number": 178,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "مَن يَهْدِ ٱللَّهُ فَهُوَ ٱلْمُهْتَدِى ۖ وَمَن يُضْلِلْ فَأُو۟لَـٰٓئِكَ هُمُ ٱلْخَـٰسِرُونَ",
+    "arabic_simple": "مَن يَهْدِ ٱللَّهُ فَهُوَ ٱلْمُهْتَدِى ۖ وَمَن يُضْلِلْ فَأُو۟لَـٓئِكَ هُمُ ٱلْخَـسِرُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Whoever Allāh guides - he is the [rightly] guided; and whoever He sends astray - it is those who are the losers.",
+    "en_pickthall": "He whom Allah leadeth, he indeed is led aright, while he whom Allah sendeth astray - they indeed are losers.",
+    "en_yusuf_ali": "Whom Allah doth guide,- he is on the right path: whom He rejects from His guidance,- such are the persons who perish."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 39,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

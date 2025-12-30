@@ -1,0 +1,54 @@
+{
+  "id": "56:73",
+  "surah_number": 56,
+  "ayah_number": 73,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "نَحْنُ جَعَلْنَـٰهَا تَذْكِرَةً وَمَتَـٰعًا لِّلْمُقْوِينَ",
+    "arabic_simple": "نَحْنُ جَعَلْنَـهَا تَذْكِرَةً وَمَتَـعًا لِّلْمُقْوِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "We have made it a reminder and provision for the travelers,",
+    "en_pickthall": "We, even We, appointed it a memorial and a comfort for the dwellers in the wilderness.",
+    "en_yusuf_ali": "We have made it a memorial (of Our handiwork), and an article of comfort and convenience for the denizens of deserts."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 46,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

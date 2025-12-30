@@ -1,0 +1,108 @@
+{
+  "id": "hijab-modesty-legislation",
+  "parent_ids": [
+    "wine-prohibition-stage-4"
+  ],
+  "branch_id": "main",
+  "title": "Institution of Hijab and Modesty Legislation",
+  "description": "Allah legislated comprehensive modesty guidelines for both men and women in a series of revelations during the Madani period (5-6 AH). These verses established distinct dress codes and behavioral norms to protect honor, prevent harassment, and maintain purity in the Muslim community. The legislation came in stages: first establishing hijab (partition) for the Prophet's wives specifically (33:53), then commanding the jilbab (outer garment) for all believing women (33:59), followed by detailed modesty requirements including lowering the gaze for men (24:30) and women (24:31), and the khimar (head covering) to be drawn over the chest. These rulings addressed the need for clear distinction between free Muslim women and others, and responded to harassment incidents in Madinah.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "modesty_dress_code",
+    "previous_state": "No specific divine legislation on dress code for Muslim men and women beyond general modesty",
+    "new_state": "Comprehensive modesty legislation: men must lower gaze and guard chastity; women must lower gaze, guard chastity, cover adornment except what is apparent, draw khimar over chest, wear jilbab when going out; specific exemptions for mahram relatives"
+  },
+  "ayat_ids": [
+    "24:30",
+    "24:31",
+    "33:53",
+    "33:59"
+  ],
+  "source_ids": [
+    "quran:24:30",
+    "quran:24:31",
+    "quran:33:53",
+    "quran:33:59"
+  ],
+  "revelation_context": {
+    "surah_33_context": "Surah Al-Ahzab was revealed in 5 AH during and after the Battle of the Trench. Verse 33:53 (the verse of hijab/partition) was revealed specifically at the wedding feast of the Prophet's marriage to Zaynab bint Jahsh in Dhul-Qa'dah 5 AH. Some guests overstayed, causing discomfort to the Prophet who was too shy to ask them to leave. Umar had previously suggested that the Prophet command his wives to observe screening from men. This verse established the hijab (literal curtain/partition) for the Prophet's wives. Verse 33:59 commanded the jilbab (outer garment) for the Prophet's wives, daughters, and all believing women to distinguish them as respectable and prevent harassment.",
+    "surah_24_context": "Surah An-Nur was revealed in late 5 AH or early 6 AH, shortly after the incident of the slander (ifk) against Aisha during the Bani Mustaliq campaign. Scholarly consensus places it after Surah Al-Ahzab according to Ibn Hazm and Ibn Qayyim. The modesty verses (24:30-31) were revealed to prevent the very conditions that allowed such slander to emerge - a sexually charged atmosphere. According to narrations, when these verses were revealed, the Ansar women immediately tore their aprons and covered themselves. The verses commanded men to lower their gaze first (24:30), then women to lower their gaze, not display adornment except what is apparent, and draw their khumur (head coverings) over their chests - addressing the pre-Islamic practice where women's head wraps were tied behind, leaving neck and chest exposed.",
+    "chronological_order": [
+      {
+        "ayah": "33:53",
+        "event": "Marriage to Zaynab bint Jahsh",
+        "date": "5 AH (Dhul-Qa'dah)",
+        "ruling": "Hijab (partition/screen) specifically for Prophet's wives"
+      },
+      {
+        "ayah": "33:59",
+        "event": "Same surah revelation period",
+        "date": "5 AH",
+        "ruling": "Jilbab (outer garment) for Prophet's family and all believing women"
+      },
+      {
+        "ayah": "24:30-31",
+        "event": "After incident of slander (ifk)",
+        "date": "Late 5 AH or early 6 AH",
+        "ruling": "Comprehensive modesty for men and women: lower gaze, guard chastity, khimar over chest"
+      }
+    ]
+  },
+  "key_terms": {
+    "hijab": {
+      "arabic": "حِجَاب",
+      "meaning": "Partition, screen, curtain - in 33:53 refers to literal barrier between Prophet's wives and male guests",
+      "application": "Originally specific to Prophet's wives; broader meaning of modest dress developed later"
+    },
+    "jilbab": {
+      "arabic": "جِلْبَاب",
+      "plural": "جَلَابِيب (jalabib)",
+      "meaning": "Outer garment, cloak, or overgarment worn over regular clothing",
+      "application": "To be drawn down when women go out, distinguishing free Muslim women from slaves and preventing harassment"
+    },
+    "khimar": {
+      "arabic": "خِمَار",
+      "plural": "خُمُر (khumur)",
+      "meaning": "Head covering, veil - something that covers",
+      "application": "To be drawn over the chest (jayb), not just worn on head as in pre-Islamic times"
+    },
+    "jayb": {
+      "arabic": "جَيْب",
+      "plural": "جُيُوب (juyub)",
+      "meaning": "The opening/slit in the chest area of garment, bosom",
+      "application": "The khimar must cover this area, unlike pre-Islamic practice"
+    },
+    "ghadd_al_basar": {
+      "arabic": "غَضُّ الْبَصَرِ",
+      "meaning": "Lowering the gaze",
+      "application": "Commanded for both men (24:30) and women (24:31) - looking down or away from forbidden sights"
+    },
+    "zinah": {
+      "arabic": "زِينَة",
+      "meaning": "Adornment, beauty, ornaments",
+      "application": "Not to be displayed except what ordinarily appears and to mahram relatives listed in 24:31"
+    }
+  },
+  "mahram_exemptions": [
+    "Husbands",
+    "Fathers",
+    "Husbands' fathers",
+    "Sons",
+    "Husbands' sons",
+    "Brothers",
+    "Brothers' sons",
+    "Sisters' sons",
+    "Their women (Muslim women)",
+    "Their slaves (those whom their right hands possess)",
+    "Male servants free of physical needs/desire",
+    "Small children who have no awareness of women's nakedness"
+  ],
+  "created_at": "2025-12-29T10:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z",
+  "status": "complete",
+  "research_notes": "This legislation represents a comprehensive approach to modesty in Islam. It begins with internal discipline (lowering gaze for both genders), then external discipline (dress code). The progression shows wisdom: 33:53 establishes privacy for Prophet's household first, 33:59 extends outer garment requirement to all believing women for protection, and 24:30-31 provides detailed guidelines for both genders. The immediate response of the companions (women tearing their aprons to cover themselves) shows the binding nature understood. Classical scholars note this distinguished Islamic society from jahiliyyah practices and provided protection in the context of Madinah where hypocrites and mischief-makers existed. The verses are muhkam (definitive, not abrogated) and remain applicable until the Day of Judgment."
+}

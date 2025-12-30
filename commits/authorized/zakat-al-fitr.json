@@ -1,0 +1,263 @@
+{
+  "id": "zakat-al-fitr",
+  "parent_ids": ["fasting-prescribed"],
+  "type": "addition",
+  "category": "worship",
+  "subcategory": "fasting",
+  "prophet": "muhammad",
+  "branch": "main",
+  "chronology": {
+    "phase": "medinan",
+    "year_ah": 2,
+    "year_ce": 624,
+    "order": 43
+  },
+  "title": "Zakat al-Fitr - Charity of Breaking the Fast",
+  "title_arabic": "زكاة الفطر",
+  "description": "Obligatory charity given at the end of Ramadan before the Eid prayer. One sa' (approximately 3kg/2.5 liters) of staple food per person (Muslim, free or slave, male or female, young or old). It purifies the fasting person from idle talk and indecent speech, and provides food for the poor on Eid day so they can celebrate without need. Distinguished from regular zakat (zakat al-mal) in timing, amount, and purpose.",
+  "legislation": {
+    "added": [
+      {
+        "law": "Zakat al-Fitr is obligatory on every Muslim before Eid prayer",
+        "law_arabic": "زكاة الفطر واجبة على كل مسلم",
+        "details": "Every Muslim who possesses one sa' of food beyond their needs on the day and night of Eid must pay Zakat al-Fitr for themselves and those they are responsible for (family members, servants).",
+        "scope": "universal",
+        "binding": "obligatory"
+      },
+      {
+        "law": "The amount is one sa' of staple food per person",
+        "law_arabic": "صاع من طعام عن كل نفس",
+        "details": "One sa' (four double-handfuls, approximately 2.5-3kg depending on food type) of the staple food of the land: dates, barley, wheat, rice, raisins, or similar. The Prophet specifically mentioned these types.",
+        "scope": "universal",
+        "binding": "obligatory_amount"
+      },
+      {
+        "law": "It must be given before the Eid prayer",
+        "law_arabic": "تؤدى قبل صلاة العيد",
+        "details": "Zakat al-Fitr must be given before people go out for Eid prayer. The Prophet commanded it to be given before prayer. If delayed until after the prayer, it is just ordinary charity (sadaqah), not Zakat al-Fitr.",
+        "scope": "universal",
+        "binding": "timing_requirement"
+      },
+      {
+        "law": "It is permissible to give it one or two days before Eid",
+        "law_arabic": "يجوز إخراجها قبل العيد بيوم أو يومين",
+        "details": "The Companions used to give Zakat al-Fitr one or two days before Eid (on 28th or 29th of Ramadan). This is permissible and even recommended to ensure it reaches the poor before Eid.",
+        "scope": "universal",
+        "binding": "permissible"
+      },
+      {
+        "law": "The purpose is purification of the fast and food for the poor",
+        "law_arabic": "طهرة للصائم من اللغو والرفث وطعمة للمساكين",
+        "details": "Zakat al-Fitr purifies the fasting person from idle talk, indecent speech, and other minor violations during Ramadan. It also provides food for the poor so they don't have to beg on the day of Eid.",
+        "scope": "universal",
+        "binding": "legislated_wisdom"
+      },
+      {
+        "law": "It must be paid on behalf of all dependents",
+        "law_arabic": "يخرجها عمن يعول",
+        "details": "The head of household pays for: themselves, their spouse, their children (including infants born before Eid), their parents if supported by them, and any servants or slaves. Each person gets one sa' paid on their behalf.",
+        "scope": "universal",
+        "binding": "obligatory"
+      },
+      {
+        "law": "It is obligatory even for those who didn't fast the entire Ramadan",
+        "law_arabic": "تجب على من أفطر بعذر",
+        "details": "Zakat al-Fitr is obligatory on all Muslims who have the means, even if they broke fast due to travel, illness, menstruation, or other valid excuse. It is tied to the person reaching the end of Ramadan, not to having fasted every day.",
+        "scope": "universal",
+        "binding": "obligatory"
+      },
+      {
+        "law": "Giving food itself is required, not cash value (majority opinion)",
+        "law_arabic": "الأصل إخراجها طعاماً",
+        "details": "The majority of scholars hold that Zakat al-Fitr must be given as actual food (dates, wheat, rice, etc.) as the Prophet specified, not its monetary value. Hanafi school permits cash value. The stronger opinion is food.",
+        "scope": "universal",
+        "binding": "scholarly_majority",
+        "note": "Hanafis permit cash; Shafi'i, Maliki, Hanbali require food"
+      },
+      {
+        "law": "It is given to the same recipients as regular zakat",
+        "law_arabic": "مصارفها مصارف الزكاة",
+        "details": "Zakat al-Fitr is given to the eight categories mentioned in Quran 9:60 for zakat, though priority is given to the poor and needy so they can celebrate Eid.",
+        "scope": "universal",
+        "binding": "distribution_rule"
+      },
+      {
+        "law": "A newborn born before Maghrib on last day of Ramadan requires Zakat al-Fitr",
+        "law_arabic": "المولود قبل غروب آخر يوم من رمضان تجب عليه",
+        "details": "If a child is born before sunset on the last day of Ramadan (before Eid night begins), Zakat al-Fitr must be paid for them. If born after sunset, it is not required but recommended.",
+        "scope": "newborns",
+        "binding": "obligatory_if_before_sunset"
+      },
+      {
+        "law": "A person who dies after sunset on last day of Ramadan requires Zakat al-Fitr",
+        "law_arabic": "من مات بعد غروب آخر يوم تخرج عنه",
+        "details": "If someone dies after sunset on the last day of Ramadan (after Eid night begins), Zakat al-Fitr must be paid from their estate. If they died before sunset, it is not required.",
+        "scope": "deceased",
+        "binding": "obligatory_from_estate"
+      }
+    ],
+    "modified": [],
+    "abrogated": [],
+    "confirmed": [
+      {
+        "law": "Charity and caring for the poor",
+        "law_arabic": "الصدقة والعناية بالفقراء",
+        "parent_commit": "zakat-legislation",
+        "note": "Zakat al-Fitr is a specific application of the general principle of caring for the poor"
+      }
+    ]
+  },
+  "primary_sources": [
+    {
+      "type": "quran",
+      "surah": 9,
+      "ayah": 60,
+      "text_arabic": "إِنَّمَا الصَّدَقَاتُ لِلْفُقَرَاءِ وَالْمَسَاكِينِ وَالْعَامِلِينَ عَلَيْهَا وَالْمُؤَلَّفَةِ قُلُوبُهُمْ وَفِي الرِّقَابِ وَالْغَارِمِينَ وَفِي سَبِيلِ اللَّهِ وَابْنِ السَّبِيلِ ۖ فَرِيضَةً مِّنَ اللَّهِ ۗ وَاللَّهُ عَلِيمٌ حَكِيمٌ",
+      "text_english": "Zakah expenditures are only for the poor and for the needy and for those employed to collect [zakah] and for bringing hearts together [for Islam] and for freeing captives [or slaves] and for those in debt and for the cause of Allah and for the [stranded] traveler - an obligation [imposed] by Allah. And Allah is Knowing and Wise.",
+      "relevance": "Establishes the categories for zakat distribution, applicable to Zakat al-Fitr",
+      "url": "https://quran.com/9/60"
+    }
+  ],
+  "secondary_sources": [
+    {
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "book": 9,
+      "number": 1609,
+      "narrator": "Ibn Abbas",
+      "text_arabic": "فَرَضَ رَسُولُ اللَّهِ صلى الله عليه وسلم زَكَاةَ الْفِطْرِ طُهْرَةً لِلصَّائِمِ مِنَ اللَّغْوِ وَالرَّفَثِ وَطُعْمَةً لِلْمَسَاكِينِ، مَنْ أَدَّاهَا قَبْلَ الصَّلاَةِ فَهِيَ زَكَاةٌ مَقْبُولَةٌ، وَمَنْ أَدَّاهَا بَعْدَ الصَّلاَةِ فَهِيَ صَدَقَةٌ مِنَ الصَّدَقَاتِ",
+      "text_english": "The Messenger of Allah (peace be upon him) made Zakat al-Fitr obligatory as a purification for the fasting person from idle talk and obscene speech, and as food for the poor. Whoever gives it before the prayer, it is accepted zakat, and whoever gives it after the prayer, it is just ordinary charity.",
+      "grade": "hasan",
+      "relevance": "Primary hadith establishing Zakat al-Fitr, its purposes, and timing requirement",
+      "url": "https://sunnah.com/abudawud:1609"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 25,
+      "number": 1503,
+      "narrator": "Ibn Umar",
+      "text_arabic": "فَرَضَ رَسُولُ اللَّهِ صلى الله عليه وسلم زَكَاةَ الْفِطْرِ صَاعًا مِنْ تَمْرٍ أَوْ صَاعًا مِنْ شَعِيرٍ عَلَى الْعَبْدِ وَالْحُرِّ وَالذَّكَرِ وَالأُنْثَى وَالصَّغِيرِ وَالْكَبِيرِ مِنَ الْمُسْلِمِينَ، وَأَمَرَ بِهَا أَنْ تُؤَدَّى قَبْلَ خُرُوجِ النَّاسِ إِلَى الصَّلاَةِ",
+      "text_english": "The Messenger of Allah (peace be upon him) made obligatory the payment of Zakat al-Fitr one sa' of dates or one sa' of barley on every slave or free person, male or female, young or old among the Muslims, and he commanded that it be paid before the people go out for the prayer.",
+      "grade": "sahih",
+      "relevance": "Establishes amount, universality, and timing of Zakat al-Fitr",
+      "url": "https://sunnah.com/bukhari:1503"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 25,
+      "number": 1506,
+      "narrator": "Abu Sa'id al-Khudri",
+      "text_arabic": "كُنَّا نُخْرِجُ زَكَاةَ الْفِطْرِ صَاعًا مِنْ طَعَامٍ أَوْ صَاعًا مِنْ شَعِيرٍ أَوْ صَاعًا مِنْ تَمْرٍ أَوْ صَاعًا مِنْ أَقِطٍ أَوْ صَاعًا مِنْ زَبِيبٍ",
+      "text_english": "We used to give Zakat al-Fitr as one sa' of food, or one sa' of barley, or one sa' of dates, or one sa' of cottage cheese, or one sa' of raisins.",
+      "grade": "sahih",
+      "relevance": "Lists the types of food that can be given for Zakat al-Fitr",
+      "url": "https://sunnah.com/bukhari:1506"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 25,
+      "number": 1511,
+      "narrator": "Ibn Umar",
+      "text_arabic": "كَانَ النَّاسُ يُخْرِجُونَ صَدَقَةَ الْفِطْرِ عَلَى عَهْدِ النَّبِيِّ صلى الله عليه وسلم صَاعًا مِنْ شَعِيرٍ أَوْ تَمْرٍ أَوْ أَقِطٍ أَوْ زَبِيبٍ. قَالَ عَبْدُ اللَّهِ: فَلَمَّا كَانَ عُمَرُ وَكَثُرَتِ الْحِنْطَةُ جَعَلَ نِصْفَ صَاعٍ حِنْطَةٍ مَكَانَ صَاعٍ مِنْ هَذِهِ الأَشْيَاءِ",
+      "text_english": "The people used to give Zakat al-Fitr during the time of the Prophet as one sa' of barley or dates or cottage cheese or raisins. Abdullah said: When Umar's time came and wheat became abundant, he made half a sa' of wheat equivalent to one sa' of these other things.",
+      "grade": "sahih",
+      "relevance": "Shows the types of food and that wheat required less volume (half sa') due to being heavier",
+      "url": "https://sunnah.com/bukhari:1511"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 25,
+      "number": 1509,
+      "narrator": "Nafi'",
+      "text_arabic": "كَانَ ابْنُ عُمَرَ يُعْطِيهَا الَّذِينَ يَقْبَلُونَهَا، وَكَانُوا يُعْطُونَ قَبْلَ الْفِطْرِ بِيَوْمٍ أَوْ يَوْمَيْنِ",
+      "text_english": "Ibn Umar used to give it (Zakat al-Fitr) to those who would accept it, and they used to give it one or two days before the Fitr (Eid).",
+      "grade": "sahih",
+      "relevance": "Shows the practice of giving Zakat al-Fitr one or two days before Eid",
+      "url": "https://sunnah.com/bukhari:1509"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "book": 12,
+      "number": 984,
+      "narrator": "Ibn Umar",
+      "text_arabic": "أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أَمَرَ بِزَكَاةِ الْفِطْرِ عَنِ الصَّغِيرِ وَالْكَبِيرِ وَالْحُرِّ وَالْعَبْدِ مِمَّنْ تَمُونُونَ",
+      "text_english": "The Messenger of Allah (peace be upon him) commanded Zakat al-Fitr for the young and old, free and slave, among those whom you support.",
+      "grade": "sahih",
+      "relevance": "Clarifies that it's paid for dependents whom one supports",
+      "url": "https://sunnah.com/muslim:984"
+    }
+  ],
+  "scholarly_notes": [
+    {
+      "scholar": "Imam Al-Nawawi",
+      "work": "Al-Majmu'",
+      "note": "Zakat al-Fitr is obligatory (wajib) according to the overwhelming majority, though a minority considered it sunnah mu'akkadah. The evidence for obligation is strong: the Prophet 'made it obligatory' (farada) in the hadith. It differs from regular zakat in that it's not based on wealth threshold (nisab) but on having sufficient food for oneself and dependents on Eid day.",
+      "relevance": "Legal status and difference from regular zakat"
+    },
+    {
+      "scholar": "Ibn Qudamah",
+      "work": "Al-Mughni",
+      "note": "The wisdom of Zakat al-Fitr is twofold: (1) Purifying the fasting person from any deficiencies in their fast (idle talk, mistakes), making the fast more complete and acceptable, and (2) Providing for the poor on Eid so they can celebrate without begging. This shows Islam's comprehensive care - spiritual purification combined with social welfare.",
+      "relevance": "The dual wisdom: spiritual and social"
+    },
+    {
+      "scholar": "Ibn Hajar al-Asqalani",
+      "work": "Fath al-Bari",
+      "note": "The measure of one sa' is four mudds (double-handfuls). In modern measurements, this is approximately 2.5-3 kilograms depending on the food type. Rice and wheat are heavier, so 2.5kg. Dates and raisins are lighter, so closer to 3kg. One should measure by volume (a container holding four mudds) filled with the specific food being given.",
+      "relevance": "Practical measurement in modern terms"
+    },
+    {
+      "scholar": "Sheikh Ibn Baz",
+      "work": "Fatawa on Zakat",
+      "note": "Giving money instead of food is not correct according to the majority of scholars, because the Prophet specifically commanded food and the Companions only gave food. The Hanafi position allowing money is weak. However, if the government collects Zakat al-Fitr as money and distributes it to the poor, this is acceptable as the final recipient gets the benefit. But individually, one should give food.",
+      "relevance": "Contemporary issue of cash vs. food"
+    },
+    {
+      "scholar": "Imam Malik",
+      "work": "Al-Muwatta",
+      "note": "The food given should be the staple food of the land. In the time of the Prophet it was dates and barley. In our time, if rice or wheat is the staple, then rice or wheat should be given. The principle is to give nutritious food that the poor can actually benefit from and eat.",
+      "relevance": "Adapting to local staple foods"
+    },
+    {
+      "scholar": "Sheikh Ibn Uthaymeen",
+      "work": "Sharh al-Mumti'",
+      "note": "The timing issue: It becomes obligatory at sunset on the last day of Ramadan. It is best given on the morning of Eid before the prayer. It is permissible to give it one or two days early (28th or 29th of Ramadan). It is prohibited to delay it until after the Eid prayer - if delayed, it becomes ordinary charity. If someone forgets, they must give it as soon as they remember, though it's not Zakat al-Fitr anymore technically.",
+      "relevance": "Detailed timing rulings"
+    }
+  ],
+  "theological_significance": {
+    "summary": "Zakat al-Fitr beautifully integrates spiritual purification with social justice. It acknowledges that even our best worship (fasting) has imperfections that need purification, while simultaneously ensuring that no Muslim should be hungry or in need on the day of celebration. The universality - every Muslim regardless of age or wealth status (if they have one sa' surplus) - emphasizes the communal nature of Ramadan and Eid. The timing (before Eid prayer) ensures that the poor can celebrate alongside others, not as beggars but as dignified members of the community receiving their right.",
+    "principles": [
+      "Worship is perfected through purification and completeness",
+      "Social responsibility is integral to worship, not separate from it",
+      "Celebration should be inclusive - no one should be hungry on Eid",
+      "Even children and dependents are counted in the community's welfare system",
+      "Timely charity (before need arises) preserves dignity"
+    ],
+    "social_wisdoms": [
+      "Ensures universal participation in giving (rich and middle class)",
+      "Creates social solidarity at the end of the blessed month",
+      "Prevents economic barriers from excluding poor from celebration",
+      "Educates children about charity by giving on their behalf",
+      "Closes the blessed month with purification and generosity"
+    ]
+  },
+  "related_commits": [
+    "fasting-prescribed",
+    "zakat-legislation",
+    "eid-celebrations",
+    "charity-sadaqah"
+  ],
+  "metadata": {
+    "created": "2025-12-29",
+    "author": "COMMIT_RESEARCHER",
+    "confidence": "high",
+    "sources_count": 8,
+    "scholarly_consensus": "strong"
+  }
+}

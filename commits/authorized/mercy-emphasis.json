@@ -1,0 +1,37 @@
+{
+  "id": "mercy-emphasis",
+  "parent_ids": [
+    "spirit-over-letter"
+  ],
+  "branch_id": "injeel-law",
+  "title": "Emphasis on Mercy and Forgiveness",
+  "description": "Isa's message strongly emphasized Allah's mercy (rahmah) and the importance of forgiveness, both divine and interpersonal. This was a confirmation and amplification of existing principles in divine law, countering the harshness and lack of mercy that had entered Jewish religious practice. The Quran explicitly states that Allah placed compassion and mercy in the hearts of those who followed Isa. This emphasis on mercy is fully confirmed in Islam - Allah's mercy encompasses all things, and the Prophet Muhammad ﷺ is described as 'a mercy to the worlds.' The principle: justice with mercy, law with compassion, accountability with forgiveness.",
+  "authorized": true,
+  "change_type": "confirmation",
+  "category": "ethics",
+  "prophet": "Isa",
+  "revelation_source": "injeel_original",
+  "affects": {
+    "topic": "mercy_and_forgiveness",
+    "previous_state": "Mercy as existing principle, but overshadowed by harsh interpretations",
+    "new_state": "Renewed emphasis on divine mercy and human compassion as central to faith"
+  },
+  "confirms": {
+    "commit_id": "initial-tawheed",
+    "notes": "Mercy (ar-Rahman, ar-Rahim) has always been central to tawheed - Isa reemphasized this divine attribute"
+  },
+  "source_ids": [
+    "quran:57:27",
+    "quran:5:46",
+    "quran:3:159"
+  ],
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 57:27 - 'Then We sent following their footsteps Our messengers and followed them with Isa son of Maryam and gave him the Injeel. And We placed in the hearts of those who followed him compassion (ra'fah) and mercy (rahmah).' This explicitly confirms Isa's emphasis on mercy as divinely ordained. Quran 5:46 describes the Injeel as containing 'guidance and light' - mercy being part of that light. Quran 3:159 (though about Muhammad ﷺ) establishes the principle: 'It is by the mercy of Allah that you were gentle with them.' This mercy-emphasis runs through all authentic revelation and was particularly emphasized by Isa in his context.",
+  "ayat_ids": [
+    "57:27",
+    "5:46",
+    "3:159"
+  ]
+}

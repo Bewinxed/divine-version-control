@@ -1,0 +1,100 @@
+{
+  "id": "96:9",
+  "surah_number": 96,
+  "ayah_number": 9,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "أَرَءَيْتَ ٱلَّذِى يَنْهَىٰ",
+    "arabic_simple": "أَرَءَيْتَ ٱلَّذِى يَنْهَى",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Have you seen the one who forbids",
+    "en_pickthall": "Hast thou seen him who dissuadeth",
+    "en_yusuf_ali": "Seest thou one who forbids-"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 1,
+    "asbab_al_nuzul": "Revealed about Abu Jahl who threatened the Prophet ﷺ and tried to prevent him from praying at the Kaaba. According to sahih hadith, Abu Jahl said: 'If I see Muhammad praying, I will step on his neck.'",
+    "asbab_source_ids": ["bukhari:4958", "muslim:2797"],
+    "historical_context": "Abu Jahl, a leader of Quraysh, saw the Prophet's growing influence as a threat to his authority. He publicly threatened to prevent the Prophet from worshiping at the Kaaba. This verse begins Allah's direct condemnation of Abu Jahl's opposition.",
+    "revelation_event": "First revelation",
+    "revelation_date": "610 CE, Ramadan (verses 6-19 revealed after verses 1-5)"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "Allah now speaks directly to His Prophet: 'Have you seen (ara'ayta) the one who forbids...' This is about Abu Jahl ibn Hisham, one of the fiercest enemies of Islam. The question is rhetorical, expressing amazement and condemnation. How dare someone forbid Allah's servant from worshiping his Lord! The verse continues in the next ayah to complete the question: forbids a servant when he prays. This introduces the specific incident of Abu Jahl's threat against the Prophet's prayer.",
+        "al_tabari": "Ara'ayta means 'Have you seen' or 'Do you know about,' calling attention to something remarkable and condemnable. 'The one who forbids (yanha)' - this is Abu Jahl who said he would prevent Muhammad from praying. The scholars are unanimous that these verses were revealed about Abu Jahl. The question format shows incredulity: how can anyone be so audacious as to forbid worship of Allah?",
+        "al_qurtubi": "This interrogative draws attention to the enormity of the crime. To forbid someone from prayer is to forbid them from their most fundamental duty to their Creator. Abu Jahl's transgression wasn't merely hostility to the Prophet personally, but opposition to the act of worship itself - the most beloved act to Allah. This makes his crime particularly heinous."
+      },
+      "linguistic_notes": "Ara'ayta (أَرَءَيْتَ) is 'Have you seen' - second person singular, addressing the Prophet. The interrogative 'a' at the beginning makes it a rhetorical question. Alladhi (الَّذِى) means 'the one who,' introducing a relative clause. Yanha (يَنْهَى) means 'he forbids,' 'prevents,' or 'prohibits,' from n-h-y (ن-ه-ى). The verse is deliberately incomplete, creating suspense that resolves in verse 10.",
+      "key_terms": [
+        {
+          "arabic": "أَرَءَيْتَ",
+          "transliteration": "Ara'ayta",
+          "meaning": "Have you seen, Do you know",
+          "significance": "A rhetorical question expressing amazement or condemnation, calling attention to something remarkable or outrageous."
+        },
+        {
+          "arabic": "يَنْهَى",
+          "transliteration": "Yanha",
+          "meaning": "He forbids, prevents, prohibits",
+          "significance": "Describes Abu Jahl's attempt to prevent the Prophet from prayer - one of the most serious transgressions possible."
+        }
+      ],
+      "themes": [
+        "opposition_to_worship",
+        "Abu_Jahl",
+        "prevention_of_prayer",
+        "tyranny",
+        "persecution_of_Prophet"
+      ],
+      "related_ayat": [
+        "2:114",
+        "22:25",
+        "8:34-35",
+        "9:107-108"
+      ],
+      "scholarly_notes": "This verse begins one of the Quran's most direct condemnations of a specific individual. While Abu Jahl is not named (the Quran rarely names contemporaries), the sahaba unanimously identified him as 'the one who forbids.' The incident referenced occurred when Abu Jahl threatened to step on the Prophet's neck while prostrating. When he approached, he suddenly recoiled in terror, claiming to see a trench of fire and terrifying wings. The Prophet said the angels would have torn him apart had he come closer. The rhetorical question format is devastating - by posing it as a question to the Prophet (and by extension, to all listeners), Allah makes everyone a witness to Abu Jahl's transgression, heightening the condemnation.",
+      "source_ids": [
+        "bukhari:4958",
+        "muslim:2797",
+        "tafsir:ibn_kathir:96:9",
+        "tafsir:al_tabari:96:9",
+        "tafsir:al_qurtubi:96:9"
+      ]
+    },
+    "core": {
+      "summary": "Allah questions the Prophet (rhetorically) about the one who forbids - introducing Abu Jahl's attempt to prevent worship, which continues in the next verse.",
+      "category": "warning",
+      "themes": [
+        "opposition_to_Islam",
+        "preventing_worship",
+        "Abu_Jahl",
+        "tyranny"
+      ],
+      "key_message": "The audacity of forbidding someone from worshiping Allah is highlighted through this rhetorical question about Abu Jahl's transgression."
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "Prophet Muhammad ﷺ"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [
+    "2:114",
+    "22:25",
+    "8:34-35"
+  ],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete"
+}

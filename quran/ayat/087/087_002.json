@@ -1,0 +1,54 @@
+{
+  "id": "87:2",
+  "surah_number": 87,
+  "ayah_number": 2,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "ٱلَّذِى خَلَقَ فَسَوَّىٰ",
+    "arabic_simple": "ٱلَّذِى خَلَقَ فَسَوَّى",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Who created and proportioned",
+    "en_pickthall": "Who createth, then disposeth;",
+    "en_yusuf_ali": "Who hath created, and further, given order and proportion;"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 8,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

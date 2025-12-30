@@ -1,0 +1,54 @@
+{
+  "id": "54:54",
+  "surah_number": 54,
+  "ayah_number": 54,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "إِنَّ ٱلْمُتَّقِينَ فِى جَنَّـٰتٍ وَنَهَرٍ",
+    "arabic_simple": "إِنَّ ٱلْمُتَّقِينَ فِى جَنَّـتٍ وَنَهَرٍ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Indeed, the righteous will be among gardens and rivers,",
+    "en_pickthall": "Lo! the righteous will dwell among gardens and rivers,",
+    "en_yusuf_ali": "As to the Righteous, they will be in the midst of Gardens and Rivers,"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 37,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

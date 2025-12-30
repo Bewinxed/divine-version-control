@@ -1,0 +1,34 @@
+{
+  "id": "isa-ascension",
+  "parent_ids": ["spirit-over-letter"],
+  "branch_id": "injeel-law",
+
+  "title": "Isa Raised to Allah (Not Crucified)",
+  "description": "Isa's earthly mission concludes - but NOT through crucifixion. When the enemies of Isa plotted to kill him, Allah raised him to the heavens, alive and unharmed. 'They did not kill him, nor did they crucify him; but it was made to appear so to them' (Quran 4:157). Allah took Isa to Himself, purifying him from those who disbelieved. This is the true ending of Isa's prophetic era on earth - alive, honored, raised by Allah. He will return before the Day of Judgment to defeat the Dajjal, break the cross, and establish justice. This ascension marks the end of the injeel-law branch and is the FORK POINT where Christianity diverges into tahreef, building its entire theology on the false crucifixion narrative.",
+
+  "authorized": true,
+  "change_type": "narrative",
+  "category": "narrative",
+
+  "prophet": "Isa",
+  "revelation_source": "quran",
+
+  "affects": {
+    "topic": "isa_narrative",
+    "previous_state": "Isa actively preaching Injeel on earth",
+    "new_state": "Isa raised alive to Allah, will return before Day of Judgment"
+  },
+
+  "source_ids": [
+    "quran:4:157-158",
+    "quran:3:55",
+    "quran:19:33",
+    "hadith:bukhari:3448",
+    "hadith:muslim:155"
+  ],
+
+  "created_at": "2025-12-29T15:00:00Z",
+  "updated_at": "2025-12-29T15:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 4:157-158 - 'And for their saying, \"We have killed the Messiah, Isa son of Maryam, the Messenger of Allah.\" But they did not kill him, nor did they crucify him; but it was made to appear so to them. Indeed, those who differ over it are in doubt about it. They have no knowledge of it except the following of conjecture. And they did not kill him for certain. Rather, Allah raised him to Himself. And ever is Allah Exalted in Might and Wise.' Quran 3:55 - 'When Allah said, O Isa, indeed I will take you and raise you to Myself and purify you from those who disbelieve.' Quran 19:33 - Isa speaking: 'Peace is on me the day I was born, the day I die, and the day I am raised alive' - indicating his future death after his return. Sahih Muslim 155 & Bukhari 3448 describe Isa's return to earth where he will break the cross (refuting the crucifixion doctrine), kill the swine, abolish the jizya, and fight the Dajjal. This ascension is the critical fork point - Christianity diverged by building theology on the false crucifixion/resurrection narrative."
+}

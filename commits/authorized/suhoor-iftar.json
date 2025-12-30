@@ -1,0 +1,272 @@
+{
+  "id": "suhoor-iftar",
+  "parent_ids": ["fasting-prescribed"],
+  "type": "addition",
+  "category": "worship",
+  "subcategory": "fasting",
+  "prophet": "muhammad",
+  "branch": "main",
+  "chronology": {
+    "phase": "medinan",
+    "year_ah": 2,
+    "year_ce": 624,
+    "order": 39
+  },
+  "title": "Suhoor and Iftar - Pre-Dawn Meal and Breaking the Fast",
+  "title_arabic": "السحور والإفطار",
+  "description": "Prophetic guidance on the blessed pre-dawn meal (suhoor) and the manner of breaking the fast (iftar). Establishes the virtue of suhoor, even if minimal, the recommendation to hasten breaking the fast at sunset, and the specific supplications and foods recommended. Distinguishes the Islamic practice from previous nations.",
+  "legislation": {
+    "added": [
+      {
+        "law": "Suhoor (pre-dawn meal) is blessed and recommended",
+        "law_arabic": "تسحروا فإن في السحور بركة",
+        "details": "The pre-dawn meal before fasting is a blessed sunnah, even if it is just a sip of water or a date. It provides physical and spiritual blessing and distinguishes Muslim fasting from previous nations.",
+        "scope": "universal",
+        "binding": "strongly_recommended"
+      },
+      {
+        "law": "Delaying suhoor until close to Fajr is recommended",
+        "law_arabic": "تأخير السحور مستحب",
+        "details": "It is recommended to delay suhoor until close to the Fajr prayer time, but stopping before the adhaan to ensure the fast begins properly",
+        "scope": "universal",
+        "binding": "recommended"
+      },
+      {
+        "law": "Hastening to break the fast (iftar) at sunset is commanded",
+        "law_arabic": "لا يزال الناس بخير ما عجلوا الفطر",
+        "details": "As soon as the sun sets (Maghrib time), one should hasten to break the fast immediately. Delaying iftar resembles the practice of Ahl al-Kitab and is discouraged.",
+        "scope": "universal",
+        "binding": "strongly_recommended"
+      },
+      {
+        "law": "Breaking fast with dates and water is recommended",
+        "law_arabic": "إذا أفطر أحدكم فليفطر على تمر",
+        "details": "The Prophet would break his fast with fresh dates (rutab), if not available then dried dates (tamr), if not available then with water. This is the optimal sunnah.",
+        "scope": "universal",
+        "binding": "recommended"
+      },
+      {
+        "law": "Supplication at time of breaking fast is answered",
+        "law_arabic": "إن للصائم عند فطره دعوة لا ترد",
+        "details": "The fasting person has a supplication that is not rejected at the moment of breaking the fast. This is a blessed time for dua.",
+        "scope": "universal",
+        "binding": "recommended_practice"
+      },
+      {
+        "law": "Specific supplication when breaking fast",
+        "law_arabic": "ذهب الظمأ وابتلت العروق وثبت الأجر إن شاء الله",
+        "details": "The Prophet would say upon breaking fast: 'Thirst is gone, the veins are moistened, and the reward is confirmed, if Allah wills.' Also: 'Allahumma laka sumtu wa 'ala rizqika aftartu' (O Allah, for You I have fasted and with Your provision I break my fast).",
+        "scope": "universal",
+        "binding": "recommended"
+      },
+      {
+        "law": "Providing iftar to a fasting person is highly rewarded",
+        "law_arabic": "من فطر صائماً كان له مثل أجره",
+        "details": "Whoever provides iftar for a fasting person will receive the same reward as the fasting person, without decreasing the fasting person's reward",
+        "scope": "universal",
+        "binding": "highly_recommended"
+      },
+      {
+        "law": "Eating suhoor, even something small, is preferred over sleeping",
+        "law_arabic": "نعم سحور المؤمن التمر",
+        "details": "The Prophet said: 'What an excellent suhoor for the believer are dates.' Even eating a single date or drinking water for suhoor is better than abandoning it.",
+        "scope": "universal",
+        "binding": "recommended"
+      },
+      {
+        "law": "Suhoor is the differentiating factor between Muslim fasting and others",
+        "law_arabic": "فصل ما بين صيامنا وصيام أهل الكتاب أكلة السحر",
+        "details": "The distinguishing feature between our fasting and the fasting of the People of the Book is the pre-dawn meal",
+        "scope": "universal",
+        "binding": "distinguishing_practice"
+      }
+    ],
+    "modified": [],
+    "abrogated": [],
+    "confirmed": [
+      {
+        "law": "Following the Prophet's practice in worship is best",
+        "law_arabic": "لقد كان لكم في رسول الله أسوة حسنة",
+        "parent_commit": "prophetic-sunnah",
+        "note": "The detailed practices of suhoor and iftar exemplify following the Prophet's example in worship"
+      }
+    ]
+  },
+  "primary_sources": [
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": 187,
+      "text_arabic": "وَكُلُوا وَاشْرَبُوا حَتَّىٰ يَتَبَيَّنَ لَكُمُ الْخَيْطُ الْأَبْيَضُ مِنَ الْخَيْطِ الْأَسْوَدِ مِنَ الْفَجْرِ ۖ ثُمَّ أَتِمُّوا الصِّيَامَ إِلَى اللَّيْلِ",
+      "text_english": "And eat and drink until the white thread of dawn becomes distinct to you from the black thread [of night]. Then complete the fast until the sunset.",
+      "relevance": "Establishes the time boundaries for eating (suhoor) and when to complete the fast (until night/sunset for iftar)",
+      "url": "https://quran.com/2/187"
+    }
+  ],
+  "secondary_sources": [
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 30,
+      "number": 1923,
+      "narrator": "Anas ibn Malik",
+      "text_arabic": "قَالَ النَّبِيُّ صلى الله عليه وسلم: تَسَحَّرُوا فَإِنَّ فِي السَّحُورِ بَرَكَةً",
+      "text_english": "The Prophet (peace be upon him) said: 'Take suhoor, for in suhoor there is blessing (barakah).'",
+      "grade": "sahih",
+      "relevance": "Primary evidence for the virtue and recommendation of suhoor",
+      "url": "https://sunnah.com/bukhari:1923"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_muslim",
+      "book": 13,
+      "number": 1095,
+      "narrator": "Amr ibn al-'As",
+      "text_arabic": "قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: فَصْلُ مَا بَيْنَ صِيَامِنَا وَصِيَامِ أَهْلِ الْكِتَابِ أَكْلَةُ السَّحَرِ",
+      "text_english": "The Messenger of Allah (peace be upon him) said: 'The distinguishing feature between our fasting and the fasting of the People of the Book is eating the pre-dawn meal (suhoor).'",
+      "grade": "sahih",
+      "relevance": "Establishes suhoor as a distinguishing practice of Islamic fasting",
+      "url": "https://sunnah.com/muslim:1095"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 30,
+      "number": 1957,
+      "narrator": "Sahl ibn Sa'd",
+      "text_arabic": "قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: لاَ يَزَالُ النَّاسُ بِخَيْرٍ مَا عَجَّلُوا الْفِطْرَ",
+      "text_english": "The Messenger of Allah (peace be upon him) said: 'The people will continue to be upon goodness as long as they hasten to break the fast.'",
+      "grade": "sahih",
+      "relevance": "Primary evidence for hastening iftar at sunset",
+      "url": "https://sunnah.com/bukhari:1957"
+    },
+    {
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "book": 13,
+      "number": 2356,
+      "narrator": "Anas ibn Malik",
+      "text_arabic": "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُفْطِرُ عَلَى رُطَبَاتٍ قَبْلَ أَنْ يُصَلِّيَ، فَإِنْ لَمْ تَكُنْ رُطَبَاتٌ فَعَلَى تَمَرَاتٍ، فَإِنْ لَمْ تَكُنْ حَسَا حَسَوَاتٍ مِنْ مَاءٍ",
+      "text_english": "The Messenger of Allah (peace be upon him) used to break his fast with fresh dates before praying. If there were no fresh dates, he would use dried dates. If there were no dried dates, he would take a few sips of water.",
+      "grade": "hasan",
+      "relevance": "Establishes the prophetic practice of what to break fast with",
+      "url": "https://sunnah.com/abudawud:2356"
+    },
+    {
+      "type": "hadith",
+      "collection": "sunan_ibn_majah",
+      "book": 7,
+      "number": 1753,
+      "narrator": "Abdullah ibn Amr",
+      "text_arabic": "قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: إِنَّ لِلصَّائِمِ عِنْدَ فِطْرِهِ دَعْوَةً لاَ تُرَدُّ",
+      "text_english": "The Messenger of Allah (peace be upon him) said: 'Indeed, the fasting person has, at the time of breaking fast, a supplication that is not rejected.'",
+      "grade": "hasan",
+      "relevance": "Establishes the virtue of dua at iftar time",
+      "url": "https://sunnah.com/ibnmajah:1753"
+    },
+    {
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "book": 13,
+      "number": 2357,
+      "narrator": "Ibn Umar",
+      "text_arabic": "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِذَا أَفْطَرَ قَالَ: ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الأَجْرُ إِنْ شَاءَ اللَّهُ",
+      "text_english": "When the Messenger of Allah (peace be upon him) broke his fast, he would say: 'Thirst is gone, the veins are moistened, and the reward is confirmed, if Allah wills.'",
+      "grade": "hasan",
+      "relevance": "Provides the specific supplication for breaking fast",
+      "url": "https://sunnah.com/abudawud:2357"
+    },
+    {
+      "type": "hadith",
+      "collection": "sunan_al-tirmidhi",
+      "book": 8,
+      "number": 807,
+      "narrator": "Zayd ibn Khalid al-Juhani",
+      "text_arabic": "قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: مَنْ فَطَّرَ صَائِمًا كَانَ لَهُ مِثْلُ أَجْرِهِ غَيْرَ أَنَّهُ لاَ يَنْقُصُ مِنْ أَجْرِ الصَّائِمِ شَيْئًا",
+      "text_english": "The Messenger of Allah (peace be upon him) said: 'Whoever provides iftar for a fasting person will have a reward like his, without that decreasing from the reward of the fasting person in the slightest.'",
+      "grade": "sahih",
+      "relevance": "Establishes the virtue of providing iftar to fasting people",
+      "url": "https://sunnah.com/tirmidhi:807"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 30,
+      "number": 1921,
+      "narrator": "Abu Huraira",
+      "text_arabic": "قَالَ النَّبِيُّ صلى الله عليه وسلم: نِعْمَ سَحُورُ الْمُؤْمِنِ التَّمْرُ",
+      "text_english": "The Prophet (peace be upon him) said: 'What an excellent suhoor for the believer are dates.'",
+      "grade": "sahih",
+      "relevance": "Specifies dates as an excellent suhoor food",
+      "url": "https://sunnah.com/bukhari:1921"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 30,
+      "number": 1922,
+      "narrator": "Zaid ibn Thabit",
+      "text_arabic": "تَسَحَّرْنَا مَعَ النَّبِيِّ صلى الله عليه وسلم ثُمَّ قَامَ إِلَى الصَّلاَةِ، قُلْتُ: كَمْ كَانَ بَيْنَ الأَذَانِ وَالسَّحُورِ؟ قَالَ: قَدْرُ خَمْسِينَ آيَةً",
+      "text_english": "We took suhoor with the Prophet (peace be upon him), then he stood for prayer. I asked: 'How much time was there between the adhaan and the suhoor?' He said: 'The time it takes to recite fifty verses.'",
+      "grade": "sahih",
+      "relevance": "Shows the Prophet delayed suhoor close to Fajr time",
+      "url": "https://sunnah.com/bukhari:1922"
+    }
+  ],
+  "scholarly_notes": [
+    {
+      "scholar": "Imam Al-Nawawi",
+      "work": "Sharh Sahih Muslim",
+      "note": "The scholars are unanimous that suhoor is a confirmed sunnah and not obligatory. Its blessing (barakah) is in following the Prophet's command, gaining strength for worship, and opposing the practice of the People of the Book who do not eat suhoor.",
+      "relevance": "Clarifies the legal status and wisdoms of suhoor"
+    },
+    {
+      "scholar": "Ibn Hajar al-Asqalani",
+      "work": "Fath al-Bari",
+      "note": "The blessing in suhoor has several aspects: (1) Following the sunnah, (2) Gaining strength for worship, (3) Distinguishing from Ahl al-Kitab, (4) The time itself is blessed for remembrance and seeking forgiveness, (5) It is a means for charity when sharing food.",
+      "relevance": "Comprehensive explanation of barakah in suhoor"
+    },
+    {
+      "scholar": "Sheikh Ibn Uthaymeen",
+      "work": "Sharh Riyadh al-Saliheen",
+      "note": "Hastening to break the fast has several wisdoms: (1) It is the command of the Prophet, (2) It shows eagerness to obey Allah by stopping fasting at the designated time, (3) It opposes the practice of Jews and Christians who delay breaking fast, (4) It is easier on the fasting person.",
+      "relevance": "Explains the wisdoms behind hastening iftar"
+    },
+    {
+      "scholar": "Ibn Qudamah",
+      "work": "Al-Mughni",
+      "note": "The Prophet's practice of breaking fast with dates has medical wisdom - dates provide quick energy after a day of fasting and are easy to digest. Water if dates are unavailable serves the purpose of hydration. The principle is to break with something light before the Maghrib prayer, then eat the main meal afterward.",
+      "relevance": "Medical and practical wisdom of breaking fast with dates"
+    }
+  ],
+  "theological_significance": {
+    "summary": "The practices of suhoor and iftar demonstrate how Islamic legislation combines spiritual worship with practical wisdom. The pre-dawn meal provides physical strength and distinguishes Muslim practice from previous nations. Hastening to break the fast at sunset shows obedience to divine timing while the specific foods and supplications integrate remembrance of Allah into the physical act of eating.",
+    "principles": [
+      "Islamic distinctiveness in acts of worship (distinguishing from Ahl al-Kitab)",
+      "Combining physical and spiritual dimensions of worship",
+      "Blessing (barakah) comes through following prophetic guidance",
+      "Adhering to divinely appointed times demonstrates submission",
+      "Generosity and community building through sharing iftar"
+    ],
+    "practical_wisdoms": [
+      "Dates provide quick energy and are nutritionally beneficial after fasting",
+      "Delaying suhoor provides maximum time for eating and drinking",
+      "Hastening iftar prevents unnecessary hardship",
+      "Dua at iftar time combines gratitude with supplication",
+      "Sharing iftar builds community bonds during Ramadan"
+    ]
+  },
+  "related_commits": [
+    "fasting-prescribed",
+    "fasting-nullifiers",
+    "prayer-times",
+    "prophetic-sunnah"
+  ],
+  "metadata": {
+    "created": "2025-12-29",
+    "author": "COMMIT_RESEARCHER",
+    "confidence": "high",
+    "sources_count": 11,
+    "scholarly_consensus": "unanimous"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "hudud-theft",
+  "parent_ids": [
+    "seal-of-prophethood"
+  ],
+  "branch_id": "main",
+  "title": "Hudud for Theft (Sariqah) - Amputation of Hand",
+  "description": "Divine legislation establishing the hadd punishment for theft (sariqah): amputation of the hand for thieves who meet specific conditions. This includes the requirement of nisab (minimum value stolen), property being in hirz (secure custody), absence of shubhah (doubt), and the thief's intent. The punishment demonstrates the severity of violating property rights while requiring stringent evidential standards. Repentance before capture can avert the punishment, reflecting divine mercy alongside justice.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "ayat_ids": [
+    "5:38",
+    "5:39"
+  ],
+  "affects": {
+    "topic": "criminal_law_theft",
+    "previous_state": "No divinely revealed specific punishment for theft in Quranic legislation",
+    "new_state": "Amputation of hand prescribed as hadd punishment for theft meeting specific conditions (nisab, hirz, intent, no shubhah)"
+  },
+  "source_ids": [
+    "quran:5:38",
+    "quran:5:39",
+    "hadith:bukhari:6799",
+    "hadith:muslim:1684",
+    "hadith:bukhari:6789",
+    "hadith:abudawud:4373"
+  ],
+  "created_at": "2025-12-29T10:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z",
+  "status": "complete",
+  "research_notes": "PRIMARY QURANIC BASIS:\nQuran 5:38 - 'As for the thief, the male and the female, amputate their hands in recompense for what they committed as a deterrent from Allah. And Allah is Exalted in Might and Wise.'\n\nQuran 5:39 - 'But whoever repents after his wrongdoing and reforms, indeed, Allah will turn to him in forgiveness. Indeed, Allah is Forgiving and Merciful.'\n\nKEY CONDITIONS FROM HADITH AND FIQH:\n\n1. NISAB (Minimum Value):\n- Sahih Bukhari 6789: 'The hand is not to be cut off except for the value of a shield' - establishing minimum threshold\n- Sahih Muslim 1684: Specifies that the nisab is one-quarter of a dinar or three dirhams\n- Modern equivalent: Approximately 4.25 grams of gold or its value\n\n2. HIRZ (Secure Custody):\n- The property must be taken from a secured place\n- Items left in public spaces without protection do not meet the hirz requirement\n- This condition prevents punishment for opportunistic taking of unsecured items\n\n3. INTENT (QASD):\n- The thief must have intended to steal\n- Taking under mistaken belief of ownership is not theft\n- Borrowing without permission (ghulul) has different rulings\n\n4. NO SHUBHAH (Absence of Doubt):\n- Abu Dawud 4373: 'Avert the hudud (punishments) from the Muslims as much as you can. If there is a way out for the person, then let him go. For it is better for the leader to err in pardoning than to err in punishment.'\n- Any ambiguity, doubt, or partial claim to the property prevents the hadd\n- Family members stealing from family wealth creates shubhah\n\n5. REPENTANCE PROVISION:\n- Quran 5:39 explicitly allows for repentance and reform\n- If the thief repents and returns the property BEFORE being caught, the hadd is averted\n- This encourages reformation and shows divine mercy\n\n6. PROCEDURE:\n- Two reliable witnesses OR confession\n- Confession must be voluntary, repeated, and explicit\n- The qadi (judge) should seek to avert the hadd if possible\n\nSCHOLARLY CONTEXT:\n- All four madhahib (schools) agree on the basic legislation but differ on specific details (which hand, sequence if repeat offender, exact nisab value)\n- The severity of the punishment reflects Islam's emphasis on property rights and societal security\n- The stringent conditions ensure the punishment is rarely applied\n- Historical records show amputation was uncommon even in classical Islamic societies due to high evidentiary standards\n\nWISDOM (HIKMAH):\n- Deterrent effect (nakaal) mentioned explicitly in Quran 5:38\n- Protects property rights essential for societal functioning\n- The hand that took unlawfully is removed\n- Balance of justice and mercy through repentance provision and high evidentiary standards\n\nRELATED RULINGS:\n- Theft during famine or extreme need: many scholars say no hadd\n- Theft of perishable food during hunger: shubhah exists\n- Theft from public treasury (bayt al-mal): disputed whether hadd applies\n- Armed robbery (hiraba): different category with more severe punishments (see hudud-hiraba)"
+}

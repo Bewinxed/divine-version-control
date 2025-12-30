@@ -1,0 +1,269 @@
+{
+  "id": "rev-individual-companions",
+  "title": "Revelation Events About Individual Companions",
+  "description": "Quranic verses and revelation events related to specific individual companions including Thabit ibn Qays, Sa'd ibn Muadh, Zayd ibn Harithah, Abdullah ibn Umm Maktum, and others.",
+
+  "companions": [
+    {
+      "companion_id": "thabit-ibn-qays",
+      "name": "Thabit ibn Qays ibn Shammas",
+      "name_arabic": "ثابت بن قيس بن شماس",
+      "tribe": "Ansar (Khazraj)",
+      "title": "Khatib al-Rasul (Orator of the Messenger)",
+      "significance": "Known for his eloquence and loud voice. He was the Prophet's official spokesman and orator.",
+
+      "revelation_event": {
+        "event": "Commanded Not to Raise Voices Above the Prophet",
+        "event_arabic": "النهي عن رفع الصوت فوق صوت النبي",
+        "ayah_ids": ["49:2-5"],
+
+        "date": {
+          "hijri": "9 AH",
+          "precision": "year_known"
+        },
+
+        "context": "Thabit ibn Qays had a naturally loud voice due to partial deafness. When Surah Al-Hujurat was revealed commanding believers not to raise their voices above the Prophet's, Thabit feared his good deeds were nullified. He stayed home in despair until the Prophet sent someone to reassure him that he was among the people of Paradise.",
+
+        "ayah_text": {
+          "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَرْفَعُوٓا۟ أَصْوَٰتَكُمْ فَوْقَ صَوْتِ ٱلنَّبِىِّ وَلَا تَجْهَرُوا۟ لَهُۥ بِٱلْقَوْلِ كَجَهْرِ بَعْضِكُمْ لِبَعْضٍ أَن تَحْبَطَ أَعْمَٰلُكُمْ وَأَنتُمْ لَا تَشْعُرُونَ ۝ إِنَّ ٱلَّذِينَ يَغُضُّونَ أَصْوَٰتَهُمْ عِندَ رَسُولِ ٱللَّهِ أُو۟لَٰٓئِكَ ٱلَّذِينَ ٱمْتَحَنَ ٱللَّهُ قُلُوبَهُمْ لِلتَّقْوَىٰ ۚ لَهُم مَّغْفِرَةٌۭ وَأَجْرٌ عَظِيمٌۭ",
+          "transliteration": "Ya ayyuha allatheena amanoo la tarfaAAoo aswatakum fawqa sawti alnnabiyyi wala tajharoo lahu bialqawli kajahri baAAdikum libaAAdin an tahbata aAAmalukum waantum la tashAAuroona. Inna allatheena yaghudDoona aswatahum AAinda rasooli Allahi ola-ika allatheena imtahana Allahu quloobahum lilttaqwa lahum maghfiratun waajrun AAatheemun",
+          "translation_sahih": "O you who have believed, do not raise your voices above the voice of the Prophet or be loud to him in speech like the loudness of some of you to others, lest your deeds become worthless while you perceive not. Indeed, those who lower their voices before the Messenger of Allah - they are the ones whose hearts Allah has tested for righteousness. For them is forgiveness and great reward."
+        },
+
+        "sources": [
+          {
+            "type": "hadith",
+            "reference": "Sahih al-Bukhari and others",
+            "text": "When this verse was revealed, Thabit bin Qays bin Ash-Shammas, whose voice was loud, said, 'I was the one who raised his voice above the voice of Allah's Messenger.' He feared that his good deeds would be useless and he would be among the people of the Fire. Thabit said, 'I am among the dwellers of the Fire. My good deeds have been done in vain.'",
+            "grading": "sahih"
+          },
+          {
+            "type": "hadith",
+            "reference": "Narrated by Anas",
+            "text": "The Prophet sent a man from the Ansar to check on him, who found Thabit sitting sadly at home, with his head bowed. When asked why, Thabit explained that he had a loud voice, and he feared that he had unknowingly raised his voice above the Prophet's, thus invalidating his deeds and being destined for Hell. The Prophet instructed the messenger to go back to Thabit and tell him: 'You are not among the people of Hell; rather, you are among the people of Paradise.'",
+            "grading": "sahih"
+          },
+          {
+            "type": "tafsir",
+            "reference": "Tafsir Ibn Kathir - Surah Al-Hujurat 49:2",
+            "text": "This verse was revealed about Thabit ibn Qays ibn Shammas, who raised his voice in the presence of the Messenger of Allah upon the visit of the delegation of Banu Tamim.",
+            "url": "https://quran.com/49:2/tafsirs"
+          }
+        ],
+
+        "outcome": "After receiving the glad tidings, Thabit was reassured. Anas commented: 'We used to see Thabit walk among us knowing that he was among the dwellers of Paradise. During the battle of Yamamah, our forces suffered retreat. Suddenly, Thabit bin Qays bin Shammas came, having put on his shrouds, and he went on fighting until he was martyred.'",
+
+        "significance": "This incident shows the companions' fear of Allah and their concern about the acceptance of their deeds. It also demonstrates the Prophet's mercy in reassuring them.",
+
+        "scholarly_notes": "Some narrations indicate that Abu Bakr and Umar also worried about this verse, as they had raised their voices during a dispute about who should lead the delegation of Banu Tamim. After that, Umar's voice was so low that the Prophet had to ask him to repeat what he said."
+      },
+
+      "martyrdom": {
+        "battle": "Battle of Yamamah (12 AH/633 CE)",
+        "circumstances": "Thabit fought wearing his shroud, saying 'How bad a habit we learned in the time of Islam (to retreat)!' He fought until martyred.",
+        "significance": "Fulfilled the Prophet's prophecy that he was among the people of Paradise"
+      }
+    },
+
+    {
+      "companion_id": "saad-ibn-muadh",
+      "name": "Sa'd ibn Muadh",
+      "name_arabic": "سعد بن معاذ",
+      "tribe": "Ansar (Aws)",
+      "significance": "Leader of the Aws tribe, martyred at age 37, his death shook the Throne of Allah according to hadith",
+
+      "revelation_event": {
+        "event": "Judgment on Banu Qurayza",
+        "event_arabic": "حكم بني قريظة",
+        "ayah_ids": ["33:26-27"],
+
+        "date": {
+          "hijri": "5 AH (Dhu al-Qa'dah)",
+          "gregorian": "627 CE",
+          "precision": "month_known"
+        },
+
+        "context": "After the Battle of the Trench, when Banu Qurayza broke their treaty during the siege, the Prophet laid siege to them for 25 days. They agreed to accept the judgment of Sa'd ibn Muadh, their former ally, not knowing he had been fatally wounded in the battle. Sa'd judged that the men should be killed, the women and children taken captive, and the property divided - in accordance with Torah law for traitors. The Prophet approved, saying it was in accordance with Allah's decree.",
+
+        "ayah_text": {
+          "arabic": "وَأَنزَلَ ٱلَّذِينَ ظَٰهَرُوهُم مِّنْ أَهْلِ ٱلْكِتَٰبِ مِن صَيَاصِيهِمْ وَقَذَفَ فِى قُلُوبِهِمُ ٱلرُّعْبَ فَرِيقًۭا تَقْتُلُونَ وَتَأْسِرُونَ فَرِيقًۭا ۝ وَأَوْرَثَكُمْ أَرْضَهُمْ وَدِيَٰرَهُمْ وَأَمْوَٰلَهُمْ وَأَرْضًۭا لَّمْ تَطَـُٔوهَا ۚ وَكَانَ ٱللَّهُ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرًۭا",
+          "transliteration": "Waanzala allatheena thaharoohum min ahli alkitabi min sayaseehim waqathafa fee quloobihimu alrruAAba fareeqan taqtuloona wata/siroona fareeqan. Waawrathakum ardahum wadiyarahum waamwalahum waardan lam tataoha wakana Allahu AAala kulli shayin qadeeran",
+          "translation_sahih": "And He brought down those who supported them among the People of the Scripture from their fortresses and cast terror into their hearts [so that] a party you killed, and you took captive a party. And He caused you to inherit their land and their homes and their properties and a land which you have not trodden. And ever is Allah, over all things, competent."
+        },
+
+        "sources": [
+          {
+            "type": "hadith",
+            "reference": "Sahih al-Bukhari and Sahih Muslim",
+            "text": "The Messenger of Allah went to Banu Qurayzah, laying siege to them for twenty-five days. When this had gone on for too long, they agreed to accept the judgement of Sa'd bin Mu'adh. Sa'd stated that his decision would be, 'The men should be killed, the property divided, and the women and children taken as slaves.' Muhammad approved of the ruling, calling it in accordance with God's decree pronounced above the seventh heaven.",
+            "grading": "sahih (mutafaqun alayh)"
+          },
+          {
+            "type": "hadith",
+            "reference": "Various sahih collections",
+            "text": "Sa'd had been struck by an arrow in his medial arm vein during the Battle of the Trench. The Messenger of Allah had had his vein cauterized and brought him to stay in a tent in the Masjid so that he could keep a close eye on him. When he gave his judgment on Banu Qurayza, he asked Allah: 'O Allah, if there remains any fighting with the Quraysh, keep me alive for it. And if You have ended the fighting between us and them, then take me to You.' His wound burst open that night and he died.",
+            "grading": "sahih"
+          },
+          {
+            "type": "hadith",
+            "reference": "Sahih al-Bukhari",
+            "text": "The Prophet said: 'The Throne of the Most Merciful shook at the death of Sa'd ibn Muadh.'",
+            "grading": "sahih"
+          }
+        ],
+
+        "significance": "Sa'd's judgment was according to the Torah's own law regarding traitors during war. The Quran references this event in verses 26-27 of Surah Al-Ahzab. Sa'd died shortly after, with the Prophet saying the Throne of Allah shook at his death.",
+
+        "scholarly_notes": "According to Islamic traditions, the Qur'an briefly refers to the incident in Ayah 33:26-27. Muslim jurists have looked upon Ayah 8:55-58 as a justification of the treatment of the Banu Qurayza, arguing that the Qurayza broke their pact with Muhammad, and thus Sa'd ibn Muadh's decision was justified."
+      },
+
+      "prophet_statements": [
+        "'The Throne of the Most Merciful shook at the death of Sa'd ibn Muadh' (Sahih Bukhari)",
+        "'70,000 angels attended his funeral' (various collections)",
+        "'The gates of heaven were opened for Sa'd' (various collections)"
+      ]
+    },
+
+    {
+      "companion_id": "zayd-ibn-harithah",
+      "name": "Zayd ibn Harithah",
+      "name_arabic": "زيد بن حارثة",
+      "title": "The Beloved of the Messenger of Allah",
+      "significance": "Former slave freed and adopted by the Prophet. The only companion mentioned by name in the Quran. Father of Usamah ibn Zayd.",
+
+      "revelation_event": {
+        "event": "Abolition of Adoption and Marriage to Zaynab",
+        "event_arabic": "إبطال التبني وزواج زينب",
+        "ayah_ids": ["33:4-5", "33:37"],
+
+        "date": {
+          "hijri": "5 AH",
+          "precision": "year_known"
+        },
+
+        "context": "Before prophethood, the Prophet had adopted Zayd, who was known as 'Zayd ibn Muhammad.' The Prophet arranged Zayd's marriage to his cousin Zaynab bint Jahsh. The marriage had difficulties, and when Zayd divorced her, Allah commanded the Prophet to marry her to abolish the pre-Islamic practice of adoption (making adopted sons legally equivalent to biological sons).",
+
+        "ayah_text": {
+          "verse_33_5": {
+            "arabic": "ٱدْعُوهُمْ لِـَٔابَآئِهِمْ هُوَ أَقْسَطُ عِندَ ٱللَّهِ ۚ فَإِن لَّمْ تَعْلَمُوٓا۟ ءَابَآءَهُمْ فَإِخْوَٰنُكُمْ فِى ٱلدِّينِ وَمَوَٰلِيكُمْ",
+            "translation": "Call them by [the names of] their fathers; it is more just in the sight of Allah. But if you do not know their fathers - then they are [still] your brothers in religion and those entrusted to you."
+          },
+          "verse_33_37": {
+            "arabic": "وَإِذْ تَقُولُ لِلَّذِىٓ أَنْعَمَ ٱللَّهُ عَلَيْهِ وَأَنْعَمْتَ عَلَيْهِ أَمْسِكْ عَلَيْكَ زَوْجَكَ وَٱتَّقِ ٱللَّهَ وَتُخْفِى فِى نَفْسِكَ مَا ٱللَّهُ مُبْدِيهِ وَتَخْشَى ٱلنَّاسَ وَٱللَّهُ أَحَقُّ أَن تَخْشَىٰهُ ۖ فَلَمَّا قَضَىٰ زَيْدٌۭ مِّنْهَا وَطَرًۭا زَوَّجْنَٰكَهَا لِكَىْ لَا يَكُونَ عَلَى ٱلْمُؤْمِنِينَ حَرَجٌۭ فِىٓ أَزْوَٰجِ أَدْعِيَآئِهِمْ إِذَا قَضَوْا۟ مِنْهُنَّ وَطَرًۭا ۚ وَكَانَ أَمْرُ ٱللَّهِ مَفْعُولًۭا",
+            "translation": "And [remember, O Muhammad], when you said to the one on whom Allah bestowed favor and you bestowed favor, 'Keep your wife and fear Allah,' while you concealed within yourself that which Allah is to disclose. And you feared the people, while Allah has more right that you fear Him. So when Zayd had no longer any need for her, We married her to you in order that there not be upon the believers any discomfort concerning the wives of their adopted sons when they no longer have need of them. And ever is the command of Allah accomplished."
+          }
+        },
+
+        "sources": [
+          {
+            "type": "tafsir",
+            "reference": "Tafsir Ibn Kathir - Surah Al-Ahzab 33:37",
+            "text": "Before prophethood, the Messenger of Allah had adopted Zayd bin Harithah, and he was known as Zayd, the son of Muhammad. Allah put a stop to this when He said in verses 33:4-5: 'nor has He made your adopted sons your real sons' and 'Call them after their fathers, that is more just with Allah.' Zayd reverted to being known by his original name of Zayd ibn Harithah.",
+            "url": "https://quran.com/en/33:37/tafsirs/en-tafisr-ibn-kathir"
+          },
+          {
+            "type": "hadith",
+            "reference": "Sahih al-Bukhari",
+            "text": "Zaynab bint Jahsh used to boast to the other wives of the Prophet, saying, 'Your families arranged your marriages, but Allah arranged my marriage from above the seven heavens.'",
+            "grading": "sahih"
+          }
+        ],
+
+        "significance": "This revelation abolished the pre-Islamic practice of treating adopted sons as biological sons. It permitted marriage to the ex-wives of adopted sons, which had been prohibited. Zayd is the only companion mentioned by name in the Quran.",
+
+        "scholarly_notes": "Surah Al-Ahzab, verse 37, is not merely a historical account but a profound legislative act from Allah that reshaped the foundation of family law in Islam. Allah permitted the Prophet to marry Zaynab 'so that there would no longer be any difficulty for the believers with regard to their marrying the ex-wives of their adopted sons.'"
+      },
+
+      "martyrdom": {
+        "battle": "Battle of Mu'tah (8 AH/629 CE)",
+        "role": "Commanded the Muslim army",
+        "circumstances": "First of three commanders martyred at Mu'tah. His son Usamah ibn Zayd later became the youngest commander appointed by the Prophet."
+      }
+    },
+
+    {
+      "companion_id": "abdullah-ibn-umm-maktum",
+      "name": "Abdullah ibn Umm Maktum",
+      "name_arabic": "عبد الله بن أم مكتوم",
+      "condition": "Blind from birth",
+      "significance": "Among the first converts to Islam, was appointed by the Prophet to lead prayers and administer Madinah in his absence",
+
+      "revelation_event": {
+        "event": "The Prophet Frowned at the Blind Man",
+        "event_arabic": "عبس وتولى عن الأعمى",
+        "ayah_ids": ["80:1-16"],
+
+        "date": {
+          "hijri": "Early Makki period",
+          "precision": "period_known"
+        },
+
+        "location": "Makkah",
+
+        "context": "The Prophet was engaged in conversation with elite leaders of Quraysh, trying to convince them to accept Islam, when the blind companion Abdullah ibn Umm Maktum interrupted, not realizing the Prophet was occupied. The Prophet frowned and turned away, focused on the leaders. Allah revealed Surah Abasa as a gentle rebuke, teaching that the one eager to learn takes priority over the haughty disbeliever, regardless of worldly status.",
+
+        "ayah_text": {
+          "arabic": "عَبَسَ وَتَوَلَّىٰٓ ۝ أَن جَآءَهُ ٱلْأَعْمَىٰ ۝ وَمَا يُدْرِيكَ لَعَلَّهُۥ يَزَّكَّىٰٓ ۝ أَوْ يَذَّكَّرُ فَتَنفَعَهُ ٱلذِّكْرَىٰ ۝ أَمَّا مَنِ ٱسْتَغْنَىٰ ۝ فَأَنتَ لَهُۥ تَصَدَّىٰ ۝ وَمَا عَلَيْكَ أَلَّا يَزَّكَّىٰ ۝ وَأَمَّا مَن جَآءَكَ يَسْعَىٰ ۝ وَهُوَ يَخْشَىٰ ۝ فَأَنتَ عَنْهُ تَلَهَّىٰ",
+          "transliteration": "AAabasa watawalla. An jaahu al-aAAma. Wama yudreeka laAAallahu yazzakka. Aw yaththakkaru fatanfaAAahu alththikra. Amma mani istaghna. Faanta lahu tasadda. Wama AAalayka alla yazzakka. Waamma man jaaka yasAAa. Wahuwa yakhsha. Faanta AAanhu talahha",
+          "translation_sahih": "He frowned and turned away, Because there came to him the blind man, [interrupting]. But what would make you perceive, [O Muhammad], that perhaps he might be purified, Or be reminded and the remembrance would benefit him? As for he who thinks himself without need, To him you give attention. And not upon you [is any blame] if he will not be purified. But as for he who came to you striving [for knowledge], While he fears [Allah], From him you are distracted."
+        },
+
+        "sources": [
+          {
+            "type": "hadith",
+            "reference": "Various authentic sources",
+            "text": "Abdullah Ibn Umm Maktum, a companion of the Holy Prophet ﷺ, was a blind man. It once happened that the Holy Prophet ﷺ was engaged in a talk with the leaders of Quraysh about some matters of belief when Abdullah Ibn Umm Maktum arrived. Being blind and unable to see the surroundings, he did not realize that the Holy Prophet ﷺ was occupied with the others. He therefore burst into the circle and called the Holy Prophet repeatedly. Muhammad did not want to turn his attention away from the chieftains and frowned at ibn Umm Maktum. Allah admonished Muhammad for this action via the first ten verses of Abasa.",
+            "grading": "accepted by scholars"
+          },
+          {
+            "type": "tafsir",
+            "reference": "Tafsir Ibn Kathir - Surah Abasa",
+            "text": "When the blind man Abdullah ibn Umm Maktum approached the Prophet during a discussion with the elite leaders of Quraysh, seeking guidance, the Prophet frowned and turned away, as he was focused on convincing the leaders to embrace Islam, seeing it as a significant victory for the Muslim community. The surah was revealed as a divine rebuke.",
+            "url": "https://quran.com/80/tafsirs"
+          }
+        ],
+
+        "prophet_response": "After this incident, the Prophet (PBUH) always treated Ibn Umm Maktum with kindness and generosity. He often greeted Ibn Umm Maktum with these words of humility: 'Welcome unto him on whose account my Sustainer has rebuked me.'",
+
+        "significance": "This surah teaches that true worth is not measured by worldly status but by the eagerness to learn and fear of Allah. It demonstrates the Quran's divine origin, as no human would record such a gentle rebuke of themselves.",
+
+        "scholarly_notes": "Leading Shia commentators say 'he' is not referring to the Prophet Muhammad but to someone else present. However, the vast majority of Sunni scholars accept this was a gentle divine correction of the Prophet's human judgment, demonstrating that revelation guided him even in minor matters. The Prophet never made this mistake again and always honored Ibn Umm Maktum."
+      },
+
+      "honored_role": "The Prophet appointed Abdullah ibn Umm Maktum to lead prayers in Madinah and administer the city during his absences on military campaigns - a position of great trust and honor, showing the Prophet's high regard for him after this incident."
+    }
+  ],
+
+  "other_notable_companions": [
+    {
+      "name": "Hanzala ibn Abi Amir",
+      "title": "Ghaseel al-Mala'ikah (Washed by the Angels)",
+      "event": "Married the night before Uhud, rushed to battle without performing ghusl, was martyred, and the angels washed his body",
+      "reference": "Mentioned in the context of Uhud martyrs"
+    },
+    {
+      "name": "Abdullah ibn Jahsh",
+      "event": "Made du'a before Uhud asking for martyrdom in a specific way, and it was answered exactly",
+      "reference": "Hadith in Tirmidhi and others about Uhud martyrs"
+    },
+    {
+      "name": "Sa'd ibn al-Rabi'",
+      "event": "Dying on the battlefield of Uhud, sent message to Ansar: 'Tell my people there is no excuse for you if the Prophet is harmed while any of you is still alive'",
+      "reference": "Sahih collections regarding Uhud"
+    }
+  ],
+
+  "scholarly_sources": [
+    "Sahih al-Bukhari - Multiple books",
+    "Sahih Muslim",
+    "Sunan al-Tirmidhi",
+    "Tafsir Ibn Kathir - Surah Al-Hujurat, Al-Ahzab, Abasa",
+    "Tafsir al-Tabari",
+    "Sirah Ibn Hisham",
+    "Al-Isabah fi Tamyiz al-Sahabah by Ibn Hajar"
+  ],
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "status": "complete",
+  "verified": true
+}

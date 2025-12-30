@@ -1,0 +1,54 @@
+{
+  "id": "19:55",
+  "surah_number": 19,
+  "ayah_number": 55,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَكَانَ يَأْمُرُ أَهْلَهُۥ بِٱلصَّلَوٰةِ وَٱلزَّكَوٰةِ وَكَانَ عِندَ رَبِّهِۦ مَرْضِيًّا",
+    "arabic_simple": "وَكَانَ يَأْمُرُ أَهْلَهُ بِٱلصَّلَوةِ وَٱلزَّكَوةِ وَكَانَ عِندَ رَبِّهِۦ مَرْضِيًّا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And he used to enjoin on his people prayer and zakāh and was to his Lord pleasing [i.e., accepted by Him].",
+    "en_pickthall": "He enjoined upon his people worship and almsgiving, and was acceptable in the sight of his Lord.",
+    "en_yusuf_ali": "He used to enjoin on his people Prayer and Charity, and he was most acceptable in the sight of his Lord."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 44,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

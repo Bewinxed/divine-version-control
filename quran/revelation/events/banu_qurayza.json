@@ -1,0 +1,280 @@
+{
+  "id": "rev-banu-qurayza",
+  "ayah_ids": [
+    "33:26", "33:27"
+  ],
+
+  "event": "Siege of Banu Qurayza",
+  "event_arabic": "غزوة بني قريظة",
+  "alternate_names": ["Battle of Banu Qurayza", "Invasion of Banu Qurayza"],
+
+  "date": {
+    "hijri": "Dhul Qa'dah, 5 AH",
+    "hijri_details": "Immediately after Battle of Khandaq ended (1st Dhul Qa'dah)",
+    "gregorian": "January 627 CE",
+    "duration_days": 25,
+    "precision": "month_known"
+  },
+
+  "location": "Fortress of Banu Qurayza, southeast of Madinah",
+  "location_arabic": "حصون بني قريظة",
+  "location_details": "The Jewish tribe of Banu Qurayza lived in fortified settlements southeast of Madinah. After surrender, executions took place in the marketplace (bazaar) of Madinah.",
+
+  "context": "Immediately after the confederate forces withdrew from the Battle of Khandaq, the Muslims turned to address the betrayal of Banu Qurayza, a Jewish tribe who had broken their treaty with the Muslims during the siege. Angel Jibreel appeared to the Prophet still in his armor, instructing him not to lay down arms until Banu Qurayza was dealt with. The tribe had violated the Constitution of Madinah by entering into negotiations with the besieging Quraysh army at the instigation of Huyayy ibn Akhtab. Their geographic position made them extremely dangerous - they could have attacked the Muslims from within while the confederates attacked from outside. After a 25-day siege, they surrendered. Sa'd ibn Mu'adh, the wounded chief of their former allies (Banu Aws), was chosen by both parties as arbitrator. He ruled according to their own law (Deuteronomy 20:10-14): fighting men executed, women and children enslaved, property distributed. Surah Al-Ahzab 33:26-27 was revealed about this event.",
+
+  "triggered_by": "Verses 33:26-27 revealed after the siege concluding: (1) Describing how Allah brought them down from fortresses and cast terror; (2) Explaining consequences - Muslims inherited their land, houses, and wealth; (3) Establishing divine judgment on treaty violators",
+
+  "background_cause": "During Battle of Khandaq, Huyayy ibn Akhtab (leader of exiled Banu Nadir) convinced Ka'b ibn Asad (Banu Qurayza chief) to break their treaty with Muslims and support the confederate siege. This betrayal created extreme danger for Muslims who were already outnumbered and under siege.",
+
+  "treaty_violation": {
+    "original_treaty": "Constitution of Madinah - pact of mutual defense and neutrality",
+    "violation": "Entered negotiations with Quraysh confederates during siege",
+    "instigator": "Huyayy ibn Akhtab of Banu Nadir",
+    "danger_created": "Two-front threat - enemies outside trench, potential attack from within city",
+    "timing": "During most critical moment of Muslim community's existence"
+  },
+
+  "divine_command": {
+    "angel_jibreel": "Appeared to Prophet who had just returned from Khandaq and was washing",
+    "instruction": "Do not lay down your arms until you deal with Banu Qurayza",
+    "urgency": "Angel still in armor, indicating battle not yet over",
+    "response": "Prophet immediately called Muslims to march to Banu Qurayza"
+  },
+
+  "forces": {
+    "muslims": {
+      "commander": "Prophet Muhammad ﷺ",
+      "total": "3000 (same force from Khandaq)",
+      "morale": "High from recent divine victory at Khandaq despite exhaustion",
+      "strategy": "Siege warfare - surround fortresses and cut off supplies"
+    },
+    "banu_qurayza": {
+      "total": "Approximately 600-900 fighting men",
+      "families": "Approximately 1000 women and children",
+      "position": "Fortified settlements/strongholds",
+      "chief": "Ka'b ibn Asad",
+      "former_allies": "Banu Aws (one of two main Arab tribes of Madinah)"
+    }
+  },
+
+  "key_figures": [
+    "Prophet Muhammad ﷺ (Commander)",
+    "Angel Jibreel (commanded immediate action)",
+    "Sa'd ibn Mu'adh (arbitrator despite mortal wound from Khandaq)",
+    "Ka'b ibn Asad (Banu Qurayza chief who broke treaty)",
+    "Huyayy ibn Akhtab (Banu Nadir leader who instigated betrayal)",
+    "Abu Lubaba (from Banu Aws, advised Qurayza to surrender, then regretted)",
+    "Muhammad ibn Maslamah (custodian of men)",
+    "Abdullah ibn Sallam (former rabbi, converted to Islam, custodian of women/children)",
+    "Ali ibn Abi Talib (carried Prophet's banner)",
+    "Banu Aws tribe (former allies of Banu Qurayza, requested leniency)"
+  ],
+
+  "siege_sequence": {
+    "phase_1_mobilization": {
+      "description": "Prophet called Muslims to march immediately after Khandaq ended",
+      "prophetic_statement": "None should pray Asr except at Banu Qurayza",
+      "meaning": "Urgency - go straight there without delay",
+      "arrival": "Muslims surrounded Banu Qurayza fortresses"
+    },
+    "phase_2_siege": {
+      "duration": "25 days",
+      "description": "Banu Qurayza retreated into fortified strongholds, Muslims cut off supplies",
+      "morale_decline": "As siege continued, Banu Qurayza morale waned"
+    },
+    "phase_3_negotiations": {
+      "kabh_suggestions": "Ka'b ibn Asad proposed three options to his people:",
+      "option_1": "Accept Islam and save themselves",
+      "option_2": "Kill their own families then fight to death (to spare them humiliation)",
+      "option_3": "Launch surprise attack on Sabbath (violate their own religious law)",
+      "rejection": "Banu Qurayza rejected all three options"
+    },
+    "phase_4_abu_lubaba_incident": {
+      "description": "Banu Qurayza requested consultation with Abu Lubaba (their ally from Banu Aws)",
+      "his_response": "Advised them to surrender but made gesture toward throat indicating slaughter",
+      "his_regret": "Immediately regretted this indication, felt he had betrayed Allah and His Messenger",
+      "his_penance": "Tied himself to pillar in mosque for days until Allah forgave him",
+      "quranic_reference": "Some scholars link this to verses about repentance in Surah Al-Tawbah"
+    },
+    "phase_5_surrender": {
+      "description": "Next morning Banu Qurayza surrendered unconditionally",
+      "muslim_action": "Seized their stronghold and stores"
+    }
+  },
+
+  "arbitration": {
+    "banu_aws_request": "Banu Aws (allies of Banu Qurayza) requested Prophet treat them leniently",
+    "prophet_proposal": "Suggested one man from Banu Aws pass judgment",
+    "both_sides_agreed": "Both Muslims and Banu Qurayza accepted this arrangement",
+    "arbitrator_chosen": "Sa'd ibn Mu'adh",
+    "sad_condition": "Mortally wounded from arrow in Khandaq, barely alive",
+    "sad_prayer": "Had prayed not to die until he took revenge on Banu Qurayza for their betrayal",
+    "brought_on_donkey": "Too weak to walk, brought to arbitration site",
+    "banu_aws_appeal": "Urged him to be lenient with their former allies"
+  },
+
+  "judgment": {
+    "sad_question": "Do you covenant by Allah that you will accept my ruling?",
+    "all_agreed": "Both parties and the Prophet agreed to accept his judgment",
+    "ruling": "The men should be killed, the property divided, and the women and children taken as slaves",
+    "legal_basis": "Deuteronomy 20:10-14 (Torah law for besieged city guilty of treachery)",
+    "prophet_response": "You have judged with the judgment of Allah from above seven heavens",
+    "alternative_version": "You have given a judgment similar to Allah's Judgment (or the King's judgment)",
+    "significance": "Not Prophet's personal verdict but accepted arbitration by mutually chosen judge applying their own recognized law"
+  },
+
+  "execution": {
+    "location": "Trenches dug in marketplace (bazaar) of Madinah",
+    "number_executed": "Classical sources: 600-900 fighting men",
+    "scholarly_debate": "Number disputed by modern scholars; canonical hadith collections don't specify number",
+    "criteria": "Males who had reached puberty (fighting age)",
+    "method": "Beheading",
+    "one_woman": "One woman also executed - had killed Muslim by throwing millstone from battlements during siege",
+    "exceptions": "Few individuals spared: those who accepted Islam, or children not yet pubescent"
+  },
+
+  "women_and_children": {
+    "total": "Approximately 1000",
+    "status": "Enslaved as prisoners of war",
+    "distribution": "Divided among Muslim warriors who participated in siege and Muhajirin from Makkah",
+    "custodian": "Placed under Abdullah ibn Sallam (former rabbi who converted to Islam)",
+    "some_freed": "Some were ransomed, some freed through manumission over time",
+    "ruling": "Standard treatment of prisoners of war per laws of the period"
+  },
+
+  "property_distribution": {
+    "land": "Agricultural lands of Banu Qurayza",
+    "houses": "Their fortified settlements and buildings",
+    "wealth": "Weapons, armor, goods, livestock",
+    "quranic_reference": "33:27 - 'And He caused you to inherit their land, their houses, and their wealth'",
+    "distribution": "Among Muslims who participated in siege"
+  },
+
+  "outcome": {
+    "strategic": "Eliminated internal threat; secured Madinah from future betrayal",
+    "legal_precedent": "Established consequences for treaty violation and treason",
+    "sad_ibn_muadh": "Died shortly after judgment from wound sustained at Khandaq",
+    "throne_of_allah": "Throne of Allah shook at Sa'd's death (Sahih Bukhari)",
+    "muslim_position": "Strengthened; acquired resources and land",
+    "psychological": "Demonstrated that treaty violation would not be tolerated"
+  },
+
+  "scholarly_debates": {
+    "number_executed": {
+      "traditional_sources": "Ibn Ishaq, al-Waqidi, al-Tabari mention 600-900",
+      "revisionist_view": "Some modern scholars question numbers; note canonical hadith collections don't specify",
+      "methodology_issue": "Early sources used storytelling (siyar/maghazi) rather than strict isnad methodology",
+      "note": "Exact number uncertain but event itself authenticated"
+    },
+    "legal_justification": {
+      "deuteronomy_2010_14": "Jewish law prescribed capital punishment for besieged city's combatants guilty of treachery",
+      "contemporary_norms": "Ruling aligned with legal standards of the period that Banu Qurayza recognized",
+      "not_islamic_innovation": "Applied their own law, not specifically Islamic ruling",
+      "arbitrator_chosen": "Both sides freely chose Sa'd; Prophet did not impose verdict"
+    },
+    "context_of_betrayal": {
+      "existential_threat": "Occurred during moment of greatest danger to Muslim community",
+      "two_front_danger": "Could have destroyed Muslims if Banu Qurayza attacked from within during Khandaq",
+      "treaty_sanctity": "Constitution of Madinah was foundational to city's stability",
+      "precedent": "Had to establish that treaty violation had severe consequences"
+    }
+  },
+
+  "rulings_and_lessons": [
+    {
+      "topic": "Treaty Violation Consequences",
+      "ayat": ["33:26-27"],
+      "teaching": "Those who violate covenants, especially during crisis, face severe judgment",
+      "application": "Treaties and agreements must be honored; betrayal is among gravest sins"
+    },
+    {
+      "topic": "Divine Justice Manifested",
+      "ayat": ["33:26"],
+      "message": "Allah brought them down from fortresses, cast terror in their hearts",
+      "lesson": "Allah's judgment comes upon treaty-breakers even if they seem secure"
+    },
+    {
+      "topic": "Inheritance of Land",
+      "ayat": ["33:27"],
+      "principle": "Land and property of those who fought against Muslims passed to Muslim community",
+      "context": "Established as war spoils distributed according to Islamic law"
+    },
+    {
+      "topic": "Arbitration in Islamic Law",
+      "lesson": "Both parties can agree to arbitrator whose judgment is binding",
+      "example": "Sa'd ibn Mu'adh chosen by mutual consent; his ruling accepted by all",
+      "prophet_role": "Facilitated just process rather than imposing personal will"
+    },
+    {
+      "topic": "Application of Opponent's Own Law",
+      "principle": "Sa'd applied Torah law (Deuteronomy) which Banu Qurayza recognized",
+      "significance": "Justice done according to standards they themselves acknowledged",
+      "modern_relevance": "Islamic law can apply law of other communities when appropriate"
+    },
+    {
+      "topic": "Treason in Wartime",
+      "context": "Betrayal during active siege created existential threat",
+      "ruling": "Treason, especially during war threatening survival, carries capital punishment",
+      "comparison": "Similar to treason laws in most civilizations"
+    }
+  ],
+
+  "sources": [
+    {
+      "type": "quran",
+      "reference": "Surah Al-Ahzab 33:26-27",
+      "text": "And He brought down those who supported them among the People of the Scripture from their fortresses and cast terror into their hearts. [Some] you killed, and you took captive [some]. And He caused you to inherit their land and their houses and their wealth and a land which you have not trodden. And ever is Allah, over all things, competent.",
+      "url": "https://quran.com/33/26-27"
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari",
+      "text": "Prophet said regarding Sa'd's judgment: 'You have judged with the judgment of Allah from above seven heavens'",
+      "topic": "Validation of Sa'd's ruling"
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari, Volume 5, Hadith 147",
+      "narrator": "Jabir",
+      "text": "The Prophet said: 'The Throne of the Beneficent (Ar-Rahman) shook because of the death of Sa'd ibn Mu'adh'",
+      "topic": "Status of Sa'd after his death"
+    },
+    {
+      "type": "tafsir",
+      "reference": "Tafsir Ibn Kathir on Surah 33:26-27",
+      "text": "These verses are about the expedition against Banu Qurayza after they broke their covenant during Battle of Khandaq",
+      "url": "https://quran.com/33:26/tafsirs/en-tafisr-ibn-kathir"
+    },
+    {
+      "type": "classical",
+      "reference": "Sirah Ibn Ishaq",
+      "text": "Earliest biography containing detailed account of Banu Qurayza siege, arbitration, and judgment",
+      "note": "Primary source but uses narrative methodology"
+    },
+    {
+      "type": "classical",
+      "reference": "Tarikh al-Tabari",
+      "text": "Historical account mentioning 600-900 executed",
+      "note": "Based on Ibn Ishaq and other early sources"
+    },
+    {
+      "type": "classical",
+      "reference": "Al-Waqidi",
+      "text": "Maghazi (military expeditions) account of Banu Qurayza",
+      "note": "Detailed but later than Ibn Ishaq"
+    },
+    {
+      "type": "biblical",
+      "reference": "Deuteronomy 20:10-14",
+      "text": "When you march up to attack a city, make its people an offer of peace... However, in the cities of the nations the LORD your God is giving you as an inheritance, do not leave alive anything that breathes.",
+      "relevance": "Torah law that Sa'd ibn Mu'adh's judgment allegedly reflected"
+    }
+  ],
+
+  "scholarly_notes": "The Banu Qurayza incident is one of the most debated events in Islamic history. Context is crucial: occurred immediately after the most dangerous siege of Madinah, when Banu Qurayza's betrayal could have resulted in complete destruction of the Muslim community. The judgment was not the Prophet's personal decision but the ruling of Sa'd ibn Mu'adh, freely chosen as arbitrator by both parties. Sa'd applied what scholars identify as Torah law (Deuteronomy 20), which Banu Qurayza as a Jewish tribe would have recognized as legitimate. The Prophet validated the ruling as being in accordance with divine judgment. The execution of combatants and enslavement of non-combatants followed the norms of ancient warfare, not an Islamic innovation. Modern debates focus on: (1) exact numbers executed - classical sources (Ibn Ishaq, Tabari) say 600-900, but these used narrative methodology and canonical hadith don't specify numbers; (2) proportionality - critics see it as harsh, defenders note the existential threat and contemporary legal norms; (3) precedent - established that treaty violation, especially during wartime, has severe consequences. Sa'd's death shortly after - with the throne of Allah shaking (sahih hadith) - indicates his elevated spiritual status despite (or because of) delivering a harsh but just ruling. Surah Al-Ahzab 33:26-27 validates the outcome as divinely ordained. The event permanently secured Madinah's internal security and demonstrated that Islamic law upheld treaty sanctity rigorously.",
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete",
+  "verified": true
+}

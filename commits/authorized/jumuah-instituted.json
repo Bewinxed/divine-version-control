@@ -1,32 +1,33 @@
 {
   "id": "jumuah-instituted",
-  "parent_ids": ["final-dietary-laws"],
+  "parent_ids": [
+    "final-dietary-laws"
+  ],
   "branch_id": "main",
-
   "title": "Friday (Jumu'ah) as Congregational Day",
   "description": "Allah designated Friday (Jumu'ah) as the day of congregational prayer for the Muslim ummah, superseding both the Jewish Sabbath (Saturday) and the Christian Sunday (which was itself an innovation, not a divine command). When the call for Jumu'ah prayer is made, believers must leave commerce and hasten to the remembrance of Allah. Unlike the Sabbath, Friday is not a complete day of rest - after prayer, people may disperse and seek provision.",
-
   "authorized": true,
   "change_type": "amendment",
   "category": "worship",
-
   "prophet": "Muhammad",
   "revelation_source": "quran",
-
   "affects": {
     "topic": "weekly_worship",
     "previous_state": "Sabbath (Saturday) for Bani Israel, no designated day for others",
     "new_state": "Friday congregational prayer (Jumu'ah) for Muslims"
   },
-
   "source_ids": [
     "quran:62:9-11",
     "hadith:bukhari:876",
     "hadith:muslim:855"
   ],
-
   "created_at": "2024-01-15T10:00:00Z",
-  "updated_at": "2024-01-15T10:00:00Z",
+  "updated_at": "2025-12-29T09:52:00.018113",
   "status": "complete",
-  "research_notes": "Quran 62:9 - 'O you who believe, when the call to prayer is made on Friday, hasten to the remembrance of Allah and leave trade.' Hadith indicates that the previous nations were given this day but differed, so Allah guided the Muslims to it."
+  "research_notes": "Quran 62:9 - 'O you who believe, when the call to prayer is made on Friday, hasten to the remembrance of Allah and leave trade.' Hadith indicates that the previous nations were given this day but differed, so Allah guided the Muslims to it.",
+  "ayat_ids": [
+    "62:9",
+    "62:10",
+    "62:11"
+  ]
 }

@@ -1,0 +1,54 @@
+{
+  "id": "82:7",
+  "surah_number": 82,
+  "ayah_number": 7,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "ٱلَّذِى خَلَقَكَ فَسَوَّىٰكَ فَعَدَلَكَ",
+    "arabic_simple": "ٱلَّذِى خَلَقَكَ فَسَوَّىكَ فَعَدَلَكَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Who created you, proportioned you, and balanced you?",
+    "en_pickthall": "Who created thee, then fashioned, then proportioned thee?",
+    "en_yusuf_ali": "Him Who created thee. Fashioned thee in due proportion, and gave thee a just bias;"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 82,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

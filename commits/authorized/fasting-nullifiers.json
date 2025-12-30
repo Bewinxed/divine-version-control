@@ -1,0 +1,244 @@
+{
+  "id": "fasting-nullifiers",
+  "parent_ids": ["fasting-prescribed"],
+  "type": "addition",
+  "category": "worship",
+  "subcategory": "fasting",
+  "prophet": "muhammad",
+  "branch": "main",
+  "chronology": {
+    "phase": "medinan",
+    "year_ah": 2,
+    "year_ce": 624,
+    "order": 38
+  },
+  "title": "Nullifiers and Conditions of Fasting",
+  "title_arabic": "مفطرات الصيام وشروطه",
+  "description": "Detailed legislation on what breaks the fast (intentional eating, drinking, sexual relations, menstruation, intentional vomiting) and what does not (forgetful eating, unintentional vomiting, injections, medical treatments). Establishes the principle that intentionality matters, and that breaking fast out of forgetfulness does not nullify it.",
+  "legislation": {
+    "added": [
+      {
+        "law": "Intentional eating or drinking breaks the fast",
+        "law_arabic": "الأكل والشرب عمداً يفطر الصائم",
+        "details": "Any food or drink that enters the body through the mouth and throat intentionally during fasting hours",
+        "scope": "universal",
+        "binding": "obligatory_knowledge"
+      },
+      {
+        "law": "Sexual intercourse breaks the fast and requires major expiation",
+        "law_arabic": "الجماع يفطر الصائم ويوجب الكفارة الكبرى",
+        "details": "Sexual relations during fasting hours break the fast and require kaffarah (60 consecutive days of fasting or feeding 60 poor people)",
+        "scope": "universal",
+        "binding": "obligatory_knowledge"
+      },
+      {
+        "law": "Intentional vomiting breaks the fast",
+        "law_arabic": "التقيؤ عمداً يفطر الصائم",
+        "details": "If one deliberately induces vomiting, the fast is broken. Unintentional vomiting does not break the fast",
+        "scope": "universal",
+        "binding": "obligatory_knowledge"
+      },
+      {
+        "law": "Menstruation and post-childbirth bleeding break the fast",
+        "law_arabic": "الحيض والنفاس يفطران الصائمة",
+        "details": "Women experiencing menstruation or post-childbirth bleeding must break their fast and make up the days later",
+        "scope": "women",
+        "binding": "obligatory"
+      },
+      {
+        "law": "Forgetful eating or drinking does not break the fast",
+        "law_arabic": "من أكل أو شرب ناسياً فليتم صومه",
+        "details": "If someone eats or drinks out of forgetfulness, Allah has fed them and they should complete their fast",
+        "scope": "universal",
+        "binding": "confirmed_exception"
+      },
+      {
+        "law": "Tasting food without swallowing does not break fast",
+        "law_arabic": "ذوق الطعام بلا ابتلاع لا يفطر",
+        "details": "Tasting food to check seasoning without swallowing does not break the fast, though it is disliked",
+        "scope": "universal",
+        "binding": "permissible_with_caution"
+      },
+      {
+        "law": "Injections and medical treatments that do not nourish do not break fast",
+        "law_arabic": "الحقن غير المغذية لا تفطر",
+        "details": "Medical injections, IV drips that do not provide nutrition, and similar medical treatments do not break the fast according to majority scholarly opinion",
+        "scope": "universal",
+        "binding": "scholarly_consensus",
+        "note": "Based on principle that only nourishment through normal eating/drinking routes breaks fast"
+      },
+      {
+        "law": "Wet dreams do not break the fast",
+        "law_arabic": "الاحتلام لا يفطر الصائم",
+        "details": "Nocturnal emissions during sleep do not break the fast as they are involuntary",
+        "scope": "universal",
+        "binding": "confirmed"
+      },
+      {
+        "law": "Unintentional vomiting does not break the fast",
+        "law_arabic": "من ذرعه القيء فلا قضاء عليه",
+        "details": "If vomiting occurs involuntarily, the fast remains valid and does not need to be made up",
+        "scope": "universal",
+        "binding": "confirmed"
+      },
+      {
+        "law": "Rinsing the mouth and nose (with caution) does not break fast",
+        "law_arabic": "المضمضة والاستنشاق بلا مبالغة لا يفطر",
+        "details": "Rinsing for wudu is permissible but one should avoid exaggeration to prevent water going down the throat",
+        "scope": "universal",
+        "binding": "permissible_with_caution"
+      },
+      {
+        "law": "Kissing without emission does not break fast for one who has control",
+        "law_arabic": "القبلة لمن يملك نفسه لا تفطر",
+        "details": "The Prophet (peace be upon him) would kiss while fasting, but it is disliked for those who cannot control themselves",
+        "scope": "universal",
+        "binding": "permissible_with_conditions"
+      }
+    ],
+    "modified": [],
+    "abrogated": [],
+    "confirmed": [
+      {
+        "law": "Intentionality determines sin and obligation",
+        "law_arabic": "إنما الأعمال بالنيات",
+        "parent_commit": "initial-tawheed",
+        "note": "Principle that unintentional acts do not incur sin, applied to fasting nullifiers"
+      }
+    ]
+  },
+  "primary_sources": [
+    {
+      "type": "quran",
+      "surah": 2,
+      "ayah": 187,
+      "text_arabic": "فَالْآنَ بَاشِرُوهُنَّ وَابْتَغُوا مَا كَتَبَ اللَّهُ لَكُمْ ۚ وَكُلُوا وَاشْرَبُوا حَتَّىٰ يَتَبَيَّنَ لَكُمُ الْخَيْطُ الْأَبْيَضُ مِنَ الْخَيْطِ الْأَسْوَدِ مِنَ الْفَجْرِ ۖ ثُمَّ أَتِمُّوا الصِّيَامَ إِلَى اللَّيْلِ",
+      "text_english": "So now, have relations with them and seek that which Allah has decreed for you. And eat and drink until the white thread of dawn becomes distinct to you from the black thread [of night]. Then complete the fast until the sunset.",
+      "relevance": "Establishes that eating, drinking, and sexual relations are prohibited during fasting hours (dawn to sunset)",
+      "url": "https://quran.com/2/187"
+    }
+  ],
+  "secondary_sources": [
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 30,
+      "number": 1933,
+      "narrator": "Abu Huraira",
+      "text_arabic": "قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: مَنْ نَسِيَ وَهُوَ صَائِمٌ فَأَكَلَ أَوْ شَرِبَ فَلْيُتِمَّ صَوْمَهُ، فَإِنَّمَا أَطْعَمَهُ اللَّهُ وَسَقَاهُ",
+      "text_english": "The Messenger of Allah (peace be upon him) said: 'If somebody eats or drinks forgetfully while he is fasting, then he should complete his fast, for Allah has made him eat and drink.'",
+      "grade": "sahih",
+      "relevance": "Establishes that forgetful eating/drinking does not nullify the fast",
+      "url": "https://sunnah.com/bukhari:1933"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 30,
+      "number": 1936,
+      "narrator": "Abu Huraira",
+      "text_arabic": "جَاءَ رَجُلٌ إِلَى النَّبِيِّ صلى الله عليه وسلم فَقَالَ: هَلَكْتُ يَا رَسُولَ اللَّهِ. قَالَ: وَمَا أَهْلَكَكَ؟ قَالَ: وَقَعْتُ عَلَى امْرَأَتِي فِي رَمَضَانَ",
+      "text_english": "A man came to the Prophet and said, 'I am doomed, O Messenger of Allah!' He said, 'What has doomed you?' He said, 'I had sexual intercourse with my wife during Ramadan (while fasting).'",
+      "grade": "sahih",
+      "relevance": "Establishes that sexual intercourse breaks the fast and requires major expiation (kaffarah)",
+      "url": "https://sunnah.com/bukhari:1936"
+    },
+    {
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "book": 13,
+      "number": 2380,
+      "narrator": "Abu Huraira",
+      "text_arabic": "قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: مَنْ ذَرَعَهُ الْقَيْءُ فَلَيْسَ عَلَيْهِ قَضَاءٌ، وَمَنْ اسْتَقَاءَ عَمْدًا فَلْيَقْضِ",
+      "text_english": "The Messenger of Allah (peace be upon him) said: 'If someone is overcome by vomiting, he does not have to make up the fast, but if he vomits intentionally, let him make it up.'",
+      "grade": "hasan",
+      "relevance": "Distinguishes between intentional and unintentional vomiting regarding fasting",
+      "url": "https://sunnah.com/abudawud:2380"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 6,
+      "number": 305,
+      "narrator": "Aisha",
+      "text_arabic": "قَالَتْ عَائِشَةُ: كَانَ يُصِيبُنِي ذَلِكَ فَمَا أَقْضِيهِ إِلاَّ فِي شَعْبَانَ",
+      "text_english": "Aisha said: 'I used to have days (of fasting to make up) from Ramadan, and I would not be able to make them up except in Sha'ban.'",
+      "grade": "sahih",
+      "relevance": "Indicates that women make up fasting days missed due to menstruation",
+      "url": "https://sunnah.com/bukhari:305"
+    },
+    {
+      "type": "hadith",
+      "collection": "sahih_bukhari",
+      "book": 30,
+      "number": 1927,
+      "narrator": "Aisha",
+      "text_arabic": "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُقَبِّلُ وَهُوَ صَائِمٌ، وَيُبَاشِرُ وَهُوَ صَائِمٌ، وَلَكِنَّهُ كَانَ أَمْلَكَكُمْ لإِرْبِهِ",
+      "text_english": "The Prophet (peace be upon him) used to kiss and embrace while he was fasting, but he had more control over his desires than any of you.",
+      "grade": "sahih",
+      "relevance": "Establishes that kissing does not break the fast for those who can control themselves",
+      "url": "https://sunnah.com/bukhari:1927"
+    },
+    {
+      "type": "hadith",
+      "collection": "sunan_abi_dawud",
+      "book": 13,
+      "number": 2366,
+      "narrator": "Laqit ibn Sabirah",
+      "text_arabic": "قَالَ النَّبِيُّ صلى الله عليه وسلم: وَبَالِغْ فِي الاِسْتِنْشَاقِ إِلاَّ أَنْ تَكُونَ صَائِمًا",
+      "text_english": "The Prophet (peace be upon him) said: 'Sniff water up into the nose deeply, except when you are fasting.'",
+      "grade": "sahih",
+      "relevance": "Caution against exaggeration in rinsing nose during fasting to avoid breaking the fast",
+      "url": "https://sunnah.com/abudawud:2366"
+    }
+  ],
+  "scholarly_notes": [
+    {
+      "scholar": "Ibn Qudamah",
+      "work": "Al-Mughni",
+      "note": "The nullifiers of fasting are of two types: (1) Things that exit the body (intentional vomiting, sexual emission), and (2) Things that enter the body (food, drink, sexual intercourse). Unintentional acts do not break the fast because the Prophet said about forgetful eating: 'Allah has fed him.'",
+      "relevance": "Classical categorization of fasting nullifiers"
+    },
+    {
+      "scholar": "Ibn Taymiyyah",
+      "work": "Majmu' al-Fatawa",
+      "note": "The principle is that the fast is only broken by what provides nourishment or resembles nourishment, or what involves sexual pleasure. Thus, medical injections that do not nourish do not break the fast, as they do not enter through the normal eating route nor provide nutrition.",
+      "relevance": "Principle for determining modern medical situations"
+    },
+    {
+      "scholar": "Imam Al-Nawawi",
+      "work": "Al-Majmu'",
+      "note": "There is consensus (ijma') that menstruation breaks the fast, and it is prohibited for a menstruating woman to fast. She must make up the days later. This is established by the hadith of Aisha about making up fasting days in Sha'ban.",
+      "relevance": "Scholarly consensus on menstruation and fasting"
+    },
+    {
+      "scholar": "Sheikh Ibn Baz",
+      "work": "Fatawa on Fasting",
+      "note": "Modern medical treatments require case-by-case analysis. Nutritional IV drips break the fast as they provide nourishment. Non-nutritional injections (insulin, antibiotics, etc.) do not break the fast according to the stronger opinion, as they do not resemble eating or drinking.",
+      "relevance": "Modern application to medical situations"
+    }
+  ],
+  "theological_significance": {
+    "summary": "Detailed specification of what breaks and maintains the fast, demonstrating Allah's mercy in not holding people accountable for unintentional acts while maintaining the sanctity of the fast. The distinction between intentional and forgetful acts reflects the broader Islamic principle that accountability requires intention and knowledge.",
+    "principles": [
+      "Intentionality determines religious accountability",
+      "Allah's mercy encompasses unintentional mistakes",
+      "Fasting is spiritual discipline, not arbitrary hardship",
+      "Clear boundaries enable proper worship",
+      "Medical necessity does not invalidate worship when properly understood"
+    ]
+  },
+  "related_commits": [
+    "fasting-prescribed",
+    "fasting-exemptions",
+    "kaffarah-fasting",
+    "intention-in-worship"
+  ],
+  "metadata": {
+    "created": "2025-12-29",
+    "author": "COMMIT_RESEARCHER",
+    "confidence": "high",
+    "sources_count": 9,
+    "scholarly_consensus": "strong"
+  }
+}

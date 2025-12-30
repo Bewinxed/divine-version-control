@@ -1,0 +1,54 @@
+{
+  "id": "77:38",
+  "surah_number": 77,
+  "ayah_number": 38,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "هَـٰذَا يَوْمُ ٱلْفَصْلِ ۖ جَمَعْنَـٰكُمْ وَٱلْأَوَّلِينَ",
+    "arabic_simple": "هَـذَا يَوْمُ ٱلْفَصْلِ ۖ جَمَعْنَـكُمْ وَٱلْأَوَّلِينَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "This is the Day of Judgement; We will have assembled you and the former peoples.",
+    "en_pickthall": "This is the Day of Decision, We have brought you and the men of old together.",
+    "en_yusuf_ali": "That will be a Day of Sorting out! We shall gather you together and those before (you)!"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 33,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

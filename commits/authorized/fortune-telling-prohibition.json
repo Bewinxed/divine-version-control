@@ -1,0 +1,88 @@
+{
+  "id": "fortune-telling-prohibition",
+  "parent_ids": [
+    "magic-sorcery-prohibition"
+  ],
+  "branch_id": "main",
+  "title": "Prohibition of Divination, Fortune-Telling, and Claiming Knowledge of the Unseen",
+  "description": "Allah prohibited all forms of divination (kahanah), fortune-telling, astrology for predictions, and any claim to knowledge of the unseen (ghayb). The Quran establishes that knowledge of the unseen belongs to Allah alone, and He does not share it except with prophets to whom He reveals specific information as proof of their prophethood. Pre-Islamic Arabs used divining arrows (azlam), consulted soothsayers (kahin), and sought predictions from astrologers. Islam categorically forbade all such practices as they contradict tawheed - either by claiming partnership in Allah's unique knowledge or by attributing causative power to created things (stars, omens). The legislation includes prohibition of believing fortune-tellers even if one does not practice it, and severe warnings in hadith that going to such people with belief in them is tantamount to disbelief in the revelation.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "aqeedah",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "divination_fortune_telling_ghayb",
+    "previous_state": "Pre-Islamic Arabs regularly consulted fortune-tellers (kahin), used divining arrows (azlam), practiced augury from bird flight, and believed in astrology for predictions",
+    "new_state": "All forms of fortune-telling, divination, and claiming knowledge of the unseen are prohibited; knowledge of ghayb belongs exclusively to Allah; seeking predictions from soothsayers is kufr; using azlam is fisq (sinful transgression)"
+  },
+  "ayat_ids": [
+    "5:90",
+    "5:3",
+    "6:59",
+    "27:65",
+    "72:26",
+    "72:27"
+  ],
+  "source_ids": [
+    "quran:5:90",
+    "quran:6:59",
+    "quran:27:65",
+    "quran:72:26-27",
+    "hadith:muslim:2230",
+    "hadith:abudawud:3904",
+    "hadith:tirmidhi:135"
+  ],
+  "key_points": {
+    "azlam_prohibition": "5:90 - Divining arrows (azlam) are explicitly named alongside intoxicants, gambling, and sacrificial stones as 'abominations from the work of Satan.' Arabs used arrows marked with commands like 'do it' or 'don't do it' to make decisions, essentially seeking knowledge of what will happen.",
+    "knowledge_of_unseen_exclusively_allahs": "6:59 - 'With Him are the keys of the unseen; none knows them except Him.' 27:65 - 'None in the heavens and earth knows the unseen except Allah.' This establishes the theological foundation: claiming to know the unseen is claiming a divine attribute.",
+    "prophetic_exception": "72:26-27 - Allah does not reveal His unseen to anyone 'except whom He has approved of messengers' - and even then only specific information as proof of prophethood, not general fortune-telling.",
+    "jinn_and_soothsayers": "72:8-9 - Jinn used to eavesdrop on heaven to steal information, but since the Prophet's ﷺ mission, they are blocked by burning flames. Before this, they would pass stolen fragments to soothsayers, who would add 100 lies to it. This explains why pre-Islamic soothsayers occasionally got something right, but it was still forbidden."
+  },
+  "types_of_prohibited_divination": {
+    "kahanah": "Soothsaying - claiming to know future or hidden events through jinn, spirit contact, or supernatural means",
+    "arafah": "Fortune-telling - reading palms, cards, tea leaves, etc. to predict future",
+    "nujum_for_prediction": "Astrology for predictions - using star positions to predict future or determine decisions (distinct from navigational use which is permitted per 16:16)",
+    "azlam": "Divining arrows - using marked arrows or lots to make decisions or predict outcomes",
+    "tatayyur": "Belief in evil omens - seeing birds, animals, or events as supernatural signs determining good/bad luck",
+    "raml": "Geomancy - drawing lines in sand to divine future",
+    "fal_haram": "Prohibited augury - seeking omens in ways that attribute causative power to created things"
+  },
+  "hadith_evidence": [
+    {
+      "source": "Sahih Muslim 2230",
+      "text": "Whoever goes to a fortune-teller (arraf) or soothsayer (kahin) and believes what he says has disbelieved in what was revealed to Muhammad.",
+      "implication": "Believing fortune-tellers is kufr - disbelief in the revelation which establishes Allah alone knows the unseen"
+    },
+    {
+      "source": "Sunan Abu Dawud 3904",
+      "text": "Whoever goes to a diviner (arraf) and asks him about something, his prayer will not be accepted for forty days.",
+      "implication": "Even asking without necessarily believing results in severe spiritual consequences"
+    },
+    {
+      "source": "Jami' al-Tirmidhi 135",
+      "text": "There is no 'adwa (contagious disease transmits by itself), no tiyarah (evil omen in birds), no haamah (owl as evil omen), and no Safar (superstition about Safar month).",
+      "implication": "The Prophet ﷺ negated pre-Islamic superstitions that attributed independent causative power to created things"
+    },
+    {
+      "source": "Sahih Bukhari 5776",
+      "text": "Story of soothsayer who jinn would pass information to. When blocking of heaven occurred (72:8-9), the kahin said 'What is the matter with our devils?' This explains the mechanism but doesn't permit it.",
+      "implication": "Even though there was a real mechanism (jinn stealing info), it was still absolutely forbidden"
+    }
+  ],
+  "scholarly_distinctions": {
+    "astronomy_vs_astrology": "Using stars for navigation and determining prayer times is permitted and commanded (16:16, 6:97). Using star positions to predict future or claim they influence human affairs is prohibited shirk.",
+    "legitimate_prediction_vs_fortune_telling": "Making educated predictions based on experience (weather patterns, agricultural cycles, medical diagnosis) is permitted. Claiming supernatural knowledge of future or hidden events is prohibited.",
+    "ruqyah_vs_fortune_telling": "Quranic healing (ruqyah) using only Quran and prophetic supplications without shirk is permitted. Going to magicians or fortune-tellers for healing is prohibited.",
+    "good_omen_vs_bad_omen": "The Prophet ﷺ liked al-fa'l al-hasan (optimistic interpretation, good words) but forbade tiyarah (belief in evil omens that make one change decisions or believe in supernatural causation)"
+  },
+  "revelation_context": {
+    "pre_islamic_practice": "Jahiliyyah Arabs were heavily dependent on soothsayers, divining arrows, and omens. Before major decisions (marriage, travel, business), they would consult kahin or use azlam. This created a society living in fear of omens and dependent on intermediaries claiming hidden knowledge.",
+    "islamic_liberation": "Islam liberated people from this superstition by establishing that only Allah knows the unseen, all power belongs to Him, and decisions should be made through istikharah (seeking Allah's guidance through prayer) and shura (consultation), not through fortune-tellers or omens.",
+    "surah_5_context": "Verse 5:90 was revealed in Madinah as part of the final prohibition of intoxicants, grouping azlam with khamr (wine) and maysir (gambling) as satanic abominations to be completely avoided."
+  },
+  "created_at": "2025-12-29T12:15:00Z",
+  "updated_at": "2025-12-29T12:15:00Z",
+  "status": "complete",
+  "research_notes": "This prohibition is connected to magic prohibition but specifically addresses claiming knowledge rather than claiming power. Both violate tawheed but in different ways. Modern applications include: horoscopes, zodiac predictions, fortune cookies taken seriously, palm reading, tarot cards, mediums, psychics, and any 'spiritual advisor' claiming hidden knowledge. The severity of the prohibition (disbelief if believed, 40 days prayer not accepted if asked) shows how seriously Islam takes protecting the article of faith that Allah alone knows the unseen. Note that 5:3 also mentions azlam in context of animals dedicated to idols, and 5:90 repeats it in context of intoxicants - showing it was a widespread jahiliyyah practice that needed multiple emphatic prohibitions."
+}

@@ -1,0 +1,103 @@
+{
+  "id": "96:6",
+  "surah_number": 96,
+  "ayah_number": 6,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "كَلَّآ إِنَّ ٱلْإِنسَـٰنَ لَيَطْغَىٰٓ",
+    "arabic_simple": "كَلَّآ إِنَّ ٱلْإِنسَـنَ لَيَطْغَىٓ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "No! [But] indeed, man transgresses",
+    "en_pickthall": "Nay, but verily man is rebellious",
+    "en_yusuf_ali": "Nay, but man doth transgress all bounds,"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 1,
+    "asbab_al_nuzul": "Revealed later than verses 1-5, concerning Abu Jahl (Amr ibn Hisham) who tried to prevent the Prophet ﷺ from praying at the Kaaba and threatened him with violence.",
+    "historical_context": "These verses (6-19) were revealed after the first five verses, addressing the opposition the Prophet ﷺ faced in Makkah, particularly from Abu Jahl, one of the fiercest enemies of Islam. Abu Jahl threatened to step on the Prophet's neck if he saw him prostrating in prayer. This passage describes the general human tendency to transgress when feeling self-sufficient, exemplified by Abu Jahl's arrogance and hostility.",
+    "revelation_event": "First revelation",
+    "revelation_date": "610 CE, Ramadan (verses 1-5 first, verses 6-19 revealed later in same Makki period)"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "After mentioning His favors upon humanity in the first five verses, Allah now warns against ingratitude and transgression. 'Kalla' (No! Nay!) is a word of deterrence and prohibition. 'Indeed, man transgresses' - this is a general statement about human nature. When man sees himself as self-sufficient, having wealth, power, or status, he tends to transgress bounds and rebel against his Lord. This describes the condition of many who oppose the truth - their wealth and power lead them to arrogance. Some scholars said this was revealed specifically about Abu Jahl (whose name means 'Father of Ignorance'), who was wealthy and powerful in Makkah and became one of the Prophet's greatest enemies.",
+        "al_tabari": "Allah says 'Kalla' - meaning 'it is not as he thinks.' Man should not behave this way. 'Inna al-insana la-yatgha' - surely man transgresses, exceeds proper bounds, and rebels. 'An ra'ahu istaghna' - because he sees himself as self-sufficient, having no need. When man accumulates wealth and power, he often forgets his Creator and origin, becoming arrogant and oppressive. This is the nature of many who reject prophets - their worldly success makes them heedless. Ibn Abbas said this was revealed about Abu Jahl specifically, though the wording is general to include all who behave similarly.",
+        "al_qurtubi": "The word 'kalla' appears twice in this passage (verses 6 and 15), each time as a strong prohibition and warning. 'Yatgha' means to exceed proper limits, to transgress, to rebel against Allah's commands. The cause is identified: 'an ra'ahu istaghna' - because he sees himself as self-sufficient. Wealth, health, power, and status can delude man into thinking he has no need of Allah, leading to arrogance and opposition to truth. This is a warning to all people - but was exemplified by Abu Jahl, who used his wealth and tribal position to fight against Islam and persecute Muslims."
+      },
+      "linguistic_notes": "Kalla (كَلَّا) is a particle of deterrence, prohibition, or negation - meaning 'No!' 'Certainly not!' or 'By no means!' It appears 33 times in the Quran, always carrying strong emphasis. Inna (إِنَّ) is an emphatic particle: 'surely,' 'indeed,' 'verily.' Al-insana (الإِنسَان) refers to mankind generally. La-yatgha (لَيَطْغَى) - the 'la' before the verb adds emphasis, and yatgha is from the root t-gh-w (ط-غ-ى) meaning to transgress, exceed bounds, rebel, oppress. It describes going beyond proper limits whether in belief, behavior, or treatment of others. The verse continues in verse 7 to explain the cause.",
+      "key_terms": [
+        {
+          "arabic": "كَلَّا",
+          "transliteration": "Kalla",
+          "meaning": "No! Certainly not! By no means!",
+          "significance": "A strong particle of prohibition and deterrence, warning against the transgressive behavior about to be described. Sets a stern tone after the gentle teaching of verses 1-5."
+        },
+        {
+          "arabic": "يَطْغَى",
+          "transliteration": "Yatgha",
+          "meaning": "Transgresses, exceeds bounds, rebels",
+          "significance": "Describes the human tendency to go beyond proper limits, especially when feeling powerful or wealthy. The same root describes Pharaoh's tyranny (طَغَى) and excessive floodwaters, indicating overwhelming, oppressive transgression."
+        }
+      ],
+      "themes": [
+        "human_transgression",
+        "arrogance_from_wealth",
+        "warning_against_self_sufficiency",
+        "opposition_to_prophets",
+        "human_nature",
+        "Abu_Jahl"
+      ],
+      "related_ayat": [
+        "89:15-20",
+        "90:5-7",
+        "102:1-2",
+        "104:1-3",
+        "20:24",
+        "79:17"
+      ],
+      "scholarly_notes": "This verse marks a dramatic shift in tone from the first five verses. After the gentle command to read and the reminder of Allah's generous teaching, now comes a stern warning about human transgression. The structure is profound: first Allah teaches (verses 1-5), then warns against the arrogance that rejects teaching (verses 6-19). These verses were revealed in response to Abu Jahl's (Amr ibn Hisham's) hostility toward the Prophet. According to hadith in Bukhari and Muslim, Abu Jahl threatened: 'If I see Muhammad praying at the Kaaba, I will step on his neck.' When he approached with this intent, he suddenly recoiled in fear, later saying he saw a trench of fire and terrifying creatures. The Prophet ﷺ said, 'If he had come closer, the angels would have torn him limb from limb.' The psychological insight here is remarkable: wealth and power create an illusion of self-sufficiency that leads to transgression. Abu Jahl, despite witnessing the Prophet's noble character for 40 years, became his enemy when the call to Islam threatened his social status and authority. The verse generalizes this (al-insan - mankind) while applying specifically to Abu Jahl and all who follow his pattern.",
+      "source_ids": [
+        "bukhari:4958",
+        "muslim:2797",
+        "tafsir:ibn_kathir:96:6",
+        "tafsir:al_tabari:96:6",
+        "tafsir:al_qurtubi:96:6"
+      ]
+    },
+    "core": {
+      "summary": "A warning that human beings tend to transgress and rebel when they see themselves as self-sufficient, wealthy, or powerful - a general truth exemplified by Abu Jahl's opposition to Islam.",
+      "category": "warning",
+      "themes": [
+        "transgression",
+        "arrogance",
+        "wealth_delusion",
+        "human_nature"
+      ],
+      "key_message": "Feeling self-sufficient leads to transgression - wealth and power can delude people into forgetting their dependence on Allah and rebelling against His guidance."
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [
+    "89:15-20",
+    "90:5-7",
+    "102:1-2",
+    "20:24"
+  ],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete"
+}

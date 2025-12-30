@@ -1,0 +1,135 @@
+{
+  "id": "rev-ifk-incident",
+  "ayah_ids": ["24:11", "24:12", "24:13", "24:14", "24:15", "24:16", "24:17", "24:18", "24:19", "24:20", "24:21", "24:22", "24:23", "24:24", "24:25", "24:26"],
+
+  "event": "Incident of Ifk (Slander against Aisha)",
+  "event_arabic": "حادثة الإفك",
+
+  "date": {
+    "hijri": "5-6 AH (after Battle of Banu Mustaliq)",
+    "gregorian": "626-627 CE",
+    "precision": "year_range"
+  },
+
+  "location": "Madinah (occurred during return from military expedition)",
+
+  "context": "The incident of Ifk (meaning 'grave falsehood' or 'slander') refers to false accusations of adultery made against Aisha (RA), the wife of the Prophet Muhammad. During the return from the Battle of Banu Mustaliq, Aisha was accidentally left behind when she went to search for her lost necklace. She was brought back to Madinah by Safwan ibn al-Mu'attal, a companion who found her alone. Hypocrites led by Abdullah ibn Ubayy ibn Salul spread malicious rumors about her honor. The slander caused immense pain to Aisha, her family, and the Prophet for nearly a month until divine revelation came clearing her name completely.",
+
+  "triggered_by": "False accusations spread by hypocrites after Aisha was left behind and returned with Safwan ibn al-Mu'attal",
+
+  "key_figures": [
+    "Aisha bint Abi Bakr (RA) - falsely accused",
+    "Prophet Muhammad (peace be upon him)",
+    "Safwan ibn al-Mu'attal (RA) - companion who found and escorted Aisha",
+    "Abdullah ibn Ubayy ibn Salul - chief hypocrite who spread the slander",
+    "Hassan ibn Thabit - poet who participated in spreading rumors",
+    "Mistah ibn Uthatha - relative of Abu Bakr who spread slander",
+    "Hamna bint Jahsh - participated in spreading rumors",
+    "Abu Bakr (RA) - Aisha's father",
+    "Umar ibn al-Khattab (RA)",
+    "Ali ibn Abi Talib (RA)"
+  ],
+
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 4750",
+      "collection": "Prophetic Commentary on the Quran (Tafseer)",
+      "url": "https://sunnah.com/bukhari:4750",
+      "narrator": "Aisha (RA)",
+      "text": "Aisha herself narrated the complete detailed account of the incident, describing how the slander began, the pain it caused, and how the Prophet received revelation declaring her innocence."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 4141",
+      "collection": "Military Expeditions (Al-Maghaazi)",
+      "url": "https://sunnah.com/bukhari:4141",
+      "narrator": "Aisha (RA)",
+      "text": "Complete narration of the incident: 'Whenever Allah's Messenger intended to go on a journey, he used to draw lots amongst his wives... The lot fell on Aisha and so she proceeded with Allah's Messenger after Allah's order of veiling had been revealed.'"
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 2770",
+      "collection": "Book of Repentance",
+      "text": "Parallel narration in Sahih Muslim confirming the incident and its details."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 2661",
+      "collection": "Witnesses",
+      "url": "https://sunnah.com/bukhari:2661",
+      "text": "Contains details about the revelation requiring four witnesses for accusations of adultery."
+    },
+    {
+      "type": "quran",
+      "reference": "24:11-26",
+      "text": "The verses revealed declaring Aisha's innocence and establishing laws against slander."
+    }
+  ],
+
+  "quranic_verses": {
+    "24:11": "Indeed, those who came with falsehood are a group among you. Do not think it bad for you; rather it is good for you. For every person among them is what [punishment] he has earned from the sin, and he who took upon himself the greater portion thereof - for him is a great punishment.",
+    "24:12": "Why, when you heard it, did not the believing men and believing women think good of one another and say, 'This is an obvious falsehood'?",
+    "24:13": "Why did they [who slandered] not produce for it four witnesses? And when they do not produce the witnesses, then it is they, in the sight of Allah, who are the liars.",
+    "24:23": "Indeed, those who [falsely] accuse chaste, unaware and believing women are cursed in this world and the Hereafter; and they will have a great punishment.",
+    "24:26": "Impure women are for impure men, and impure men are for impure women. And pure women are for pure men, and pure men are for pure women. Those [good people] are declared innocent of what they [slanderers] say. For them is forgiveness and noble provision."
+  },
+
+  "revelation_circumstances": {
+    "duration_of_slander": "Approximately one month",
+    "prophet_state": "The Prophet was deeply troubled and consulted companions including Ali and Usama ibn Zayd. He addressed the community from the pulpit asking who would excuse him from those harming him regarding his family.",
+    "aisha_state": "Aisha fell ill from the distress. She cried so much that her tears never dried. She was unaware of the extent of the rumors initially.",
+    "moment_of_revelation": "The Prophet was sitting in Aisha's home when revelation came. He smiled and said: 'O Aisha! Allah has declared your innocence!' The ten verses (24:11-20) were revealed."
+  },
+
+  "legal_rulings_established": [
+    "Requirement of four witnesses for accusations of adultery (qadhf)",
+    "Punishment of 80 lashes for false accusers who cannot produce four witnesses",
+    "Obligation to think well of fellow believers (husn al-dhann)",
+    "Prohibition of spreading rumors without verification",
+    "Declaration that chaste women are matched with chaste men"
+  ],
+
+  "punishments_carried_out": [
+    {
+      "person": "Hassan ibn Thabit",
+      "punishment": "Received the hadd punishment (80 lashes) for slander"
+    },
+    {
+      "person": "Mistah ibn Uthatha",
+      "punishment": "Received the hadd punishment (80 lashes) for slander"
+    },
+    {
+      "person": "Hamna bint Jahsh",
+      "punishment": "Received the hadd punishment (80 lashes) for slander"
+    },
+    {
+      "person": "Abdullah ibn Ubayy ibn Salul",
+      "punishment": "Escaped worldly punishment due to his influence, but was exposed in the Quran as the leader of hypocrisy"
+    }
+  ],
+
+  "significance": [
+    "Divine protection of the Prophet's household and honor",
+    "Establishment of strict Islamic laws against slander and false accusations",
+    "Test of faith for the early Muslim community",
+    "Demonstration of Allah's justice and defense of the innocent",
+    "Aisha's status was elevated as one whose innocence was declared by Quran itself",
+    "Teaching of proper conduct when hearing accusations - verify before spreading",
+    "Exposure of the hypocrites and their plots against Islam"
+  ],
+
+  "scholarly_notes": "This incident is one of the most well-documented events in Islamic history, with authentic chains of narration primarily from Aisha herself. The verses revealed established foundational principles of Islamic jurisprudence regarding accusations of adultery. Ibn Kathir notes that this was a severe trial for the Prophet's family but resulted in great good - the establishment of laws protecting honor and reputation. The incident demonstrates the Quran's role in addressing contemporary issues faced by the Muslim community.",
+
+  "lessons": [
+    "Patience during trials and tribulations",
+    "Trust in Allah's justice",
+    "The danger of spreading rumors",
+    "Importance of thinking well of believers",
+    "Need for evidence before making accusations",
+    "Evil of hypocrisy and its consequences",
+    "How trials can result in greater good and divine laws"
+  ],
+
+  "created_at": "2025-12-29T00:00:00Z"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "wine-prohibition-stage-3",
+  "parent_ids": [
+    "wine-prohibition-stage-2"
+  ],
+  "branch_id": "main",
+  "title": "Prohibition of Wine (Khamr) - Stage 3",
+  "description": "Prohibited during prayer times - partial restriction established",
+  "authorized": true,
+  "change_type": "amendment",
+  "category": "fiqh",
+  "prophet": "Muhammad",
+  "revelation_source": "quran",
+  "ayat_ids": [
+    "4:43"
+  ],
+  "affects": {
+    "topic": "Prohibition of Wine (Khamr)",
+    "previous_state": "Acknowledged as containing both sin and benefit, with sin outweighing benefit - implied discouragement but not prohibition",
+    "new_state": "Prohibited during prayer times - partial restriction established"
+  },
+  "source_ids": [
+    "quran:4:43"
+  ],
+  "ruling_track_id": "wine-prohibition",
+  "stage_number": 3,
+  "created_at": "2025-12-29T09:49:37.015373",
+  "updated_at": "2025-12-29T09:49:37.015382",
+  "status": "complete"
+}

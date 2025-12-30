@@ -1,0 +1,150 @@
+{
+  "id": "5:90",
+  "surah_number": 5,
+  "ayah_number": 90,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِنَّمَا ٱلْخَمْرُ وَٱلْمَيْسِرُ وَٱلْأَنصَابُ وَٱلْأَزْلَـٰمُ رِجْسٌ مِّنْ عَمَلِ ٱلشَّيْطَـٰنِ فَٱجْتَنِبُوهُ لَعَلَّكُمْ تُفْلِحُونَ",
+    "arabic_simple": "يَـٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِنَّمَا ٱلْخَمْرُ وَٱلْمَيْسِرُ وَٱلْأَنصَابُ وَٱلْأَزْلَـمُ رِجْسٌ مِّنْ عَمَلِ ٱلشَّيْطَـنِ فَٱجْتَنِبُوهُ لَعَلَّكُمْ تُفْلِحُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "O you who have believed, indeed, intoxicants, gambling, [sacrificing on] stone alters [to other than Allāh], and divining arrows are but defilement from the work of Satan, so avoid it that you may be successful.",
+    "en_pickthall": "O ye who believe! Strong drink and games of chance and idols and divining arrows are only an infamy of Satan's handiwork. Leave it aside in order that ye may succeed.",
+    "en_yusuf_ali": "O ye who believe! Intoxicants and gambling, (dedication of) stones, and (divination by) arrows, are an abomination,- of Satan's handwork: eschew such (abomination), that ye may prosper."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 112,
+    "asbab_al_nuzul": null,
+    "historical_context": "Complete prohibition of intoxicants. Wine flowed in streets of Madinah as people poured it out.",
+    "revelation_date": "~5-7 AH",
+    "revelation_event": "Final wine prohibition"
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "This is the final and complete prohibition of intoxicants (khamr) in Islam. The prohibition came in stages: First, Allah mentioned in Surah Al-Baqarah (2:219) that wine has some benefit but its sin is greater than its benefit. Second, Allah prohibited approaching prayer while intoxicated (4:43). Finally, this verse categorically prohibits all intoxicants, declaring them 'rijs' (filth/abomination) from the work of Satan, and commanding believers to avoid them completely. The verse groups khamr (wine/intoxicants) with three other evils: gambling, stone altars (idolatrous sacrifices), and divining arrows (pre-Islamic fortune-telling). When this verse was revealed, the companions immediately poured out all their wine, and it is reported that wine flowed in the streets of Madinah like rain. The verse emphasizes that success (falah) is only achieved by avoiding these evils.",
+        "al_qurtubi": "The word 'innama' (إِنَّمَا) indicates restriction - these four things are nothing but filth from Satan's handiwork. 'Rijs' (رِجْس) means filth, impurity, or abomination - the strongest term of prohibition. The command 'fajtanibuhu' (فَاجْتَنِبُوهُ) - 'avoid it' - is stronger than simply saying 'do not do it,' as it means to distance yourself completely from it. The pronoun 'hu' (it) in the singular may refer to all four things collectively, or specifically to intoxicants as the primary subject. This verse abrogates (nasakh) the previous verses that permitted drinking wine outside of prayer times. The verse explains that intoxicants are Satan's tools to cause enmity, hatred, and distraction from Allah's remembrance. Scholars are unanimous that this verse establishes the complete and final prohibition of all intoxicants.",
+        "al_tabari": "This verse was revealed in Madinah several years after the Hijrah, completing the gradual prohibition of intoxicants. The wisdom in the gradual approach was to ease the transition for the Arabs, for whom wine was deeply ingrained in their culture. When this verse was revealed with such forceful language - calling wine 'filth from Satan's handiwork' and commanding complete avoidance - the believers understood that there was no room for compromise. They immediately destroyed all their wine stocks. The grouping of wine with idol worship and gambling shows the severity of this prohibition. The verse promises that success (falah) - both in this world and the hereafter - comes from avoiding these evils."
+      },
+      "linguistic_notes": "The word 'al-khamr (الْخَمْرُ)' comes from the root kh-m-r meaning 'to cover/conceal' - wine is called khamr because it covers or clouds the intellect. 'Al-maysir (الْمَيْسِرُ)' is gambling/games of chance. 'Al-ansab (الْأَنصَابُ)' are stone altars used for idolatrous sacrifices. 'Al-azlam (الْأَزْلَامُ)' are divining arrows used for fortune-telling. 'Rijs (رِجْسٌ)' means filth, impurity, or abomination - the strongest term for something repulsive. 'Ijtanibu (اجْتَنِبُوا)' means 'avoid/shun/keep away from' - stronger than just 'do not do.' 'Tuflihun (تُفْلِحُونَ)' means 'you will succeed/prosper' - indicating success in both worlds.",
+      "key_terms": [
+        {
+          "term": "al-khamr",
+          "arabic": "الْخَمْرُ",
+          "definition": "Wine, intoxicants, alcohol - anything that intoxicates and clouds the mind"
+        },
+        {
+          "term": "al-maysir",
+          "arabic": "الْمَيْسِرُ",
+          "definition": "Gambling, games of chance"
+        },
+        {
+          "term": "rijs",
+          "arabic": "رِجْس",
+          "definition": "Filth, abomination, impurity - the strongest term of prohibition"
+        },
+        {
+          "term": "min 'amal al-shaytan",
+          "arabic": "مِنْ عَمَلِ الشَّيْطَانِ",
+          "definition": "From the work of Satan - indicating these are tools Satan uses to mislead people"
+        }
+      ],
+      "themes": [
+        "halal_haram",
+        "intoxicants",
+        "naskh",
+        "gradual_legislation",
+        "purification"
+      ],
+      "related_ayat": [
+        "2:219",
+        "4:43",
+        "5:91"
+      ],
+      "scholarly_notes": "This verse is NASIKH (abrogating) - it represents the final stage in the prohibition of intoxicants in Islam. The prohibition came in four stages: (1) 2:219 mentioned wine's harm exceeds its benefit, (2) 4:43 prohibited praying while intoxicated, (3) An incident where companions became drunk and fought led to this revelation, (4) This verse (5:90-91) established complete prohibition. This verse ABROGATES the earlier permissions in 2:219 and 4:43. When revealed, the companions immediately poured out all wine - it flowed in Madinah's streets. The word 'rijs' (filth/abomination) and the association with idol worship show the severity. The command 'ijtanibu' (avoid/shun) is stronger than 'do not drink' - it means complete avoidance. Scholars derive from 'khamr' that ALL intoxicants are prohibited, as the Prophet said: 'Every intoxicant is khamr and every khamr is haram' (Muslim 2003). This includes wine, beer, spirits, drugs, and anything that intoxicates. The prohibition is absolute and permanent - this ruling will not be abrogated. Some scholars note that verse 5:91 completes the argument by explaining WHY these are prohibited.",
+      "source_ids": [
+        "tafsir:ibn_kathir:5:90",
+        "tafsir:al_qurtubi:5:90",
+        "tafsir:al_tabari:5:90",
+        "muslim:2003",
+        "bukhari:2464"
+      ]
+    },
+    "core": {
+      "summary": "Allah declares intoxicants, gambling, idolatrous altars, and divining arrows to be filth from Satan's handiwork, commanding believers to completely avoid them in order to achieve success. This is the final, complete prohibition of alcohol in Islam.",
+      "category": "fiqh",
+      "themes": [
+        "halal_haram",
+        "intoxicants",
+        "naskh",
+        "purification"
+      ],
+      "key_message": "All intoxicants are abominations from Satan that must be completely avoided. Success comes only through shunning these evils."
+    },
+    "commandment": {
+      "has_hukm": true,
+      "commandments": [
+        {
+          "id": "cmd-intoxicants-haram-final-001",
+          "ayah_id": "5:90",
+          "type": "haram",
+          "ruling_area": "food_and_drink",
+          "command_arabic": "إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالْأَنصَابُ وَالْأَزْلَامُ رِجْسٌ مِّنْ عَمَلِ الشَّيْطَانِ فَاجْتَنِبُوهُ",
+          "description": "Final and complete prohibition of all intoxicants (khamr). Declared to be filth/abomination (rijs) from Satan's handiwork. Command is to completely avoid (ijtanibu) - stronger than just abstaining. Applies to wine, alcohol, and all intoxicating substances.",
+          "still_applicable": true
+        },
+        {
+          "id": "cmd-gambling-haram-001",
+          "ayah_id": "5:90",
+          "type": "haram",
+          "ruling_area": "transactions",
+          "command_arabic": "إِنَّمَا الْمَيْسِرُ رِجْسٌ مِّنْ عَمَلِ الشَّيْطَانِ فَاجْتَنِبُوهُ",
+          "description": "Complete prohibition of gambling and games of chance (maysir)",
+          "still_applicable": true
+        },
+        {
+          "id": "cmd-idolatry-haram-001",
+          "ayah_id": "5:90",
+          "type": "haram",
+          "ruling_area": "aqeedah",
+          "command_arabic": "إِنَّمَا الْأَنصَابُ رِجْسٌ مِّنْ عَمَلِ الشَّيْطَانِ فَاجْتَنِبُوهُ",
+          "description": "Prohibition of stone altars and idolatrous sacrifices (ansab)",
+          "still_applicable": true
+        },
+        {
+          "id": "cmd-divination-haram-001",
+          "ayah_id": "5:90",
+          "type": "haram",
+          "ruling_area": "aqeedah",
+          "command_arabic": "إِنَّمَا الْأَزْلَامُ رِجْسٌ مِّنْ عَمَلِ الشَّيْطَانِ فَاجْتَنِبُوهُ",
+          "description": "Prohibition of divining arrows and fortune-telling (azlam)",
+          "still_applicable": true
+        }
+      ],
+      "addressed_to": "believers"
+    }
+  },
+  "naskh": {
+    "status": "nasikh",
+    "abrogates": [
+      "2:219",
+      "4:43"
+    ],
+    "abrogated_by": null,
+    "notes": "This verse is NASIKH (abrogating). It abrogates the earlier verses that permitted drinking wine outside prayer times (2:219) and drinking before prayer with sufficient time to sober up (4:43). This represents the fourth and final stage of the gradual prohibition of intoxicants. The prohibition is complete, absolute, and permanent. The gradual approach showed divine wisdom in easing the transition for a society where wine was deeply ingrained."
+  },
+  "related_ayat": [
+    "2:219",
+    "4:43",
+    "5:91"
+  ],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T09:49:37.018776",
+  "status": "enriched",
+  "commit_id": "wine-prohibition-stage-4"
+}

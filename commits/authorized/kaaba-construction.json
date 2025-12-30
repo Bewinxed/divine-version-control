@@ -1,0 +1,44 @@
+{
+  "id": "kaaba-construction",
+  "parent_ids": [
+    "hanif-monotheism"
+  ],
+  "branch_id": "ibrahimic-law",
+  "title": "Construction of the Ka'bah",
+  "description": "Allah commanded Ibrahim and his son Ismail to raise the foundations of the Sacred House (al-Bayt al-Haram) - the Ka'bah in Makkah. This was not the first construction (Adam is reported to have built it first, according to some narrations), but Ibrahim was commanded to rebuild/raise its foundations. The Ka'bah was established as the first House set up for mankind, a place of worship, guidance, and safety. Ibrahim and Ismail made du'a as they built it, asking Allah to accept their work, make them Muslims submitting to Him, raise a messenger from their descendants, and teach them the rites of worship. This became the qibla (direction of prayer) and the focal point for Hajj.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "worship",
+  "prophet": "Ibrahim",
+  "revelation_source": "ibrahimic_revelation",
+  "affects": {
+    "topic": "sacred_house_qibla",
+    "previous_state": "Ka'bah existed but may have been in ruins or needed rebuilding",
+    "new_state": "Ka'bah rebuilt by Ibrahim and Ismail as the Sacred House, qibla, and site of Hajj pilgrimage"
+  },
+  "source_ids": [
+    "quran:2:125-127",
+    "quran:2:142-144",
+    "quran:3:96-97",
+    "quran:22:26-29",
+    "hadith:bukhari:3366"
+  ],
+  "ayat_ids": [
+    "2:125",
+    "2:126",
+    "2:127",
+    "2:142",
+    "2:143",
+    "2:144",
+    "3:96",
+    "3:97",
+    "22:26",
+    "22:27",
+    "22:28",
+    "22:29"
+  ],
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 2:125: 'And [mention] when We made the House a place of return for the people and [a place of] security. And take, [O believers], from the standing place of Ibrahim a place of prayer. And We charged Ibrahim and Ismail, [saying], \"Purify My House for those who perform tawaf and those who are staying [there] for worship and those who bow and prostrate [in prayer].\"' Quran 2:127: 'And [mention] when Ibrahim was raising the foundations of the House and [with him] Ismail, [saying], \"Our Lord, accept [this] from us. Indeed, You are the Hearing, the Knowing.\"' Quran 3:96-97: 'Indeed, the first House [of worship] established for mankind was that at Makkah - blessed and a guidance for the worlds. In it are clear signs [such as] the standing place of Ibrahim. And whoever enters it shall be safe.' Quran 22:26: 'And [mention, O Muhammad], when We designated for Ibrahim the site of the House, [saying], \"Do not associate anything with Me and purify My House for those who perform tawaf and those who stand [in prayer] and those who bow and prostrate.\"' The Ka'bah represents the physical center of Islamic worship, the unity point for Muslims worldwide."
+}

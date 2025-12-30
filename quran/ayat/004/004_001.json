@@ -1,0 +1,77 @@
+{
+  "id": "4:1",
+  "surah_number": 4,
+  "ayah_number": 1,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": " يَـٰٓأَيُّهَا ٱلنَّاسُ ٱتَّقُوا۟ رَبَّكُمُ ٱلَّذِى خَلَقَكُم مِّن نَّفْسٍ وَٰحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالًا كَثِيرًا وَنِسَآءً ۚ وَٱتَّقُوا۟ ٱللَّهَ ٱلَّذِى تَسَآءَلُونَ بِهِۦ وَٱلْأَرْحَامَ ۚ إِنَّ ٱللَّهَ كَانَ عَلَيْكُمْ رَقِيبًا",
+    "arabic_simple": " يَـٓأَيُّهَا ٱلنَّاسُ ٱتَّقُوا۟ رَبَّكُمُ ٱلَّذِى خَلَقَكُم مِّن نَّفْسٍ وَحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالًا كَثِيرًا وَنِسَآءً ۚ وَٱتَّقُوا۟ ٱللَّهَ ٱلَّذِى تَسَآءَلُونَ بِهِۦ وَٱلْأَرْحَامَ ۚ إِنَّ ٱللَّهَ كَانَ عَلَيْكُمْ رَقِيبًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "O mankind, fear your Lord, who created you from one soul and created from it its mate and dispersed from both of them many men and women. And fear Allāh, through whom you ask one another, and the wombs. Indeed Allāh is ever, over you, an Observer.",
+    "en_pickthall": "O mankind! Be careful of your duty to your Lord Who created you from a single soul and from it created its mate and from them twain hath spread abroad a multitude of men and women. Be careful of your duty toward Allah in Whom ye claim (your rights) of one another, and toward the wombs (that bore you). Lo! Allah hath been a watcher over you.",
+    "en_yusuf_ali": "O mankind! reverence your Guardian-Lord, who created you from a single person, created, of like nature, His mate, and from them twain scattered (like seeds) countless men and women;- reverence Allah, through whom ye demand your mutual (rights), and (reverence) the wombs (That bore you): for Allah ever watches over you."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 92,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "This is the opening of Surah An-Nisa, which Allah begins with a command to have Taqwa (consciousness) of Him. He reminds humanity that He created them all from a single person, Adam, and from him created his wife Hawwa (Eve), and from them both scattered many men and women throughout the earth. The mention of creation from one soul establishes the fundamental equality and unity of all humanity. The command to fear Allah 'through whom you ask one another' refers to the practice of Arabs asking each other by Allah's name, saying 'I ask you by Allah' - thus Allah commands reverence for His name. The mention of 'the wombs' emphasizes respect for family ties and kinship relations, which is particularly relevant to the surah's focus on family law, inheritance, and the rights of orphans and women."
+      },
+      "linguistic_notes": "The word 'taqwa' (تقوى) means God-consciousness, to shield oneself from Allah's punishment through obedience. 'Nafs wahidah' (نفس واحدة) literally means 'one soul' referring to Adam. 'Al-arham' (الأرحام) means 'the wombs' and by extension 'kinship ties' - the placement alongside Allah's name emphasizes the sanctity of family bonds.",
+      "key_terms": ["taqwa", "nafs_wahidah", "arham", "raqib"],
+      "themes": ["tawheed", "creation", "taqwa", "family_ties", "human_unity"],
+      "related_ayat": ["7:189", "39:6", "49:13"],
+      "scholarly_notes": "This verse serves as the foundation for the surah's extensive treatment of family law. The Prophet (peace be upon him) would recite this verse in Friday sermons. Imam Ahmad narrated that this verse was recited at the beginning of marriage sermons. The verse establishes that all humans share common ancestry, which provides the basis for laws governing inheritance, marriage, and family rights that follow in this surah.",
+      "source_ids": ["tafsir:ibn_kathir:4:1", "hadith:ahmad:marriage_sermon"]
+    },
+    "core": {
+      "summary": "Allah commands all humanity to be conscious of their Lord who created them from a single soul (Adam) and from it created its mate, spreading from them countless men and women. He commands reverence for Allah and respect for family ties.",
+      "category": "aqeedah_and_akhlaq",
+      "themes": ["taqwa", "creation", "family_ties", "human_unity"],
+      "key_message": "Fear Allah who created you from one origin, and maintain family ties - Allah is ever watching over you."
+    },
+    "commandment": {
+      "has_hukm": true,
+      "commandments": [
+        {
+          "id": "cmd-taqwa-001",
+          "ayah_id": "4:1",
+          "type": "wajib",
+          "ruling_area": "aqeedah_akhlaq",
+          "command_arabic": "اتَّقُوا رَبَّكُمُ",
+          "description": "Obligation to have Taqwa (God-consciousness) of your Lord",
+          "still_applicable": true
+        },
+        {
+          "id": "cmd-kinship-001",
+          "ayah_id": "4:1",
+          "type": "wajib",
+          "ruling_area": "akhlaq",
+          "command_arabic": "وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ",
+          "description": "Obligation to respect and maintain family ties and kinship relations (silat ar-rahm)",
+          "still_applicable": true
+        }
+      ],
+      "addressed_to": "all_humanity"
+    }
+  },
+  "naskh": {
+    "status": "muhkam",
+    "abrogates": null,
+    "abrogated_by": null
+  },
+  "related_ayat": ["7:189", "39:6", "49:13"],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete"
+}

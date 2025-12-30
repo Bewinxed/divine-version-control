@@ -1,0 +1,272 @@
+{
+  "id": "rev-umar-verses",
+  "title": "Revelation Events Related to Umar ibn al-Khattab",
+  "description": "Quranic verses revealed in agreement with Umar ibn al-Khattab's opinions or suggestions. Islamic tradition records multiple instances where revelation confirmed Umar's views, earning him the title 'Al-Faruq' (The One Who Distinguishes Between Truth and Falsehood).",
+
+  "companion": {
+    "name": "Umar ibn al-Khattab",
+    "name_arabic": "عمر بن الخطاب",
+    "full_name": "Umar ibn al-Khattab ibn Nufayl",
+    "titles": ["Al-Faruq (The Criterion)", "Amir al-Mu'minin (Commander of the Faithful)"],
+    "significance": "Second Caliph of Islam, known for his justice and strength. The Quran was revealed in agreement with his opinion on multiple occasions."
+  },
+
+  "revelation_events": [
+    {
+      "event_id": "maqam-ibrahim",
+      "ayah_ids": ["2:125"],
+
+      "event": "Station of Ibrahim as a Place of Prayer",
+      "event_arabic": "مقام إبراهيم مصلى",
+
+      "date": {
+        "hijri": "After Hijra, exact date unknown",
+        "precision": "period_known"
+      },
+
+      "location": "Makkah, near the Ka'bah",
+
+      "context": "Umar ibn al-Khattab suggested to the Prophet (PBUH) that the Station of Ibrahim (Maqam Ibrahim) - the stone on which Prophet Ibrahim stood while building the Ka'bah - should be taken as a place of prayer. Shortly thereafter, the verse was revealed commanding exactly this.",
+
+      "ayah_text": {
+        "arabic": "وَإِذْ جَعَلْنَا ٱلْبَيْتَ مَثَابَةًۭ لِّلنَّاسِ وَأَمْنًۭا وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِيمَ مُصَلًّۭى ۖ وَعَهِدْنَآ إِلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ أَن طَهِّرَا بَيْتِىَ لِلطَّآئِفِينَ وَٱلْعَٰكِفِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ",
+        "transliteration": "Wa-ith jaAAalna albayta mathabatan lilnnasi waamnan waittakhithoo min maqami Ibraheema musallan waAAahidna ila Ibraheema wa-IsmaAAeela an tahhira baytiya liltta-ifeena waalAAakifeena waalrrukkaAAi alssujoodi",
+        "translation_sahih": "And [mention] when We made the House a place of return for the people and [a place of] security. And take, [O believers], from the standing place of Abraham a place of prayer. And We charged Abraham and Ishmael, [saying], 'Purify My House for those who perform Tawaf and those who are staying [there] for worship and those who bow and prostrate [in prayer].'"
+      },
+
+      "key_figures": ["Umar ibn al-Khattab", "Prophet Muhammad ﷺ"],
+
+      "triggered_by": "Umar's suggestion to designate Maqam Ibrahim as a place of prayer",
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Sahih al-Bukhari and Sahih Muslim",
+          "collection": "Mutafaqun Alayh (Agreed Upon)",
+          "text": "Umar bin Al-Khattab said: 'I agreed with my Lord, or my Lord agreed with me, regarding three matters. I said, O Messenger of Allah! I wish you take the Maqam of Ibrahim a place for prayer. The Ayah And take you (people) the Maqam (place) of Ibrahim (Abraham) (2:125) was revealed.'",
+          "grading": "sahih",
+          "url": "https://quran.com/en/al-baqarah/125/tafsirs"
+        },
+        {
+          "type": "tafsir",
+          "reference": "Tafsir Ibn Kathir - Surah Al-Baqarah 2:125",
+          "mufassir": "Ibn Kathir",
+          "text": "This was one of the instances where the Quran was revealed in agreement with Umar's opinion."
+        }
+      ],
+
+      "significance": "This was one of the most famous instances where divine revelation confirmed Umar's suggestion. To this day, Muslims pray two rak'at behind Maqam Ibrahim after performing Tawaf around the Ka'bah.",
+
+      "scholarly_notes": "This is recorded in both Bukhari and Muslim, making it mutawatir (mass-transmitted). Umar himself mentioned this as one of the instances where revelation agreed with his opinion. The practice continues to this day as part of the Hajj and Umrah rituals."
+    },
+
+    {
+      "event_id": "hijab-command",
+      "ayah_ids": ["33:53"],
+
+      "event": "Command of Hijab for the Prophet's Wives",
+      "event_arabic": "آية الحجاب",
+
+      "date": {
+        "hijri": "5 AH",
+        "precision": "year_known"
+      },
+
+      "context": "Umar ibn al-Khattab suggested to the Prophet that his wives should be commanded to observe hijab (veil/screen), as both righteous and immoral people were entering the Prophet's house. Allah then revealed the verse of hijab commanding this practice.",
+
+      "ayah_text": {
+        "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَدْخُلُوا۟ بُيُوتَ ٱلنَّبِىِّ إِلَّآ أَن يُؤْذَنَ لَكُمْ إِلَىٰ طَعَامٍ غَيْرَ نَٰظِرِينَ إِنَىٰهُ وَلَٰكِنْ إِذَا دُعِيتُمْ فَٱدْخُلُوا۟ فَإِذَا طَعِمْتُمْ فَٱنتَشِرُوا۟ وَلَا مُسْتَـْٔنِسِينَ لِحَدِيثٍ ۚ إِنَّ ذَٰلِكُمْ كَانَ يُؤْذِى ٱلنَّبِىَّ فَيَسْتَحْىِۦ مِنكُمْ ۖ وَٱللَّهُ لَا يَسْتَحْىِۦ مِنَ ٱلْحَقِّ ۚ وَإِذَا سَأَلْتُمُوهُنَّ مَتَٰعًۭا فَسْـَٔلُوهُنَّ مِن وَرَآءِ حِجَابٍۢ ۚ ذَٰلِكُمْ أَطْهَرُ لِقُلُوبِكُمْ وَقُلُوبِهِنَّ ۚ",
+        "transliteration": "Ya ayyuha allatheena amanoo la tadkhuloo buyoota alnnabiyyi illa an yu/thana lakum ila taAAamin ghayra nathireena inahu walakin itha duAAeetum faodkhuloo fa-itha taAAimtum faintashiroo wala musta/niseena lihadeethin inna thalikum kana yu/thee alnnabiyya fayastahyee minkum waAllahu la yastahyee mina alhaqqi wa-itha saaltumoohunna mataAAan fais-aloohunna min wara-i hijabin thalikum atharu liquloobikum waquloobihinna",
+        "translation_sahih": "O you who have believed, do not enter the houses of the Prophet except when you are permitted for a meal, without awaiting its readiness. But when you are invited, then enter; and when you have eaten, disperse without seeking to remain for conversation. Indeed, that [behavior] was troubling the Prophet, and he is shy of [dismissing] you. But Allah is not shy of the truth. And when you ask [his wives] for something, ask them from behind a partition. That is purer for your hearts and their hearts."
+      },
+
+      "key_figures": ["Umar ibn al-Khattab", "Prophet Muhammad ﷺ", "Mothers of the Believers"],
+
+      "triggered_by": "Umar's concern about people of varying character entering the Prophet's house and his suggestion that the wives observe hijab",
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Sahih al-Bukhari",
+          "collection": "Sahih al-Bukhari",
+          "text": "Umar also said, 'O Messenger of Allah! The righteous and the wicked enter your house. I wish you would command the Mothers of the believers (the Prophet's wives) to wear Hijab. Allah sent down the Ayah that required the Hijab.'",
+          "grading": "sahih",
+          "url": "https://sunnah.com/bukhari"
+        },
+        {
+          "type": "hadith",
+          "reference": "Narrated by Anas bin Malik",
+          "collection": "Sahih al-Bukhari",
+          "text": "Al-Bukhari recorded that Anas bin Malik said: 'Umar bin Al-Khattab said: O Messenger of Allah, both righteous and immoral people enter upon you, so why not instruct the Mothers of the believers to observe Hijab? Then Allah revealed the Ayah of Hijab.'",
+          "grading": "sahih"
+        },
+        {
+          "type": "tafsir",
+          "reference": "Tafsir Ibn Kathir - Surah Al-Ahzab 33:53",
+          "mufassir": "Ibn Kathir",
+          "url": "https://quran.com/en/33:53/tafsirs/en-tafisr-ibn-kathir"
+        }
+      ],
+
+      "significance": "This verse established the practice of hijab for the Prophet's wives and by extension influenced Islamic modesty practices. It demonstrates Umar's insight into social matters and Allah's agreement with his judgment.",
+
+      "scholarly_notes": "This is one of the most well-known instances of Quranic revelation agreeing with Umar. According to at-Tahdhib of an-Nawawi: 'The Quran was revealed in agreement with him on the prisoners at Badr, on the hijab, on the Station of Ibrahim and on the prohibition of wine.'"
+    },
+
+    {
+      "event_id": "prisoners-of-badr",
+      "ayah_ids": ["8:67-68"],
+
+      "event": "Treatment of Prisoners from Battle of Badr",
+      "event_arabic": "أسرى بدر",
+
+      "date": {
+        "hijri": "17 Ramadan, 2 AH",
+        "gregorian": "March 624 CE",
+        "precision": "exact_date"
+      },
+
+      "location": "Badr, after the battle",
+
+      "context": "After the Battle of Badr, the Prophet consulted his companions about what to do with the prisoners. Abu Bakr suggested taking ransom and releasing them, while Umar suggested executing them as they were leaders of disbelief. The Prophet accepted Abu Bakr's opinion initially, but then verses were revealed supporting Umar's stricter view, indicating that taking prisoners for ransom before thoroughly defeating the enemy was not appropriate at that early stage.",
+
+      "ayah_text": {
+        "arabic": "مَا كَانَ لِنَبِىٍّ أَن يَكُونَ لَهُۥٓ أَسْرَىٰ حَتَّىٰ يُثْخِنَ فِى ٱلْأَرْضِ ۚ تُرِيدُونَ عَرَضَ ٱلدُّنْيَا وَٱللَّهُ يُرِيدُ ٱلْـَٔاخِرَةَ ۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌۭ ۝ لَّوْلَا كِتَٰبٌۭ مِّنَ ٱللَّهِ سَبَقَ لَمَسَّكُمْ فِيمَآ أَخَذْتُمْ عَذَابٌ عَظِيمٌۭ",
+        "transliteration": "Ma kana linabiyyin an yakoona lahu asra hatta yuthkhina fee al-ardi tureedoona AAarada alddunya waAllahu yureedu al-akhirata waAllahu AAazeezun hakeemun. Lawla kitabun mina Allahi sabaqa lamassakum feema akhathtum AAathabun AAatheemun",
+        "translation_sahih": "It is not for a prophet to have captives [of war] until he inflicts a massacre [upon Allah's enemies] in the land. You [believers] desire the commodities of this world, but Allah desires [for you] the Hereafter. And Allah is Exalted in Might and Wise. If not for a decree from Allah that preceded, you would have been touched for what you took by a great punishment."
+      },
+
+      "key_figures": ["Prophet Muhammad ﷺ", "Umar ibn al-Khattab", "Abu Bakr as-Siddiq", "Prisoners of Badr"],
+
+      "triggered_by": "The consultation (mashwara) about the fate of the prisoners captured at Badr",
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Narrated by Abdullah ibn Masud",
+          "text": "Abdullah ibn Masud said: 'The virtue of Umar ibn Al-Khattab over the people is because of four things; when he spoke about the captives on the battle of Badr he gave the opinion that they be killed and Allah (Mighty and Majestic) revealed, Had it not been for a previous ordainment from God, a severe penalty would have reached you. (Quran Al-Anfal 8:68).'",
+          "grading": "sahih"
+        },
+        {
+          "type": "hadith",
+          "reference": "Various narrations",
+          "text": "Umar said: 'O Rasulullah, these Kuffaar should be killed by chopping their necks.' The Prophet accepted the opinion of Abu Bakr to free them and take a ransom. The Aayaat, 'It is not for a prophet that he have prisoners of war…' (Anfaal 67) was revealed."
+        },
+        {
+          "type": "tafsir",
+          "reference": "Tafsir Ibn Kathir - Surah Al-Anfal 8:67-68",
+          "mufassir": "Ibn Kathir",
+          "url": "https://quran.com/8/67-68/tafsirs"
+        }
+      ],
+
+      "significance": "This incident shows Umar's strategic understanding and his firm stance against the enemies of Islam. The revelation indicated that while taking prisoners was permissible, at that early stage of Islam's establishment, a stronger stance would have been more appropriate. This is considered one of the instances where Umar's judgment was vindicated by revelation.",
+
+      "scholarly_notes": "The Prophet (PBUH) himself said after the revelation: 'If punishment were to descend, none would escape except Umar.' This demonstrates the wisdom in Umar's position. However, Allah's mercy prevailed through the 'previous decree' that made the ransom permissible for that particular instance."
+    },
+
+    {
+      "event_id": "prohibition-of-wine",
+      "ayah_ids": ["5:90-91"],
+
+      "event": "Complete Prohibition of Wine",
+      "event_arabic": "تحريم الخمر",
+
+      "date": {
+        "hijri": "3-5 AH (disputed)",
+        "precision": "period_known"
+      },
+
+      "context": "Umar ibn al-Khattab made du'a saying: 'O Allah, make clear to us about wine with an explanation which relieves us from all doubt.' Shortly thereafter, the final verses completely prohibiting intoxicants were revealed.",
+
+      "ayah_text": {
+        "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ إِنَّمَا ٱلْخَمْرُ وَٱلْمَيْسِرُ وَٱلْأَنصَابُ وَٱلْأَزْلَٰمُ رِجْسٌۭ مِّنْ عَمَلِ ٱلشَّيْطَٰنِ فَٱجْتَنِبُوهُ لَعَلَّكُمْ تُفْلِحُونَ ۝ إِنَّمَا يُرِيدُ ٱلشَّيْطَٰنُ أَن يُوقِعَ بَيْنَكُمُ ٱلْعَدَٰوَةَ وَٱلْبَغْضَآءَ فِى ٱلْخَمْرِ وَٱلْمَيْسِرِ وَيَصُدَّكُمْ عَن ذِكْرِ ٱللَّهِ وَعَنِ ٱلصَّلَوٰةِ ۖ فَهَلْ أَنتُم مُّنتَهُونَ",
+        "transliteration": "Ya ayyuha allatheena amanoo innama alkhamru waalmaysiru waal-ansabu waal-azlamu rijsun min AAamali alshshaytani faijtaniboohu laAAallakum tuflihoon. Innama yureedu alshshaytanu an yooqiAAa baynakumu alAAadawata waalbaghdaa fee alkhamri waalmaysiri wayasuddakum AAan thikri Allahi waAAani alssalati fahal antum muntahoon",
+        "translation_sahih": "O you who have believed, indeed, intoxicants, gambling, [sacrificing on] stone alters [to other than Allah], and divining arrows are but defilement from the work of Satan, so avoid it that you may be successful. Satan only wants to cause between you animosity and hatred through intoxicants and gambling and to avert you from the remembrance of Allah and from prayer. So will you not desist?"
+      },
+
+      "key_figures": ["Umar ibn al-Khattab", "Prophet Muhammad ﷺ"],
+
+      "triggered_by": "Umar's du'a for clear guidance on the matter of wine",
+
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Recorded in various collections",
+          "text": "Umar made du'a: 'O Allah, make clear to us about wine with an explanation which relieves us from all doubt.' Then Allah revealed its prohibition in Surah Al-Ma'idah."
+        },
+        {
+          "type": "scholarly",
+          "reference": "Classical sources on instances of Umar's agreement with revelation",
+          "text": "This is counted among the instances where revelation came in agreement with Umar's desire for clarity and firm guidance."
+        }
+      ],
+
+      "significance": "The complete prohibition of intoxicants came after Umar's supplication for clear guidance. This represents the final stage of the gradual prohibition of alcohol in Islam.",
+
+      "scholarly_notes": "The prohibition of wine came in stages: first pointing out its harm alongside some benefit (2:219), then prohibiting prayer while intoxicated (4:43), and finally this complete prohibition. Umar's supplication preceded the final revelation."
+    },
+
+    {
+      "event_id": "wives-warning",
+      "ayah_ids": ["66:5"],
+
+      "event": "Warning to the Prophet's Wives",
+      "event_arabic": "تحذير أزواج النبي",
+
+      "date": {
+        "hijri": "7-9 AH (disputed)",
+        "precision": "period_known"
+      },
+
+      "context": "Umar spoke to the Prophet's wives warning them: 'Either you will refrain from displeasing the Messenger of Allah, or Allah will replace you with wives who will be better than you.' Then a similar verse was revealed.",
+
+      "ayah_text": {
+        "arabic": "عَسَىٰ رَبُّهُۥٓ إِن طَلَّقَكُنَّ أَن يُبْدِلَهُۥٓ أَزْوَٰجًا خَيْرًۭا مِّنكُنَّ مُسْلِمَٰتٍۢ مُّؤْمِنَٰتٍۢ قَٰنِتَٰتٍۢ تَٰٓئِبَٰتٍ عَٰبِدَٰتٍۢ سَٰٓئِحَٰتٍۢ ثَيِّبَٰتٍۢ وَأَبْكَارًۭا",
+        "transliteration": "AAasa rabbuhu in tallaqakunna an yubdilahu azwajan khayran minkunna muslimatin mu/minatin qanitatin ta-ibatin AAabidatin sa-ihatin thayyibatin wa-abkaran",
+        "translation_sahih": "Perhaps his Lord, if he divorced you [all], would substitute for him wives better than you - submitting [to Allah], believing, devoutly obedient, repentant, worshipping, and traveling - [ones] previously married and virgins."
+      },
+
+      "key_figures": ["Umar ibn al-Khattab", "Wives of the Prophet ﷺ"],
+
+      "triggered_by": "Umar's counsel to the Prophet's wives when they demanded more from the Prophet",
+
+      "sources": [
+        {
+          "type": "hadith",
+          "text": "Umar told the wives of the Prophet: 'Either you will refrain from displeasing Rasulullah or Allah Ta'ala will replace you with wives who will be better than you...' Then a similar verse was revealed in Surah At-Tahrim (66:5)."
+        }
+      ],
+
+      "significance": "This shows Umar's protective concern for the Prophet and his readiness to counsel even the Mothers of the Believers. The revelation confirmed his warning.",
+
+      "scholarly_notes": "This incident is related to the event when the Prophet's wives were demanding more provisions, leading to the Prophet separating from them for a month. Umar's words to the wives were later echoed in the Quranic revelation."
+    }
+  ],
+
+  "additional_instances": {
+    "total_count": "15-21 instances according to various sources",
+    "sources_note": "In the book Fada'il al-Imamayn of Abu Abdullah ash-Shaybani, it is stated that 'Umar agreed with his Lord in twenty-one situations.' Other sources mention there are 15 places wherein the opinion of Umar conformed to revelation.",
+
+    "other_instances": [
+      "Funeral prayer for hypocrites (9:84)",
+      "Vision of angels in the Battle of Badr",
+      "Treatment of Abdullah ibn Ubayy (the chief hypocrite)"
+    ]
+  },
+
+  "significance_overall": "Umar ibn al-Khattab was unique among the companions in the frequency with which divine revelation agreed with his opinions and suggestions. This earned him great respect and the title 'Al-Faruq' - the one who distinguishes between truth and falsehood. The Prophet (PBUH) himself said: 'Allah has placed truth upon Umar's tongue and heart.'",
+
+  "scholarly_sources": [
+    "At-Tahdhib by an-Nawawi",
+    "Fada'il al-Imamayn by Abu Abdullah ash-Shaybani",
+    "Sahih al-Bukhari - Multiple locations",
+    "Sahih Muslim",
+    "Tafsir Ibn Kathir - Multiple surahs",
+    "Classical Asbab al-Nuzul literature"
+  ],
+
+  "created_at": "2025-12-29T00:00:00Z",
+  "status": "complete",
+  "verified": true
+}

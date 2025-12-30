@@ -1,0 +1,54 @@
+{
+  "id": "18:100",
+  "surah_number": 18,
+  "ayah_number": 100,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَعَرَضْنَا جَهَنَّمَ يَوْمَئِذٍ لِّلْكَـٰفِرِينَ عَرْضًا",
+    "arabic_simple": "وَعَرَضْنَا جَهَنَّمَ يَوْمَئِذٍ لِّلْكَـفِرِينَ عَرْضًا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And We will present Hell that Day to the disbelievers, on display -",
+    "en_pickthall": "On that day we shall present hell to the disbelievers, plain to view,",
+    "en_yusuf_ali": "And We shall present Hell that day for Unbelievers to see, all spread out,-"
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 69,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

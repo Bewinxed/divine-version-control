@@ -1,0 +1,31 @@
+{
+  "id": "walimah-legislation",
+  "parent_ids": [
+    "aqeeqah-legislation"
+  ],
+  "branch_id": "main",
+  "title": "Walimah - Wedding Feast Legislation",
+  "description": "The Prophet ﷺ commanded the walimah (wedding feast) to publicly announce the marriage and celebrate it in a halal manner. The walimah is either wajib (obligatory) or strongly recommended (sunnah mu'akkadah) according to different scholarly opinions. The Prophet ﷺ said: 'Give a wedding feast, even if only with one sheep.' Details: (1) The feast should be after consummation of marriage (most common view). (2) Invitation to walimah should be accepted - attending is wajib if personally invited and one is able. (3) The Prophet ﷺ said the worst food is that of a wedding feast to which rich are invited and poor are excluded. (4) The celebration must be within Islamic boundaries - no free mixing, no music with instruments (differing opinions), no alcohol, no extravagance. (5) Simple celebrations are preferred - the Prophet's own walimahs were very simple. This distinguishes Islamic marriage from secret relationships and announces it to the community.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "ethics",
+  "prophet": "Muhammad",
+  "revelation_source": "hadith",
+  "affects": {
+    "topic": "marriage_celebration",
+    "previous_state": "Marriage celebrations existed without specific Islamic protocol",
+    "new_state": "Walimah instituted as prophetic sunnah - public feast to announce and celebrate marriage"
+  },
+  "source_ids": [
+    "hadith:bukhari:5168",
+    "hadith:muslim:1427",
+    "hadith:bukhari:5177",
+    "hadith:abudawud:3745",
+    "hadith:ibnmajah:1913"
+  ],
+  "created_at": "2025-12-29T12:00:00Z",
+  "updated_at": "2025-12-29T12:00:00Z",
+  "status": "complete",
+  "research_notes": "The Prophet ﷺ said to Abdur-Rahman ibn Awf when he got married: 'Give a wedding feast, even if only with one sheep.' (Bukhari 5167, Muslim 1427) The Prophet ﷺ said: 'Announce this marriage and hold it in the mosques, and strike the duff for it.' (Tirmidhi 1089, authenticated by Albani - duff is a simple hand drum) The Prophet ﷺ said: 'Whoever is invited to a wedding feast, let him respond to it.' (Bukhari 5173, Muslim 1429) He also said: 'The worst of foods is the food of a wedding feast to which the rich are invited and the poor are left out. Whoever does not respond to the invitation has disobeyed Allah and His Messenger.' (Bukhari 5177, Muslim 1432) The Prophet's own walimah for Safiyyah was dates and dried yogurt (saweeq). His walimah for Zainab bint Jahsh was bread and meat, and people ate their fill (Bukhari 5171).",
+  "ayat_ids": []
+}

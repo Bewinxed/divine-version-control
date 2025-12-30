@@ -1,0 +1,214 @@
+{
+  "id": "bequest-to-inheritance",
+  "topic": "From Bequest System to Fixed Inheritance Shares",
+  "topic_arabic": "من الوصية إلى المواريث المحددة",
+
+  "description": "The transition from a system where dying persons made discretionary bequests (wasiyyah) to parents and relatives, to a fixed system of inheritance shares (mirath) automatically distributed according to divine law. This represents a fundamental transformation in property transfer upon death, from human discretion to divine precision, ensuring justice and preventing disputes.",
+
+  "stages": [
+    {
+      "stage": 1,
+      "ayah_id": null,
+      "ruling_state": "Pre-Islamic inheritance - only adult males inherit (tribal custom)",
+      "date_context": "Jahiliyyah (pre-Islamic period)",
+      "legal_basis": "Arab tribal custom",
+      "notes": "Before Islam, inheritance was limited to adult male relatives who could fight and defend the tribe. Women, children, and weak family members received nothing. This was pure custom, not divine law. Wealth stayed concentrated among the powerful."
+    },
+
+    {
+      "stage": 2,
+      "ayah_id": "2:180",
+      "ruling_state": "Obligatory bequest (wasiyyah) to parents and close relatives when death approaches",
+      "date_context": "Early Madinah period (approximately 2 AH)",
+      "legal_basis": "Explicit Quranic command",
+      "notes": "This was a revolutionary reform. When facing death, a person was obligated to make a bequest in favor of parents and near relatives 'in a just manner - an obligation upon the righteous.' This allowed some human discretion within the bounds of justice, but removed the discriminatory tribal system. It was an intermediate step toward the final system."
+    },
+
+    {
+      "stage": 3,
+      "ayah_id": "4:11-12",
+      "ruling_state": "FINAL: Fixed inheritance shares specified in detail, removing discretionary bequests for inheritors",
+      "date_context": "Later Madinah period (after 3 AH, possibly after Battle of Uhud when many Muslims died)",
+      "legal_basis": "Explicit Quranic command with detailed shares",
+      "notes": "Allah revealed precise mathematical shares for parents, children, spouses, siblings, and other relatives. Males and females both inherit (revolutionary). Children and spouses have priority shares. The system is comprehensive and just, removing human bias. The Prophet ﷺ clarified: 'Allah has given each inheritor his right, so there is no bequest for an inheritor' - meaning the obligatory bequest of 2:180 no longer applies to those who receive fixed shares."
+    },
+
+    {
+      "stage": 4,
+      "ayah_id": "4:11-12 (continued application)",
+      "ruling_state": "Bequest remains permissible for up to 1/3 of estate to NON-inheritors",
+      "date_context": "Clarified through hadith",
+      "legal_basis": "Quranic system + Prophetic clarification",
+      "notes": "The final ruling: Fixed shares are mandatory and automatic for inheritors listed in 4:11-12. Voluntary bequests are permitted up to 1/3 of the estate for non-inheritors (charity, distant relatives, friends, etc.). This balances divine justice (fixed shares) with human generosity (limited bequests). The 1/3 limit was established in the hadith of Sa'd ibn Abi Waqqas."
+    }
+  ],
+
+  "final_ruling": "Fixed inheritance shares (mirath) as detailed in 4:11-12 are mandatory and automatic. Voluntary bequests (wasiyyah) are permitted up to 1/3 of estate for non-inheritors only. No bequest for inheritors.",
+  "final_ayah_id": "4:11-12",
+
+  "ruling_area": "inheritance",
+
+  "key_verses_detailed": {
+    "2:180": {
+      "text": "Prescribed for you when death approaches [any] one of you if he leaves wealth [is that he should make] a bequest for the parents and near relatives according to what is acceptable - a duty upon the righteous.",
+      "role": "MANSUKH - Initial command for obligatory bequest. Abrogated for inheritors by 4:11-12.",
+      "notes": "This verse introduced the concept of Islamic bequest, reforming jahili practices. It was obligatory at the time of revelation. Later, when fixed shares were revealed, this obligation was removed for those who inherit automatically."
+    },
+
+    "4:11": {
+      "text": "Allah instructs you concerning your children: for the male, what is equal to the share of two females. But if there are [only] daughters, two or more, for them is two thirds of one's estate. And if there is only one, for her is half. And for one's parents, to each one of them is a sixth of his estate if he left children. But if he had no children and the parents [alone] inherit from him, then for his mother is one third. And if he had brothers [or sisters], for his mother is a sixth, after any bequest he [may have] made or debt...",
+      "role": "NASIKH - Establishes fixed shares for children and parents. Part of the detailed inheritance system.",
+      "notes": "Specifies exact mathematical shares. Note: 'after any bequest' refers to valid bequests to non-inheritors, not the obligatory bequest that is now abrogated."
+    },
+
+    "4:12": {
+      "text": "And for you is half of what your wives leave if they have no child. But if they have a child, for you is one fourth of what they leave, after any bequest they [may have] made or debt. And for the wives is one fourth if you leave no child. But if you leave a child, then for them is an eighth of what you leave, after any bequest you [may have] made or debt. And if a man or woman leaves neither ascendants nor descendants but has a brother or a sister, then for each one of them is a sixth. But if they are more than two, they share a third, after any bequest which was made or debt...",
+      "role": "NASIKH - Establishes fixed shares for spouses and siblings. Completes the inheritance system.",
+      "notes": "Covers spouses and siblings. Together with 4:11, this creates a comprehensive mathematical system ensuring everyone receives their due."
+    },
+
+    "4:176": {
+      "text": "They request from you a [legal] ruling. Say, 'Allah gives you a ruling concerning one having neither descendants nor ascendants [as heirs].' If a man dies, leaving no child but [only] a sister, she will have half of what he left. And he inherits from her if she [dies and] has no child. But if there are two sisters [or more], for them is two thirds of what he left. If there are both brothers and sisters, the male will have the share of two females...",
+      "role": "Clarification - Addresses kalala (one who dies with no parents or children), specifying siblings' shares in this case",
+      "notes": "Complements 4:11-12 by addressing the specific case of kalala. Demonstrates the comprehensive nature of the Islamic inheritance system."
+    }
+  },
+
+  "hadith_evidence": [
+    {
+      "collection": "Sunan Abu Dawud",
+      "number": "2870",
+      "narrator": "Abu Umamah",
+      "summary": "The Prophet ﷺ said: 'Indeed Allah has given each person his due right. So there is no bequest for an inheritor.'",
+      "significance": "CRITICAL hadith explicitly stating the abrogation. Since inheritors now have fixed shares by divine right, the obligatory bequest to them is removed.",
+      "grade": "Hasan (good) - authenticated by Tirmidhi, Ibn Majah, and others"
+    },
+    {
+      "collection": "Sahih Bukhari",
+      "number": "2742, 2743, 2744",
+      "narrator": "Sa'd ibn Abi Waqqas",
+      "summary": "Sa'd was sick and wanted to give all or most of his wealth as charity. The Prophet ﷺ said: 'One third, and one third is a lot. It is better to leave your heirs wealthy than to leave them poor begging from people.'",
+      "significance": "Establishes the 1/3 limit on bequests. Protects inheritors' rights while allowing some charitable giving.",
+      "grade": "Sahih (authentic)"
+    },
+    {
+      "collection": "Sahih Bukhari",
+      "number": "6732",
+      "narrator": "Ibn Abbas",
+      "summary": "Explained the verse 2:180 and its relationship to the inheritance verses, noting that the obligatory bequest was abrogated by the fixed shares.",
+      "significance": "Companion explicitly confirms the naskh relationship between 2:180 and 4:11-12",
+      "grade": "Sahih (authentic)"
+    }
+  ],
+
+  "historical_context": {
+    "pre_islamic_injustice": "Tribal Arabia concentrated wealth among powerful adult males. Women, children, and weak relatives received nothing. This created hardship and resentment.",
+
+    "first_reform_2_180": "The command for bequest was a major step toward justice, but still left room for human discretion and potential bias. Someone could still neglect weak family members in their bequest.",
+
+    "catalyst_for_fixed_shares": "After Battle of Uhud (3 AH), many Muslims died as martyrs, creating urgent inheritance questions. Some reports suggest a woman came to the Prophet ﷺ complaining that her daughters were disinherited by relatives, leading to revelation of 4:11.",
+
+    "final_system_4_11_12": "Allah revealed a mathematical system leaving no room for bias. Every category of relative receives a fixed share based on their relationship and needs. The mathematics ensure justice and prevent disputes.",
+
+    "prophetic_emphasis": "The Prophet ﷺ called inheritance shares 'half of knowledge' and emphasized learning them. He warned against injustice in distribution of inheritance."
+  },
+
+  "mathematical_precision": {
+    "sons_and_daughters": "Males get twice females' share (reflecting financial responsibilities in Islamic law)",
+    "parents": "Each gets 1/6 if deceased has children; mother gets 1/3 if no children",
+    "spouses": "Husband gets 1/2 or 1/4 depending on children; wife gets 1/4 or 1/8",
+    "siblings": "Various shares depending on number and gender in kalala cases",
+    "residuary_system": "If shares don't exhaust estate, remainder goes to nearest male agnate (asaba)",
+    "awl_and_radd": "Islamic jurisprudence developed methods to handle situations where shares exceed 100% (awl - proportional reduction) or don't reach 100% (radd - proportional increase)",
+    "precision": "The system is so precise that entire sciences of mathematics and jurisprudence (fara'id/ilm al-mirath) developed around it"
+  },
+
+  "revolutionary_aspects": [
+    "Women inherit: Revolutionary in 7th century Arabia - women get fixed shares as a right, not discretionary charity",
+    "Children inherit: Not dependent on being adults or warriors",
+    "Parents protected: Cannot be disinherited by ungrateful children",
+    "Spouses protected: Automatic shares for husband/wife",
+    "Divine precision: Removes human bias and whim",
+    "Prevents disputes: Clear mathematical rules reduce family conflicts",
+    "Balances relationships: Shares reflect closeness and responsibility",
+    "Protects weak: Those who would be neglected under tribal systems are guaranteed shares"
+  ],
+
+  "wisdom_and_lessons": [
+    "Divine justice over human discretion: Allah knows best how to distribute wealth fairly",
+    "Progressive revelation: From total injustice → discretionary bequest → fixed shares",
+    "Balance of rights: Protects inheritors while allowing some charitable bequests (1/3)",
+    "Prevent family conflict: Removing discretion reduces inheritance disputes",
+    "Recognize relationships: Different shares acknowledge different familial bonds and responsibilities",
+    "Gender equity in context: Women inherit less but have fewer financial obligations in Islamic law",
+    "Death preparation: Commands thinking about wealth distribution before death",
+    "Mandatory charity: Zakah on wealth during life + 1/3 bequest option encourages generosity"
+  ],
+
+  "the_one_third_rule": {
+    "principle": "A person may bequeath up to 1/3 of their estate to non-inheritors",
+    "source": "Hadith of Sa'd ibn Abi Waqqas (Bukhari 2742)",
+    "rationale": "Balances generosity to charity/friends/distant relatives with protection of close family's rights",
+    "limit_reason": "Prevents someone from disinheriting their family through excessive bequests",
+    "common_uses": "Charity, distant relatives who don't inherit, friends, religious causes, unpaid debts beyond estate",
+    "jurisprudential_note": "Exceeding 1/3 requires consent of adult heirs after death; otherwise void for excess"
+  },
+
+  "scholarly_notes": "This is a clear and undisputed case of naskh al-hukm. The Companions explicitly confirmed it, the hadith 'no bequest for an inheritor' is well-authenticated, and there is ijma (consensus) on this matter. The progression from 2:180 to 4:11-12 represents a paradigm shift from discretionary to mandatory, from human justice to divine precision. It's a masterpiece of legislative reform: gradual (allowing people to adjust), revolutionary (transforming property rights), and just (protecting all family members). The science of Islamic inheritance (fara'id) became so important that the Prophet ﷺ said to learn it and teach it.",
+
+  "technical_classification": {
+    "naskh_type": "naskh_al_hukm (ruling abrogated, text remains)",
+    "mansukh": "2:180 (obligatory bequest to parents and relatives)",
+    "nasikh": "4:11-12 (fixed inheritance shares)",
+    "confirming_hadith": "'No bequest for an inheritor' (Abu Dawud 2870, Tirmidhi 2120)",
+    "certainty": "Definite - ijma (scholarly consensus)",
+    "companion_testimony": "Ibn Abbas and others explicitly confirmed the abrogation"
+  },
+
+  "modern_application": {
+    "mandatory_shares": "Islamic inheritance law (fara'id) is mandatory for Muslims. Fixed shares from 4:11-12 are automatically distributed.",
+
+    "bequest_option": "Muslims may bequeath up to 1/3 of their estate to: charity, non-inheriting relatives, friends, Islamic causes, etc.",
+
+    "cannot_exceed_one_third": "Bequests beyond 1/3 require heirs' consent; otherwise void for the excess amount.",
+
+    "cannot_favor_inheritors": "Cannot use bequest to give extra to one inheritor over others - this violates the divine shares.",
+
+    "debt_priority": "Debts must be paid before distributing inheritance or executing bequests.",
+
+    "contemporary_issues": "Modern scholars address: wills in non-Muslim countries, estate planning, trusts, life insurance, pension funds - ensuring compliance with Islamic principles.",
+
+    "islamic_estate_planning": "Writing an Islamic will is highly recommended to ensure one's wealth is distributed according to Shariah and up to 1/3 goes to desired charitable causes."
+  },
+
+  "common_misconceptions": [
+    {
+      "misconception": "Women inherit half because they're worth half",
+      "correction": "The 2:1 ratio (where it applies) reflects financial responsibilities. Men are obligated to provide for family; women keep their wealth for themselves. In many scenarios, women actually retain more wealth than men after inheritance."
+    },
+    {
+      "misconception": "You can't give anything to charity if you have heirs",
+      "correction": "You can give up to 1/3 of your estate via bequest to charity or non-inheritors. You can also give unlimited charity during your lifetime."
+    },
+    {
+      "misconception": "All inheritance must be divided exactly as 4:11-12 specifies",
+      "correction": "The fixed shares are for default distribution. After receiving their shares, heirs can voluntarily gift or redistribute among themselves if they wish."
+    },
+    {
+      "misconception": "The bequest verse (2:180) is still applicable",
+      "correction": "It's abrogated for inheritors. The obligation to make bequest to parents/relatives who inherit is removed by 4:11-12."
+    }
+  ],
+
+  "related_fiqh_sciences": {
+    "ilm_al_faraid": "The science of inheritance calculation - considered essential knowledge for judges and scholars",
+    "awl": "Proportional reduction when shares exceed 100% of estate",
+    "radd": "Proportional increase/distribution when shares don't reach 100%",
+    "asaba": "Residuary heirs who take remainder after fixed shares",
+    "hajb": "Exclusion principles - how presence of some heirs affects shares of others",
+    "mushkilat_al_mirath": "Complex inheritance problems requiring advanced mathematical knowledge"
+  },
+
+  "created_at": "2025-12-29T11:15:00Z",
+  "updated_at": "2025-12-29T11:15:00Z"
+}

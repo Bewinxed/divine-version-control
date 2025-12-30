@@ -1,0 +1,54 @@
+{
+  "id": "19:94",
+  "surah_number": 19,
+  "ayah_number": 94,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "لَّقَدْ أَحْصَىٰهُمْ وَعَدَّهُمْ عَدًّا",
+    "arabic_simple": "لَّقَدْ أَحْصَىهُمْ وَعَدَّهُمْ عَدًّا",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "He has enumerated them and counted them a [full] counting.",
+    "en_pickthall": "Verily He knoweth them and numbereth them with (right) numbering.",
+    "en_yusuf_ali": "He does take an account of them (all), and hath numbered them (all) exactly."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 44,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

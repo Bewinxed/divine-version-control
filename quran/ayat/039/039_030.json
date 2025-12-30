@@ -1,0 +1,54 @@
+{
+  "id": "39:30",
+  "surah_number": 39,
+  "ayah_number": 30,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "إِنَّكَ مَيِّتٌ وَإِنَّهُم مَّيِّتُونَ",
+    "arabic_simple": "إِنَّكَ مَيِّتٌ وَإِنَّهُم مَّيِّتُونَ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "Indeed, you are to die, and indeed, they are to die.",
+    "en_pickthall": "Lo! thou wilt die, and lo! they will die;",
+    "en_yusuf_ali": "Truly thou wilt die (one day), and truly they (too) will die (one day)."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 59,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

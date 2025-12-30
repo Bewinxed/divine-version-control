@@ -1,0 +1,54 @@
+{
+  "id": "11:74",
+  "surah_number": 11,
+  "ayah_number": 74,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "فَلَمَّا ذَهَبَ عَنْ إِبْرَٰهِيمَ ٱلرَّوْعُ وَجَآءَتْهُ ٱلْبُشْرَىٰ يُجَـٰدِلُنَا فِى قَوْمِ لُوطٍ",
+    "arabic_simple": "فَلَمَّا ذَهَبَ عَنْ إِبْرَهِيمَ ٱلرَّوْعُ وَجَآءَتْهُ ٱلْبُشْرَى يُجَـدِلُنَا فِى قَوْمِ لُوطٍ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And when the fright had left Abraham and the good tidings had reached him, he began to argue [i.e., plead] with Us concerning the people of Lot.",
+    "en_pickthall": "And when the awe departed from Abraham, and the glad news reached him, he pleaded with Us on behalf of the folk of Lot.",
+    "en_yusuf_ali": "When fear had passed from (the mind of) Abraham and the glad tidings had reached him, he began to plead with us for Lut's people."
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 52,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}

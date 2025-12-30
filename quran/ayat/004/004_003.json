@@ -1,0 +1,87 @@
+{
+  "id": "4:3",
+  "surah_number": 4,
+  "ayah_number": 3,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "وَإِنْ خِفْتُمْ أَلَّا تُقْسِطُوا۟ فِى ٱلْيَتَـٰمَىٰ فَٱنكِحُوا۟ مَا طَابَ لَكُم مِّنَ ٱلنِّسَآءِ مَثْنَىٰ وَثُلَـٰثَ وَرُبَـٰعَ ۖ فَإِنْ خِفْتُمْ أَلَّا تَعْدِلُوا۟ فَوَٰحِدَةً أَوْ مَا مَلَكَتْ أَيْمَـٰنُكُمْ ۚ ذَٰلِكَ أَدْنَىٰٓ أَلَّا تَعُولُوا۟",
+    "arabic_simple": "وَإِنْ خِفْتُمْ أَلَّا تُقْسِطُوا۟ فِى ٱلْيَتَـمَى فَٱنكِحُوا۟ مَا طَابَ لَكُم مِّنَ ٱلنِّسَآءِ مَثْنَى وَثُلَـثَ وَرُبَـعَ ۖ فَإِنْ خِفْتُمْ أَلَّا تَعْدِلُوا۟ فَوَحِدَةً أَوْ مَا مَلَكَتْ أَيْمَـنُكُمْ ۚ ذَلِكَ أَدْنَىٓ أَلَّا تَعُولُوا۟",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "And if you fear that you will not deal justly with the orphan girls, then marry those that please you of [other] women, two or three or four. But if you fear that you will not be just, then [marry only] one or those your right hands possess [i.e., slaves]. That is more suitable that you may not incline [to injustice].",
+    "en_pickthall": "And if ye fear that ye will not deal fairly by the orphans, marry of the women, who seem good to you, two or three or four; and if ye fear that ye cannot do justice (to so many) then one (only) or (the captives) that your right hands possess. Thus it is more likely that ye will not do injustice.",
+    "en_yusuf_ali": "If ye fear that ye shall not be able to deal justly with the orphans, Marry women of your choice, Two or three or four; but if ye fear that ye shall not be able to deal justly (with them), then only one, or (a captive) that your right hands possess, that will be more suitable, to prevent you from doing injustice."
+  },
+  "revelation": {
+    "period": "madani",
+    "order_in_revelation": 92,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {
+        "ibn_kathir": "Ibn Kathir explains that this verse was revealed concerning the guardians of orphan girls who wanted to marry them for their wealth or beauty while intending to wrong them in their dowries. Allah commanded that if they feared not being just with orphan girls, they should marry other women instead. The verse then establishes the limit of polygamy: two, three, or four wives, but no more. The command 'if you fear you cannot be just, then only one' establishes that justice between wives is a prerequisite for polygamy. The phrase 'that is more suitable that you may not incline to injustice' indicates that marrying only one wife (or what the right hand possesses) is safer from falling into injustice. This verse established the maximum limit of four wives in Islamic law, abrogating the pre-Islamic practice where men could marry unlimited numbers of women."
+      },
+      "linguistic_notes": "The words 'mathna wa thulatha wa ruba' (مَثْنَىٰ وَثُلَاثَ وَرُبَاعَ) are distributive forms meaning 'two and three and four' - not added together, but as separate options. 'Ta'dilu' (تَعْدِلُوا) means to be just/equitable. 'Ma malakat aymanukum' (مَا مَلَكَتْ أَيْمَانُكُمْ) literally 'what your right hands possess' refers to slaves. 'An la ta'ulu' (أَلَّا تَعُولُوا) means 'that you not incline to injustice' or 'that you not have too many dependents.'",
+      "key_terms": ["nikah", "adl", "yatama", "mathna_thulath_ruba", "ma_malakat_aymanukum"],
+      "themes": ["marriage", "polygamy", "justice", "orphans_rights", "family_law"],
+      "related_ayat": ["4:2", "4:20", "4:129"],
+      "scholarly_notes": "This verse is the foundation for the Islamic law on polygamy. Before Islam, there was no limit on the number of wives. This verse restricted it to a maximum of four, with the condition of justice. Verse 4:129 later clarifies 'You will never be able to be just between wives even if you are eager' - showing that perfect equality is impossible, but fair treatment is required. Upon revelation of this verse, those who had more than four wives were required to keep only four and divorce the rest. The phrase about fearing injustice establishes that monogamy is the safer option and effectively the norm.",
+      "source_ids": ["tafsir:ibn_kathir:4:3", "tafsir:tabari:4:3"]
+    },
+    "core": {
+      "summary": "If you fear you cannot be just with orphan girls, marry other women - two, three, or four. But if you fear you cannot be just between multiple wives, marry only one. This is more likely to prevent injustice.",
+      "category": "fiqh_family",
+      "themes": ["marriage", "polygamy", "justice", "orphans_protection"],
+      "key_message": "Marriage is permitted up to four wives, but only with justice; if justice cannot be maintained, marry only one."
+    },
+    "commandment": {
+      "has_hukm": true,
+      "commandments": [
+        {
+          "id": "cmd-polygamy-limit-001",
+          "ayah_id": "4:3",
+          "type": "halal_with_conditions",
+          "ruling_area": "nikah",
+          "command_arabic": "فَانكِحُوا مَا طَابَ لَكُم مِّنَ النِّسَاءِ مَثْنَىٰ وَثُلَاثَ وَرُبَاعَ",
+          "description": "Permission to marry up to four wives simultaneously - maximum limit is four (2, 3, or 4)",
+          "still_applicable": true
+        },
+        {
+          "id": "cmd-polygamy-justice-001",
+          "ayah_id": "4:3",
+          "type": "wajib",
+          "ruling_area": "nikah",
+          "command_arabic": "فَإِنْ خِفْتُمْ أَلَّا تَعْدِلُوا فَوَاحِدَةً",
+          "description": "Obligation of justice between wives in polygamy; if unable to be just, must marry only one",
+          "still_applicable": true
+        },
+        {
+          "id": "cmd-orphan-justice-001",
+          "ayah_id": "4:3",
+          "type": "haram",
+          "ruling_area": "guardianship",
+          "command_arabic": "وَإِنْ خِفْتُمْ أَلَّا تُقْسِطُوا فِي الْيَتَامَىٰ",
+          "description": "Prohibition of marrying orphan girls under your care if you cannot be just to them in mahr (dowry)",
+          "still_applicable": true
+        }
+      ],
+      "addressed_to": "believing_men"
+    }
+  },
+  "naskh": {
+    "status": "nasikh",
+    "abrogates": ["pre-islamic unlimited polygamy"],
+    "abrogated_by": null,
+    "notes": "This verse abrogated the pre-Islamic practice of unlimited polygamy, establishing a maximum of four wives"
+  },
+  "related_ayat": ["4:2", "4:20", "4:129"],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "complete"
+}

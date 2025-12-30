@@ -1,0 +1,42 @@
+{
+  "id": "nuh-covenant",
+  "parent_ids": [
+    "nuh-ark-salvation"
+  ],
+  "branch_id": "nuh-law",
+  "title": "Post-Flood Covenant - Blessing and New Beginning",
+  "description": "After the flood waters subsided and the Ark rested on Mount Judi, Allah established a covenant with Nuh and those who survived with him. Allah commanded Nuh to disembark with peace and blessings upon him and the nations that would descend from those with him. This represents a new beginning for humanity - a second chance after the destruction of the disobedient generation. Nuh and the believers with him became the ancestors of all subsequent humanity. The covenant includes Allah's mercy and blessings, and the continuation of the prophetic mission through Nuh's descendants. This establishes the principle that Allah gives humanity chances to repent and renew their covenant with Him.",
+  "authorized": true,
+  "change_type": "addition",
+  "category": "aqeedah",
+  "prophet": "Nuh",
+  "revelation_source": "quran",
+  "affects": {
+    "topic": "divine_covenant",
+    "previous_state": "Pre-flood humanity destroyed for persistent rejection",
+    "new_state": "Post-flood covenant establishing new beginning, blessings on Nuh and future nations"
+  },
+  "source_ids": [
+    "quran:11:48",
+    "quran:37:75-82",
+    "quran:54:15",
+    "quran:17:3"
+  ],
+  "created_at": "2025-12-29T14:30:00Z",
+  "updated_at": "2025-12-29T14:30:00Z",
+  "status": "complete",
+  "research_notes": "Quran 11:48 - 'It was said: O Nuh! Disembark with peace from Us and blessings upon you and upon nations [descending] from those with you. But [other] nations [We] will grant enjoyment; then there will touch them from Us a painful punishment.' This verse establishes the post-flood covenant and new beginning. Quran 37:77 - 'We made his descendants those remaining [on the earth].' Quran 37:78-79 - 'We left for him [favorable mention] among later generations: Peace upon Nuh among the worlds.' Quran 17:3 - 'O descendants of those We carried with Nuh. Indeed, he was a grateful servant.' Quran 54:15 - 'We left it as a sign, so is there any who will remember?' The flood and Ark serve as a permanent reminder of Allah's pattern of judgment and mercy.",
+  "ayat_ids": [
+    "11:48",
+    "37:75",
+    "37:76",
+    "37:77",
+    "37:78",
+    "37:79",
+    "37:80",
+    "37:81",
+    "37:82",
+    "54:15",
+    "17:3"
+  ]
+}

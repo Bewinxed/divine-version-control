@@ -1,0 +1,34 @@
+{
+  "id": "intercession-to-saints",
+  "parent_ids": ["mariolatry"],
+  "branch_id": "christianity-tahreef",
+
+  "title": "TAHREEF: Invocation of Saints for Intercession",
+  "description": "The practice of praying to deceased saints, asking them to intercede with God on one's behalf. This gradually developed in Christianity as an intermediary system between believers and Allah, contradicting the direct relationship with Allah taught by all prophets. The Quran explicitly prohibits invoking anyone besides Allah: 'And do not invoke besides Allah that which neither benefits you nor harms you' (10:18). Those who take intermediaries claim 'We only worship them that they may bring us nearer to Allah' - but Allah responds: 'Indeed Allah does not guide one who is a liar and confirmed disbeliever' (39:3). The practice conflates permissible asking living righteous people to make dua for you with invoking the dead - something the Prophet ﷺ explicitly forbade. Allah alone hears and responds: 'And your Lord says: Call upon Me; I will respond to you' (40:60).",
+
+  "authorized": false,
+  "change_type": "tahreef",
+  "category": "worship",
+
+  "tahreef_type": "addition",
+  "human_source": "Church tradition, cult of saints, veneration practices",
+  "approximate_date": "~300-500 CE (gradual development)",
+
+  "affects": {
+    "topic": "worship_and_invocation",
+    "previous_state": "(Prophetic teaching) Invoke Allah directly, He hears and responds",
+    "new_state": "(Tahreef) Pray through saints as intermediaries"
+  },
+
+  "source_ids": [
+    "quran:39:3",
+    "quran:10:18",
+    "quran:40:60",
+    "quran:72:18"
+  ],
+
+  "created_at": "2025-12-29T10:00:00Z",
+  "updated_at": "2025-12-29T10:00:00Z",
+  "status": "complete",
+  "research_notes": "Quran 39:3: Allah refutes those who take intermediaries besides Him. Quran 10:18: 'Do not invoke besides Allah that which neither benefits nor harms.' Quran 40:60: 'Call upon Me; I will respond to you.' Direct line to Allah. Quran 72:18: 'And the masjids are for Allah, so do not invoke with Allah anyone.' The saint veneration system created a hierarchy of intercession foreign to tawheed. While the living can ask the living to make dua (as companions asked the Prophet ﷺ), invoking the dead is shirk. The confusion arose from the Catholic practice of canonizing saints and attributing to them powers that belong to Allah alone - hearing prayers, performing miracles after death, etc."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "38:42",
+  "surah_number": 38,
+  "ayah_number": 42,
+  "juz": 1,
+  "hizb": 1,
+  "rub": 1,
+  "page_madani": 1,
+  "text": {
+    "arabic_uthmani": "ٱرْكُضْ بِرِجْلِكَ ۖ هَـٰذَا مُغْتَسَلٌۢ بَارِدٌ وَشَرَابٌ",
+    "arabic_simple": "ٱرْكُضْ بِرِجْلِكَ ۖ هَـذَا مُغْتَسَلٌۢ بَارِدٌ وَشَرَابٌ",
+    "transliteration": ""
+  },
+  "translations": {
+    "en_sahih": "[So he was told], \"Strike [the ground] with your foot; this is a [spring for a] cool bath and drink.\"",
+    "en_pickthall": "(And it was said unto him): Strike the ground with thy foot. This (spring) is a cool bath and a refreshing drink.",
+    "en_yusuf_ali": "(The command was given:) \"Strike with thy foot: here is (water) wherein to wash, cool and refreshing, and (water) to drink.\""
+  },
+  "revelation": {
+    "period": "makki",
+    "order_in_revelation": 38,
+    "asbab_al_nuzul": null,
+    "historical_context": null
+  },
+  "levels": {
+    "scholarly": {
+      "tafsir_excerpts": {},
+      "linguistic_notes": null,
+      "key_terms": [],
+      "themes": [],
+      "related_ayat": [],
+      "scholarly_notes": "",
+      "source_ids": []
+    },
+    "core": {
+      "summary": "",
+      "category": "general",
+      "themes": [],
+      "key_message": null
+    },
+    "commandment": {
+      "has_hukm": false,
+      "commandments": [],
+      "addressed_to": "general"
+    }
+  },
+  "naskh": {
+    "status": "muhkam"
+  },
+  "related_ayat": [],
+  "created_at": "2025-12-29T00:00:00Z",
+  "updated_at": "2025-12-29T00:00:00Z",
+  "status": "draft"
+}
